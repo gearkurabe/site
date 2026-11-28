@@ -2,12 +2,15 @@
 import Base from '../../../layouts/Base.astro';
 import Hero from '../../../components/Hero.astro';
 import genres from '../../../data/genres.json';
+import details from '../../../data/details.json';
 
 export function getStaticPaths() {
   return Object.entries(genres).map(([slug, g]) => ({ params: { genre: slug }, props: { g } }));
 }
 
-const { g } = Astro.props;
+const { g: g0 } = Astro.props;
+const order = (p) => (details[p.id] && details[p.id].order) || 99;
+const g = { ...g0, products: [...g0.products].sort((a, b) => order(a) - order(b)) };
 const { genre } = Astro.params;
 
 const num = (v) => parseFloat(String(v).replace(/[^0-9.]/g, ''));

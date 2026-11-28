@@ -5,6 +5,7 @@ import ProductCard from '../../components/ProductCard.astro';
 import SpecBars from '../../components/SpecBars.astro';
 import HowItWorks from '../../components/HowItWorks.astro';
 import genres from '../../data/genres.json';
+import details from '../../data/details.json';
 
 export function getStaticPaths() {
   return Object.entries(genres).map(([slug, g]) => ({ params: { genre: slug }, props: { g } }));
@@ -12,6 +13,8 @@ export function getStaticPaths() {
 
 const { g } = Astro.props;
 const { genre } = Astro.params;
+// 表示順は details.json の order で決める(ない場合は元の順)
+const products = [...g.products].sort((a, b) => ((details[a.id] && details[a.id].order) || 99) - ((details[b.id] && details[b.id].order) || 99));
 const hasAd = g.products.some((p) => p.link && p.link.ad);
 ---
 <Base title={g.headline} description={g.description}>
@@ -37,11 +40,11 @@ const hasAd = g.products.some((p) => p.link && p.link.ad);
 
   <h2 class="band" id="picks">おすすめ{g.products.length}選</h2>
   <ol class="cards">
-    {g.products.map((p, i) => <ProductCard p={p} n={i + 1} specs={g.specs} genre={genre} />)}
+    {products.map((p, i) => <ProductCard p={p} n={i + 1} specs={g.specs} genre={genre} />)}
   </ol>
 
   <h2 class="band" id="graphs">スペックをグラフで比べる</h2>
-  <SpecBars products={g.products} specKey="battery" unit="時間" better="max" title="連続再生時間" note="長いほど、充電の回数が少なくて済みます(◎は最長)。" />
-  <SpecBars products={g.products} specKey="weight" unit="g" better="min" title="重さ" note="数字が小さいほど軽いです(◎は最軽量)。" />
+  <SpecBars products={products} specKey="battery" unit="時間" better="max" title="連続再生時間" note="長いほど、充電の回数が少なくて済みます(◎は最長)。" />
+  <SpecBars products={products} specKey="weight" unit="g" better="min" title="重さ" note="数字が小さいほど軽いです(◎は最軽量)。" />
   <p class="meta" style="margin-top:20px">価格は変動します。最新の価格・在庫は、販売ページでご確認ください。スペックの出典と確認日は、<a href={`/${genre}/compare/`}>比較表</a>のページに載せています。</p>
 </Base>

@@ -21,7 +21,8 @@ const verified = (s) => {
   const v = p.specs && p.specs[s.key];
   return v && v.verified === true ? `${v.value}${s.unit}` : '確認中';
 };
-const others = g.products.filter((x) => x.id !== p.id);
+const ord = (x) => (details[x.id] && details[x.id].order) || 99;
+const others = g.products.filter((x) => x.id !== p.id).sort((a, b) => ord(a) - ord(b));
 const cell = (x, s) => {
   const v = x.specs && x.specs[s.key];
   return v && v.verified === true ? `${v.value}${s.unit}` : '確認中';

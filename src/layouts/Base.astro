@@ -15,7 +15,7 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
       :root {
         --bg: #f5f5f3; --surface: #ffffff; --text: #111111; --muted: #5a5a5a; --line: #dcdcd8;
         --accent: #f5b942; --accent-text: #8a5a00; --tint: #fff7e3;
-        --badge-bg: #fff1cf; --badge-ink: #6b4a00; --btn-bg: #111111; --btn-fg: #ffffff;
+        --badge-bg: #fff1cf; --badge-ink: #6b4a00; --btn-bg: #444444; --btn-fg: #ffffff;
       }
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
@@ -30,7 +30,7 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
       a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
       .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
 
-      .site-header { background: #111111; }
+      .site-header { background: #444444; }
       .site-header .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; padding-bottom: 14px; }
       .logo { display: inline-flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 800; color: #ffffff; text-decoration: none; letter-spacing: 0.04em; }
       .logo svg rect { fill: #f5b942; }
@@ -38,7 +38,7 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
       .nav a { margin-left: 20px; color: #bdbdbd; text-decoration: none; font-size: 0.92rem; }
       .nav a:hover { color: #ffffff; text-decoration: underline; text-underline-offset: 4px; }
 
-      .hero { background: #111111; color: #f2f2f0; }
+      .hero { background: #444444; color: #f2f2f0; }
       .hero h1 { color: #f2f2f0; }
       .hero .eyebrow { color: #f5b942; }
       .hero-lead { color: #c9cdd1; }
@@ -49,11 +49,11 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
       .hero-panel { background: var(--badge-bg); color: var(--text); border-radius: 24px; width: 300px; height: 240px; display: grid; place-items: center; overflow: hidden; }
       .hero-panel.has-image { width: 360px; height: 260px; }
       .hero-panel img { width: 100%; height: 100%; object-fit: cover; display: block; }
-      .hero--photo { position: relative; overflow: hidden; background: #111111; }
+      .hero--photo { position: relative; overflow: hidden; background: #444444; }
       .hero-photo-wrap { position: absolute; inset: 0; }
       .hero-photo { width: 100%; height: 100%; object-fit: cover; object-position: 78% 40%; display: block; }
-      .hero-credit { position: absolute; right: 12px; bottom: 10px; background: rgba(17,17,17,0.78); color: #f2f2f0; font-size: 0.82rem; font-weight: 700; line-height: 1.7; padding: 1px 10px; border-radius: 4px; }
-      .hero--photo::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(17,17,17,0.95) 0%, rgba(17,17,17,0.82) 40%, rgba(17,17,17,0) 68%); }
+      .hero-credit { position: absolute; right: 12px; bottom: 10px; background: rgba(68,68,68,0.78); color: #f2f2f0; font-size: 0.82rem; font-weight: 700; line-height: 1.7; padding: 1px 10px; border-radius: 4px; }
+      .hero--photo::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(68,68,68,0.95) 0%, rgba(68,68,68,0.82) 40%, rgba(68,68,68,0) 68%); }
       .hero--photo .hero-inner { position: relative; z-index: 2; grid-template-columns: 1fr; min-height: 440px; padding-top: 64px; padding-bottom: 64px; align-items: center; }
       .hero--photo .hero-text { max-width: 460px; }
       .hero--photo h1 { color: #f2f2f0; }
@@ -143,7 +143,7 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
       .tabs a { padding: 6px 16px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--text); background: var(--surface); }
       .tabs a[aria-current="page"] { background: var(--btn-bg); border-color: var(--btn-bg); color: var(--btn-fg); font-weight: 700; }
 
-      .site-footer { background: #111111; color: #bdbdbd; font-size: 0.85rem; }
+      .site-footer { background: #444444; color: #bdbdbd; font-size: 0.85rem; }
       .site-footer a { color: #f2f2f0; }
       .site-footer .wrap { padding-top: 22px; padding-bottom: 36px; }
       .site-footer .links a { margin-right: 16px; }
@@ -156,7 +156,7 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
         .logo { font-size: 1.05rem; gap: 8px; }
         .logo svg { width: 24px; height: 24px; }
         .nav a { margin-left: 10px; font-size: .85rem; }
-        .hero-credit { font-size: .625rem; font-weight: 500; line-height: 1.5; padding: 1px 6px; right: 6px; bottom: 6px; background: rgba(17,17,17,0.6); }
+        .hero-credit { font-size: .625rem; font-weight: 500; line-height: 1.5; padding: 1px 6px; right: 6px; bottom: 6px; background: rgba(68,68,68,0.6); }
         .hero--photo { background: var(--bg); }
         .hero--photo::before { display: none; }
         .hero--photo .hero-photo-wrap { position: relative; height: 230px; }
