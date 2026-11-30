@@ -50,7 +50,7 @@ const chips = specs
           ? <span><strong>{p.referencePrice.amount.toLocaleString('ja-JP')}円</strong><span class="meta">(参考価格・{p.referencePrice.checkedAt}時点・{p.referencePrice.source})</span></span>
           : <span class="meta">価格は販売ページでご確認ください</span>}
       </div>
-      <a class="btn" href={p.link.url} target="_blank" rel={p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{p.link.label}{p.link.ad && '(広告)'}</a>
+      <a class="btn" href={p.link.url} target="_blank" rel={p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{p.link.label}{p.link.ad && '(広告)'}</a>{p.link.pixel && <img src={p.link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}
     </div>
   </div>
 </li>
