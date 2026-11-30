@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="ページが見つかりません" description="お探しのページは見つかりませんでした">
+  <Hero slot="hero" compact eyebrow="404" title="ページが見つかりません" lead="URLが変わったか、ページが削除された可能性があります。" />
+  <p>お探しのページは見つかりませんでした。トップページから、探してみてください。</p>
+  <p><a href="/">トップページへ戻る</a></p>
+</Base>
