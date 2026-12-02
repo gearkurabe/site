@@ -109,6 +109,7 @@ const quick = [
   /* スマホ: 早見表を、場面ごとのカードにして、横スクロールをなくす */
   @media (max-width: 640px) {
     .quick-wrap { border: 0; background: transparent; border-radius: 0; }
+    .quick-table { min-width: 0; }
     .quick-table thead { display: none; }
     .quick-table, .quick-table tbody, .quick-table tr, .quick-table th, .quick-table td { display: block; width: 100%; box-sizing: border-box; }
     .quick-table tr { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; overflow: hidden; background: var(--surface); }
