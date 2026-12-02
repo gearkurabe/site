@@ -49,9 +49,9 @@ const cell = (x, s) => {
   <h2 class="band" id="summary">どんな製品か</h2>
   <p><span class="badge">{p.badge}</span> <span class="maker">{p.maker}</span></p>
   {p.image && (
-    <figure style="margin:12px 0;max-width:320px">
-      <a href={p.link ? p.link.url : undefined} target="_blank" rel={p.link && p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>
-        <img src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} decoding="async" style="display:block;width:100%;height:auto;border-radius:8px;background:#fff" />
+    <figure style="margin:12px 0;max-width:300px">
+      <a href={p.link ? p.link.url : undefined} target="_blank" rel={p.link && p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'} style="display:block">
+        <img src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:10px;background:#fff;border:1px solid #ddd" />
       </a>
       <figcaption class="meta">画像:{p.image.credit}</figcaption>
     </figure>

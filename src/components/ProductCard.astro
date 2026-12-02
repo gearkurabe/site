@@ -7,12 +7,12 @@ const chips = specs
   })
   .filter(Boolean);
 ---
-<li class="card product">
+<li class={`card product${p.image ? ' has-photo' : ''}`}>
   {p.image
     ? (
-      <figure class="card-art">
-        <a href={p.link.url} target="_blank" rel={p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>
-          <img src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} loading="lazy" decoding="async" style="display:block;width:100%;max-width:200px;height:auto;border-radius:6px;background:#fff" />
+      <figure class="card-art card-photo">
+        <a class="photo-link" href={p.link.url} target="_blank" rel={p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>
+          <img class="photo" src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} loading="lazy" decoding="async" />
         </a>
         <figcaption>画像:{p.image.credit}</figcaption>
       </figure>
@@ -65,3 +65,13 @@ const chips = specs
     </div>
   </div>
 </li>
+<style>
+  .card.product.has-photo { grid-template-columns: 300px 1fr; }
+  .card-photo { padding: 0; background: transparent; min-height: 0; width: 100%; max-width: 300px; justify-items: stretch; text-align: left; }
+  .photo-link { display: block; width: 100%; }
+  .photo { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 10px; background: #fff; border: 1px solid var(--line); }
+  @media (max-width: 640px) {
+    .card.product.has-photo { grid-template-columns: 1fr; }
+    .card-photo { max-width: 300px; margin: 0 auto; }
+  }
+</style>
