@@ -119,7 +119,7 @@ const cell = (x, s) => {
     ? <p><strong>{p.referencePrice.amount.toLocaleString('ja-JP')}円</strong>(参考価格・{p.referencePrice.checkedAt}時点・{p.referencePrice.source})</p>
     : <p>価格は、販売ページでご確認ください。</p>}
   <p>価格・在庫・ポイントは、セールなどで変動します。購入前に、販売ページで必ずご確認ください。</p>
-  {p.link && <p><a class="btn" href={p.link.url} target="_blank" rel={p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{p.link.label}{p.link.ad && '(広告)'}</a>{p.link.pixel && <img src={p.link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}</p>}
+  {p.link && <p><a class="btn" href={p.link.url} target="_blank" rel={p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{p.link.label}</a>{p.link.pixel && <img src={p.link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}</p>}
 
   <h2 class="band">出典</h2>
   <ul class="sources">
