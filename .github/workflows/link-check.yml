@@ -1,0 +1,59 @@
+name: link-check
+
+# 毎日、サイト内の外部リンクを確認し、結果を保存します。
+# 実行時刻: 毎日 06:00(日本時間) = 21:00 UTC
+# 切れているリンクがあれば、Issue(「link-check」ラベル)を作る/更新する → GitHubからメールが届きます
+# 結果は link-report ブランチに、毎回、上書きで保存します
+# 手動でも実行できます(Actions タブ → link-check → Run workflow)
+on:
+  schedule:
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check links
+        id: check
+        run: node scripts/check-links.mjs --out report
+        continue-on-error: true
+      - name: Save report to link-report branch
+        run: |
+          mkdir -p /tmp/rep && cp report/link-report.json report/link-report.md /tmp/rep/
+          git config user.name "link-check[bot]"
+          git config user.email "link-check@users.noreply.github.com"
+          git checkout --orphan link-report-new
+          git rm -rf . > /dev/null 2>&1 || true
+          cp /tmp/rep/link-report.json /tmp/rep/link-report.md .
+          git add link-report.json link-report.md
+          git commit -m "link check $(date -u +%F)"
+          git push -f origin link-report-new:link-report
+      - name: Open or update issue when links are broken
+        if: steps.check.outputs.broken != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create link-check --description "リンク切れの自動検出" --color d93f0b 2>/dev/null || true
+          n=$(gh issue list --label link-check --state open --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file /tmp/rep/link-report.md
+          else
+            gh issue create --title "リンク切れを検出しました" --label link-check --body-file /tmp/rep/link-report.md
+          fi
+      - name: Close issue when everything is fine
+        if: steps.check.outputs.broken == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --label link-check --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "最新の確認では、切れているリンクはありません。"
+          done
