@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import AudibleBanner from '../components/AudibleBanner.astro';
 ---
-<Base title="骨伝導イヤホンの選び方5つ|初めて買う人のチェックポイント" description="初めて骨伝導イヤホンを買う人向けに、連続再生時間・重さ・防水等級・価格・通話(マイク)の5つの見方をまとめます。">
+<Base noFooterBanner title="骨伝導イヤホンの選び方5つ|初めて買う人のチェックポイント" description="初めて骨伝導イヤホンを買う人向けに、連続再生時間・重さ・防水等級・価格・通話(マイク)の5つの見方をまとめます。">
   <Hero slot="hero" compact eyebrow="HOW TO CHOOSE" title="骨伝導イヤホンの選び方5つ|初めて買う前のチェックポイント" lead="スペック表のどこを見ればよいかを、順番に整理します。" />
 
   <p class="meta">更新日 2026-11-28 / 約5分で読めます</p>
@@ -41,6 +42,8 @@ import Hero from '../components/Hero.astro';
     <li><strong>IPX7:</strong>水中に一時的に沈めても、水が入らない等級です。条件は、水面下1mまでで30分間です。</li>
   </ul>
   <p>IPX6とIPX7は試験の方法が違うため、IPX7が必ずIPX6より水に強い、とは限りません。海水や温泉などで使えるかは、等級だけでは分からないので、製品の取扱説明書で確認してください。</p>
+
+  <AudibleBanner />
 
   <h2 class="band" id="price">価格</h2>
   <p>価格は、販売店や時期、ポイント、クーポンで変わります。このサイトの価格は、確認した日付と確認先を添えた「参考価格」です。購入前に、販売ページで必ずご確認ください。</p>

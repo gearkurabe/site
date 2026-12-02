@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import AudibleBanner from '../components/AudibleBanner.astro';
 ---
-<Base title="骨伝導イヤホンの防水等級の見方|IPX4・IPX5・IP67の違い" description="骨伝導イヤホンの防水等級(IPコード)の読み方を、表でやさしく整理します。IPX4・IPX5・IPX7の違いと、汗・雨・水泳での目安、3製品の等級もまとめます。">
+<Base noFooterBanner title="骨伝導イヤホンの防水等級の見方|IPX4・IPX5・IP67の違い" description="骨伝導イヤホンの防水等級(IPコード)の読み方を、表でやさしく整理します。IPX4・IPX5・IPX7の違いと、汗・雨・水泳での目安、3製品の等級もまとめます。">
   <Hero slot="hero" compact eyebrow="WATERPROOF" title="骨伝導イヤホンの防水等級の見方|IPX4・IPX5・IP67の違い" lead="数字の意味を知れば、使う場面に合う等級を選べます。" />
 
   <p class="meta">更新日 2026-11-28 / 約5分で読めます</p>
@@ -51,6 +52,8 @@ import Hero from '../components/Hero.astro';
     <li><strong>IP6X:</strong>ほこりの侵入を、完全に防ぐ構造です。</li>
   </ul>
   <p>たとえば「IP55」は、防塵が5、防水が5という意味です。「IP67」は、防塵が6、防水が7です。</p>
+
+  <AudibleBanner />
 
   <h2 class="band" id="scene">使う場面別の目安</h2>
   <p>ここは、解説記事で紹介されている目安をもとにした、運営者の整理です。</p>

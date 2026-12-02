@@ -1,5 +1,7 @@
 ---
-const { title, description = '' } = Astro.props;
+import AudibleBanner from '../components/AudibleBanner.astro';
+const { title, description = '', noFooterBanner = false } = Astro.props;
+const DISCLOSURE = '私は Audible アフィリエイト・プログラムの参加者として、適格販売により収益を得ています。';
 const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
 ---
 <!doctype html>
@@ -194,16 +196,19 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
         <nav class="nav" aria-label="サイト内の移動">
           <a href="/">トップ</a>
           <a href="/bone-conduction/">骨伝導イヤホン</a>
+          <a href="/audible/">オーディオブック</a>
         </nav>
       </div>
     </header>
     <slot name="hero" />
     <main>
       <slot />
+      {!noFooterBanner && <AudibleBanner />}
     </main>
     <footer class="site-footer">
       <div class="wrap">
         <p>当サイトはアフィリエイト広告を利用しています。商品リンクから購入されると、運営者に報酬が入ることがあります。</p>
+        <p>{DISCLOSURE}</p>
         <p class="links"><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a></p>
       </div>
     </footer>
@@ -215,6 +220,7 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
             a.target = '_blank';
             var r = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
             if (r.indexOf('noopener') < 0) r.push('noopener');
+            if (a.closest && a.closest('.ad-box')) { ['nofollow', 'sponsored'].forEach(function (k) { if (r.indexOf(k) < 0) r.push(k); }); }
             a.rel = r.join(' ');
           }
         } catch (e) {}

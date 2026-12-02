@@ -30,8 +30,9 @@ const quick = [
   { use: 'オンライン会議・在宅', href: '/online-meeting/', point: 'マイク', cell: (p) => micText[p.id] || '確認中' },
   { use: '雨・汗が気になる', href: '/waterproof/', point: '防水等級', cell: (p) => `${val(p, 'waterproof')}${p.id === 'shokz-openrun' ? '(水泳は不可)' : ''}` },
 ];
+import AudibleBanner from '../../components/AudibleBanner.astro';
 ---
-<Base title={g.headline} description={g.description}>
+<Base noFooterBanner title={g.headline} description={g.description}>
   <Hero slot="hero" compact eyebrow={g.name} title={g.headline} lead={g.description} />
   <nav class="tabs" aria-label="表示の切り替え">
     <a href={`/${genre}/`} aria-current="page">おすすめ</a>
@@ -85,6 +86,8 @@ const quick = [
     </table>
   </div>
   <p class="meta">オンライン会議のマイクは、公式・販売ページの表記です。音質や聞こえ方は、実際に使った評価ではありません。Orca の連続再生は、音量50%でポップミュージックを再生した場合の値です。</p>
+
+  <AudibleBanner />
 
   <h2 class="band" id="about">{g.name}とは?</h2>
   <p>耳の穴をふさがずに、骨を伝わる振動で音を聞くイヤホンです。周囲の音も聞こえやすいので、通勤や運動、在宅ワークなどの「ながら聴き」に向いています。</p>

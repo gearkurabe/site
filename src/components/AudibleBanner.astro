@@ -1,0 +1,30 @@
+---
+// Audibleのバナー広告(200x200)。1ページに1つまで。広告の表示は広告主のスクリプトが行う。
+const { link = true } = Astro.props;
+---
+<aside class="ad-box" aria-label="広告">
+  <p class="ad-pr">PR</p>
+  <div class="ad-slot">
+    <script is:inline src="https://ad.jp.ap.valuecommerce.com/servlet/jsbanner?sid=3790391&pid=892764124"></script>
+    <noscript><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892764124" rel="nofollow sponsored noopener" target="_blank"><img src="https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892764124" width="200" height="200" alt="Audible(オーディブル)の広告" border="0" /></a></noscript>
+  </div>
+  {link && <p class="ad-more"><a href="/audible/">骨伝導イヤホンで、本を聴く使い方 →</a></p>}
+  <script is:inline>
+    /* 広告が表示されなかった場合(ブロッカーなど)は、枠ごと隠す */
+    (function () {
+      var s = document.currentScript;
+      var box = s && s.closest ? s.closest('.ad-box') : null;
+      if (!box) return;
+      window.addEventListener('load', function () {
+        if (!box.querySelector('.ad-slot a, .ad-slot img, .ad-slot iframe')) box.style.display = 'none';
+      });
+    })();
+  </script>
+</aside>
+<style>
+  .ad-box { margin: 40px auto 0; max-width: 260px; text-align: center; }
+  .ad-pr { margin: 0 0 4px; text-align: left; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; color: var(--muted); }
+  .ad-slot { width: 200px; min-height: 200px; margin: 0 auto; }
+  .ad-slot :global(img) { display: block; max-width: 100%; height: auto; }
+  .ad-more { margin: 8px 0 0; font-size: 0.85rem; }
+</style>

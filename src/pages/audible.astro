@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import AudibleBanner from '../components/AudibleBanner.astro';
+const AUDIBLE = 'https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892764121';
+const PIXEL = 'https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892764121';
+const DISCLOSURE = '私は Audible アフィリエイト・プログラムの参加者として、適格販売により収益を得ています。';
+---
+<Base noFooterBanner title="骨伝導イヤホンで「聴く読書」|Audibleを試す前に知っておきたいこと" description="耳をふさがない骨伝導イヤホンと、オーディオブックのAudibleは、通勤・散歩・運動のすきま時間と相性がよい組み合わせです。試す前に確認したいことを整理します。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="骨伝導イヤホンで「聴く読書」|Audibleを試す前に知っておきたいこと" lead="耳をふさがない骨伝導イヤホンと、オーディオブックの組み合わせを整理します。" />
+
+  <p class="meta">更新日 2026-12-02 / 約4分で読めます</p>
+  <p class="note">このページには広告(アフィリエイトリンク)が含まれます。{DISCLOSURE}</p>
+  <p class="note">この記事の要点:Audible(オーディブル)は、プロのナレーターが朗読した本を「聴いて楽しめる」オーディオブックのサービスです。骨伝導イヤホンは耳の穴をふさがないので、通勤・散歩・運動の途中でも、周囲の音を聞きながら本を聴く使い方がしやすいと考えられます。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#what">Audibleとは</a></li>
+      <li><a href="#fit">骨伝導イヤホンと相性がよい場面</a></li>
+      <li><a href="#check">試す前に確認したいこと</a></li>
+      <li><a href="#caution">気をつけたい点</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="what">Audibleとは</h2>
+  <p>Audibleは、プロのナレーターが朗読した本を「聴いて楽しめる」オーディオブックのサービスです。通勤、家事、運動などの、すきま時間に楽しめると案内されています。ビジネス書、小説、自己啓発など、幅広いジャンルがそろっているとされています(Audibleのアフィリエイトプログラムの案内文より)。</p>
+  <p>Audibleの広告案内では、プレミアムプランの30日間無料体験が案内されています(2026年12月2日に確認)。内容は変わることがあるため、申し込む前に、公式ページで確認してください。</p>
+  <p><a href={AUDIBLE} rel="nofollow sponsored noopener" target="_blank">Audibleの公式ページを見る</a><img src={PIXEL} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /><br /><span class="meta">{DISCLOSURE}</span></p>
+
+  <h2 class="band" id="fit">骨伝導イヤホンと相性がよい場面</h2>
+  <p>ここは、運営者の見立てです。実際に使った感想ではありません。</p>
+  <p>骨伝導イヤホンは、耳の穴をふさがないので、音楽を聞きながらでも、周囲の音が聞こえやすい点が特徴です。Shokzの公式ページでも、交通の音と音楽を同時に聞けると案内されています。この特徴は、本を聴くときにも、次のような場面で役立つと考えられます。</p>
+  <ul>
+    <li><strong>通勤・通学:</strong>駅のアナウンスや、周りの人の声が聞こえる状態で、本を聴けます。</li>
+    <li><strong>散歩・ウォーキング:</strong>車や自転車の音に気づきやすい状態で、時間を使えます。</li>
+    <li><strong>運動:</strong>ランニングやジムでは、落ちにくさや防水も大事になります。選び方は、<a href="/exercise/">運動で使う骨伝導イヤホンの選び方</a>にまとめています。</li>
+    <li><strong>家事:</strong>耳をふさがないので、家族の呼びかけや、タイマーの音に気づきやすい状態で使えます。</li>
+  </ul>
+  <p>まだ骨伝導イヤホンを選んでいない人は、<a href="/bone-conduction/">初めての骨伝導イヤホン おすすめ3選</a>から、見てみてください。</p>
+
+  <AudibleBanner link={false} />
+
+  <h2 class="band" id="check">試す前に確認したいこと</h2>
+  <p>無料体験は、申し込む前に、条件を確認しておくと安心です。公式ページで、次の点を見てください。</p>
+  <ul>
+    <li><strong>対象の人:</strong>無料体験を、誰が使えるか</li>
+    <li><strong>期間:</strong>無料の期間と、終わる日</li>
+    <li><strong>終わったあとの料金:</strong>無料体験のあとに、料金がかかるか、いくらか</li>
+    <li><strong>やめる方法:</strong>解約の手続きの場所と、期限</li>
+    <li><strong>対象の本:</strong>聴きたい本が、含まれているか</li>
+  </ul>
+  <p>これらの条件や料金は、変わることがあります。当サイトでは、確認できていないことは書いていません。最新の内容は、必ず公式ページで確認してください。</p>
+  <p><a class="btn" href={AUDIBLE} rel="nofollow sponsored noopener" target="_blank">Audibleの公式ページを見る</a><img src={PIXEL} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></p>
+  <p class="meta">{DISCLOSURE}</p>
+
+  <h2 class="band" id="caution">気をつけたい点</h2>
+  <ul>
+    <li><strong>周囲の音が聞こえることと、聞き逃さないことは別です。</strong>朗読に集中すると、周りの音に気づきにくくなることがあります。特に、道路や駅のホームでは、周囲に注意してください。</li>
+    <li><strong>音量を上げすぎないでください。</strong></li>
+    <li><strong>道路や自転車での使用は、地域の規則や交通ルールを確認してください。</strong>耳をふさがなくても、周囲の音が聞こえにくくなる音量では、問題になる場合があります。</li>
+    <li><strong>長く使うと、圧迫感を覚える場合があります。</strong>骨伝導イヤホンは、骨を振動させる構造のため、長時間使うと、圧迫感や痛みが出ることがあると、注意されています。違和感があれば、使用を中止してください。</li>
+    <li><strong>聞こえに不安がある場合は、自己判断せず、医師に相談してください。</strong>この記事は、聞こえに関する医療的な助言ではありません。</li>
+  </ul>
+
+  <h2 class="band">出典(確認日 2026-12-02)</h2>
+  <ul class="sources">
+    <li>Audibleアフィリエイトプログラムの案内文(広告主の説明):サービスの概要、利用できる場面、ジャンル</li>
+    <li><a href="https://jp.shokz.com/products/bone-conduction-headphone-openmove" target="_blank" rel="noopener nofollow">Shokz公式ページ(OpenMove)</a>:周囲の音が聞こえること</li>
+    <li><a href="https://www.e-earphone.jp/blogs/feature/bone-conduction-earphone/" target="_blank" rel="noopener nofollow">e☆イヤホン:骨伝導イヤホンの特集</a>:長時間使用時の圧迫感への注意</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした紹介です。運営者がAudibleを使った感想ではありません。</p>
+
+</Base>
