@@ -15,7 +15,7 @@ const { g } = Astro.props;
 const { genre } = Astro.params;
 // 表示順は details.json の order で決める(ない場合は元の順)
 const products = [...g.products].sort((a, b) => ((details[a.id] && details[a.id].order) || 99) - ((details[b.id] && details[b.id].order) || 99));
-const hasAd = g.products.some((p) => p.link && p.link.ad);
+const hasAd = g.products.some((p) => p.link && !p.link.disabled && p.link.ad);
 const val = (p, k) => (p.specs && p.specs[k] && p.specs[k].verified === true ? p.specs[k].value : '確認中');
 const price = (p) => (p.referencePrice ? `${p.referencePrice.amount.toLocaleString('ja-JP')}円` : '販売ページで確認');
 // 用途別の早見表(スペックは確認済みの値。マイクは公式・販売ページの表記)

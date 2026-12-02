@@ -15,6 +15,8 @@ export function getStaticPaths() {
 }
 
 const { g, p } = Astro.props;
+// link.disabled が true のとき(リンク切れの自動対応など)は、ボタンとリンクを出さない
+const link = p.link && !p.link.disabled ? p.link : null;
 const { genre } = Astro.params;
 const d = details[p.id] || {};
 const verified = (s) => {
@@ -32,7 +34,7 @@ const cell = (x, s) => {
   <Hero slot="hero" compact eyebrow={p.maker} title={p.name} lead={p.tagline} />
 
   <p class="meta"><a href={`/${genre}/`}>{g.headline}</a> &gt; {p.name}</p>
-  <p class="note">{p.link && p.link.ad && 'このページには広告(アフィリエイトリンク)が含まれます。'}スペックは、メーカー公式または販売元の情報で確認できた値です。「こんな人に」と気をつけたい点は、運営者の見立てを含みます。実際に使った感想ではありません。</p>
+  <p class="note">{link && link.ad && 'このページには広告(アフィリエイトリンク)が含まれます。'}スペックは、メーカー公式または販売元の情報で確認できた値です。「こんな人に」と気をつけたい点は、運営者の見立てを含みます。実際に使った感想ではありません。</p>
 
   <nav class="toc" aria-label="目次">
     <p class="toc-title">目次</p>
@@ -50,7 +52,7 @@ const cell = (x, s) => {
   <p><span class="badge">{p.badge}</span> <span class="maker">{p.maker}</span></p>
   {p.image && (
     <figure style="margin:12px 0;max-width:300px">
-      <a href={p.link ? p.link.url : undefined} target="_blank" rel={p.link && p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'} style="display:block">
+      <a href={link ? link.url : undefined} target="_blank" rel={link && link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'} style="display:block">
         <img src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:10px;background:#fff;border:1px solid #ddd" />
       </a>
       <figcaption class="meta">画像:{p.image.credit}</figcaption>
@@ -119,7 +121,7 @@ const cell = (x, s) => {
     ? <p><strong>{p.referencePrice.amount.toLocaleString('ja-JP')}円</strong>(参考価格・{p.referencePrice.checkedAt}時点・{p.referencePrice.source})</p>
     : <p>価格は、販売ページでご確認ください。</p>}
   <p>価格・在庫・ポイントは、セールなどで変動します。購入前に、販売ページで必ずご確認ください。</p>
-  {p.link && <p><a class="btn" href={p.link.url} target="_blank" rel={p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{p.link.label}</a>{p.link.pixel && <img src={p.link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}</p>}
+  {link && <p><a class="btn" href={link.url} target="_blank" rel={link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{link.label}</a>{link.pixel && <img src={link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}</p>}
 
   <h2 class="band">出典</h2>
   <ul class="sources">
