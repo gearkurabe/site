@@ -214,7 +214,7 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
     </footer>
       <script is:inline>
       /* target-blank-ext: 別サイトへのリンクは新しいタブで開く */
-      document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+      document.querySelectorAll('a[href^="http"], .ad-box a').forEach(function (a) {
         try {
           if (new URL(a.href).host !== location.host) {
             a.target = '_blank';
