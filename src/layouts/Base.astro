@@ -129,6 +129,14 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
       .bar-val { text-align: right; font-weight: 700; white-space: nowrap; }
 
       .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+      /* 横にスクロールできる表の目印: 右端の影と、一瞬だけ出る「➡」の案内 */
+      .tw-outer { position: relative; }
+      .tw-outer::after { content: ''; position: absolute; top: 1px; right: 1px; bottom: 1px; width: 30px; border-radius: 0 12px 12px 0; pointer-events: none; background: linear-gradient(to left, rgba(0,0,0,0.16), rgba(0,0,0,0)); opacity: 0; transition: opacity 0.25s; }
+      .tw-outer.tw-more::after { opacity: 1; }
+      .tw-hint { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: rgba(68,68,68,0.92); color: #ffffff; font-size: 0.8rem; font-weight: 700; padding: 6px 14px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity 0.6s ease; white-space: nowrap; }
+      .tw-hint-on .tw-hint { opacity: 1; animation: tw-nudge 1.2s ease-in-out 2; }
+      @keyframes tw-nudge { 0%, 100% { transform: translate(0, -50%); } 50% { transform: translate(-8px, -50%); } }
+      @media (prefers-reduced-motion: reduce) { .tw-hint-on .tw-hint { animation: none; } }
       table { border-collapse: collapse; width: 100%; min-width: 560px; }
       th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
       thead th { background: var(--tint); }
@@ -211,6 +219,43 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
           }
         } catch (e) {}
       });
+    </script>
+    <script is:inline>
+      /* table-scroll-hint: 横にはみ出す表に、右端の影と「➡」の案内を付ける */
+      (function () {
+        var wraps = document.querySelectorAll('.table-wrap');
+        wraps.forEach(function (w) {
+          var outer = document.createElement('div');
+          outer.className = 'tw-outer';
+          w.parentNode.insertBefore(outer, w);
+          outer.appendChild(w);
+          var hint = document.createElement('div');
+          hint.className = 'tw-hint';
+          hint.setAttribute('aria-hidden', 'true');
+          hint.textContent = '➡ 横にスクロールできます';
+          outer.appendChild(hint);
+          function update() {
+            var more = w.scrollWidth - w.clientWidth - w.scrollLeft > 4;
+            outer.classList.toggle('tw-more', more);
+            if (w.scrollLeft > 8 || !more) outer.classList.remove('tw-hint-on');
+          }
+          w.addEventListener('scroll', update, { passive: true });
+          window.addEventListener('resize', update);
+          update();
+          if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function (entries) {
+              entries.forEach(function (e) {
+                if (e.isIntersecting && !outer.getAttribute('data-shown') && w.scrollWidth - w.clientWidth > 4 && w.scrollLeft < 8) {
+                  outer.setAttribute('data-shown', '1');
+                  outer.classList.add('tw-hint-on');
+                  setTimeout(function () { outer.classList.remove('tw-hint-on'); }, 3400);
+                }
+              });
+            }, { threshold: 0.6 });
+            io.observe(outer);
+          }
+        });
+      })();
     </script>
   </body>
 </html>

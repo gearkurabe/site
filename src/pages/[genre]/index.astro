@@ -64,8 +64,8 @@ const quick = [
 
   <h2 class="band" id="quick">用途別の早見表</h2>
   <p>使う場面ごとに、見るポイントを並べました。くわしくは、右端のリンクの記事をご覧ください。</p>
-  <div class="table-wrap">
-    <table class="diff">
+  <div class="table-wrap quick-wrap">
+    <table class="diff quick-table">
       <thead>
         <tr>
           <th scope="col">使う場面</th>
@@ -78,7 +78,7 @@ const quick = [
           <tr>
             <th scope="row"><a href={q.href}>{q.use}</a></th>
             <td>{q.point}</td>
-            {products.map((p) => <td>{q.cell(p)}</td>)}
+            {products.map((p) => <td data-label={p.name}>{q.cell(p)}</td>)}
           </tr>
         ))}
       </tbody>
@@ -105,4 +105,16 @@ const quick = [
   .pick-list li { border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 14px; background: var(--surface); line-height: 1.7; }
   .pick-list strong { display: block; }
   .pick-list a { font-weight: 800; margin-right: 6px; }
+
+  /* スマホ: 早見表を、場面ごとのカードにして、横スクロールをなくす */
+  @media (max-width: 640px) {
+    .quick-wrap { border: 0; background: transparent; border-radius: 0; }
+    .quick-table thead { display: none; }
+    .quick-table, .quick-table tbody, .quick-table tr, .quick-table th, .quick-table td { display: block; width: 100%; box-sizing: border-box; }
+    .quick-table tr { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; overflow: hidden; background: var(--surface); }
+    .quick-table tbody th { background: var(--tint); padding: 10px 14px; min-width: 0; }
+    .quick-table td { padding: 8px 14px; border: 0; border-top: 1px solid var(--line); white-space: normal; }
+    .quick-table td:nth-of-type(1) { border-top: 0; font-size: 0.82rem; color: var(--muted); }
+    .quick-table td[data-label]::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+  }
 </style>
