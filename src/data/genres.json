@@ -29,18 +29,14 @@
         "tagline": "連続再生は12時間。ここで紹介する3つの中で、いちばん長く使えます。",
         "bestFor": "充電の回数を減らしたい人",
         "link": {
-          "url": "https://store.shopping.yahoo.co.jp/e-earphone/4570047591404.html",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892762626&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-earphone%2F4570047591398.html",
           "label": "Yahoo!ショッピングで見る",
-          "ad": false,
-          "pending": {
-            "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892762626&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-earphone%2F4570047591404.html",
-            "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892762626",
-            "note": "審査完了後に url と pixel を差し替え、ad を true にする"
-          }
+          "ad": true,
+          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892762626"
         },
         "referencePrice": {
-          "amount": 10433,
-          "checkedAt": "2026-11-30",
+          "amount": 11480,
+          "checkedAt": "2026-12-02",
           "source": "eイヤホン Yahoo!ショッピング店"
         },
         "specSource": {
@@ -61,6 +57,13 @@
             "value": "IPX5",
             "verified": true
           }
+        },
+        "image": {
+          "src": "https://item-shopping.c.yimg.jp/i/n/e-earphone_4570047591398_i_20230620184021",
+          "alt": "HACRAY Orca(ライトグレー)の商品写真",
+          "width": 600,
+          "height": 600,
+          "credit": "eイヤホン Yahoo!ショッピング店(Yahoo!ショッピング)の商品ページより"
         }
       },
       {
@@ -71,14 +74,10 @@
         "tagline": "骨伝導イヤホンでよく名前を聞くShokzの、エントリーモデルです。まず試したい人向けです。",
         "bestFor": "まず骨伝導を試したい人",
         "link": {
-          "url": "https://store.shopping.yahoo.co.jp/shokz/s661.html",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892762626&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs661.html",
           "label": "Yahoo!ショッピングで見る",
-          "ad": false,
-          "pending": {
-            "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892762626&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs661.html",
-            "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892762626",
-            "note": "審査完了後に url と pixel を差し替え、ad を true にする"
-          }
+          "ad": true,
+          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892762626"
         },
         "referencePrice": {
           "amount": 11880,
@@ -103,6 +102,13 @@
             "value": "IP55",
             "verified": true
           }
+        },
+        "image": {
+          "src": "https://item-shopping.c.yimg.jp/i/n/shokz_s661_i_20261126174355",
+          "alt": "Shokz OpenMoveの商品写真",
+          "width": 900,
+          "height": 900,
+          "credit": "SHOKZ公式ストア ヤフー店(Yahoo!ショッピング)の商品ページより"
         }
       },
       {
@@ -113,14 +119,10 @@
         "tagline": "26gの軽さとIP67の防水。見た目のすっきり感を重視する人に向きます(デザインの評価は運営者の見立てです)。",
         "bestFor": "見た目や軽さを重視する人",
         "link": {
-          "url": "https://store.shopping.yahoo.co.jp/shokz/s805.html",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892762626&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs805.html",
           "label": "Yahoo!ショッピングで見る",
-          "ad": false,
-          "pending": {
-            "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892762626&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs805.html",
-            "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892762626",
-            "note": "審査完了後に url と pixel を差し替え、ad を true にする"
-          }
+          "ad": true,
+          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892762626"
         },
         "referencePrice": {
           "amount": 17880,
@@ -145,6 +147,13 @@
             "value": "IP67",
             "verified": true
           }
+        },
+        "image": {
+          "src": "https://item-shopping.c.yimg.jp/i/n/shokz_s805_i_20261126174629",
+          "alt": "Shokz OpenRunの商品写真",
+          "width": 900,
+          "height": 900,
+          "credit": "SHOKZ公式ストア ヤフー店(Yahoo!ショッピング)の商品ページより"
         }
       }
     ]

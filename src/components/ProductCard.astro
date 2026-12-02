@@ -8,16 +8,27 @@ const chips = specs
   .filter(Boolean);
 ---
 <li class="card product">
+  {p.image
+    ? (
+      <figure class="card-art">
+        <a href={p.link.url} target="_blank" rel={p.link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>
+          <img src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} loading="lazy" decoding="async" style="display:block;width:100%;max-width:200px;height:auto;border-radius:6px;background:#fff" />
+        </a>
+        <figcaption>画像:{p.image.credit}</figcaption>
+      </figure>
+    )
+    : (
   <figure class="card-art">
-    <svg viewBox="0 0 220 160" width="120" aria-hidden="true" focusable="false">
-      <path d="M50 28 C50 128 170 128 170 28" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
-      <circle cx="50" cy="28" r="13" fill="#ff5a1f" />
-      <circle cx="170" cy="28" r="13" fill="#ff5a1f" />
-      <path d="M26 12 a34 34 0 0 0 0 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.55" />
-      <path d="M194 12 a34 34 0 0 1 0 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.55" />
-    </svg>
-    <figcaption>イメージ図(商品の外観ではありません)</figcaption>
-  </figure>
+      <svg viewBox="0 0 220 160" width="120" aria-hidden="true" focusable="false">
+        <path d="M50 28 C50 128 170 128 170 28" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+        <circle cx="50" cy="28" r="13" fill="#ff5a1f" />
+        <circle cx="170" cy="28" r="13" fill="#ff5a1f" />
+        <path d="M26 12 a34 34 0 0 0 0 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.55" />
+        <path d="M194 12 a34 34 0 0 1 0 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.55" />
+      </svg>
+      <figcaption>イメージ図(商品の外観ではありません)</figcaption>
+    </figure>
+    )}
   <div class="card-body">
     <div class="card-top">
       <span class="no">{String(n).padStart(2, '0')}</span>
