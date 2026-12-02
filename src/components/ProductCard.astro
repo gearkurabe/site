@@ -7,7 +7,7 @@ const chips = specs
   })
   .filter(Boolean);
 ---
-<li class={`card product${p.image ? ' has-photo' : ''}`}>
+<li id={p.id} class={`card product${p.image ? ' has-photo' : ''}`}>
   {p.image
     ? (
       <figure class="card-art card-photo">

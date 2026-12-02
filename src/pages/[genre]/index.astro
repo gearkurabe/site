@@ -16,6 +16,20 @@ const { genre } = Astro.params;
 // 表示順は details.json の order で決める(ない場合は元の順)
 const products = [...g.products].sort((a, b) => ((details[a.id] && details[a.id].order) || 99) - ((details[b.id] && details[b.id].order) || 99));
 const hasAd = g.products.some((p) => p.link && p.link.ad);
+const val = (p, k) => (p.specs && p.specs[k] && p.specs[k].verified === true ? p.specs[k].value : '確認中');
+const price = (p) => (p.referencePrice ? `${p.referencePrice.amount.toLocaleString('ja-JP')}円` : '販売ページで確認');
+// 用途別の早見表(スペックは確認済みの値。マイクは公式・販売ページの表記)
+const micText = {
+  'shokz-openmove': 'デュアルノイズキャンセリングマイク',
+  'shokz-openrun': 'デュアルノイズキャンセリングマイク',
+  'hacray-orca': 'ノイズ低減アルゴリズム搭載(会議・通話に推奨と案内)',
+};
+const quick = [
+  { use: '運動', href: '/exercise/', point: '重さ・防水等級', cell: (p) => `${val(p, 'weight')}g・${val(p, 'waterproof')}` },
+  { use: '通勤・外出', href: '/commute/', point: '連続再生', cell: (p) => `${val(p, 'battery')}時間${p.id === 'hacray-orca' ? '(条件つき)' : ''}` },
+  { use: 'オンライン会議・在宅', href: '/online-meeting/', point: 'マイク', cell: (p) => micText[p.id] || '確認中' },
+  { use: '雨・汗が気になる', href: '/waterproof/', point: '防水等級', cell: (p) => `${val(p, 'waterproof')}${p.id === 'shokz-openrun' ? '(水泳は不可)' : ''}` },
+];
 ---
 <Base title={g.headline} description={g.description}>
   <Hero slot="hero" compact eyebrow={g.name} title={g.headline} lead={g.description} />
@@ -28,11 +42,49 @@ const hasAd = g.products.some((p) => p.link && p.link.ad);
   <nav class="toc" aria-label="目次">
     <p class="toc-title">目次</p>
     <ol>
+      <li><a href="#conclusion">結論:こんな人は、この1台</a></li>
+      <li><a href="#quick">用途別の早見表</a></li>
       <li><a href="#about">{g.name}とは?</a></li>
       <li><a href="#picks">おすすめ{g.products.length}選</a></li>
       <li><a href="#graphs">スペックをグラフで比べる</a></li>
     </ol>
   </nav>
+
+  <h2 class="band" id="conclusion">結論:こんな人は、この1台</h2>
+  <p>迷ったときは、次の3つから選んでください。選ぶ基準は、運営者の見立てです。スペックは、確認できた値です。</p>
+  <ul class="pick-list">
+    {products.map((p) => (
+      <li>
+        <strong>{p.bestFor}は</strong>
+        <a href={`#${p.id}`}>{p.name}</a>
+        <span class="meta">(参考価格 {price(p)}・連続再生 {val(p, 'battery')}時間・重さ {val(p, 'weight')}g・防水 {val(p, 'waterproof')})</span>
+      </li>
+    ))}
+  </ul>
+
+  <h2 class="band" id="quick">用途別の早見表</h2>
+  <p>使う場面ごとに、見るポイントを並べました。くわしくは、右端のリンクの記事をご覧ください。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead>
+        <tr>
+          <th scope="col">使う場面</th>
+          <th scope="col">見るポイント</th>
+          {products.map((p) => <th scope="col">{p.name}</th>)}
+        </tr>
+      </thead>
+      <tbody>
+        {quick.map((q) => (
+          <tr>
+            <th scope="row"><a href={q.href}>{q.use}</a></th>
+            <td>{q.point}</td>
+            {products.map((p) => <td>{q.cell(p)}</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">オンライン会議のマイクは、公式・販売ページの表記です。音質や聞こえ方は、実際に使った評価ではありません。Orca の連続再生は、音量50%でポップミュージックを再生した場合の値です。</p>
 
   <h2 class="band" id="about">{g.name}とは?</h2>
   <p>耳の穴をふさがずに、骨を伝わる振動で音を聞くイヤホンです。周囲の音も聞こえやすいので、通勤や運動、在宅ワークなどの「ながら聴き」に向いています。</p>
@@ -48,3 +100,9 @@ const hasAd = g.products.some((p) => p.link && p.link.ad);
   <SpecBars products={products} specKey="weight" unit="g" better="min" title="重さ" note="数字が小さいほど軽いです(◎は最軽量)。" />
   <p class="meta" style="margin-top:20px">価格は変動します。最新の価格・在庫は、販売ページでご確認ください。スペックの出典と確認日は、<a href={`/${genre}/compare/`}>比較表</a>のページに載せています。</p>
 </Base>
+<style>
+  .pick-list { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 10px; }
+  .pick-list li { border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 14px; background: var(--surface); line-height: 1.7; }
+  .pick-list strong { display: block; }
+  .pick-list a { font-weight: 800; margin-right: 6px; }
+</style>
