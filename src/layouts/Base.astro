@@ -184,7 +184,70 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
         .bar-row { grid-template-columns: 1fr auto; }
         .bar-track { grid-column: 1 / -1; order: 3; }
       }
-    </style>
+
+      /* ===== 記事用の部品(囲み・アイコンカード・○×・棒グラフ・場面カード) ===== */
+      :root { --ok: #1f7a5a; --ok-bg: #e8f5ef; --ng: #b3412f; --ng-bg: #fbece8; }
+      .point { position: relative; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--accent); border-radius: 12px; padding: 16px 18px 14px; margin: 20px 0; }
+      .point-label { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 6px; padding: 2px 12px 2px 8px; border-radius: 999px; background: var(--badge-bg); color: var(--badge-ink); font-size: 0.82rem; font-weight: 800; letter-spacing: 0.08em; }
+      .point-label svg { width: 16px; height: 16px; }
+      .point p { margin: 0 0 8px; }
+      .point p:last-child, .point ul:last-child { margin-bottom: 0; }
+      .point--result { border-left-color: var(--ok); background: #fbfefc; }
+      .point--result .point-label { background: var(--ok-bg); color: var(--ok); }
+      .point--caution { border-left-color: var(--ng); background: #fffdfc; }
+      .point--caution .point-label { background: var(--ng-bg); color: var(--ng); }
+
+      .icon-cards { list-style: none; margin: 18px 0 8px; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); counter-reset: ic; }
+      .icon-card { counter-increment: ic; position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 16px 14px 16px; display: grid; grid-template-columns: 52px 1fr; gap: 4px 14px; align-items: start; }
+      .icon-card .ic { grid-row: span 3; width: 52px; height: 52px; border-radius: 14px; background: var(--badge-bg); color: var(--accent-text); display: grid; place-items: center; }
+      .icon-card .ic svg { width: 28px; height: 28px; }
+      .icon-card h3 { margin: 2px 0 0; font-size: 1.02rem; line-height: 1.4; padding-right: 0; }
+      .icon-card h3 a { color: var(--text); text-decoration: none; }
+      .icon-card h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .icon-card h3, .icon-card p, .icon-card .fix { grid-column: 2; }
+      .icon-card p { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.65; }
+      .icon-card .fix { display: block; margin-top: 6px; color: var(--text); font-size: 0.85rem; }
+      .icon-card .fix::before { content: "対処"; display: inline-block; margin-right: 6px; padding: 0 8px; border-radius: 6px; background: var(--ok-bg); color: var(--ok); font-size: 0.74rem; font-weight: 800; }
+
+      .proscons { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); margin: 18px 0; }
+      .pc { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+      .pc h3 { margin: 0; padding: 10px 16px; font-size: 1rem; display: flex; align-items: center; gap: 8px; }
+      .pc h3 svg { width: 22px; height: 22px; flex: none; }
+      .pc--ok h3 { background: var(--ok-bg); color: var(--ok); }
+      .pc--ng h3 { background: var(--ng-bg); color: var(--ng); }
+      .pc ul { list-style: none; margin: 0; padding: 8px 16px 12px; }
+      .pc li { position: relative; padding: 8px 0 8px 26px; border-bottom: 1px dashed var(--line); font-size: 0.95rem; line-height: 1.65; }
+      .pc li:last-child { border-bottom: 0; }
+      .pc li::before { position: absolute; left: 0; top: 8px; font-weight: 800; }
+      .pc--ok li::before { content: "○"; color: var(--ok); }
+      .pc--ng li::before { content: "×"; color: var(--ng); }
+
+      .bars { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px 12px; margin: 16px 0; }
+      .bars-title { margin: 0 0 10px; font-weight: 800; font-size: 0.95rem; }
+      .bar-row { display: grid; grid-template-columns: 8.5em 1fr; gap: 10px; align-items: center; margin: 8px 0; font-size: 0.9rem; }
+      .bar-track { background: #efefeb; border-radius: 999px; height: 22px; position: relative; overflow: hidden; }
+      .bar-fill { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #f5b942, #f0a21a); }
+      .bar-val { position: absolute; right: 10px; top: 0; line-height: 22px; font-weight: 800; font-size: 0.82rem; color: #3a2800; }
+      .bars-note { margin: 8px 0 0; color: var(--muted); font-size: 0.8rem; line-height: 1.6; }
+
+      .scenes { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); margin: 18px 0; padding: 0; list-style: none; }
+      .scene { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 14px 12px; text-align: center; }
+      .scene .ic { width: 46px; height: 46px; margin: 0 auto 6px; border-radius: 50%; background: var(--badge-bg); color: var(--accent-text); display: grid; place-items: center; }
+      .scene .ic svg { width: 26px; height: 26px; }
+      .scene h3 { margin: 0 0 4px; font-size: 0.98rem; }
+      .scene .mark { display: inline-block; min-width: 3.4em; padding: 1px 10px; border-radius: 999px; font-weight: 800; font-size: 0.82rem; }
+      .scene .mark--ok { background: var(--ok-bg); color: var(--ok); }
+      .scene .mark--mid { background: var(--badge-bg); color: var(--badge-ink); }
+      .scene .mark--ng { background: var(--ng-bg); color: var(--ng); }
+      .scene p { margin: 6px 0 0; color: var(--muted); font-size: 0.84rem; line-height: 1.6; text-align: left; }
+
+      .illust { display: block; width: 100%; height: auto; border-radius: 16px; margin: 22px 0; }
+    
+  .article-image { position: relative; margin: 26px 0; border-radius: 16px; overflow: hidden; }
+  .article-image img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; }
+  .article-image-credit { position: absolute; right: 10px; bottom: 10px; font-size: 11px; line-height: 1; padding: 5px 8px; border-radius: 6px; background: rgba(0,0,0,.55); color: #fff; }
+  @media (max-width: 600px) { .article-image { margin: 20px 0; border-radius: 12px; } .article-image img { aspect-ratio: 16 / 9; } }
+</style>
   </head>
   <body>
     <header class="site-header">

@@ -1,6 +1,11 @@
 ---
 import site from '../data/site.json';
-const { title, lead = '', eyebrow = '', image = site.heroImage, compact = false } = Astro.props;
+const { title, lead = '', eyebrow = '', image = site.heroImage, imageSmall = '', imageAlt = '', imageCredit = '', imagePos = '', compact = false } = Astro.props;
+// 記事ごとの画像を使う場合は、image / imageSmall / imageAlt / imageCredit / imagePos を指定する(指定しなければ、共通の画像)
+const isDefault = image === site.heroImage;
+const small = isDefault ? site.heroImageSmall : imageSmall;
+const alt = isDefault ? site.heroImageAlt : imageAlt;
+const credit = isDefault ? site.heroImageCredit : imageCredit;
 ---
 <section class:list={['hero', image && 'hero--photo', compact && 'hero--compact']}>
   {image && (
@@ -8,15 +13,16 @@ const { title, lead = '', eyebrow = '', image = site.heroImage, compact = false 
       <img
         class="hero-photo"
         src={image}
-        srcset={`${site.heroImageSmall} 800w, ${site.heroImage} 1400w`}
+        srcset={small ? `${small} 800w, ${image} 1400w` : undefined}
         sizes="100vw"
-        alt={site.heroImageAlt}
+        alt={alt}
         width="1400"
         height="788"
+        style={imagePos ? `object-position:${imagePos}` : undefined}
         fetchpriority="high"
         decoding="async"
       />
-      <span class="hero-credit">{site.heroImageCredit}</span>
+      <span class="hero-credit">{credit}</span>
     </div>
   )}
   <div class="hero-inner">

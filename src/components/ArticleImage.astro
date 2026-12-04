@@ -1,0 +1,18 @@
+---
+// 記事の途中に入れるイメージ画像。AI生成画像の場合は、必ず credit を表示する。
+const { src, small = '', alt = '', credit = 'イメージ画像(AI生成)', pos = '' } = Astro.props;
+---
+<figure class="article-image">
+  <img
+    src={src}
+    srcset={small ? `${small} 800w, ${src} 1400w` : undefined}
+    sizes="(min-width: 900px) 860px, 100vw"
+    alt={alt}
+    width="1400"
+    height="788"
+    loading="lazy"
+    decoding="async"
+    style={pos ? `object-position:${pos}` : undefined}
+  />
+  {credit && <figcaption class="article-image-credit">{credit}</figcaption>}
+</figure>
