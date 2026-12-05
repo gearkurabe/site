@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import AudibleBanner from '../components/AudibleBanner.astro';
+import ArticleImage from '../components/ArticleImage.astro';
+const AUDIBLE = 'https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892764121';
+const PIXEL = 'https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892764121';
+const DISCLOSURE = '私は Audible アフィリエイト・プログラムの参加者として、適格販売により収益を得ています。';
+---
+<Base noFooterBanner title="ながら聴きで本を楽しむコツ|骨伝導イヤホンとAudibleを続けるために" description="家事・散歩・通勤のながら時間にオーディオブックを聴くときの、場面ごとの考え方と、続けやすくするAudibleの機能(オフライン再生・タイマーなど)を、公式情報をもとに整理します。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="ながら聴きで本を楽しむコツ" lead="骨伝導イヤホンとAudibleを、無理なく続けるための考え方を整理します。" />
+
+  <p class="meta">更新日 2026-12-06 / 約5分で読めます</p>
+  <p class="note">このページには広告(アフィリエイトリンク)が含まれます。{DISCLOSURE}</p>
+  <p class="note">この記事の要点:「ながら聴き」は、何かをしながら本を聴く使い方です。続けるコツは、①場面に合う本を選ぶ、②通信や寝落ちの不安を、アプリの機能で減らす、③周囲への注意を優先する、の3つです。Audibleの機能は、公式のヘルプで確認できた範囲だけを書いています。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#what">ながら聴きとは</a></li>
+      <li><a href="#scene">場面ごとの考え方</a></li>
+      <li><a href="#feature">続けやすくする機能</a></li>
+      <li><a href="#habit">続けるための小さな工夫</a></li>
+      <li><a href="#caution">気をつけたい点</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="what">ながら聴きとは</h2>
+  <p>ながら聴きは、家事・散歩・通勤などの「手や足は使うけれど、耳は空いている時間」に、本を聴く使い方です。Audibleは、通勤・家事・運動などのすきま時間に楽しめるサービスとして案内されています(Audibleのアフィリエイトプログラムの案内文より)。</p>
+  <p>骨伝導イヤホンは、耳の穴をふさがないつくりです。そのため、周囲の音が聞こえやすい状態で使えると考えられます。基本は、<a href="/what-is-bone-conduction/">骨伝導イヤホンとは</a>で整理しています。サービスの概要と、試す前の確認事項は、<a href="/audible/">骨伝導イヤホンで「聴く読書」</a>にまとめています。</p>
+
+  <ArticleImage src="/images/nagara-1.webp" small="/images/nagara-1-800.webp" alt="休日の午前、並木道を散歩しながらスマートフォンで音声を聴く女性(イメージ画像)" pos="50% 30%" />
+
+  <h2 class="band" id="scene">場面ごとの考え方</h2>
+  <p>ここは、運営者の見立てです。実際に試した感想ではありません。</p>
+  <ul>
+    <li><strong>家事(料理・掃除):</strong>手は忙しく、目は使えません。音声だけで進む本が向くと考えられます。途中で手を止めても、流れがわかりやすい本が合いそうです。</li>
+    <li><strong>散歩・ウォーキング:</strong>時間が読みやすい場面です。1回の散歩の長さに合わせて、区切りのよい本を選ぶと、続けやすいと考えられます。</li>
+    <li><strong>通勤・通学:</strong>駅のアナウンスなど、聞き逃したくない音があります。<a href="/commute/">通勤で使う場合の注意</a>も、あわせて見てください。</li>
+    <li><strong>運動:</strong>息が上がる場面では、内容が複雑な本より、気楽に聴ける本のほうが合うかもしれません。落ちにくさや防水は、<a href="/exercise/">運動で使う骨伝導イヤホンの選び方</a>にまとめています。</li>
+  </ul>
+  <p>本のジャンルは、Audibleの案内では、ビジネス書・小説・自己啓発など、幅広いとされています。どのジャンルが合うかは、人によって違います。まずは、気になる本を、1冊から試すのが無理がないと考えられます。</p>
+
+  <AudibleBanner link={false} />
+
+  <h2 class="band" id="feature">続けやすくする機能</h2>
+  <p>次の機能は、Audibleの公式ヘルプで、内容を確認できたものです。画面の名前や操作は、アプリの更新で変わることがあります。使う前に、公式のヘルプで、最新の内容を確認してください。</p>
+  <div class="table-wrap">
+  <table class="diff">
+    <thead><tr><th scope="col">機能</th><th scope="col">公式ヘルプでの案内</th><th scope="col">ながら聴きでの使いどころ</th></tr></thead>
+    <tbody>
+      <tr><td>ダウンロード(オフライン再生)</td><td>アプリから作品をダウンロードすると、オフラインで再生できる</td><td>通信の状態を気にせず、散歩や移動中に聴ける(運営者の見立て)</td></tr>
+      <tr><td>タイマー</td><td>設定した時間が過ぎると、再生が自動で止まる</td><td>聴きながら眠ってしまっても、再生位置がわからなくなりにくい</td></tr>
+      <tr><td>リスニングログ・再生履歴</td><td>過去の再生記録を確認できる。聴いていた場所を見失ったときなどに便利と案内されている</td><td>家事の途中で中断したときに、続きを探しやすい(運営者の見立て)</td></tr>
+      <tr><td>自動再生の設定</td><td>次のタイトルを自動で再生するかなどを管理できる</td><td>終わったあとに、意図しない作品が流れるのを避けたいときに使える(運営者の見立て)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>再生の速さを変える機能については、今回、公式のヘルプで内容を確認できませんでした。そのため、この記事では扱っていません。</p>
+  <p><a class="btn" href={AUDIBLE} rel="nofollow sponsored noopener" target="_blank">Audibleの公式ページを見る</a><img src={PIXEL} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></p>
+  <p class="meta">{DISCLOSURE}</p>
+  <p>無料体験の条件(対象・期間・終了後の料金・やめ方)は、変わることがあります。申し込む前に、公式ページで確認してください。確認すべき点は、<a href="/audible/#check">試す前に確認したいこと</a>に、まとめています。</p>
+
+  <h2 class="band" id="habit">続けるための小さな工夫</h2>
+  <p>これも、運営者の見立てです。</p>
+  <ul>
+    <li><strong>時間帯を決める:</strong>「夕食の支度のとき」など、すでにある習慣に、くっつけると、続けやすいと考えられます。</li>
+    <li><strong>前もってダウンロードしておく:</strong>出かける前に済ませておくと、移動中の通信を気にしなくて済みます。</li>
+    <li><strong>合わない本は、早めに切り替える:</strong>ながら聴きは、気軽さが利点です。合わないと感じたら、無理に続けなくて構いません。</li>
+    <li><strong>骨伝導イヤホンは、つけ心地を優先する:</strong>長く聴く場合は、疲れにくいことが大事です。選び方は、<a href="/how-to-choose/">骨伝導イヤホンの選び方</a>と、<a href="/bone-conduction/">初めての骨伝導イヤホン おすすめ3選</a>を見てください。</li>
+  </ul>
+
+  <h2 class="band" id="caution">気をつけたい点</h2>
+  <ul>
+    <li><strong>周囲の音が聞こえることと、聞き逃さないことは別です。</strong>朗読に集中すると、周りの音に気づきにくくなることがあります。道路や駅のホームでは、周囲への注意を優先してください。</li>
+    <li><strong>音量を上げすぎないでください。</strong></li>
+    <li><strong>道路や自転車での使用は、地域の規則や交通ルールを確認してください。</strong></li>
+    <li><strong>長く使うと、圧迫感を覚える場合があります。</strong>違和感があれば、使用を中止してください。</li>
+    <li><strong>聞こえに不安がある場合は、自己判断せず、医師に相談してください。</strong>この記事は、聞こえに関する医療的な助言ではありません。</li>
+  </ul>
+
+  <h2 class="band">出典(確認日 2026-12-06)</h2>
+  <ul class="sources">
+    <li>Audibleアフィリエイトプログラムの案内文(広告主の説明):サービスの概要、利用できる場面、ジャンル</li>
+    <li><a href="https://www.audible.co.jp/help/article/download-titles" target="_blank" rel="noopener nofollow">Audibleヘルプ:タイトルをダウンロードする</a>:オフライン再生</li>
+    <li><a href="https://www.audible.co.jp/help/article/use-timer" target="_blank" rel="noopener nofollow">Audibleヘルプ:タイマーを利用する</a>:再生の自動停止</li>
+    <li><a href="https://www.audible.co.jp/help/article/view-listening-log" target="_blank" rel="noopener nofollow">Audibleヘルプ:リスニングログと再生履歴を表示する</a>:過去の再生記録の確認</li>
+    <li><a href="https://www.audible.co.jp/help/article/manage-your-auto-play-settings" target="_blank" rel="noopener nofollow">Audibleヘルプ:自動再生設定の管理</a>:次のタイトルの自動再生</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした紹介です。運営者がAudibleを使った感想ではありません。</p>
+
+</Base>
