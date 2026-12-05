@@ -1,0 +1,582 @@
+{
+  "summary": {
+    "checkedAt": "2026-12-05T21:41:32.088Z",
+    "total": 44,
+    "ok": 44,
+    "broken": 0,
+    "unknown": 0
+  },
+  "broken": [],
+  "unknown": [],
+  "results": [
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/1528151.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/how-to-choose.astro:95",
+        "src/pages/online-meeting.astro:80",
+        "src/pages/types.astro:117"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://dime.jp/genre/874435/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/faq.astro:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMq2DFhLl7xb91rLrBgbUeI8TIZmp8yM37FtmuA5UEZayLjg/viewform",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/about.astro:11"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://en.help.shokz.com/s/article/What-to-do-if-my-headphones-fail-to-pair",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:85"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://help.shokz.com/s/article/Bone-Conduction-headphones-won-t-reset",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:86"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://hub.yamaha.com/audio/music/what-is-an-ipx-rating-and-what-does-it-mean-for-headphones/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/exercise.astro:93",
+        "src/pages/how-to-choose.astro:94",
+        "src/pages/waterproof.astro:113"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/e-earphone_4570047591398_i_20230620184021",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:62"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_s661_i_20261126174355",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:107"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_s805_i_20261126174629",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:152"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_s820_i_20261126174207",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:197"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/abbinewyork/hr62019/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:186",
+        "src/data/genres.json:44",
+        "src/pages/commute.astro:81",
+        "src/pages/online-meeting.astro:84",
+        "src/pages/types.astro:121",
+        "src/pages/waterproof.astro:116"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.sharp/mlp/column/023/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/faq.astro:75"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/are-open-ear-headphones-better",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-vs-bone-conduction.astro:80"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/earbuds-out-of-ear",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-vs-bone-conduction.astro:79"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/how-to-use-open-ear-headphones",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-vs-bone-conduction.astro:82"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/shokz-bone-conduction-headphones-comparison",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:251"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/shokz-openrun-series-comparison",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:246",
+        "src/drafts/open-ear-vs-bone-conduction.astro:84"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/openmove-faq",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:68",
+        "src/pages/connection-trouble.astro:82"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/openrun-faq",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:69",
+        "src/pages/connection-trouble.astro:83"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/openrun-pro-faq",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:70",
+        "src/pages/connection-trouble.astro:84"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/bone-conduction-headphone-openmove",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:60",
+        "src/data/genres.json:89",
+        "src/pages/audible.astro:73",
+        "src/pages/commute.astro:79",
+        "src/pages/exercise.astro:89",
+        "src/pages/online-meeting.astro:83",
+        "src/pages/types.astro:120",
+        "src/pages/waterproof.astro:115",
+        "src/pages/what-is-bone-conduction.astro:110"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openfit-air",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-vs-bone-conduction.astro:81"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openmove",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-vs-bone-conduction.astro:83",
+        "src/pages/care.astro:68",
+        "src/pages/faq.astro:74"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://jp.shokz.com/products/bone-conduction-headphone-openmove"
+    },
+    {
+      "url": "https://jp.shokz.com/products/openrun",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:118",
+        "src/data/genres.json:134",
+        "src/pages/care.astro:69",
+        "src/pages/commute.astro:80",
+        "src/pages/exercise.astro:90",
+        "src/pages/online-meeting.astro:82",
+        "src/pages/types.astro:119",
+        "src/pages/waterproof.astro:114"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openrun-pro2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:241",
+        "src/data/genres.json:179"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://my-best.com/articles/4288",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/faq.astro:71"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://my-best.com/articles/4492",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/demerits.astro:150"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://note.com/gadget_techo/n/ne511b02e076d",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/what-is-bone-conduction.astro:112"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/1401778.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/demerits.astro:152"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/blogs/news/how-to-care-for-your-aftershokz-headphones",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/care.astro:67"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/pages/openmove-support",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/faq.astro:73"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/e-earphone/4570047591398.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-earphone%2F4570047591398.html",
+      "where": [
+        "src/data/genres.json:32"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/s661.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs661.html",
+      "where": [
+        "src/data/genres.json:77"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/s805.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs805.html",
+      "where": [
+        "src/data/genres.json:122"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/s820.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs820.html",
+      "where": [
+        "src/data/genres.json:167"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audible.co.jp/help/article/download-titles",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/nagara-listening.astro:85"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audible.co.jp/help/article/manage-your-auto-play-settings",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/nagara-listening.astro:88"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audible.co.jp/help/article/use-timer",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/nagara-listening.astro:86"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audible.co.jp/help/article/view-listening-log",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/nagara-listening.astro:87"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/blogs/feature/bone-conduction-earphone/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/audible.astro:74",
+        "src/pages/commute.astro:83",
+        "src/pages/exercise.astro:92",
+        "src/pages/faq.astro:76",
+        "src/pages/online-meeting.astro:81",
+        "src/pages/types.astro:118"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/blogs/feature/neckband-earphones",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/commute.astro:82",
+        "src/pages/exercise.astro:91",
+        "src/pages/types.astro:116"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/blogs/feature/openear-earphone-demerit",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/demerits.astro:151",
+        "src/pages/faq.astro:70"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.shimamura.co.jp/update/?p=5679",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/exercise.astro:94",
+        "src/pages/how-to-choose.astro:93",
+        "src/pages/waterproof.astro:112"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://www.shimamura.co.jp/update/dtm-recording/2019/07/dl-131393/"
+    },
+    {
+      "url": "https://www.wipo.int/wipo_magazine/ja/ip-at-work/2022/shenzhen-shokz.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/what-is-bone-conduction.astro:111"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    }
+  ]
+}
