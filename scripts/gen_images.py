@@ -19,6 +19,9 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOBS = os.path.join(ROOT, "scripts", "image-jobs.json")
+USAGE = os.path.join(ROOT, "scripts", "image-usage.json")  # 月ごとの生成枚数の記録(使いすぎの防止用)
+MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "8"))       # 1回の実行で作る最大枚数
+MONTHLY_MAX = int(os.environ.get("MONTHLY_MAX", "60"))      # 1か月に作る最大枚数
 OUT = os.path.join(ROOT, "public", "images")
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
@@ -96,20 +99,37 @@ def main():
     model = cfg.get("model", "gemini-3.1-flash-lite-image")
     force_all = os.environ.get("FORCE") == "1"
     os.makedirs(OUT, exist_ok=True)
+    month = time.strftime("%Y-%m", time.gmtime())
+    try:
+        with open(USAGE, encoding="utf-8") as f:
+            usage = json.load(f)
+    except FileNotFoundError:
+        usage = {}
+    run_count = 0
     failed = 0
     for job in cfg["jobs"]:
         jid = job["id"]
         if os.path.exists(os.path.join(OUT, f"{jid}.webp")) and not (force_all or job.get("force")):
             print(f"スキップ(すでにある): {jid}")
             continue
+        if run_count >= MAX_PER_RUN:
+            print(f"停止: 1回の上限({MAX_PER_RUN}枚)に達しました。残りは、次の実行で作ります")
+            break
+        if usage.get(month, 0) >= MONTHLY_MAX:
+            print(f"停止: 今月の上限({MONTHLY_MAX}枚)に達しました。上限を変える場合は、MONTHLY_MAX を見直してください")
+            break
         print(f"生成: {jid}")
         try:
             raw = call_api(key, model, job["prompt"], job.get("aspect", "16:9"))
             save_webp(raw, jid, job.get("crop_bottom", 0.0))
+            run_count += 1
+            usage[month] = usage.get(month, 0) + 1
+            with open(USAGE, "w", encoding="utf-8") as f:
+                json.dump(usage, f, ensure_ascii=False, indent=2)
         except Exception as e:  # noqa: BLE001
             failed += 1
             print(f"  失敗: {e}")
-    print(f"完了(失敗 {failed} 件)")
+    print(f"完了(今回 {run_count} 枚 / 今月 {usage.get(month, 0)} 枚 / 失敗 {failed} 件)")
     return 1 if failed else 0
 
 
