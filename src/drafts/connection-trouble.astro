@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import ArticleImage from '../components/ArticleImage.astro';
+---
+<Base noFooterBanner title="骨伝導イヤホンがつながらないとき|ペアリングとリセットの確認手順" description="骨伝導イヤホンがスマホにつながらないときの確認順序を、Shokz公式のFAQをもとに整理します。ペアリングモードへの入り方、リセット、マルチペアリングの注意点をまとめます。">
+  <Hero slot="hero" compact eyebrow="TROUBLE" title="骨伝導イヤホンがつながらないとき" lead="ペアリングとリセットの確認手順を、公式FAQをもとに整理します。" />
+
+  <p class="meta">更新日 2026-12-06 / 約5分で読めます</p>
+  <p class="note">この記事の要点:つながらないときは、①ペアリングモードに入れ直す、②スマホ側のBluetoothの登録を消す、③イヤホンをリセットして、もう一度ペアリングする、の順に試します。ボタン操作は、モデルによって違うため、必ず公式のFAQや説明書で確認してください。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#pair">ペアリングモードの入り方</a></li>
+      <li><a href="#order">つながらないときの確認順序</a></li>
+      <li><a href="#reset">リセットのしかた</a></li>
+      <li><a href="#multi">2台につなぐ(マルチペアリング)</a></li>
+      <li><a href="#model">モデルごとの公式FAQ</a></li>
+    </ol>
+  </nav>
+
+  <p>ここで紹介する手順は、Shokz(ショックス)の日本公式サイトのFAQ(OpenMove、OpenRunなど)に書かれている内容です。他のメーカーの製品は、操作が違います。お手元の説明書を、優先してください。</p>
+
+  <h2 class="band" id="pair">ペアリングモードの入り方</h2>
+  <p>OpenMoveのFAQでは、次の手順が案内されています。</p>
+  <ol>
+    <li>電源が切れた状態から始めます。</li>
+    <li><strong>「音量+」ボタンを、5〜7秒、長押し</strong>します。電源が入り、そのまま押し続けると、ペアリングモードに入ります。</li>
+    <li>LEDライトが<strong>赤と青に点滅</strong>し、音声ガイダンスで「ペアリングモードです」と流れます。</li>
+    <li>スマホのBluetooth設定を開き、イヤホンの名前(例:「OpenMove by AfterShokz」)を選びます。「接続しました」と流れれば、完了です。</li>
+  </ol>
+
+  <ArticleImage src="/images/connection-1.webp" small="/images/connection-1-800.webp" alt="ソファに座って、スマートフォンの設定を確認する女性(イメージ画像)" pos="50% 30%" />
+
+  <h2 class="band" id="order">つながらないときの確認順序</h2>
+  <p>Shokzの公式ヘルプ(英語)でも、まず、電源を一度切って入れ直し、ペアリングモードに入ることが案内されています。次の順で、試してみてください。</p>
+  <ol>
+    <li><strong>イヤホンの電源を切って、入れ直す。</strong></li>
+    <li><strong>ペアリングモードに入り直す。</strong>(上の手順)</li>
+    <li><strong>スマホ側のBluetoothリストから、そのイヤホンの登録を消す。</strong>OpenMoveのFAQには、接続機器のペアリング済みリストを消去する手順が含まれています。</li>
+    <li><strong>スマホを再起動する。</strong>OpenRun ProのFAQの、アプリがつながらない場合の手順にも、接続機器の再起動が入っています。</li>
+    <li><strong>イヤホンをリセットする。</strong>(次の項目)</li>
+    <li><strong>少し充電してから、もう一度ペアリングする。</strong>OpenRun ProのFAQでは、リセットのあとに、数分間の充電を案内しています。</li>
+  </ol>
+
+  <h2 class="band" id="reset">リセットのしかた</h2>
+  <p>公式FAQでは、次の手順が案内されています(OpenMove、OpenRunなど)。</p>
+  <ol>
+    <li>ペアリングモードに入ります。</li>
+    <li><strong>マルチファンクションボタン、「音量+」、「音量−」の3つを、同時に3〜5秒</strong>、押し続けます。</li>
+    <li><strong>ビープ音が2回鳴る</strong>か、<strong>振動を感じたら</strong>、離します。</li>
+    <li>イヤホンの電源を切ります。リセットが完了です。</li>
+  </ol>
+  <p>リセットすると、<strong>以前に接続したすべての機器の情報が消えます</strong>。そのため、使う機器と、あらためてペアリングが必要です。</p>
+  <p>リセットできないときは、Shokzの公式ヘルプで、まず操作が正しいか(ペアリングモードに入ってから、3つのボタンを同時に押しているか)、ボタンが反応するか、を確認するよう案内されています。</p>
+
+  <h2 class="band" id="multi">2台につなぐ(マルチペアリング)</h2>
+  <ul>
+    <li>OpenMoveのFAQでは、<strong>2台の機器に同時に接続できる</strong>と案内されています。</li>
+    <li>ただし、<strong>2台から同時に音を受け取ることは、できません</strong>。</li>
+    <li>設定の手順は、モデルによって違います。FAQの手順を、見てください。</li>
+  </ul>
+  <p>スマホとパソコンで使い分けたい人は、仕事の使い方も、あわせて確認してください。<a href="/online-meeting/">オンライン会議で使う骨伝導イヤホンの選び方</a>で、整理しています。</p>
+
+  <h2 class="band" id="model">モデルごとの公式FAQ</h2>
+  <ul>
+    <li><a href="https://jp.shokz.com/pages/openmove-faq" target="_blank" rel="noopener nofollow">OpenMove FAQ(Shokz公式)</a></li>
+    <li><a href="https://jp.shokz.com/pages/openrun-faq" target="_blank" rel="noopener nofollow">OpenRun FAQ(Shokz公式)</a></li>
+    <li><a href="https://jp.shokz.com/pages/openrun-pro-faq" target="_blank" rel="noopener nofollow">OpenRun Pro FAQ(Shokz公式)</a></li>
+  </ul>
+  <p>当サイトで紹介する製品の一覧は、<a href="/bone-conduction/">初めての骨伝導イヤホン おすすめ3選</a>です。手入れの基本は、<a href="/care/">骨伝導イヤホンの手入れと保管</a>にあります。</p>
+
+  <h2 class="band" id="caution">気をつけたい点</h2>
+  <ul>
+    <li><strong>この記事は、故障の診断ではありません。</strong>手順を試しても直らないときは、購入した店や、メーカーのサポートに、連絡してください。</li>
+    <li>ボタンの長押しの秒数や、LEDの色は、モデルで違うことがあります。</li>
+  </ul>
+
+  <h2 class="band">出典(確認日 2026-12-06)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/pages/openmove-faq" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenMove FAQ</a>:ペアリング、リセット、マルチペアリング</li>
+    <li><a href="https://jp.shokz.com/pages/openrun-faq" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun FAQ</a>:ペアリング、リセット</li>
+    <li><a href="https://jp.shokz.com/pages/openrun-pro-faq" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun Pro FAQ</a>:リセットと、そのあとの充電、再ペアリング</li>
+    <li><a href="https://en.help.shokz.com/s/article/What-to-do-if-my-headphones-fail-to-pair" target="_blank" rel="noopener nofollow">Shokz Help:What to do if my headphones fail to pair?</a>:電源の入れ直し、ペアリングモード(英語)</li>
+    <li><a href="https://help.shokz.com/s/article/Bone-Conduction-headphones-won-t-reset" target="_blank" rel="noopener nofollow">Shokz Help:Bone Conduction headphones won't reset.</a>:リセットできないときの確認(英語)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした紹介です。運営者が試した結果ではありません。</p>
+
+</Base>
