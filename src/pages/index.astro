@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import SceneCards from '../components/SceneCards.astro';
+import ArticleImage from '../components/ArticleImage.astro';
 import genres from '../data/genres.json';
 const list = Object.entries(genres);
 ---
@@ -9,7 +10,7 @@ const list = Object.entries(genres);
   <Hero slot="hero" eyebrow="初めての骨伝導イヤホン選び" title="耳をふさがない、|はじめての1台。" lead="骨伝導イヤホン選びを、確認済みのスペックでサポートします。">
     <a class="btn" href="/bone-conduction/">骨伝導イヤホンを見る</a>
   </Hero>
-  <img class="illust" src="/images/illust/gear-banner.svg" width="960" height="280" alt="" loading="lazy" decoding="async" />
+  <ArticleImage src="/images/home-1.webp" small="/images/home-1-800.webp" alt="リビングのソファで、スマートフォンを見て調べものをする女性(イメージ画像)" pos="50% 32%" />
   <h2 class="band">ギアクラブの3つの約束</h2>
   <ul class="features">
     <li class="feature">
