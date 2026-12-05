@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import SceneCards from '../components/SceneCards.astro';
 import genres from '../data/genres.json';
 const list = Object.entries(genres);
 ---
@@ -27,7 +28,11 @@ const list = Object.entries(genres);
       <p>数を並べず、タイプの違いで絞って紹介します。順番は優劣ではありません。</p>
     </li>
   </ul>
-  <h2 class="band">はじめに読む</h2>
+  <h2 class="band">使う場面から選ぶ</h2>
+  <SceneCards />
+  <p class="more"><a href="/scenes/">場面別の記事を、一覧で見る →</a></p>
+
+  <h2 class="band">はじめに知る</h2>
   <ul class="cards">
     <li class="card">
       <h3 class="card-name" style="margin:0"><a href="/what-is-bone-conduction/">骨伝導イヤホンとは?しくみと、普通のイヤホンとの違い</a></h3>
@@ -59,30 +64,6 @@ const list = Object.entries(genres);
       <div class="card-bottom">
         <span class="meta">約5分で読めます</span>
         <a class="btn" href="/types/">読む</a>
-      </div>
-    </li>
-    <li class="card">
-      <h3 class="card-name" style="margin:0"><a href="/exercise/">運動で使う骨伝導イヤホンの選び方</a></h3>
-      <p class="card-tagline">落ちにくさ・防水・重さ・連続再生時間。運動で見るポイントです。</p>
-      <div class="card-bottom">
-        <span class="meta">約5分で読めます</span>
-        <a class="btn" href="/exercise/">読む</a>
-      </div>
-    </li>
-    <li class="card">
-      <h3 class="card-name" style="margin:0"><a href="/commute/">通勤・外出で使う骨伝導イヤホンの選び方</a></h3>
-      <p class="card-tagline">音漏れ・形・連続再生時間。毎日の移動で見るポイントです。</p>
-      <div class="card-bottom">
-        <span class="meta">約5分で読めます</span>
-        <a class="btn" href="/commute/">読む</a>
-      </div>
-    </li>
-    <li class="card">
-      <h3 class="card-name" style="margin:0"><a href="/online-meeting/">オンライン会議・在宅で使う骨伝導イヤホンの選び方</a></h3>
-      <p class="card-tagline">マイクが大事。ブームマイク付きのタイプも含めて整理します。</p>
-      <div class="card-bottom">
-        <span class="meta">約5分で読めます</span>
-        <a class="btn" href="/online-meeting/">読む</a>
       </div>
     </li>
     <li class="card">

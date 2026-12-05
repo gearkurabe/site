@@ -1,0 +1,27 @@
+---
+// 「使う場面から選ぶ」のカード一覧(トップページと /scenes/ で共通)。画像は AI 生成のイメージ画像。
+const scenes = [
+  { href: '/commute/', img: '/images/commute-hero-800.webp', alt: '朝の駅のホームでスマートフォンを見る男性(イメージ画像)', pos: '70% 20%', name: '通勤・外出', tagline: '音漏れ・形・連続再生時間。毎日の移動で見るポイントです。', meta: '約5分で読めます' },
+  { href: '/exercise/', img: '/images/exercise-1-800.webp', alt: '朝の公園をジョギングする女性(イメージ画像)', pos: '50% 30%', name: '運動', tagline: '落ちにくさ・防水・重さ・連続再生時間。運動で見るポイントです。', meta: '約5分で読めます' },
+  { href: '/online-meeting/', img: '/images/meeting-1-800.webp', alt: '自宅のデスクでオンライン会議をする男性(イメージ画像)', pos: '50% 35%', name: 'オンライン会議・在宅', tagline: 'マイクが大事。ブームマイク付きのタイプも含めて整理します。', meta: '約5分で読めます' },
+  { href: '/audible/', img: '/images/audible-1-800.webp', alt: '夕方のキッチンで料理をしながら音声を聴く女性(イメージ画像)', pos: '50% 22%', name: '聴く読書(オーディオブック)', tagline: '家事や移動の時間に、耳をふさがずに本を聴く使い方です。', meta: '約5分で読めます' },
+];
+---
+<ul class="pick-cards">
+  {scenes.map((s) => (
+    <li class="pick-card">
+      <a class="pick-photo" href={s.href} tabindex="-1" aria-hidden="true">
+        <img src={s.img} alt={s.alt} width="800" height="451" loading="lazy" decoding="async" style={`object-position:${s.pos}`} />
+        <span class="pick-credit">イメージ画像(AI生成)</span>
+      </a>
+      <div class="pick-body">
+        <h3 class="pick-name"><a href={s.href}>{s.name}</a></h3>
+        <p class="pick-tagline">{s.tagline}</p>
+        <div class="pick-bottom">
+          <span class="meta">{s.meta}</span>
+          <a class="btn" href={s.href}>読む</a>
+        </div>
+      </div>
+    </li>
+  ))}
+</ul>

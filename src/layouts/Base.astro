@@ -162,9 +162,9 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
         .hero-panel, .hero-panel.has-image { width: 100%; height: 200px; }
         .hero-panel svg { width: 190px; }
         .site-header .wrap { gap: 8px; }
-        .logo { font-size: 1.05rem; gap: 8px; }
+        .logo { font-size: 1.05rem; gap: 8px; white-space: nowrap; }
         .logo svg { width: 24px; height: 24px; }
-        .nav a { margin-left: 10px; font-size: .85rem; }
+        .nav a { margin-left: 10px; font-size: .85rem; white-space: nowrap; }
         .hero-credit { font-size: .625rem; font-weight: 500; line-height: 1.5; padding: 1px 6px; right: 6px; bottom: 6px; background: rgba(68,68,68,0.6); }
         .hero--photo { background: var(--bg); }
         .hero--photo::before { display: none; }
@@ -247,6 +247,20 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
   .article-image img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; }
   .article-image-credit { position: absolute; right: 10px; bottom: 10px; font-size: 11px; line-height: 1; padding: 5px 8px; border-radius: 6px; background: rgba(0,0,0,.55); color: #fff; }
   @media (max-width: 600px) { .article-image { margin: 20px 0; border-radius: 12px; } .article-image img { aspect-ratio: 16 / 9; } }
+
+  .pick-cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .pick-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+  .pick-photo { position: relative; display: block; }
+  .pick-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+  .pick-credit { position: absolute; right: 8px; bottom: 8px; font-size: 10px; line-height: 1; padding: 4px 7px; border-radius: 5px; background: rgba(0,0,0,.55); color: #fff; }
+  .pick-body { padding: 16px 18px 18px; display: grid; gap: 8px; align-content: start; }
+  .pick-name { margin: 0; font-size: 1.15rem; line-height: 1.4; font-weight: 800; }
+  .pick-name a { color: var(--text); }
+  .pick-tagline { margin: 0; color: var(--muted); font-size: 0.92rem; }
+  .pick-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 4px; }
+  .more { margin: 14px 0 0; text-align: right; }
+  @media (max-width: 600px) { .pick-cards { grid-template-columns: 1fr; gap: 16px; } }
+  @media (max-width: 360px) { .nav a { margin-left: 8px; font-size: .78rem; } .logo svg { display: none; } }
 </style>
   </head>
   <body>
@@ -257,9 +271,10 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
           ギアクラブ
         </a>
         <nav class="nav" aria-label="サイト内の移動">
-          <a href="/">トップ</a>
-          <a href="/bone-conduction/">骨伝導イヤホン</a>
-          <a href="/audible/">オーディオブック</a>
+          <a href="/what-is-bone-conduction/">基本</a>
+          <a href="/scenes/">場面別</a>
+          <a href="/bone-conduction/">製品</a>
+          <a href="/audible/">聴く読書</a>
         </nav>
       </div>
     </header>
