@@ -23,6 +23,7 @@ const micText = {
   'shokz-openmove': 'デュアルノイズキャンセリングマイク',
   'shokz-openrun': 'デュアルノイズキャンセリングマイク',
   'hacray-orca': 'ノイズ低減アルゴリズム搭載(会議・通話に推奨と案内)',
+  'shokz-openrun-pro-2': 'ノイズキャンセリングマイク(風の強い状況でも通話しやすいと案内)',
 };
 const quick = [
   { use: '運動', href: '/exercise/', point: '重さ・防水等級', cell: (p) => `${val(p, 'weight')}g・${val(p, 'waterproof')}` },
@@ -52,7 +53,7 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
   </nav>
 
   <h2 class="band" id="conclusion">結論:こんな人は、この1台</h2>
-  <p>迷ったときは、次の3つから選んでください。選ぶ基準は、運営者の見立てです。スペックは、確認できた値です。</p>
+  <p>迷ったときは、次の{products.length}つから選んでください。選ぶ基準は、運営者の見立てです。スペックは、確認できた値です。</p>
   <ul class="pick-list">
     {products.map((p) => (
       <li>
