@@ -48,6 +48,8 @@ def call_api(key, model, prompt, aspect):
             except urllib.error.HTTPError as e:
                 text = e.read().decode("utf-8", "replace")[:800]
                 last = f"HTTP {e.code}: {text}"
+                if e.code == 429 and "limit: 0" in text:
+                    raise RuntimeError("無料枠では、このモデルのAPIは使えません(支払いの設定が必要です): " + text[:300])
                 if e.code in (429, 500, 502, 503) and attempt < 2:
                     time.sleep(10 * (attempt + 1))
                     continue
