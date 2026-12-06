@@ -63,7 +63,6 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
   <nav class="toc" aria-label="目次">
     <p class="toc-title">目次</p>
     <ol>
-      <li><a href="#conclusion">結論:こんな人は、この1台</a></li>
       <li><a href="#quick">用途別の早見表</a></li>
       <li><a href="#memory">スマホなしで聴ける 内蔵メモリ搭載モデル</a></li>
       <li><a href="#about">{g.name}とは?</a></li>
@@ -71,18 +70,6 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
       <li><a href="#graphs">スペックをグラフで比べる</a></li>
     </ol>
   </nav>
-
-  <h2 class="band" id="conclusion">結論:こんな人は、この1台</h2>
-  <p>迷ったときは、次の{ordered.length}機種から選んでください。選ぶ基準は、運営者の見立てです。スペックは、確認できた値です。</p>
-  <ul class="pick-list">
-    {ordered.map((p) => (
-      <li>
-        <strong>{p.bestFor}は</strong>
-        <a href={`#${p.id}`}>{p.name}</a>
-        <span class="meta">(参考価格 {price(p)}・連続再生 {val(p, 'battery')}時間・重さ {val(p, 'weight')}g・防水 {val(p, 'waterproof')})</span>
-      </li>
-    ))}
-  </ul>
 
   <h2 class="band" id="quick">用途別の早見表</h2>
   <p>使う場面ごとに、見るポイントを並べました。くわしくは、右端のリンクの記事をご覧ください。</p>
