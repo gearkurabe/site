@@ -4,7 +4,12 @@
 const { items } = Astro.props;
 ---
 <section class="picker" id="picker" aria-labelledby="picker-title" hidden>
-  <h3 id="picker-title">条件から絞り込む<span class="picker-sub">選ぶと、合う機種の数がすぐ変わります</span></h3>
+  <details id="picker-details">
+  <summary class="picker-summary">
+    <span class="picker-sumtitle" id="picker-title">条件から絞り込む(5項目)</span>
+    <span class="picker-sub">開くと、軽さ・防水・連続再生などで機種を絞れます。使わずに、下へスクロールして全機種を見ることもできます。</span>
+    <span class="picker-open" aria-hidden="true"></span>
+  </summary>
   <div id="picker-groups"></div>
   <div id="picker-results" class="picker-results" hidden aria-live="polite"></div>
   <div class="picker-bar" role="status" aria-live="polite">
@@ -15,6 +20,7 @@ const { items } = Astro.props;
       <button type="button" id="picker-go" class="picker-go">詳細を見る</button>
     </div>
   </div>
+  </details>
   <script type="application/json" id="picker-data" set:html={JSON.stringify(items)}></script>
 </section>
 <script is:inline>
@@ -84,14 +90,24 @@ const { items } = Astro.props;
   }
   go.addEventListener('click', function () { shown = true; render(); res.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
   document.getElementById('picker-reset').addEventListener('click', function () { sel = {}; shown = false; res.hidden = true; render(); });
-  root.hidden = false; render();
+  root.hidden = false;
+  if (window.matchMedia('(min-width: 641px)').matches) document.getElementById('picker-details').open = true;
+  render();
 })();
 </script>
 <style is:global>
   .picker { border: 2px solid var(--accent); border-radius: 12px; background: var(--surface); padding: 14px 16px 0; margin: 0 0 20px; }
+  .picker:not(:has(details[open])) { padding-bottom: 14px; }
   .picker[hidden] { display: none; }
-  .picker h3 { margin: 0 0 8px; font-size: 1.1rem; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; }
-  .picker-sub { font-size: 0.8rem; font-weight: 400; color: var(--muted); }
+  .picker-summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; padding-bottom: 12px; }
+  .picker-summary::-webkit-details-marker { display: none; }
+  .picker-sumtitle { font-size: 1.1rem; font-weight: 800; }
+  .picker-sub { grid-column: 1; font-size: 0.82rem; font-weight: 400; color: var(--muted); }
+  .picker-open { grid-row: 1 / span 2; grid-column: 2; align-self: center; background: #d9480f; color: #fff; font-weight: 800; font-size: 0.88rem; border-radius: 999px; padding: 6px 14px; }
+  .picker-open::before { content: '開く ▼'; }
+  details[open] > .picker-summary .picker-open::before { content: '閉じる ▲'; }
+  details[open] > .picker-summary { border-bottom: 0; padding-bottom: 4px; }
+  .picker-summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   .picker-group { padding: 8px 0; border-top: 1px solid var(--line); }
   .picker-gtitle { margin: 0 0 6px; font-weight: 800; font-size: 0.92rem; }
   .picker-opts { display: flex; flex-wrap: wrap; gap: 6px; }
