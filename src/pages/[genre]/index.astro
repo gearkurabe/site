@@ -14,22 +14,41 @@ export function getStaticPaths() {
 const { g } = Astro.props;
 const { genre } = Astro.params;
 // 表示順は details.json の order で決める(ない場合は元の順)
-const products = [...g.products].sort((a, b) => ((details[a.id] && details[a.id].order) || 99) - ((details[b.id] && details[b.id].order) || 99));
 const hasAd = g.products.some((p) => p.link && !p.link.disabled && p.link.ad);
 const val = (p, k) => (p.specs && p.specs[k] && p.specs[k].verified === true ? p.specs[k].value : '確認中');
 const price = (p) => (p.referencePrice ? `${p.referencePrice.amount.toLocaleString('ja-JP')}円` : '販売ページで確認');
-// 用途別の早見表(スペックは確認済みの値。マイクは公式・販売ページの表記)
+// 価格帯(メーカーの定価・発売時の価格で分ける。販売店の価格は変動するため、実売では分けない)
+const tierDefs = [
+  { key: 'low', name: 'ロー', range: '1.5万円未満', blurb: 'はじめて試す人や、まず手頃に使い始めたい人向けの帯です。', test: (a) => a < 15000 },
+  { key: 'mid', name: 'ミドル', range: '1.5万円〜2.5万円未満', blurb: '防水や連続再生、音づくりのバランスをとりたい人向けの帯です。国内ブランドやShokzの定番が並びます。', test: (a) => a >= 15000 && a < 25000 },
+  { key: 'high', name: 'ハイ', range: '2.5万円以上', blurb: '上位モデルと、水泳・会議などの用途に特化したモデルの帯です。', test: (a) => a >= 25000 },
+];
+const listAmount = (p) => (p.listPrice ? p.listPrice.amount : p.referencePrice ? p.referencePrice.amount : 0);
+let counter = 0;
+const tiers = tierDefs.map((t) => {
+  const items = g.products.filter((p) => t.test(listAmount(p))).sort((a, b) => listAmount(a) - listAmount(b));
+  return { ...t, items };
+}).map((t) => ({ ...t, items: t.items.map((p) => ({ p, n: ++counter })) }));
+const ordered = tiers.flatMap((t) => t.items.map((x) => x.p));
+const memoryModels = ordered.filter((p) => p.specs && p.specs.memory && p.specs.memory.verified === true && p.specs.memory.value !== 'なし');
 const micText = {
   'shokz-openmove': 'デュアルノイズキャンセリングマイク',
   'shokz-openrun': 'デュアルノイズキャンセリングマイク',
   'hacray-orca': 'ノイズ低減アルゴリズム搭載(会議・通話に推奨と案内)',
   'shokz-openrun-pro-2': 'ノイズキャンセリングマイク(風の強い状況でも通話しやすいと案内)',
+  'hacray-seahorse-2': '確認中',
+  'aviot-wb-p1': 'MEMSマイク2基(ENC)。AIで話し声と周囲のノイズを判別と案内',
+  'aviot-wb-e1m': '指向性ブームマイク同梱(着脱式)',
+  'shokz-openrun-air-2': 'マイク搭載(詳細は確認中)',
+  'suunto-sonic': 'デュアルマイクとノイズキャンセリングのアルゴリズムと案内',
+  'shokz-opencomm2-uc': 'デュアルノイズキャンセリング・ブームマイク。Loop120(PC用アダプター)付属',
 };
-const quick = [
-  { use: '運動', href: '/exercise/', point: '重さ・防水等級', cell: (p) => `${val(p, 'weight')}g・${val(p, 'waterproof')}` },
+const quickCols = [
+  { use: '運動', href: '/exercise/', point: '重さ・防水等級', cell: (p) => `${val(p, 'weight') === '確認中' ? '重さ確認中' : val(p, 'weight') + 'g'}・${val(p, 'waterproof')}` },
   { use: '通勤・外出', href: '/commute/', point: '連続再生', cell: (p) => `${val(p, 'battery')}時間${p.id === 'hacray-orca' ? '(条件つき)' : ''}` },
   { use: 'オンライン会議・在宅', href: '/online-meeting/', point: 'マイク', cell: (p) => micText[p.id] || '確認中' },
-  { use: '雨・汗が気になる', href: '/waterproof/', point: '防水等級', cell: (p) => `${val(p, 'waterproof')}${p.id === 'shokz-openrun' ? '(水泳は不可)' : ''}` },
+  { use: '雨・汗が気になる', href: '/waterproof/', point: '防水等級', cell: (p) => `${val(p, 'waterproof')}${['shokz-openrun', 'shokz-openrun-air-2'].includes(p.id) ? '(水泳は不可と公式に記載)' : ''}` },
+  { use: 'スマホなしで聴きたい', href: '#memory', point: '内蔵メモリ', cell: (p) => (p.specs && p.specs.memory && p.specs.memory.value !== 'なし' ? val(p, 'memory') : 'なし') },
 ];
 import AudibleBanner from '../../components/AudibleBanner.astro';
 ---
@@ -39,13 +58,14 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
     <a href={`/${genre}/`} aria-current="page">おすすめ</a>
     <a href={`/${genre}/compare/`}>比較表</a>
   </nav>
-  <p class="note">{hasAd && 'このページには広告(アフィリエイトリンク)が含まれます。'}タイプの違いで{g.products.length}つを選びました。順番は優劣ではありません。「こんな人に」とデザインの感想は運営者の見立てで、スペックは確認した値です。</p>
+  <p class="note">{hasAd && 'このページには広告(アフィリエイトリンク)が含まれます。'}タイプの違いで{g.products.length}機種を、価格帯(ロー・ミドル・ハイ)に分けて紹介します。順番は優劣ではありません。価格帯は、メーカーの定価や発売時の価格で分けています。「こんな人に」とデザインの感想は運営者の見立てで、スペックは確認した値です。</p>
 
   <nav class="toc" aria-label="目次">
     <p class="toc-title">目次</p>
     <ol>
       <li><a href="#conclusion">結論:こんな人は、この1台</a></li>
       <li><a href="#quick">用途別の早見表</a></li>
+      <li><a href="#memory">スマホなしで聴ける 内蔵メモリ搭載モデル</a></li>
       <li><a href="#about">{g.name}とは?</a></li>
       <li><a href="#picks">おすすめ{g.products.length}選</a></li>
       <li><a href="#graphs">スペックをグラフで比べる</a></li>
@@ -53,9 +73,9 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
   </nav>
 
   <h2 class="band" id="conclusion">結論:こんな人は、この1台</h2>
-  <p>迷ったときは、次の{products.length}つから選んでください。選ぶ基準は、運営者の見立てです。スペックは、確認できた値です。</p>
+  <p>迷ったときは、次の{ordered.length}機種から選んでください。選ぶ基準は、運営者の見立てです。スペックは、確認できた値です。</p>
   <ul class="pick-list">
-    {products.map((p) => (
+    {ordered.map((p) => (
       <li>
         <strong>{p.bestFor}は</strong>
         <a href={`#${p.id}`}>{p.name}</a>
@@ -72,15 +92,15 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
         <tr>
           <th scope="col">使う場面</th>
           <th scope="col">見るポイント</th>
-          {products.map((p) => <th scope="col">{p.name}</th>)}
+          {ordered.map((p) => <th scope="col">{p.name}</th>)}
         </tr>
       </thead>
       <tbody>
-        {quick.map((q) => (
+        {quickCols.map((q) => (
           <tr>
             <th scope="row"><a href={q.href}>{q.use}</a></th>
             <td>{q.point}</td>
-            {products.map((p) => <td data-label={p.name}>{q.cell(p)}</td>)}
+            {ordered.map((p) => <td data-label={p.name}>{q.cell(p)}</td>)}
           </tr>
         ))}
       </tbody>
@@ -90,21 +110,43 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
 
   <AudibleBanner />
 
+  <h2 class="band" id="memory">スマホなしで聴ける 内蔵メモリ搭載モデル</h2>
+  <p>内蔵メモリがあるモデルは、パソコンなどから音楽ファイルを本体に入れておけば、<strong>スマホを持たずに</strong>再生できます。ランニングやプールなど、スマホを持ち歩きたくない場面で便利です。</p>
+  <ul class="pick-list">
+    {memoryModels.map((p) => (
+      <li>
+        <strong>内蔵メモリ {val(p, 'memory')}</strong>
+        <a href={`#${p.id}`}>{p.name}</a>
+        <span class="meta">(防水 {val(p, 'waterproof')}・参考価格 {price(p)})</span>
+      </li>
+    ))}
+  </ul>
+  <p class="meta">使うには、自分で音楽ファイル(MP3など)を本体に入れる必要があります。Spotifyなどの配信サービスの曲は、入れられません。パソコンから入れる具体的な手順は、製品ごとに販売ページや説明書でご確認ください。それ以外のモデルの「なし」は、公式の仕様に記載がないものです。</p>
+
   <h2 class="band" id="about">{g.name}とは?</h2>
   <p>耳の穴をふさがずに、骨を伝わる振動で音を聞くイヤホンです。周囲の音も聞こえやすいので、通勤や運動、在宅ワークなどの「ながら聴き」に向いています。</p>
   <HowItWorks />
 
-  <h2 class="band" id="picks">おすすめ{g.products.length}選</h2>
-  <ol class="cards">
-    {products.map((p, i) => <ProductCard p={p} n={i + 1} specs={g.specs} genre={genre} />)}
-  </ol>
+  <h2 class="band" id="picks">おすすめ{g.products.length}選(価格帯別)</h2>
+  <p>価格帯は、メーカーの定価や発売時の価格で分けています。販売店の価格は、時期や店で変わるため、各カードの「参考価格」には確認日と販売店を添えています。</p>
+  {tiers.map((t) => t.items.length > 0 && (
+    <section aria-labelledby={`tier-${t.key}`}>
+      <h3 class="tier-title" id={`tier-${t.key}`}>{t.name}({t.range})</h3>
+      <p class="meta">{t.blurb}</p>
+      <ol class="cards">
+        {t.items.map(({ p, n }) => <ProductCard p={p} n={n} specs={g.specs} genre={genre} />)}
+      </ol>
+    </section>
+  ))}
+  <p class="meta">スペック欄の「なし」は、公式の仕様に記載がないものです。「確認中」は、公式で確認できていない項目です。</p>
 
   <h2 class="band" id="graphs">スペックをグラフで比べる</h2>
-  <SpecBars products={products} specKey="battery" unit="時間" better="max" title="連続再生時間" note="長いほど、充電の回数が少なくて済みます(◎は最長)。" />
-  <SpecBars products={products} specKey="weight" unit="g" better="min" title="重さ" note="数字が小さいほど軽いです(◎は最軽量)。" />
+  <SpecBars products={ordered} specKey="battery" unit="時間" better="max" title="連続再生時間" note="長いほど、充電の回数が少なくて済みます(◎は最長)。" />
+  <SpecBars products={ordered} specKey="weight" unit="g" better="min" title="重さ" note="数字が小さいほど軽いです(◎は最軽量)。" />
   <p class="meta" style="margin-top:20px">価格は変動します。最新の価格・在庫は、販売ページでご確認ください。スペックの出典と確認日は、<a href={`/${genre}/compare/`}>比較表</a>のページに載せています。</p>
 </Base>
 <style>
+  .tier-title { margin: 24px 0 4px; font-size: 1.15rem; border-left: 5px solid var(--accent); padding-left: 10px; }
   .pick-list { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 10px; }
   .pick-list li { border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 14px; background: var(--surface); line-height: 1.7; }
   .pick-list strong { display: block; }

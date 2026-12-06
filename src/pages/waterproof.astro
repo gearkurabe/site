@@ -4,7 +4,7 @@ import Hero from '../components/Hero.astro';
 import ArticleImage from '../components/ArticleImage.astro';
 import AudibleBanner from '../components/AudibleBanner.astro';
 ---
-<Base noFooterBanner title="骨伝導イヤホンの防水等級の見方|IPX4・IPX5・IP67の違い" description="骨伝導イヤホンの防水等級(IPコード)の読み方を、表でやさしく整理します。IPX4・IPX5・IPX7の違いと、汗・雨・水泳での目安、4製品の等級もまとめます。">
+<Base noFooterBanner title="骨伝導イヤホンの防水等級の見方|IPX4・IPX5・IP67の違い" description="骨伝導イヤホンの防水等級(IPコード)の読み方を、表でやさしく整理します。IPX4・IPX5・IPX7の違いと、汗・雨・水泳での目安、11機種の等級もまとめます。">
   <Hero slot="hero" compact eyebrow="WATERPROOF" title="骨伝導イヤホンの防水等級の見方|IPX4・IPX5・IP67の違い" lead="数字の意味を知れば、使う場面に合う等級を選べます。" />
 
   <p class="meta">更新日 2026-11-28 / 約5分で読めます</p>
@@ -17,7 +17,7 @@ import AudibleBanner from '../components/AudibleBanner.astro';
       <li><a href="#table">等級の意味(防水)</a></li>
       <li><a href="#dust">防塵の数字の意味</a></li>
       <li><a href="#scene">使う場面別の目安</a></li>
-      <li><a href="#ours">4製品の防水等級</a></li>
+      <li><a href="#ours">11機種の防水等級</a></li>
       <li><a href="#caution">気をつけたい点</a></li>
     </ol>
   </nav>
@@ -74,18 +74,25 @@ import AudibleBanner from '../components/AudibleBanner.astro';
   </div>
   <p>運動の使い方は、<a href="/exercise/">運動で使う骨伝導イヤホンの選び方</a>でも説明しています。</p>
 
-  <h2 class="band" id="ours">4製品の防水等級</h2>
-  <p>確認済みの値です(確認日 2026-11-25、出典は<a href="/bone-conduction/compare/">比較表</a>のページに記載)。</p>
+  <h2 class="band" id="ours">11機種の防水等級</h2>
+  <p>確認済みの値です(確認日 2026-12-06、出典は<a href="/bone-conduction/compare/">比較表</a>のページに記載)。価格が安い順です。</p>
   <div class="table-wrap">
     <table class="diff">
       <thead>
         <tr><th scope="col">製品</th><th scope="col">防水等級</th><th scope="col">補足</th></tr>
       </thead>
       <tbody>
-        <tr><th scope="row"><a href="/bone-conduction/shokz-openrun/">Shokz OpenRun</a></th><td>IP67</td><td>水泳では使えないと、公式ページに記載</td></tr>
-        <tr><th scope="row"><a href="/bone-conduction/shokz-openmove/">Shokz OpenMove</a></th><td>IP55</td><td>小雨に耐える水準と、公式ページに記載</td></tr>
         <tr><th scope="row"><a href="/bone-conduction/hacray-orca/">HACRAY Orca</a></th><td>IPX5</td><td>汗や雨に耐えると、販売ページに記載</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/shokz-openmove/">Shokz OpenMove</a></th><td>IP55</td><td>小雨に耐える水準と、公式ページに記載</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/hacray-seahorse-2/">HACRAY SeaHorse 2</a></th><td>IP68</td><td>水中でも使えると案内。水中1.5メートルで2時間、とMakuakeのページに記載</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/aviot-wb-p1/">AVIOT WB-P1</a></th><td>IP67相当</td><td>水泳に使えるかは、確認中</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/suunto-sonic/">SUUNTO SONIC</a></th><td>IP55</td><td>汗や小雨に影響しないと、SUUNTOのページに記載</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/shokz-openrun/">Shokz OpenRun</a></th><td>IP67</td><td>水泳では使えないと、公式ページに記載</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/shokz-openrun-air-2/">Shokz OpenRun Air 2</a></th><td>IP67</td><td>水泳では使えないと、公式ページに記載</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/aviot-wb-e1m/">AVIOT WB-E1M</a></th><td>IPX5相当</td><td>水泳に使えるかは、確認中</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/shokz-opencomm2-uc/">Shokz OpenComm2 UC</a></th><td>IP55</td><td>会議・通話向けのモデル</td></tr>
         <tr><th scope="row"><a href="/bone-conduction/shokz-openrun-pro-2/">Shokz OpenRun Pro 2</a></th><td>IP55</td><td>汗や水しぶきに強いと、公式ページに記載</td></tr>
+        <tr><th scope="row"><a href="/bone-conduction/shokz-openswim-pro/">Shokz OpenSwim Pro</a></th><td>IP68</td><td>水深2メートルで最大2時間と案内(海外の公式ページ)。水中ではMP3モードを使う</td></tr>
       </tbody>
     </table>
   </div>
@@ -94,12 +101,12 @@ import AudibleBanner from '../components/AudibleBanner.astro';
 
   <h2 class="band" id="caution">気をつけたい点</h2>
   <ul>
-    <li><strong>等級が高くても、水泳では使えない製品があります。</strong>たとえばShokzのOpenRunは、IP67ですが、公式ページで、水泳では使えないと案内されています。水の中で使うなら、公式の案内を確認してください。</li>
+    <li><strong>等級が高くても、水泳では使えない製品があります。</strong>たとえばShokzのOpenRunやOpenRun Air 2は、IP67ですが、公式ページで、水泳では使えないと案内されています。水泳に使えるとされているのは、IP68の製品(OpenSwim Pro、SeaHorse 2)ですが、使い方の条件は、公式の案内で確認してください。</li>
     <li><strong>海水や温泉などで使えるかは、等級だけでは分かりません。</strong>製品の取扱説明書で確認してください。</li>
     <li><strong>「防水」「耐水」といった言葉だけで判断しないでください。</strong>あいまいな表現は、性能を数字で比べられません。IPコードが書かれた製品から選ぶと、比べやすくなります。</li>
     <li><strong>防水等級が高いほど、価格が高いとは限りません。</strong>製品全体の品質も、価格に関わります。</li>
   </ul>
-  <p>選び方の全体は、<a href="/how-to-choose/">選び方5つ</a>にまとめています。形の違いは、<a href="/types/">形の違い</a>をご覧ください。<a href="/bone-conduction/">おすすめ4選</a>もあわせてどうぞ。</p>
+  <p>選び方の全体は、<a href="/how-to-choose/">選び方5つ</a>にまとめています。形の違いは、<a href="/types/">形の違い</a>をご覧ください。<a href="/bone-conduction/">おすすめ11選</a>もあわせてどうぞ。</p>
 
   <h2 class="band">使うときの注意</h2>
   <ul>

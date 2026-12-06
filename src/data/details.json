@@ -50,7 +50,7 @@
       "価格を抑えて、骨伝導を選びたい人"
     ],
     "cautions": [
-      "連続再生時間は最大6時間で、4製品の中では最も短い値です。",
+      "連続再生時間は最大6時間で、紹介する11機種の中では最も短い値です。",
       "公式ページでは、急速充電は非推奨と案内されています。充電器は、案内に沿ったものを使ってください。",
       "対応コーデックとして記載されているのは、SBCです。"
     ],
@@ -110,7 +110,7 @@
     ],
     "cautions": [
       "防水等級はIP67ですが、水泳では使えません。水の中での使用は、公式ページの案内を確認してください。",
-      "参考価格は、4製品の中でOpenRun Pro 2に次いで高い値です(確認日の時点)。"
+      "参考価格は、ミドルの帯の中ほどです(確認日の時点)。セールで価格が変わることがあります。"
     ],
     "sources": [
       {
@@ -122,7 +122,7 @@
   },
   "hacray-orca": {
     "order": 3,
-    "summary": "HACRAY Orcaは、Shokz OpenRun Pro 2と並んで、連続再生時間が最長(12時間)の骨伝導イヤホンです。振動部を3つの位置に動かせる「可動式」と案内されています。",
+    "summary": "HACRAY Orcaは、連続再生時間が12時間の骨伝導イヤホンです(紹介する機種の中での最長は、SeaHorse 2の13時間)。振動部を3つの位置に動かせる「可動式」と案内されています。",
     "extraSpecs": [
       {
         "label": "形",
@@ -231,7 +231,7 @@
       "頭の大きさに合わせて、サイズ(スタンダード/ミニ)を選びたい人"
     ],
     "cautions": [
-      "参考価格は、このサイトで紹介する製品の中で最も高い値です(確認日の時点)。セールで価格が変わることがあります。",
+      "参考価格は、ハイの帯の中でも高めです(確認日の時点)。セールで価格が変わることがあります。",
       "防水等級はIP55です。水泳には向きません。Shokzの古い解説記事には、別の等級(IP68)と読める記述がありますが、当サイトでは、製品ページと最新の比較記事に合わせて、IP55と記載しています。",
       "骨伝導と空気伝導を組み合わせた方式のため、「骨伝導だけ」の聞こえ方を期待する人は、仕組みを確認してください。"
     ],
@@ -250,6 +250,443 @@
         "label": "Shokz公式:骨伝導イヤホンの比較",
         "url": "https://jp.shokz.com/blogs/guides/shokz-bone-conduction-headphones-comparison",
         "note": "急速充電、防水等級、形の記載"
+      }
+    ]
+  },
+  "hacray-seahorse-2": {
+    "order": 5,
+    "summary": "HACRAY SeaHorse 2は、32GBの内蔵メモリを搭載した骨伝導イヤホンです。スマホなしで音楽ファイルを再生でき、防水はIP68です。Bluetooth接続での連続再生は最大約13時間と案内されています。",
+    "extraSpecs": [
+      {
+        "label": "内蔵メモリ",
+        "value": "32GB。MP3、FLAC、WAV、M4A、APE、WMAなどに対応し、約8,000曲を入れられると案内(Makuake販売ページの記載)。メモリ内の曲はシャッフル再生もできる"
+      },
+      {
+        "label": "連続再生",
+        "value": "Bluetoothモードで最大約13時間、内蔵メモリのMP3モードで約9時間(PHILE WEB)"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.4。対応コーデックはSBCとAAC。2台同時に接続できるマルチポイントに対応"
+      },
+      {
+        "label": "防塵・防水",
+        "value": "IP68。水中でも使えると案内。水中ではBluetoothが遮られるため、内蔵メモリでの再生になる(Makuake販売ページの記載)"
+      },
+      {
+        "label": "重さ・形",
+        "value": "約31g。ネックバンド型。チタン合金のバンドとシリコン素材"
+      },
+      {
+        "label": "充電",
+        "value": "マグネット式(専用ケーブル)"
+      },
+      {
+        "label": "保証",
+        "value": "確認中"
+      }
+    ],
+    "forWhom": [
+      "スマホを持たずに、運動やプールで音楽を聴きたい人",
+      "音楽ファイルを自分で持っていて、本体に入れて使いたい人",
+      "ロー帯の価格で、防水の等級を重視したい人"
+    ],
+    "cautions": [
+      "曲のファイルは、自分でパソコンなどから本体に入れる必要があります。Spotifyなどの配信サービスの曲は入れられません。",
+      "パソコンから曲を入れる具体的な手順は、メーカーの説明書で確認できていません。購入前に、販売ページや説明書でご確認ください。",
+      "口コミには、メモリ再生で曲のスキップがフォルダ単位でできず、1曲ずつの送り・戻しになる、という指摘があります(Yahoo!ショッピングの購入者レビュー)。",
+      "スペックの出典は、メーカー公式ページではなく、報道と販売ページです。連続再生などは、使用条件によって変わります。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB:SeaHorse 2の発表",
+        "url": "https://www.phileweb.com/sp/news/d-av/202409/18/61129.html",
+        "note": "連続再生、Bluetooth、コーデック、重さ"
+      },
+      {
+        "label": "PHILE WEB:SeaHorse 2 一般販売",
+        "url": "https://www.phileweb.com/sp/news/d-av/202411/27/61611.html",
+        "note": "一般販売価格、内蔵メモリ、IP68"
+      },
+      {
+        "label": "Makuake:SeaHorse 2",
+        "url": "https://www.makuake.com/project/seahorse-002/",
+        "note": "内蔵メモリの対応形式・曲数、水中での使い方"
+      },
+      {
+        "label": "販売店ページ(Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/webby/4582741611685.html",
+        "note": "価格、購入者レビュー"
+      }
+    ]
+  },
+  "aviot-wb-p1": {
+    "order": 6,
+    "summary": "AVIOT WB-P1(Openpiece Playful)は、日本のオーディオブランドAVIOTの骨伝導イヤホンです。連続再生は最大12時間、防水はIP67相当で、USB Type-Cの充電端子もキャップレスで防塵・防水と案内されています。",
+    "extraSpecs": [
+      {
+        "label": "音の出し方",
+        "value": "ダイナミック型骨伝導ドライバー。「高音質モード」と「音漏れ抑制モード」をボタンで切り替えられると案内(AVIOT公式ストアの商品説明)"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.2。対応コーデックはAACとSBC。マルチポイントに対応"
+      },
+      {
+        "label": "充電",
+        "value": "USB Type-C(キャップレスで防塵・防水)。10分の充電で最大60分再生できると案内"
+      },
+      {
+        "label": "通話",
+        "value": "通話用のMEMSマイク2基(デュアルマイク)。AIで話し声と周囲のノイズを判別。最大通話時間は6時間"
+      },
+      {
+        "label": "重さ",
+        "value": "公式ページに数値の記載なし(確認中)。マイベストの比較表には29.4gと記載(第三者の表記)"
+      },
+      {
+        "label": "保証",
+        "value": "製品保証の登録をすると、保証期間内は修理または新品交換の対象。期間の長さは、公式ページに記載がありません"
+      }
+    ],
+    "forWhom": [
+      "国内ブランドの骨伝導を選びたい人",
+      "防水と長めの連続再生を両立したい人",
+      "音漏れ抑制モードを切り替えて使いたい人"
+    ],
+    "cautions": [
+      "重さは、公式ページに数値の記載がないため「確認中」としています。",
+      "「音漏れ抑制モード」に切り替えると、音の聞こえ方が変わる場合があります。",
+      "Yahoo!ショッピングの価格は、販売店によって異なります。"
+    ],
+    "sources": [
+      {
+        "label": "AVIOT公式ページ(WB-P1)",
+        "url": "https://aviot.jp/product/wb-p1/",
+        "note": "価格、連続再生、防水、マイクの記載"
+      },
+      {
+        "label": "AVIOT公式ストア(Yahoo!ショッピング)の商品説明(検索結果での確認)",
+        "url": "https://shopping.yahoo.co.jp/search/AVIOT+WB-P1/0/",
+        "note": "音漏れ抑制モード、急速充電の記載"
+      },
+      {
+        "label": "販売店ページ(Joshin web・Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/joshin/4571597061249-35-1057.html",
+        "note": "価格、在庫(発送予定の表示)"
+      }
+    ]
+  },
+  "aviot-wb-e1m": {
+    "order": 7,
+    "summary": "AVIOT WB-E1M(Openpiece Elite)は、ダイナミック型骨伝導ドライバーとバランスドアーマチュア型ドライバーを組み合わせたハイブリッド構成の骨伝導イヤホンで、指向性のブームマイクが同梱されています。マイクなしのモデルは「WB-E1」です。",
+    "extraSpecs": [
+      {
+        "label": "ドライバー",
+        "value": "ダイナミック型骨伝導ドライバーと、バランスドアーマチュア型ドライバーのハイブリッド(AVIOT公式ショップの記載)"
+      },
+      {
+        "label": "連続再生",
+        "value": "最大12時間(AVIOT公式ショップの記載)"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.2。対応コーデックはAACとSBC"
+      },
+      {
+        "label": "通話",
+        "value": "MEMSマイク1基(ブームマイク非装着時)。最大通話時間は約6時間"
+      },
+      {
+        "label": "ブームマイク",
+        "value": "着脱できる、指向性ECMのブームマイクが同梱。WB-E1には付属せず、別売り(e☆イヤホン、ケーズデンキの商品名)"
+      },
+      {
+        "label": "音漏れ",
+        "value": "マイベストの計測では、音漏れが2.7dBと報告されています(第三者の検証)"
+      },
+      {
+        "label": "保証",
+        "value": "公式ショップのページには、期間の記載がありません。製品保証の登録カードが付属すると案内"
+      }
+    ],
+    "forWhom": [
+      "音質にもこだわりたい人",
+      "通話やオンライン会議でも使いたい人(ブームマイク同梱)",
+      "音漏れが気になる人"
+    ],
+    "cautions": [
+      "仕様は、AVIOT公式ショップのWB-E1(ブームマイクなしモデル)のページが元です。WB-E1Mは、同じ「Openpiece Elite」のブームマイク付きモデルと案内されています(e☆イヤホン)。本体の仕様が完全に同じかは、公式の仕様表では確認できていません。",
+      "AVIOT公式ショップでは、WB-E1が「SOLD OUT」の表示でした。Yahoo!ショッピングで見つかる新品は、E1Mです。",
+      "価格は、このサイトで紹介する骨伝導の中で、ミドルの帯の上の方です。"
+    ],
+    "sources": [
+      {
+        "label": "AVIOT公式ショップ(WB-E1)",
+        "url": "https://shop.aviot.jp/products/wb-e1",
+        "note": "連続再生、防水、重さ、Bluetooth、マイクの記載"
+      },
+      {
+        "label": "マイベスト:骨伝導イヤホンの音漏れ検証",
+        "url": "https://my-best.com/articles/4288",
+        "note": "音漏れの計測結果(第三者)"
+      },
+      {
+        "label": "e☆イヤホン:Openpiece Elite",
+        "url": "https://www.e-earphone.jp/collections/wireless/products/337622",
+        "note": "WB-E1とWB-E1Mの違い(ブームマイクの有無)"
+      },
+      {
+        "label": "販売店ページ(Joshin web・Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/joshin/4571597061294-35-1057.html",
+        "note": "価格"
+      }
+    ]
+  },
+  "shokz-openrun-air-2": {
+    "order": 8,
+    "summary": "Shokz OpenRun Air 2は、軽さに焦点を当てたOpenRunシリーズの骨伝導イヤホンです。重さは26.4g(スタンダード)、連続再生は最大10時間、防水はIP67、Bluetoothは6.0です。",
+    "extraSpecs": [
+      {
+        "label": "サイズ",
+        "value": "標準とミニの2サイズ(ミニは25.9g。海外公式ページの記載)"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "6.0。コーデックはSBC。マルチポイントに対応"
+      },
+      {
+        "label": "充電",
+        "value": "本体の充電は約1時間。5分の急速充電で約2時間再生できると案内。販売店ページの付属品にUSBケーブルの記載はありません"
+      },
+      {
+        "label": "マイク",
+        "value": "マイク感度 -38dB±1dB(海外公式ページの仕様)"
+      },
+      {
+        "label": "保証",
+        "value": "確認中"
+      }
+    ],
+    "forWhom": [
+      "軽い装着感を重視する人",
+      "連続再生10時間で、毎日の通勤や運動に使いたい人"
+    ],
+    "cautions": [
+      "販売店ページの付属品に、USB Type-Cの充電ケーブルの記載がありません。購入前にご確認ください。",
+      "防水はIP67ですが、水泳には使えないと、公式に注記されています。水泳には、OpenSwim Proなどの水泳対応モデルを検討してください。",
+      "Yahoo!ショッピングでは、セールで価格が変わります。確認日の時点で、公式ストアの通常価格は19,880円でした。"
+    ],
+    "sources": [
+      {
+        "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
+        "url": "https://www.e-earphone.jp/collections/2/products/776106",
+        "note": "連続再生、充電時間、Bluetooth、防水、重さの記載"
+      },
+      {
+        "label": "Shokz公式ページ(海外版 OpenRun Air 2)",
+        "url": "https://shokz.com/pages/openrun-air-2",
+        "note": "重さ(標準26.4g・ミニ25.9g)、クイック充電、水泳不可の注記"
+      },
+      {
+        "label": "ケータイ Watch:OpenRun Air 2 発売",
+        "url": "https://k-tai.watch.impress.co.jp/docs/news/2141327.html",
+        "note": "発売日(2026年9月16日)・価格19,880円"
+      }
+    ]
+  },
+  "shokz-openswim-pro": {
+    "order": 9,
+    "summary": "Shokz OpenSwim Proは、水泳にも使えるIP68の防水と、32GBの内蔵メモリ(MP3再生)を備えた骨伝導イヤホンです。Bluetoothモードで9時間、MP3モードで6時間の連続再生と案内されています。",
+    "extraSpecs": [
+      {
+        "label": "内蔵メモリ",
+        "value": "32GB。MP3、FLAC、WAV、AAC、M4A、APE、WMAに対応(Shokz公式の記載)"
+      },
+      {
+        "label": "連続再生",
+        "value": "Bluetoothモード9時間、MP3モード6時間。10分の充電で約3時間再生できると案内"
+      },
+      {
+        "label": "防水",
+        "value": "IP68。水深2メートルで最大2時間と案内(海外公式ページ・TechRadar)"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.4。コーデックはSBCとAAC"
+      },
+      {
+        "label": "充電",
+        "value": "4ピンのマグネット充電ケーブルが付属。充電時間は約1.5時間(販売店ページ)"
+      },
+      {
+        "label": "保証",
+        "value": "確認中(海外の公式サイトでは2年保証の案内)"
+      }
+    ],
+    "forWhom": [
+      "プールで泳ぎながら音楽を聴きたい人",
+      "スマホを持たずに運動したい人"
+    ],
+    "cautions": [
+      "水中では、Bluetoothの電波が遮られるため、MP3モード(内蔵メモリでの再生)を使います(海外公式ページの記載)。",
+      "曲のファイルは、自分で本体に入れる必要があります。",
+      "価格は、Shokz日本公式の通常価格が32,880円です。販売店やセールで、実売価格は変わります。",
+      "IP68でも、防水性能は永久ではありません。使用後は水で洗うなど、公式の案内を確認してください。"
+    ],
+    "sources": [
+      {
+        "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
+        "url": "https://www.e-earphone.jp/collections/earphone/products/455328",
+        "note": "連続再生、防水、重さ、付属品の記載"
+      },
+      {
+        "label": "Shokz公式ページ(海外版 OpenSwim Pro)",
+        "url": "https://shokz.com/products/openswimpro",
+        "note": "32GB、IP68、水中ではMP3モード、対応形式"
+      },
+      {
+        "label": "TechRadar:OpenSwim Pro レビュー",
+        "url": "https://www.techradar.com/health-fitness/fitness-headphones/shokz-openswim-pro-review",
+        "note": "IP68(水深2メートル・2時間)、水中ではBluetoothが使えない点"
+      },
+      {
+        "label": "販売店ページ(eイヤホン・Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/e-earphone/4571604940130.html",
+        "note": "価格"
+      }
+    ]
+  },
+  "suunto-sonic": {
+    "order": 10,
+    "summary": "SUUNTO SONICは、フィンランドのスポーツブランドSUUNTOの骨伝導ヘッドホンです。IP55準拠、連続再生は最大10時間、重さは約31gと案内されています。",
+    "extraSpecs": [
+      {
+        "label": "マイク",
+        "value": "デュアルマイクとノイズキャンセリングのアルゴリズム。風速約15km/hまでノイズを抑えると案内(SUUNTO公式)"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.2。コーデックはSBCとaptX Adaptive"
+      },
+      {
+        "label": "充電",
+        "value": "1時間でフル充電。10分の充電で3時間再生できると案内"
+      },
+      {
+        "label": "操作",
+        "value": "3つのボタンで、曲送り、通話、音量の操作ができる。Suuntoアプリでサウンドモードの変更などが可能"
+      },
+      {
+        "label": "使用温度",
+        "value": "-20℃〜60℃"
+      },
+      {
+        "label": "保証",
+        "value": "確認中"
+      }
+    ],
+    "forWhom": [
+      "Shokz以外のブランドの骨伝導も試したい人",
+      "スポーツウォッチなどSUUNTO製品を使っている人"
+    ],
+    "cautions": [
+      "発売時の価格は22,800円でしたが、確認日の時点の販売店価格は16,980円でした。",
+      "スペックの出典は、報道と販売店です。メーカーの説明書は、すべては確認していません。",
+      "防水はIP55で、水泳には向きません。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB:SUUNTO SONIC",
+        "url": "https://www.phileweb.com/sp/news/d-av/202404/01/60102.html",
+        "note": "発売時の価格、IP55、重さ"
+      },
+      {
+        "label": "BCN:SUUNTO SONIC",
+        "url": "https://www.bcnretail.com/news/detail/20240405_414986.html",
+        "note": "連続再生、充電、Bluetoothプロファイル、コーデック"
+      },
+      {
+        "label": "DIME:SUUNTO SONIC",
+        "url": "https://dime.jp/genre/1764659/",
+        "note": "主な製品仕様(Bluetooth 5.2など)"
+      },
+      {
+        "label": "販売店ページ(ソフマップ・Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/y-sofmap/6417084210241.html",
+        "note": "価格"
+      },
+      {
+        "label": "SUUNTO公式:SUUNTO SONIC(海外ニュース)",
+        "url": "https://www.suunto.com/en-au/News/new-suunto-sonic-headphones",
+        "note": "デュアルマイク、IP55、31g"
+      }
+    ]
+  },
+  "shokz-opencomm2-uc": {
+    "order": 11,
+    "summary": "Shokz OpenComm2 UCは、ブームマイクを備えた、通話・会議向けの骨伝導ヘッドセットです。パソコン接続用のワイヤレスアダプター(Loop120)が付属します。連続通話は最大約16時間、音楽の連続再生は最大約8時間と案内されています。",
+    "extraSpecs": [
+      {
+        "label": "マイク",
+        "value": "デュアルノイズキャンセリング・ブームマイク。細いブームマイクは、位置を調整でき、使わないときは回して外せると案内(Shokz公式)"
+      },
+      {
+        "label": "連続通話・再生",
+        "value": "連続通話は最大約16時間、音楽の連続再生は最大約8時間。5分の急速充電で、約2時間の通話ができる(AppBank)"
+      },
+      {
+        "label": "アダプター",
+        "value": "Loop120(USB-A/USB-C)付属。PCやMacとの接続を安定させ、ZoomやTeamsなどとの連携(同期ミュートなど)に対応と案内。Zoom認定(Shokz公式)"
+      },
+      {
+        "label": "重さ・防水",
+        "value": "約35g(Shokz公式の海外版資料)。IP55(AppBank)"
+      },
+      {
+        "label": "通常モデルとの違い",
+        "value": "通常の「OpenComm2 2025 Upgrade」は、モバイル利用向け。「UC」は、デスクでの通話向けと案内(Shokz公式FAQ)"
+      },
+      {
+        "label": "保証",
+        "value": "確認中(海外の公式サイトでは2年保証の案内)"
+      }
+    ],
+    "forWhom": [
+      "パソコンで、ZoomやTeamsの会議が多い人",
+      "通話の聞き取りやすさを重視する人"
+    ],
+    "cautions": [
+      "日本のメーカー公式ページは確認できていません。仕様は、海外の公式ページと、報道(PHILE WEB、AppBank)の記載です。",
+      "2023年発売の初代と、2025年の「2025 Upgrade」があります。当サイトの情報は、2025 Upgradeのものです。",
+      "確認日の時点で、販売店のページに「残りわずか」の表示がありました。",
+      "音楽を聴く用途より、通話・会議向けに作られた製品です。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB:OpenComm2 2025 Upgrade",
+        "url": "https://www.phileweb.com/sp/news/d-av/202503/19/62298.html",
+        "note": "発売日の価格、ブームマイク、アダプター同梱モデル"
+      },
+      {
+        "label": "AppBank:OpenComm2 UC 2025 Upgrade",
+        "url": "https://www.appbank.net/?p=2761851",
+        "note": "連続再生・通話時間、IP55、マルチポイント"
+      },
+      {
+        "label": "Shokz公式(海外版 OpenComm2 UC 2025 Upgrade)",
+        "url": "https://shokz.com/pages/opencomm2uc-2025-upgrade",
+        "note": "ブームマイク、Loop120、Zoom認定"
+      },
+      {
+        "label": "Shokz公式FAQ(OpenComm2サポート)",
+        "url": "https://shokz.com/pages/opencomm2-support",
+        "note": "通常モデルとUCの違い、Loop120の役割"
+      },
+      {
+        "label": "販売店ページ(無線計画・Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/musenkeikaku/4571604940703.html",
+        "note": "価格、在庫の表示"
       }
     ]
   }

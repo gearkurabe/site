@@ -9,8 +9,8 @@ export function getStaticPaths() {
 }
 
 const { g: g0 } = Astro.props;
-const order = (p) => (details[p.id] && details[p.id].order) || 99;
-const g = { ...g0, products: [...g0.products].sort((a, b) => order(a) - order(b)) };
+const lp = (p) => (p.listPrice ? p.listPrice.amount : p.referencePrice ? p.referencePrice.amount : 0);
+const g = { ...g0, products: [...g0.products].sort((a, b) => lp(a) - lp(b)) };
 const { genre } = Astro.params;
 
 const num = (v) => parseFloat(String(v).replace(/[^0-9.]/g, ''));
@@ -40,7 +40,7 @@ const specCell = (p, s) => {
     <a href={`/${genre}/`}>おすすめ</a>
     <a href={`/${genre}/compare/`} aria-current="page">比較表</a>
   </nav>
-  <p class="note">スペックは、メーカー公式または販売元の情報で確認できた値だけを掲載しています。確認できていない項目は「確認中」と表示します。「◎」は、掲載している商品の中でいちばん良い値です。価格は参考価格で、変動します。</p>
+  <p class="note">スペックは、メーカー公式または販売元の情報で確認できた値だけを掲載しています。確認できていない項目は「確認中」と表示します。「◎」は、掲載している商品の中でいちばん良い値です。価格は参考価格で、変動します。並び順は、メーカーの定価や発売時の価格が安い順です。「内蔵メモリ」の「なし」は、公式の仕様に記載がないものです。</p>
   <div class="table-wrap">
     <table>
       <thead>

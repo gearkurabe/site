@@ -7,7 +7,7 @@ const photoProps = link ? { href: link.url, target: '_blank', rel: link.ad ? 'sp
 const chips = specs
   .map((s) => {
     const v = p.specs && p.specs[s.key];
-    return v && v.verified === true ? { key: s.key, label: s.label, text: `${v.value}${s.unit}` } : null;
+    return v && v.verified === true && !(s.key === 'memory' && v.value === 'なし') ? { key: s.key, label: s.label, text: `${v.value}${s.unit}` } : null;
   })
   .filter(Boolean);
 ---
