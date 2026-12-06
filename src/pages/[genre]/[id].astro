@@ -126,7 +126,7 @@ const cell = (x, s) => {
   <h2 class="band">出典</h2>
   <ul class="sources">
     {(d.sources || []).map((s) => (
-      <li><a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a>:{s.note}(確認日 2026-11-28)</li>
+      <li><a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a>:{s.note}(確認日 {s.checkedAt || '2026-11-28'})</li>
     ))}
     {p.specSource && <li>主要スペック(連続再生・重さ・防水等級)の出典:<a href={p.specSource.url} target="_blank" rel="noopener nofollow">{p.specSource.label}</a>(確認日 {p.specSource.checkedAt})</li>}
   </ul>

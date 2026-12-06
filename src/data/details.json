@@ -301,22 +301,26 @@
       {
         "label": "PHILE WEB:SeaHorse 2の発表",
         "url": "https://www.phileweb.com/sp/news/d-av/202409/18/61129.html",
-        "note": "連続再生、Bluetooth、コーデック、重さ"
+        "note": "連続再生、Bluetooth、コーデック、重さ",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "PHILE WEB:SeaHorse 2 一般販売",
         "url": "https://www.phileweb.com/sp/news/d-av/202411/27/61611.html",
-        "note": "一般販売価格、内蔵メモリ、IP68"
+        "note": "一般販売価格、内蔵メモリ、IP68",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "Makuake:SeaHorse 2",
         "url": "https://www.makuake.com/project/seahorse-002/",
-        "note": "内蔵メモリの対応形式・曲数、水中での使い方"
+        "note": "内蔵メモリの対応形式・曲数、水中での使い方",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "販売店ページ(Yahoo!ショッピング)",
         "url": "https://store.shopping.yahoo.co.jp/webby/4582741611685.html",
-        "note": "価格、購入者レビュー"
+        "note": "価格、購入者レビュー",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
@@ -363,17 +367,20 @@
       {
         "label": "AVIOT公式ページ(WB-P1)",
         "url": "https://aviot.jp/product/wb-p1/",
-        "note": "価格、連続再生、防水、マイクの記載"
+        "note": "価格、連続再生、防水、マイクの記載",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "AVIOT公式ストア(Yahoo!ショッピング)の商品説明(検索結果での確認)",
         "url": "https://shopping.yahoo.co.jp/search/AVIOT+WB-P1/0/",
-        "note": "音漏れ抑制モード、急速充電の記載"
+        "note": "音漏れ抑制モード、急速充電の記載",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "販売店ページ(Joshin web・Yahoo!ショッピング)",
         "url": "https://store.shopping.yahoo.co.jp/joshin/4571597061249-35-1057.html",
-        "note": "価格、在庫(発送予定の表示)"
+        "note": "価格、在庫(発送予定の表示)",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
@@ -424,22 +431,26 @@
       {
         "label": "AVIOT公式ショップ(WB-E1)",
         "url": "https://shop.aviot.jp/products/wb-e1",
-        "note": "連続再生、防水、重さ、Bluetooth、マイクの記載"
+        "note": "連続再生、防水、重さ、Bluetooth、マイクの記載",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "マイベスト:骨伝導イヤホンの音漏れ検証",
         "url": "https://my-best.com/articles/4288",
-        "note": "音漏れの計測結果(第三者)"
+        "note": "音漏れの計測結果(第三者)",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "e☆イヤホン:Openpiece Elite",
         "url": "https://www.e-earphone.jp/collections/wireless/products/337622",
-        "note": "WB-E1とWB-E1Mの違い(ブームマイクの有無)"
+        "note": "WB-E1とWB-E1Mの違い(ブームマイクの有無)",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "販売店ページ(Joshin web・Yahoo!ショッピング)",
         "url": "https://store.shopping.yahoo.co.jp/joshin/4571597061294-35-1057.html",
-        "note": "価格"
+        "note": "価格",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
@@ -481,17 +492,20 @@
       {
         "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
         "url": "https://www.e-earphone.jp/collections/2/products/776106",
-        "note": "連続再生、充電時間、Bluetooth、防水、重さの記載"
+        "note": "連続再生、充電時間、Bluetooth、防水、重さの記載",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "Shokz公式ページ(海外版 OpenRun Air 2)",
         "url": "https://shokz.com/pages/openrun-air-2",
-        "note": "重さ(標準26.4g・ミニ25.9g)、クイック充電、水泳不可の注記"
+        "note": "重さ(標準26.4g・ミニ25.9g)、クイック充電、水泳不可の注記",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "ケータイ Watch:OpenRun Air 2 発売",
         "url": "https://k-tai.watch.impress.co.jp/docs/news/2141327.html",
-        "note": "発売日(2026年9月16日)・価格19,880円"
+        "note": "発売日(2026年9月16日)・価格19,880円",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
@@ -538,22 +552,26 @@
       {
         "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
         "url": "https://www.e-earphone.jp/collections/earphone/products/455328",
-        "note": "連続再生、防水、重さ、付属品の記載"
+        "note": "連続再生、防水、重さ、付属品の記載",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "Shokz公式ページ(海外版 OpenSwim Pro)",
         "url": "https://shokz.com/products/openswimpro",
-        "note": "32GB、IP68、水中ではMP3モード、対応形式"
+        "note": "32GB、IP68、水中ではMP3モード、対応形式",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "TechRadar:OpenSwim Pro レビュー",
         "url": "https://www.techradar.com/health-fitness/fitness-headphones/shokz-openswim-pro-review",
-        "note": "IP68(水深2メートル・2時間)、水中ではBluetoothが使えない点"
+        "note": "IP68(水深2メートル・2時間)、水中ではBluetoothが使えない点",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "販売店ページ(eイヤホン・Yahoo!ショッピング)",
         "url": "https://store.shopping.yahoo.co.jp/e-earphone/4571604940130.html",
-        "note": "価格"
+        "note": "価格",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
@@ -599,27 +617,32 @@
       {
         "label": "PHILE WEB:SUUNTO SONIC",
         "url": "https://www.phileweb.com/sp/news/d-av/202404/01/60102.html",
-        "note": "発売時の価格、IP55、重さ"
+        "note": "発売時の価格、IP55、重さ",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "BCN:SUUNTO SONIC",
         "url": "https://www.bcnretail.com/news/detail/20240405_414986.html",
-        "note": "連続再生、充電、Bluetoothプロファイル、コーデック"
+        "note": "連続再生、充電、Bluetoothプロファイル、コーデック",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "DIME:SUUNTO SONIC",
         "url": "https://dime.jp/genre/1764659/",
-        "note": "主な製品仕様(Bluetooth 5.2など)"
+        "note": "主な製品仕様(Bluetooth 5.2など)",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "販売店ページ(ソフマップ・Yahoo!ショッピング)",
         "url": "https://store.shopping.yahoo.co.jp/y-sofmap/6417084210241.html",
-        "note": "価格"
+        "note": "価格",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "SUUNTO公式:SUUNTO SONIC(海外ニュース)",
         "url": "https://www.suunto.com/en-au/News/new-suunto-sonic-headphones",
-        "note": "デュアルマイク、IP55、31g"
+        "note": "デュアルマイク、IP55、31g",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
@@ -666,27 +689,32 @@
       {
         "label": "PHILE WEB:OpenComm2 2025 Upgrade",
         "url": "https://www.phileweb.com/sp/news/d-av/202503/19/62298.html",
-        "note": "発売日の価格、ブームマイク、アダプター同梱モデル"
+        "note": "発売日の価格、ブームマイク、アダプター同梱モデル",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "AppBank:OpenComm2 UC 2025 Upgrade",
         "url": "https://www.appbank.net/?p=2761851",
-        "note": "連続再生・通話時間、IP55、マルチポイント"
+        "note": "連続再生・通話時間、IP55、マルチポイント",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "Shokz公式(海外版 OpenComm2 UC 2025 Upgrade)",
         "url": "https://shokz.com/pages/opencomm2uc-2025-upgrade",
-        "note": "ブームマイク、Loop120、Zoom認定"
+        "note": "ブームマイク、Loop120、Zoom認定",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "Shokz公式FAQ(OpenComm2サポート)",
         "url": "https://shokz.com/pages/opencomm2-support",
-        "note": "通常モデルとUCの違い、Loop120の役割"
+        "note": "通常モデルとUCの違い、Loop120の役割",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "販売店ページ(無線計画・Yahoo!ショッピング)",
         "url": "https://store.shopping.yahoo.co.jp/musenkeikaku/4571604940703.html",
-        "note": "価格、在庫の表示"
+        "note": "価格、在庫の表示",
+        "checkedAt": "2026-12-06"
       }
     ]
   }
