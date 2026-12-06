@@ -3,6 +3,7 @@ import AudibleBanner from '../components/AudibleBanner.astro';
 const { title, description = '', noFooterBanner = false } = Astro.props;
 const DISCLOSURE = '私は Audible アフィリエイト・プログラムの参加者として、適格販売により収益を得ています。';
 const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
+const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
 ---
 <!doctype html>
 <html lang="ja">
@@ -11,6 +12,7 @@ const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{full}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f5b942'/%3E%3Cpath d='M9 21c0-7 3-10 7-10s7 3 7 10' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
     <style is:global>
       :root {
