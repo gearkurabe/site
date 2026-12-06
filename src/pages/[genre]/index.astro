@@ -89,6 +89,16 @@ const finder = [
   },
 ];
 import AudibleBanner from '../../components/AudibleBanner.astro';
+import FinderPicker from '../../components/FinderPicker.astro';
+const waterRank = (w) => (/^IP68/.test(w) ? 3 : /^IP67/.test(w) ? 2 : /^IPX?5/.test(w) ? 1 : 0);
+const pickerItems = ordered.map((p) => ({
+  id: p.id, name: short(p),
+  tier: tiers.find((t) => t.items.some((x) => x.p.id === p.id)).key,
+  weight: num(p, 'weight'), water: waterRank(val(p, 'waterproof')), battery: num(p, 'battery'),
+  mic: ['aviot-wb-e1m', 'shokz-opencomm2-uc'].includes(p.id) ? 'boom' : (micText[p.id] && micText[p.id] !== '確認中' ? 'ok' : 'unknown'),
+  line: `${wLabel(p) || '重さ確認中'}・${val(p, 'waterproof')}・${val(p, 'battery')}時間`,
+  price: price(p) === '販売ページで確認' ? '価格は販売ページで確認' : `参考価格 ${price(p)}`,
+}));
 ---
 <Base noFooterBanner title={g.headline} description={g.description}>
   <Hero slot="hero" compact eyebrow={g.name} title={g.headline} lead={g.description} />
@@ -111,6 +121,7 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
 
   <h2 class="band" id="quick">使い方から探す</h2>
   <p>重さ・防水・連続再生・マイクを、数字の近いものごとにまとめました。機種名を押すと、下の紹介カードに移ります。各項目の下のリンクから、くわしい記事も読めます。</p>
+  <FinderPicker items={pickerItems} />
   <div class="finder">
     {finder.map((f) => (
       <section class="finder-box" aria-labelledby={`f-${f.href.replace(/\W/g, '')}`}>

@@ -1,0 +1,119 @@
+---
+// 条件を選ぶと、合う機種の件数がすぐ変わる。「結果を見る」で一覧を出す。
+// JavaScriptが使えない場合は、非表示のまま(下の一覧がそのまま使える)。
+const { items } = Astro.props;
+---
+<section class="picker" id="picker" aria-labelledby="picker-title" hidden>
+  <h3 id="picker-title">条件から絞り込む<span class="picker-sub">選ぶと、合う機種の数がすぐ変わります</span></h3>
+  <div id="picker-groups"></div>
+  <div id="picker-results" class="picker-results" hidden aria-live="polite"></div>
+  <div class="picker-bar" role="status" aria-live="polite">
+    <p class="picker-count"><strong id="picker-n">11</strong><span>台が条件に合います</span></p>
+    <p class="picker-msg" id="picker-msg"></p>
+    <div class="picker-btns">
+      <button type="button" id="picker-reset" class="picker-reset">リセット</button>
+      <button type="button" id="picker-go" class="picker-go">詳細を見る</button>
+    </div>
+  </div>
+  <script type="application/json" id="picker-data" set:html={JSON.stringify(items)}></script>
+</section>
+<script is:inline>
+(function () {
+  var root = document.getElementById('picker');
+  if (!root) return;
+  var items = JSON.parse(document.getElementById('picker-data').textContent);
+  var groups = [
+    { key: 'price', title: '価格帯', opts: [
+      { v: 'low', t: 'ロー(1.5万円未満)' }, { v: 'mid', t: 'ミドル(〜2.5万円)' }, { v: 'high', t: 'ハイ(2.5万円以上)' } ],
+      test: function (p, v) { return p.tier === v; } },
+    { key: 'weight', title: '軽さ', opts: [
+      { v: '27', t: '28g未満' }, { v: '30', t: '31g未満' } ],
+      test: function (p, v) { return p.weight !== null && p.weight <= (v === '27' ? 27.9 : 30.9); }, unknown: function (p) { return p.weight === null; } },
+    { key: 'water', title: '水への強さ', opts: [
+      { v: '1', t: '汗・雨(IPX5以上)' }, { v: '2', t: '水没にも(IP67以上)' }, { v: '3', t: 'IP68(水泳用の機種)' } ],
+      test: function (p, v) { return p.water >= Number(v); } },
+    { key: 'battery', title: '連続再生', opts: [
+      { v: '12', t: '12時間以上' }, { v: '9', t: '9時間以上' } ],
+      test: function (p, v) { return p.battery !== null && p.battery >= Number(v); } },
+    { key: 'mic', title: 'マイク', opts: [
+      { v: 'boom', t: 'ブームマイク付き' }, { v: 'ok', t: 'マイクあり(確認済み)' } ],
+      test: function (p, v) { return v === 'boom' ? p.mic === 'boom' : (p.mic === 'boom' || p.mic === 'ok'); } }
+  ];
+  var sel = {};
+  function matchAll(p, s, skip) {
+    return groups.every(function (g) { return g.key === skip || !s[g.key] || g.test(p, s[g.key]); });
+  }
+  function list(s) { return items.filter(function (p) { return matchAll(p, s, null); }); }
+  var wrap = document.getElementById('picker-groups');
+  groups.forEach(function (g) {
+    var d = document.createElement('div'); d.className = 'picker-group';
+    var h = document.createElement('p'); h.className = 'picker-gtitle'; h.textContent = g.title; d.appendChild(h);
+    var row = document.createElement('div'); row.className = 'picker-opts'; d.appendChild(row);
+    g.opts.concat([{ v: '', t: '指定なし' }]).forEach(function (o) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'picker-chip';
+      b.dataset.g = g.key; b.dataset.v = o.v; b.innerHTML = '<span>' + o.t + '</span><em></em>';
+      b.addEventListener('click', function () { if (b.disabled) return; if (o.v) sel[g.key] = o.v; else delete sel[g.key]; render(); });
+      row.appendChild(b);
+    });
+    wrap.appendChild(d);
+  });
+  var go = document.getElementById('picker-go'), res = document.getElementById('picker-results'), shown = false;
+  function html(p) {
+    return '<li><a class="pr-name" href="#' + p.id + '">' + p.name + '</a><span class="pr-spec">' + p.line + '</span><span class="pr-price">' + p.price + '</span></li>';
+  }
+  function render() {
+    var now = list(sel), n = now.length;
+    root.querySelectorAll('.picker-chip').forEach(function (b) {
+      var g = groups.filter(function (x) { return x.key === b.dataset.g; })[0], v = b.dataset.v;
+      var on = v ? sel[g.key] === v : !sel[g.key];
+      b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('on', on);
+      var t = Object.assign({}, sel); if (v) t[g.key] = v; else delete t[g.key];
+      var c = list(t).length; b.querySelector('em').textContent = v ? c + '台' : '';
+      b.disabled = !!v && c === 0 && !on; b.classList.toggle('zero', b.disabled);
+    });
+    document.getElementById('picker-n').textContent = n;
+    var msg = document.getElementById('picker-msg');
+    msg.textContent = n === 0 ? '合う機種がありません。条件を1つゆるめてください。' : (Object.keys(sel).length ? '' : '条件を選んでください。');
+    go.disabled = n === 0; go.textContent = n + '台 詳細を見る';
+    var unk = items.filter(function (p) { return !now.includes(p) && groups.every(function (g) { return !sel[g.key] || g.test(p, sel[g.key]) || (g.unknown && g.unknown(p)); }) && groups.some(function (g) { return sel[g.key] && g.unknown && g.unknown(p); }); });
+    if (shown) {
+      res.hidden = false;
+      res.innerHTML = '<p class="pr-head">条件に合う機種(' + n + '台)</p>' + (n ? '<ol class="pr-list">' + now.map(html).join('') + '</ol>' : '<p>合う機種がありません。上の条件を変えてください。</p>') +
+        (unk.length ? '<p class="pr-note">重さが確認中のため、条件に合うか不明な機種: ' + unk.map(function (p) { return '<a href="#' + p.id + '">' + p.name + '</a>'; }).join('、') + '</p>' : '');
+    }
+  }
+  go.addEventListener('click', function () { shown = true; render(); res.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+  document.getElementById('picker-reset').addEventListener('click', function () { sel = {}; shown = false; res.hidden = true; render(); });
+  root.hidden = false; render();
+})();
+</script>
+<style is:global>
+  .picker { border: 2px solid var(--accent); border-radius: 12px; background: var(--surface); padding: 14px 16px 0; margin: 0 0 20px; }
+  .picker[hidden] { display: none; }
+  .picker h3 { margin: 0 0 8px; font-size: 1.1rem; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; }
+  .picker-sub { font-size: 0.8rem; font-weight: 400; color: var(--muted); }
+  .picker-group { padding: 8px 0; border-top: 1px solid var(--line); }
+  .picker-gtitle { margin: 0 0 6px; font-weight: 800; font-size: 0.92rem; }
+  .picker-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .picker-chip { font: inherit; font-size: 0.9rem; border: 1px solid var(--line); background: var(--bg); color: var(--text); border-radius: 999px; padding: 6px 12px; cursor: pointer; display: inline-flex; gap: 6px; align-items: baseline; }
+  .picker-chip em { font-style: normal; font-size: 0.78rem; color: var(--muted); }
+  .picker-chip.on { background: #d9480f; border-color: #d9480f; color: #fff; font-weight: 700; }
+  .picker-chip.on em { color: #fff; }
+  .picker-chip.zero { opacity: 0.4; cursor: not-allowed; text-decoration: line-through; }
+  .picker-chip:focus-visible, .picker-go:focus-visible, .picker-reset:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .picker-results { border-top: 1px solid var(--line); padding: 10px 0; }
+  .pr-head { margin: 0 0 6px; font-weight: 800; }
+  .pr-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .pr-list li { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; display: grid; gap: 2px; background: var(--bg); }
+  .pr-name { font-weight: 800; }
+  .pr-spec, .pr-price { font-size: 0.86rem; color: var(--muted); }
+  .pr-note { font-size: 0.86rem; color: var(--muted); margin: 8px 0 0; }
+  .picker-bar { position: sticky; bottom: 0; margin: 0 -16px; padding: 10px 16px; background: #fff7e3; border-top: 2px solid var(--accent); border-radius: 0 0 10px 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+  .picker-count { margin: 0; display: flex; align-items: baseline; gap: 4px; font-weight: 700; }
+  .picker-count strong { font-size: 1.6rem; color: #d9480f; line-height: 1; }
+  .picker-msg { margin: 0; font-size: 0.82rem; color: var(--muted); flex: 1 1 12em; }
+  .picker-btns { margin-left: auto; display: flex; gap: 8px; }
+  .picker-go { font: inherit; font-weight: 800; border: 0; border-radius: 8px; background: #d9480f; color: #fff; padding: 9px 16px; cursor: pointer; }
+  .picker-go:disabled { background: #999; cursor: not-allowed; }
+  .picker-reset { font: inherit; font-size: 0.88rem; border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 9px 12px; cursor: pointer; }
+</style>
