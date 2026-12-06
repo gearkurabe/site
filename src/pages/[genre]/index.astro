@@ -43,12 +43,50 @@ const micText = {
   'suunto-sonic': 'デュアルマイクとノイズキャンセリングのアルゴリズムと案内',
   'shokz-opencomm2-uc': 'デュアルノイズキャンセリング・ブームマイク。Loop120(PC用アダプター)付属',
 };
-const quickCols = [
-  { use: '運動', href: '/exercise/', point: '重さ・防水等級', cell: (p) => `${val(p, 'weight') === '確認中' ? '重さ確認中' : val(p, 'weight') + 'g'}・${val(p, 'waterproof')}` },
-  { use: '通勤・外出', href: '/commute/', point: '連続再生', cell: (p) => `${val(p, 'battery')}時間${p.id === 'hacray-orca' ? '(条件つき)' : ''}` },
-  { use: 'オンライン会議・在宅', href: '/online-meeting/', point: 'マイク', cell: (p) => micText[p.id] || '確認中' },
-  { use: '雨・汗が気になる', href: '/waterproof/', point: '防水等級', cell: (p) => `${val(p, 'waterproof')}${['shokz-openrun', 'shokz-openrun-air-2'].includes(p.id) ? '(水泳は不可と公式に記載)' : ''}` },
-  { use: 'スマホなしで聴きたい', href: '#memory', point: '内蔵メモリ', cell: (p) => (p.specs && p.specs.memory && p.specs.memory.value !== 'なし' ? val(p, 'memory') : 'なし') },
+const short = (p) => p.name.replace(/\(.*?\)/, '');
+const num = (p, k) => { const v = parseFloat(String(val(p, k)).replace(/[^0-9.]/g, '')); return Number.isNaN(v) ? null : v; };
+const byBand = (bands, items, key) => bands.map((b) => ({ label: b.label, note: b.note, items: items.filter((x) => b.test(key(x))) })).filter((b) => b.items.length > 0);
+const wLabel = (p) => (num(p, 'weight') === null ? '' : `${num(p, 'weight')}g`);
+const finder = [
+  {
+    title: '軽さで選ぶ', use: '運動', href: '/exercise/',
+    lead: '走る・ジムなど、動くときは軽いほうがずれにくく、疲れにくい目安です。',
+    rows: [
+      ...byBand([
+        { label: '〜27g(とくに軽い)', test: (w) => w !== null && w < 28 },
+        { label: '28〜30g台', test: (w) => w !== null && w >= 28 && w < 31 },
+        { label: '31g以上', test: (w) => w !== null && w >= 31 },
+      ], [...ordered].sort((a, b) => (num(a, 'weight') ?? 999) - (num(b, 'weight') ?? 999)), (p) => num(p, 'weight')).map((r) => ({ ...r, items: r.items.map((p) => ({ p, tag: wLabel(p) })) })),
+      ...(ordered.some((p) => num(p, 'weight') === null) ? [{ label: '確認中', items: ordered.filter((p) => num(p, 'weight') === null).map((p) => ({ p, tag: '重さ確認中' })) }] : []),
+    ],
+  },
+  {
+    title: '水への強さで選ぶ', use: '運動・雨・汗', href: '/waterproof/',
+    lead: '防水等級(IP)は、後ろの数字が大きいほど水に強い目安です(5=あらゆる方向からの水の噴射、7=一時的な水没、8=継続的な水没。条件はメーカー表記による)。',
+    rows: byBand([
+      { label: 'IPX5・IP55(汗・雨の日に)', test: (w) => /^IPX?5/.test(w) },
+      { label: 'IP67(水没にも一時的に耐える)', test: (w) => /^IP67/.test(w) },
+      { label: 'IP68(水泳用の2機種)', test: (w) => /^IP68/.test(w) },
+    ], ordered, (p) => val(p, 'waterproof')).map((r) => ({ ...r, items: r.items.map((p) => ({ p, tag: val(p, 'waterproof') + (['shokz-openrun', 'shokz-openrun-air-2'].includes(p.id) ? '(水泳は不可と公式に記載)' : '') })) })),
+  },
+  {
+    title: '連続再生の長さで選ぶ', use: '通勤・外出', href: '/commute/',
+    lead: '「1日に使う時間」÷「連続再生時間」で、充電の頻度の見当がつきます。',
+    rows: byBand([
+      { label: '12時間以上', test: (h) => h !== null && h >= 12 },
+      { label: '9〜11時間', test: (h) => h !== null && h >= 9 && h < 12 },
+      { label: '8時間以下', test: (h) => h !== null && h < 9 },
+    ], [...ordered].sort((a, b) => (num(b, 'battery') ?? 0) - (num(a, 'battery') ?? 0)), (p) => num(p, 'battery')).map((r) => ({ ...r, items: r.items.map((p) => ({ p, tag: `${val(p, 'battery')}時間${p.id === 'hacray-orca' ? '(条件つき)' : ''}` })) })),
+  },
+  {
+    title: '通話・会議(マイク)で選ぶ', use: 'オンライン会議・在宅', href: '/online-meeting/',
+    lead: 'マイクは、公式・販売ページの表記です。聞こえ方や音質は、実際に使った評価ではありません。',
+    rows: [
+      { label: 'ブームマイク付き(会議向け)', items: ordered.filter((p) => ['aviot-wb-e1m', 'shokz-opencomm2-uc'].includes(p.id)).map((p) => ({ p, tag: p.id === 'aviot-wb-e1m' ? '着脱式' : 'PC用アダプター付き' })) },
+      { label: '本体マイク(ノイズ低減などの案内あり)', items: ordered.filter((p) => micText[p.id] && micText[p.id] !== '確認中' && !['aviot-wb-e1m', 'shokz-opencomm2-uc'].includes(p.id)).map((p) => ({ p, tag: p.id === 'shokz-openrun-air-2' ? '詳細確認中' : '' })) },
+      { label: '確認中', items: ordered.filter((p) => !micText[p.id] || micText[p.id] === '確認中').map((p) => ({ p, tag: '' })) },
+    ].filter((r) => r.items.length > 0),
+  },
 ];
 import AudibleBanner from '../../components/AudibleBanner.astro';
 ---
@@ -63,7 +101,7 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
   <nav class="toc" aria-label="目次">
     <p class="toc-title">目次</p>
     <ol>
-      <li><a href="#quick">用途別の早見表</a></li>
+      <li><a href="#quick">使い方から探す(軽さ・防水・連続再生・マイク)</a></li>
       <li><a href="#memory">スマホなしで聴ける 内蔵メモリ搭載モデル</a></li>
       <li><a href="#about">{g.name}とは?</a></li>
       <li><a href="#picks">おすすめ{g.products.length}選</a></li>
@@ -71,29 +109,33 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
     </ol>
   </nav>
 
-  <h2 class="band" id="quick">用途別の早見表</h2>
-  <p>使う場面ごとに、見るポイントを並べました。くわしくは、右端のリンクの記事をご覧ください。</p>
-  <div class="table-wrap quick-wrap">
-    <table class="diff quick-table">
-      <thead>
-        <tr>
-          <th scope="col">使う場面</th>
-          <th scope="col">見るポイント</th>
-          {ordered.map((p) => <th scope="col">{p.name}</th>)}
-        </tr>
-      </thead>
-      <tbody>
-        {quickCols.map((q) => (
-          <tr>
-            <th scope="row"><a href={q.href}>{q.use}</a></th>
-            <td>{q.point}</td>
-            {ordered.map((p) => <td data-label={p.name}>{q.cell(p)}</td>)}
-          </tr>
+  <h2 class="band" id="quick">使い方から探す</h2>
+  <p>重さ・防水・連続再生・マイクを、数字の近いものごとにまとめました。機種名を押すと、下の紹介カードに移ります。各項目の下のリンクから、くわしい記事も読めます。</p>
+  <div class="finder">
+    {finder.map((f) => (
+      <section class="finder-box" aria-labelledby={`f-${f.href.replace(/\W/g, '')}`}>
+        <h3 id={`f-${f.href.replace(/\W/g, '')}`}>{f.title}<span class="finder-use">{f.use}</span></h3>
+        <p class="meta">{f.lead}</p>
+        {f.rows.map((r) => (
+          <div class="finder-row">
+            <p class="finder-band">{r.label}</p>
+            <ul class="finder-items">
+              {r.items.map(({ p, tag }) => (
+                <li><a href={`#${p.id}`}>{short(p)}</a>{tag && <span class="finder-tag">{tag}</span>}</li>
+              ))}
+            </ul>
+          </div>
         ))}
-      </tbody>
-    </table>
+        <p class="finder-more"><a href={f.href}>{f.use}の記事を読む →</a></p>
+      </section>
+    ))}
+    <section class="finder-box" aria-labelledby="f-memory">
+      <h3 id="f-memory">スマホなしで聴きたい<span class="finder-use">内蔵メモリ</span></h3>
+      <p class="meta">内蔵メモリがあるのは、{memoryModels.map((p) => short(p)).join('と')}(いずれも{memoryModels.map((p) => val(p, 'memory'))[0]})。</p>
+      <p class="finder-more"><a href="#memory">くわしく見る →</a></p>
+    </section>
   </div>
-  <p class="meta">オンライン会議のマイクは、公式・販売ページの表記です。音質や聞こえ方は、実際に使った評価ではありません。Orca の連続再生は、音量50%でポップミュージックを再生した場合の値です。</p>
+  <p class="meta">Orca の連続再生は、音量50%でポップミュージックを再生した場合の値です。「確認中」は、公式で確認できていない項目です。</p>
 
   <AudibleBanner />
 
@@ -139,16 +181,22 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
   .pick-list strong { display: block; }
   .pick-list a { font-weight: 800; margin-right: 6px; }
 
-  /* スマホ: 早見表を、場面ごとのカードにして、横スクロールをなくす */
+  /* 使い方から探す */
+  .finder { display: grid; gap: 16px; margin: 0 0 8px; }
+  .finder-box { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 14px 16px 12px; }
+  .finder-box h3 { margin: 0 0 4px; font-size: 1.08rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .finder-use { font-size: 0.78rem; font-weight: 700; color: var(--accent-text); background: var(--tint); border-radius: 999px; padding: 1px 10px; }
+  .finder-box > .meta { margin: 0 0 8px; }
+  .finder-row { display: grid; grid-template-columns: 11em 1fr; gap: 4px 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+  .finder-band { margin: 0; font-weight: 800; font-size: 0.92rem; }
+  .finder-items { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .finder-items li { border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; background: var(--bg); line-height: 1.5; font-size: 0.92rem; }
+  .finder-items a { font-weight: 700; }
+  .finder-tag { margin-left: 8px; font-size: 0.82rem; color: var(--muted); }
+  .finder-more { margin: 6px 0 0; font-size: 0.9rem; text-align: right; }
   @media (max-width: 640px) {
-    .quick-wrap { border: 0; background: transparent; border-radius: 0; }
-    .quick-table { min-width: 0; }
-    .quick-table thead { display: none; }
-    .quick-table, .quick-table tbody, .quick-table tr, .quick-table th, .quick-table td { display: block; width: 100%; box-sizing: border-box; }
-    .quick-table tr { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; overflow: hidden; background: var(--surface); }
-    .quick-table tbody th { background: var(--tint); padding: 10px 14px; min-width: 0; }
-    .quick-table td { padding: 8px 14px; border: 0; border-top: 1px solid var(--line); white-space: normal; }
-    .quick-table td:nth-of-type(1) { border-top: 0; font-size: 0.82rem; color: var(--muted); }
-    .quick-table td[data-label]::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+    .finder-row { grid-template-columns: 1fr; }
+    .finder-items li { width: 100%; box-sizing: border-box; display: flex; justify-content: space-between; gap: 8px; }
+    .finder-tag { margin-left: 0; text-align: right; }
   }
 </style>
