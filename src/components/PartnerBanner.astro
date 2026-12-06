@@ -1,0 +1,29 @@
+---
+// 300x250の広告バナー(バリューコマース)。1ページの広告は2個まで(Audibleと合わせて)。
+// 広告の表示は広告主のスクリプトが行う。広告が表示されない場合は、枠ごと隠す。
+const { pid, alt } = Astro.props;
+const base = 'sid=3790391&pid=' + pid;
+const html =
+  `<script src="https://ad.jp.ap.valuecommerce.com/servlet/jsbanner?${base}"></` + `script>` +
+  `<noscript><a href="https://ck.jp.ap.valuecommerce.com/servlet/referral?${base}" rel="nofollow sponsored noopener" target="_blank"><img src="https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?${base}" width="300" height="250" alt="${alt}" border="0" /></a></noscript>`;
+---
+<aside class="ad-box" aria-label="広告">
+  <p class="ad-pr">PR</p>
+  <Fragment set:html={`<div class="ad-slot">${html}</div>`} />
+  <script is:inline>
+    (function () {
+      var s = document.currentScript;
+      var box = s && s.closest ? s.closest('.ad-box') : null;
+      if (!box) return;
+      window.addEventListener('load', function () {
+        if (!box.querySelector('.ad-slot a, .ad-slot img, .ad-slot iframe')) box.style.display = 'none';
+      });
+    })();
+  </script>
+</aside>
+<style is:global>
+  .ad-box { margin: 40px auto 0; max-width: 320px; text-align: center; }
+  .ad-box .ad-pr { margin: 0 0 4px; text-align: left; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; color: var(--muted); }
+  .ad-box .ad-slot { width: 300px; max-width: 100%; min-height: 250px; margin: 0 auto; }
+  .ad-box .ad-slot img { display: block; max-width: 100%; height: auto; }
+</style>
