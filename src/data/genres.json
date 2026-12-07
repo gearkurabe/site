@@ -314,9 +314,9 @@
           "note": "AVIOT公式の価格(税込)"
         },
         "specSource": {
-          "label": "AVIOT公式ページ(WB-P1)",
-          "url": "https://aviot.jp/product/wb-p1/",
-          "checkedAt": "2026-12-06"
+          "label": "AVIOT公式ストアが販売するAmazonの商品ページ(製品仕様欄)",
+          "url": "https://www.amazon.co.jp/dp/B0BKGJZGPT",
+          "checkedAt": "2026-12-07"
         },
         "specs": {
           "battery": {
@@ -329,6 +329,10 @@
           },
           "memory": {
             "value": "なし",
+            "verified": true
+          },
+          "weight": {
+            "value": "約29",
             "verified": true
           }
         },
