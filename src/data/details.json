@@ -278,6 +278,10 @@
         "value": "約31g。ネックバンド型。チタン合金のバンドとシリコン素材"
       },
       {
+        "label": "通話",
+        "value": "DNS(Deep Noise Suppression)とENC(Environmental Noise Cancellation)の2つのノイズ低減技術を搭載したマイクと案内(eイヤホンの商品説明)"
+      },
+      {
         "label": "充電",
         "value": "マグネット式(専用ケーブル)"
       },
@@ -321,6 +325,12 @@
         "url": "https://store.shopping.yahoo.co.jp/webby/4582741611685.html",
         "note": "価格、購入者レビュー",
         "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
+        "url": "https://www.e-earphone.jp/products/519213",
+        "note": "マイク(DNS+ENC)、重さ31g、IP68",
+        "checkedAt": "2026-12-07"
       }
     ]
   },
@@ -526,6 +536,10 @@
         "value": "IP68。水深2メートルで最大2時間と案内(海外公式ページ・TechRadar)"
       },
       {
+        "label": "通話",
+        "value": "マイク搭載。Bluetoothモードで、スマホなどと接続して通話ができると案内(eイヤホンの商品説明・PHILE WEB)。マイクには、汗や水しぶきから守る通気性メンブレンがあると案内"
+      },
+      {
         "label": "Bluetooth",
         "value": "5.4。コーデックはSBCとAAC"
       },
@@ -572,6 +586,12 @@
         "url": "https://store.shopping.yahoo.co.jp/e-earphone/4571604940130.html",
         "note": "価格",
         "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "PHILE WEB:OpenSwim Proの発売",
+        "url": "https://www.phileweb.com/sp/news/d-av/202405/09/60326.html",
+        "note": "32GB、Bluetooth再生、マイク搭載で通話も可能",
+        "checkedAt": "2026-12-07"
       }
     ]
   },
@@ -673,6 +693,10 @@
       {
         "label": "保証",
         "value": "確認中(海外の公式サイトでは2年保証の案内)"
+      },
+      {
+        "label": "仕様の補足",
+        "value": "Bluetooth 5.1、通話中のミュートボタンあり、マイク感度-38dB±3dB、重さ約35g、IP55(eイヤホンの仕様欄。メーカー仕様の転載)"
       }
     ],
     "forWhom": [
@@ -680,7 +704,7 @@
       "通話の聞き取りやすさを重視する人"
     ],
     "cautions": [
-      "日本のメーカー公式ページは確認できていません。仕様は、海外の公式ページと、報道(PHILE WEB、AppBank)の記載です。",
+      "日本のメーカー公式ページは確認できていません。仕様は、海外の公式ページと、報道(PHILE WEB、AppBank)、国内販売店(eイヤホン)の仕様欄の記載です。",
       "2023年発売の初代と、2025年の「2025 Upgrade」があります。当サイトの情報は、2025 Upgradeのものです。",
       "確認日の時点で、販売店のページに「残りわずか」の表示がありました。",
       "音楽を聴く用途より、通話・会議向けに作られた製品です。"
@@ -715,6 +739,12 @@
         "url": "https://store.shopping.yahoo.co.jp/musenkeikaku/4571604940703.html",
         "note": "価格、在庫の表示",
         "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
+        "url": "https://www.e-earphone.jp/products/564985",
+        "note": "Bluetooth 5.1、ミュートボタン、マイク感度、重さ、IP55",
+        "checkedAt": "2026-12-07"
       }
     ]
   }
