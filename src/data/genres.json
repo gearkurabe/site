@@ -28,6 +28,7 @@
     "products": [
       {
         "id": "hacray-orca",
+        "amazonAsin": "B0C85YNF9F",
         "name": "HACRAY Orca",
         "maker": "HACRAY",
         "badge": "連続再生12時間",
@@ -135,6 +136,7 @@
       },
       {
         "id": "shokz-openrun",
+        "amazonAsin": "B09LQSBPWJ",
         "name": "Shokz OpenRun",
         "maker": "Shokz",
         "badge": "すっきりデザイン",
@@ -188,6 +190,7 @@
       },
       {
         "id": "shokz-openrun-pro-2",
+        "amazonAsin": "B0D2W63XYY",
         "name": "Shokz OpenRun Pro 2",
         "maker": "Shokz",
         "badge": "上位モデル",
@@ -348,6 +351,7 @@
       },
       {
         "id": "aviot-wb-e1m",
+        "amazonAsin": "B0FPW1P8CP",
         "name": "AVIOT WB-E1M(Openpiece Elite)",
         "maker": "AVIOT",
         "badge": "ブームマイク同梱",
@@ -507,6 +511,7 @@
       },
       {
         "id": "suunto-sonic",
+        "amazonAsin": "B0CQVLFFWJ",
         "name": "SUUNTO SONIC",
         "maker": "SUUNTO",
         "badge": "Shokz以外の選択肢",
