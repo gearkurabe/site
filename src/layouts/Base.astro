@@ -78,6 +78,8 @@ const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
       .meta { color: var(--muted); font-size: 0.88rem; }
       .btn { display: inline-block; background: var(--btn-bg); color: var(--btn-fg); padding: 10px 20px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 700; border: 2px solid var(--btn-bg); }
       .btn:hover { background: var(--accent); border-color: var(--accent); color: #111111; }
+      .btns { display: flex; flex-wrap: wrap; gap: 8px; }
+      .btn-amz { margin-left: 8px; }
 
       .band { display: flex; align-items: baseline; gap: 14px; margin: 64px 0 22px; padding: 0 0 8px; border-bottom: 2px solid var(--text); font-size: 1.55rem; font-weight: 800; letter-spacing: -0.01em; scroll-margin-top: 16px; }
       .band::before { counter-increment: sec; content: counter(sec, decimal-leading-zero); color: var(--accent-text); font-size: 0.95rem; font-weight: 800; letter-spacing: 0.1em; }
@@ -289,6 +291,7 @@ const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
       <div class="wrap">
         <p>当サイトはアフィリエイト広告を利用しています。商品リンクから購入されると、運営者に報酬が入ることがあります。</p>
         <p>{DISCLOSURE}</p>
+        <p>Amazonのアソシエイトとして、ギアクラブは適格販売により収入を得ています。</p>
         <p class="links"><a href="/faq/">よくある質問</a><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a></p>
       </div>
     </footer>

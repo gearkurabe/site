@@ -1,5 +1,7 @@
 ---
+import { amazonLink } from '../lib/amazon.js';
 const { p, n, specs, genre } = Astro.props;
+const amz = amazonLink(p.amazonAsin);
 // link.disabled が true のとき(リンク切れの自動対応など)は、ボタンとリンクを出さない
 const link = p.link && !p.link.disabled ? p.link : null;
 const Photo = link ? 'a' : 'div';
@@ -65,7 +67,10 @@ const chips = specs
           ? <span><strong>{p.referencePrice.amount.toLocaleString('ja-JP')}円</strong><span class="meta">(参考価格・{p.referencePrice.checkedAt}時点・{p.referencePrice.source})</span></span>
           : <span class="meta">価格は販売ページでご確認ください</span>}
       </div>
-      {link && <a class="btn" href={link.url} target="_blank" rel={link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{link.label}</a>}{link && link.pixel && <img src={link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}
+      <div class="btns">
+        {link && <a class="btn" href={link.url} target="_blank" rel={link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{link.label}</a>}{link && link.pixel && <img src={link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}
+        {amz && <a class="btn btn-amz" href={amz.url} target="_blank" rel="sponsored nofollow noopener">{amz.label}</a>}{amz && <img src={amz.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}
+      </div>
     </div>
   </div>
 </li>
