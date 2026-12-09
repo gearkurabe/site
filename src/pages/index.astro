@@ -4,11 +4,16 @@ import Hero from '../components/Hero.astro';
 import SceneCards from '../components/SceneCards.astro';
 import ArticleImage from '../components/ArticleImage.astro';
 import genres from '../data/genres.json';
-const list = Object.entries(genres);
+import openEar from '../data/open-ear.json';
+const boneCount = genres['bone-conduction'].products.length;
+const openCount = openEar.products.length;
 ---
-<Base title="ギアクラブ" description="ガジェット・オーディオをスペックで比べるサイト">
-  <Hero slot="hero" eyebrow="初めての骨伝導イヤホン選び" title="耳をふさがない、|はじめての1台。" lead="骨伝導イヤホン選びを、確認済みのスペックでサポートします。">
-    <a class="btn" href="/bone-conduction/">骨伝導イヤホンを見る</a>
+<Base title="ギアクラブ" fullTitle="ギアクラブ|耳をふさがないイヤホン(骨伝導・オープンイヤー)をスペックで比べる" description="骨伝導とオープンイヤー(空気伝導)の、耳をふさがないイヤホンを、確認済みのスペックで比べるサイトです。価格帯別の一覧、使う場面別の選び方、方式の違いをまとめています。">
+  <Hero slot="hero" eyebrow="耳をふさがないイヤホン選び" title="耳をふさがない、|はじめての1台。" lead="骨伝導とオープンイヤー(空気伝導)のイヤホンを、確認済みのスペックで比べます。">
+    <div class="hero-actions">
+      <a class="btn" href="/bone-conduction/">骨伝導イヤホンを見る</a>
+      <a class="btn" href="/open-ear/">オープンイヤーを見る</a>
+    </div>
   </Hero>
   <ArticleImage src="/images/home-1.webp" small="/images/home-1-800.webp" alt="リビングのソファで、スマートフォンを見て調べものをする女性(イメージ画像)" pos="50% 32%" />
   <h2 class="band">ギアクラブの3つの約束</h2>
@@ -29,11 +34,32 @@ const list = Object.entries(genres);
       <p>数を並べず、タイプの違いで絞って紹介します。順番は優劣ではありません。</p>
     </li>
   </ul>
+  <h2 class="band">製品から探す</h2>
+  <ul class="cards">
+    <li class="card">
+      <h3 class="card-name" style="margin:0"><a href="/bone-conduction/">骨伝導イヤホン おすすめ{boneCount}選</a></h3>
+      <p class="card-tagline">骨を震わせて音を届けるタイプ。連続再生・重さ・防水・マイクを、価格帯別に比べます。</p>
+      <div class="card-bottom">
+        <span class="meta">{boneCount}機種を比較</span>
+        <a class="btn" href="/bone-conduction/">見る</a>
+      </div>
+    </li>
+    <li class="card">
+      <h3 class="card-name" style="margin:0"><a href="/open-ear/">オープンイヤーイヤホン おすすめ{openCount}選</a></h3>
+      <p class="card-tagline">空気を通して音を届けるタイプ。耳かけ型・イヤーカフ型を、価格帯別に比べます。</p>
+      <div class="card-bottom">
+        <span class="meta">{openCount}機種を比較</span>
+        <a class="btn" href="/open-ear/">見る</a>
+      </div>
+    </li>
+  </ul>
+  <p class="more"><a href="/open-ear-vs-bone-conduction/">方式の違いがわからない方は、骨伝導・空気伝導・軟骨伝導の違いへ →</a></p>
+
   <h2 class="band">使う場面から選ぶ</h2>
   <SceneCards />
   <p class="more"><a href="/scenes/">場面別の記事を、一覧で見る →</a></p>
 
-  <h2 class="band">骨伝導以外も比べたい人へ</h2>
+  <h2 class="band">選ぶ前に知る</h2>
   <ul class="cards">
     <li class="card">
       <h3 class="card-name" style="margin:0"><a href="/open-ear-vs-bone-conduction/">骨伝導・空気伝導・軟骨伝導の違い</a></h3>
@@ -43,18 +69,6 @@ const list = Object.entries(genres);
         <a class="btn" href="/open-ear-vs-bone-conduction/">読む</a>
       </div>
     </li>
-    <li class="card">
-      <h3 class="card-name" style="margin:0"><a href="/open-ear/">オープンイヤーイヤホンの一覧</a></h3>
-      <p class="card-tagline">空気を通して音を届けるタイプを、価格帯別に、確認済みのスペックで比べます。</p>
-      <div class="card-bottom">
-        <span class="meta">価格帯別に比べる</span>
-        <a class="btn" href="/open-ear/">見る</a>
-      </div>
-    </li>
-  </ul>
-
-  <h2 class="band">はじめに知る</h2>
-  <ul class="cards">
     <li class="card">
       <h3 class="card-name" style="margin:0"><a href="/what-is-bone-conduction/">骨伝導イヤホンとは?しくみと、普通のイヤホンとの違い</a></h3>
       <p class="card-tagline">初めて買う前に知っておきたい基本を、図と表でまとめました。</p>
@@ -95,18 +109,5 @@ const list = Object.entries(genres);
         <a class="btn" href="/waterproof/">読む</a>
       </div>
     </li>
-  </ul>
-  <h2 class="band">ジャンルから探す</h2>
-  <ul class="cards">
-    {list.map(([slug, g]) => (
-      <li class="card">
-        <h3 class="card-name" style="margin:0"><a href={`/${slug}/`}>{g.name}</a></h3>
-        <p class="card-tagline">{g.description}</p>
-        <div class="card-bottom">
-          <span class="meta">{g.headline}</span>
-          <a class="btn" href={`/${slug}/`}>見てみる</a>
-        </div>
-      </li>
-    ))}
   </ul>
 </Base>

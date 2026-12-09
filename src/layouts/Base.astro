@@ -1,9 +1,26 @@
 ---
 import AudibleBanner from '../components/AudibleBanner.astro';
-const { title, description = '', noFooterBanner = false } = Astro.props;
+const { title, description = '', noFooterBanner = false, fullTitle = '' } = Astro.props;
 const DISCLOSURE = '私は Audible アフィリエイト・プログラムの参加者として、適格販売により収益を得ています。';
-const full = title === 'ギアクラブ' ? title : `${title} | ギアクラブ`;
+const full = fullTitle || (title === 'ギアクラブ' ? title : `${title} | ギアクラブ`);
 const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
+const SITE = 'https://gearkurabe.com/';
+const ogImage = `${SITE}images/og.jpg`;
+// 構造化データ(JSON-LD): トップは WebSite と Organization、それ以外は WebPage とパンくず
+const segs = Astro.url.pathname.split('/').filter(Boolean);
+const shortName = String(title).split('|')[0].trim();
+const graph = [];
+if (segs.length === 0) {
+  graph.push({ '@type': 'WebSite', '@id': `${SITE}#website`, name: 'ギアクラブ', url: SITE, inLanguage: 'ja', description });
+  graph.push({ '@type': 'Organization', '@id': `${SITE}#org`, name: 'ギアクラブ', url: SITE, logo: `${SITE}favicon.svg` });
+} else {
+  const crumbs = [{ name: 'ギアクラブ', url: SITE }];
+  if (segs.length >= 2 && segs[0] === 'bone-conduction') crumbs.push({ name: '骨伝導イヤホンおすすめ', url: `${SITE}bone-conduction/` });
+  crumbs.push({ name: shortName, url: canonical });
+  graph.push({ '@type': 'WebPage', '@id': `${canonical}#webpage`, name: shortName, url: canonical, description, inLanguage: 'ja', isPartOf: { '@id': `${SITE}#website` } });
+  graph.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) });
+}
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
 ---
 <!doctype html>
 <html lang="ja">
@@ -20,7 +37,11 @@ const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
     <meta property="og:title" content={full} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={jsonLd}></script>
     <style is:global>
       :root {
         --bg: #f5f5f3; --surface: #ffffff; --text: #111111; --muted: #5a5a5a; --line: #dcdcd8;
@@ -69,6 +90,7 @@ const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
       .hero--photo h1 { color: #f2f2f0; }
       .hero--photo .eyebrow { color: #f5b942; }
       .hero--photo .hero-lead { color: #c9cdd1; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
       .hero--photo .btn { background: #f5b942; border-color: #f5b942; color: #1a1304; }
       .hero--photo .btn:hover { background: #ffffff; border-color: #ffffff; color: #111111; }
 
