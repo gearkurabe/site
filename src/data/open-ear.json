@@ -1,0 +1,576 @@
+{
+  "name": "オープンイヤーイヤホン",
+  "products": [
+    {
+      "id": "soundcore-c50i",
+      "art": "open-ear",
+      "amazonAsin": "B0FHVJH6J9",
+      "amazonSearch": "Soundcore C50i",
+      "name": "Soundcore C50i",
+      "maker": "Anker",
+      "badge": "1万円台前半",
+      "tagline": "Ankerのイヤーカフ型です。片耳約5.5gで、ここで紹介する機種の中でも軽いほうです。",
+      "bestFor": "まず1万円台で試したい人",
+      "specs": {
+        "shape": {
+          "value": "イヤーカフ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 7,
+          "verified": true
+        },
+        "weight": {
+          "value": 5.5,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP55",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大28時間",
+      "referencePrice": {
+        "amount": 12990,
+        "checkedAt": "2026-12-09",
+        "source": "Anker公式の価格(税込)"
+      },
+      "listPrice": {
+        "amount": 12990,
+        "note": "Anker公式の価格(税込)"
+      },
+      "specSource": {
+        "label": "Anker公式ページ",
+        "url": "https://www.ankerjapan.com/products/d1101",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "soundcore-aerofit-2",
+      "art": "open-ear",
+      "amazonAsin": "B0D7ZZCHFV",
+      "amazonSearch": "Soundcore AeroFit 2",
+      "name": "Soundcore AeroFit 2",
+      "maker": "Anker",
+      "badge": "耳かけ型・LDAC対応",
+      "tagline": "耳に掛けるタイプで、単体10時間・ケース込み最大42時間の再生が案内されています。LDAC(高音質コーデック)にも対応します。",
+      "bestFor": "耳かけ型で、長く聴きたい人",
+      "specs": {
+        "shape": {
+          "value": "耳かけ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 10,
+          "verified": true
+        },
+        "weight": {
+          "value": 10,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP55",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大42時間",
+      "referencePrice": {
+        "amount": 16990,
+        "checkedAt": "2026-12-09",
+        "source": "Anker公式の価格(税込)"
+      },
+      "listPrice": {
+        "amount": 16990,
+        "note": "Anker公式の価格(税込)"
+      },
+      "specSource": {
+        "label": "Anker公式ページ",
+        "url": "https://www.ankerjapan.com/products/a3874",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "soundcore-aeroclip",
+      "art": "open-ear",
+      "amazonAsin": "B0DLGJCTPK",
+      "amazonSearch": "Soundcore AeroClip",
+      "name": "Soundcore AeroClip",
+      "maker": "Anker",
+      "badge": "イヤーカフ型・LDAC対応",
+      "tagline": "片耳約5.9gのイヤーカフ型です。単体8時間、ケース込み最大32時間、LDACに対応します。",
+      "bestFor": "イヤーカフ型で、軽さを重視したい人",
+      "specs": {
+        "shape": {
+          "value": "イヤーカフ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 8,
+          "verified": true
+        },
+        "weight": {
+          "value": 5.9,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP55",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大32時間",
+      "referencePrice": {
+        "amount": 17990,
+        "checkedAt": "2026-12-09",
+        "source": "Anker公式の価格(税込)"
+      },
+      "listPrice": {
+        "amount": 17990,
+        "note": "Anker公式の価格(税込)"
+      },
+      "specSource": {
+        "label": "Anker公式ページ",
+        "url": "https://www.ankerjapan.com/products/a3388",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "shokz-opendots-air",
+      "art": "open-ear",
+      "amazonAsin": "B0GQZCLV3D",
+      "amazonSearch": "Shokz OpenDots Air",
+      "name": "Shokz OpenDots Air",
+      "maker": "Shokz",
+      "badge": "イヤーカフ型の入門",
+      "tagline": "Shokzのイヤーカフ型のエントリーモデルです。片耳約6.3g、単体9時間、ケース込み36時間、IP55です。",
+      "bestFor": "Shokzのイヤーカフ型を、手頃に試したい人",
+      "specs": {
+        "shape": {
+          "value": "イヤーカフ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 9,
+          "verified": true
+        },
+        "weight": {
+          "value": 6.3,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP55",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大36時間",
+      "referencePrice": {
+        "amount": 19880,
+        "checkedAt": "2026-12-09",
+        "source": "Shokz日本公式の通常価格"
+      },
+      "listPrice": {
+        "amount": 19880,
+        "note": "Shokz日本公式の通常価格"
+      },
+      "specSource": {
+        "label": "Shokz日本公式のガイド",
+        "url": "https://jp.shokz.com/blogs/guides/opendots2-vs-opendots-air",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "shokz-openfit-air-2",
+      "art": "open-ear",
+      "amazonAsin": "B0H3ZC3F4Z",
+      "amazonSearch": "Shokz OpenFit Air 2",
+      "name": "Shokz OpenFit Air 2",
+      "maker": "Shokz",
+      "badge": "耳かけ型・片耳7.2g",
+      "tagline": "Shokzが「史上最軽量の耳掛け型」と案内する機種です。片耳約7.2g、単体8時間、ケース込み36時間、IP55です。",
+      "bestFor": "耳かけ型で、軽さを重視したい人",
+      "specs": {
+        "shape": {
+          "value": "耳かけ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 8,
+          "verified": true
+        },
+        "weight": {
+          "value": 7.2,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP55",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大36時間",
+      "referencePrice": {
+        "amount": 19880,
+        "checkedAt": "2026-12-09",
+        "source": "Shokz日本公式の通常価格"
+      },
+      "listPrice": {
+        "amount": 19880,
+        "note": "Shokz日本公式の通常価格"
+      },
+      "specSource": {
+        "label": "Shokz日本公式のガイド",
+        "url": "https://jp.shokz.com/blogs/guides/shokz-openfit-series-comparison",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "soundcore-aerofit-2-pro",
+      "art": "open-ear",
+      "amazonAsin": "B0FMKFHBDY",
+      "amazonSearch": "Soundcore AeroFit 2 Pro",
+      "name": "Soundcore AeroFit 2 Pro",
+      "maker": "Anker",
+      "badge": "オープン/インナー切替",
+      "tagline": "オープンイヤーとインナーイヤーを切り替えられる2-in-1モデルです。再生時間は、オープン使用時で単体7時間、ケース込み最大34時間です。",
+      "bestFor": "耳をふさぐ使い方と、ふさがない使い方を、1台で切り替えたい人",
+      "specs": {
+        "shape": {
+          "value": "耳かけ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 7,
+          "verified": true
+        },
+        "weight": {
+          "value": 10.5,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP55",
+          "verified": true
+        }
+      },
+      "batteryNote": "オープン使用時。ケース込み最大34時間。インナー使用時は単体5時間",
+      "referencePrice": {
+        "amount": 26990,
+        "checkedAt": "2026-12-09",
+        "source": "Anker公式の価格(税込)"
+      },
+      "listPrice": {
+        "amount": 26990,
+        "note": "Anker公式の価格(税込)"
+      },
+      "specSource": {
+        "label": "Anker公式ページ",
+        "url": "https://www.ankerjapan.com/products/a3875",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sony-linkbuds-clip",
+      "art": "open-ear",
+      "amazonAsin": "B0GGH8998X",
+      "amazonSearch": "Sony LinkBuds Clip WF-LC900",
+      "name": "Sony LinkBuds Clip",
+      "maker": "ソニー",
+      "badge": "ソニー初のイヤーカフ型",
+      "tagline": "ソニー初のイヤーカフ型です。単体最大9時間、ケース込み最大約37時間。防滴はIPX4です。",
+      "bestFor": "ソニーのイヤーカフ型を選びたい人",
+      "specs": {
+        "shape": {
+          "value": "イヤーカフ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 9,
+          "verified": true
+        },
+        "weight": {
+          "value": 6.4,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IPX4",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大約37時間",
+      "referencePrice": {
+        "amount": 27500,
+        "checkedAt": "2026-12-09",
+        "source": "ソニーストアの価格(メーカー希望小売価格はオープン価格)"
+      },
+      "listPrice": {
+        "amount": 27500,
+        "note": "ソニーストアの価格(メーカー希望小売価格はオープン価格)"
+      },
+      "specSource": {
+        "label": "ソニー公式ページ",
+        "url": "https://www.sony.jp/headphone/products/LinkBuds_Clip/spec.html",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "shokz-openfit-2-plus",
+      "art": "open-ear",
+      "amazonAsin": "B0F1Y3CJJ2",
+      "amazonSearch": "Shokz OpenFit 2+",
+      "name": "Shokz OpenFit 2+",
+      "maker": "Shokz",
+      "badge": "耳かけ型・ケース込み48時間",
+      "tagline": "単体11時間、ケース込み最大48時間の再生が案内されています。Dolby Audio対応、片耳約9.4g、IP55です。",
+      "bestFor": "耳かけ型で、長時間使いたい人",
+      "specs": {
+        "shape": {
+          "value": "耳かけ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 11,
+          "verified": true
+        },
+        "weight": {
+          "value": 9.4,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP55",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大48時間",
+      "referencePrice": {
+        "amount": 27880,
+        "checkedAt": "2026-12-09",
+        "source": "Shokz日本公式の通常価格"
+      },
+      "listPrice": {
+        "amount": 27880,
+        "note": "Shokz日本公式の通常価格"
+      },
+      "specSource": {
+        "label": "Shokz日本公式ページ",
+        "url": "https://jp.shokz.com/products/openfit2plus",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sony-linkbuds-open",
+      "art": "open-ear",
+      "name": "Sony LinkBuds Open",
+      "maker": "ソニー",
+      "badge": "リング型ドライバー",
+      "tagline": "振動板の中心が開いた、ソニー独自のリング型ドライバーを使う機種です。単体最大8時間、片耳約5.1g(フィッティングサポーター含む)、IPX4相当の防滴です。",
+      "bestFor": "耳の穴をふさがない、リング型ドライバーの機種を選びたい人",
+      "specs": {
+        "shape": {
+          "value": "開放型(リング型ドライバー)",
+          "verified": true
+        },
+        "battery": {
+          "value": 8,
+          "verified": true
+        },
+        "weight": {
+          "value": 5.1,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IPX4相当",
+          "verified": true
+        }
+      },
+      "batteryNote": "",
+      "referencePrice": {
+        "amount": 28600,
+        "checkedAt": "2026-12-09",
+        "source": "ソニーストアの価格(メーカー希望小売価格はオープン価格)"
+      },
+      "listPrice": {
+        "amount": 28600,
+        "note": "ソニーストアの価格(メーカー希望小売価格はオープン価格)"
+      },
+      "specSource": {
+        "label": "ソニー公式ページ",
+        "url": "https://www.sony.jp/headphone/products/LinkBuds_Open/spec.html",
+        "checkedAt": "2026-12-09"
+      },
+      "amazonSearch": "Sony LinkBuds Open"
+    },
+    {
+      "id": "bose-sport-open-earbuds",
+      "art": "open-ear",
+      "amazonAsin": "B0HHFZXL4F",
+      "amazonSearch": "Bose Sport Open Earbuds",
+      "name": "Bose Sport Open Earbuds",
+      "maker": "Bose",
+      "badge": "ワークアウト向け",
+      "tagline": "運動での使用を想定して作られたと案内される、イヤーカフ型です。単体最大7時間、ケース込みで追加22時間分、IP54です。",
+      "bestFor": "運動でも使える、イヤーカフ型を探している人",
+      "specs": {
+        "shape": {
+          "value": "イヤーカフ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 7,
+          "verified": true
+        },
+        "weight": {
+          "value": "確認中",
+          "verified": false
+        },
+        "waterproof": {
+          "value": "IP54",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケースで追加22時間分",
+      "referencePrice": {
+        "amount": 29700,
+        "checkedAt": "2026-12-09",
+        "source": "Bose公式の通常価格"
+      },
+      "listPrice": {
+        "amount": 29700,
+        "note": "Bose公式の通常価格"
+      },
+      "specSource": {
+        "label": "Bose公式ページ",
+        "url": "https://www.bose.co.jp/p/earbuds/bose-open-earbuds/SPORTOPN26-HEADPHONEOPN.html",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "shokz-opendots-2",
+      "art": "open-ear",
+      "amazonAsin": "B0GQZ59MY5",
+      "amazonSearch": "Shokz OpenDots 2",
+      "name": "Shokz OpenDots 2",
+      "maker": "Shokz",
+      "badge": "イヤーカフ型のフラッグシップ",
+      "tagline": "Shokzのイヤーカフ型の上位機種です。片耳6.4g、単体10時間、ケース込み40時間、IP57です。",
+      "bestFor": "イヤーカフ型で、防水性能も重視したい人",
+      "specs": {
+        "shape": {
+          "value": "イヤーカフ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 10,
+          "verified": true
+        },
+        "weight": {
+          "value": 6.4,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP57",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大40時間",
+      "referencePrice": {
+        "amount": 29880,
+        "checkedAt": "2026-12-09",
+        "source": "Shokz日本公式の通常価格"
+      },
+      "listPrice": {
+        "amount": 29880,
+        "note": "Shokz日本公式の通常価格"
+      },
+      "specSource": {
+        "label": "Shokz日本公式ページ",
+        "url": "https://jp.shokz.com/products/opendots-2",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "bose-ultra-open-earbuds-2",
+      "art": "open-ear",
+      "amazonAsin": "B0HHFPS49P",
+      "amazonSearch": "Bose Ultra Open Earbuds 第2世代",
+      "name": "Bose Ultra Open Earbuds 第2世代",
+      "maker": "Bose",
+      "badge": "Boseのフラッグシップ",
+      "tagline": "Boseのオープンイヤーの上位機種で、イマーシブオーディオやシネマモードに対応します。単体最大9時間、IPX4です。",
+      "bestFor": "Boseのオープンイヤーを選びたい人",
+      "specs": {
+        "shape": {
+          "value": "イヤーカフ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 9,
+          "verified": true
+        },
+        "weight": {
+          "value": "確認中",
+          "verified": false
+        },
+        "waterproof": {
+          "value": "IPX4",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケースで追加19.5時間分",
+      "referencePrice": {
+        "amount": 39600,
+        "checkedAt": "2026-12-09",
+        "source": "Bose公式の通常価格"
+      },
+      "listPrice": {
+        "amount": 39600,
+        "note": "Bose公式の通常価格"
+      },
+      "specSource": {
+        "label": "Bose公式ページ",
+        "url": "https://www.bose.co.jp/p/earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN.html",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "shokz-openfit-pro",
+      "art": "open-ear",
+      "amazonAsin": "B0G24GP4RN",
+      "amazonSearch": "Shokz OpenFit Pro",
+      "name": "Shokz OpenFit Pro",
+      "maker": "Shokz",
+      "badge": "フォーカスモード搭載",
+      "tagline": "Shokz初の「フォーカスモード」(周囲のノイズを抑える機能)を搭載した耳かけ型です。単体最大12時間、ケース込み最大50時間(フォーカスモードOFF時)、IP55です。",
+      "bestFor": "騒がしい場所でも使いたい人",
+      "specs": {
+        "shape": {
+          "value": "耳かけ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 12,
+          "verified": true
+        },
+        "weight": {
+          "value": 12.3,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP55",
+          "verified": true
+        }
+      },
+      "batteryNote": "フォーカスモードOFF時。ケース込み最大50時間",
+      "referencePrice": {
+        "amount": 39880,
+        "checkedAt": "2026-12-09",
+        "source": "Shokz日本公式の通常価格"
+      },
+      "listPrice": {
+        "amount": 39880,
+        "note": "Shokz日本公式の通常価格"
+      },
+      "specSource": {
+        "label": "Shokz日本公式のガイド",
+        "url": "https://jp.shokz.com/blogs/guides/shokz-openfit-series-comparison",
+        "checkedAt": "2026-12-09"
+      }
+    }
+  ]
+}

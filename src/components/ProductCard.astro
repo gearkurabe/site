@@ -26,6 +26,16 @@ const chips = specs
     )
     : (
   <figure class="card-art">
+      {p.art === 'open-ear'
+        ? (
+      <svg viewBox="0 0 220 160" width="120" aria-hidden="true" focusable="false">
+        <path d="M70 118 C40 100 40 40 90 34 C130 30 150 62 138 92" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+        <circle cx="138" cy="102" r="15" fill="#ff5a1f" />
+        <path d="M168 84 a28 28 0 0 1 0 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.55" />
+        <path d="M180 74 a42 42 0 0 1 0 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.4" />
+      </svg>
+        )
+        : (
       <svg viewBox="0 0 220 160" width="120" aria-hidden="true" focusable="false">
         <path d="M50 28 C50 128 170 128 170 28" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
         <circle cx="50" cy="28" r="13" fill="#ff5a1f" />
@@ -33,6 +43,7 @@ const chips = specs
         <path d="M26 12 a34 34 0 0 0 0 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.55" />
         <path d="M194 12 a34 34 0 0 1 0 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.55" />
       </svg>
+        )}
       <figcaption>イメージ図(商品の外観ではありません)</figcaption>
     </figure>
     )}

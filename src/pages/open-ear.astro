@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import ProductCard from '../components/ProductCard.astro';
+import SpecBars from '../components/SpecBars.astro';
+import data from '../data/open-ear.json';
+
+const g = data;
+const specs = [
+  { key: 'shape', label: '形', unit: '' },
+  { key: 'battery', label: '連続再生(本体のみ)', unit: '時間' },
+  { key: 'weight', label: '片耳の重さ', unit: 'g' },
+  { key: 'waterproof', label: '防水等級', unit: '' },
+];
+const tierDefs = [
+  { key: 'low', name: 'ロー', range: '2万円未満', blurb: 'はじめて試す人や、まず手頃に使い始めたい人向けの帯です。', test: (a) => a < 20000 },
+  { key: 'mid', name: 'ミドル', range: '2万円〜3万円未満', blurb: '耳かけ型・イヤーカフ型の定番や、国内外の大手ブランドが並ぶ帯です。', test: (a) => a >= 20000 && a < 30000 },
+  { key: 'high', name: 'ハイ', range: '3万円以上', blurb: '各社の上位モデルの帯です。', test: (a) => a >= 30000 },
+];
+const amount = (p) => p.listPrice.amount;
+let counter = 0;
+const tiers = tierDefs
+  .map((t) => ({ ...t, items: g.products.filter((p) => t.test(amount(p))).sort((a, b) => amount(a) - amount(b)) }))
+  .map((t) => ({ ...t, items: t.items.map((p) => ({ p, n: ++counter })) }));
+const ordered = tiers.flatMap((t) => t.items.map((x) => x.p));
+const val = (p, k) => (p.specs[k] && p.specs[k].verified === true ? p.specs[k].value : '確認中');
+const unit = { battery: '時間', weight: 'g', waterproof: '', shape: '' };
+const cell = (p, k) => (val(p, k) === '確認中' ? '確認中' : `${val(p, k)}${unit[k]}`);
+---
+<Base noFooterBanner title={`オープンイヤーイヤホン おすすめ${g.products.length}選|価格帯別に比べる`} description={`耳をふさがないオープンイヤー(空気伝導)イヤホンを、メーカー公式の価格とスペックで比べます。${g.products.length}機種を、価格帯(ロー・ミドル・ハイ)に分けて紹介します。`}>
+  <Hero slot="hero" compact eyebrow="オープンイヤー(空気伝導)" title={`オープンイヤーイヤホン おすすめ${g.products.length}選`} lead="耳の穴をふさがず、空気を通して音を届けるイヤホンを、メーカー公式の価格とスペックで比べます。" />
+
+  <p class="meta">更新日 2026-12-09 / 価格とスペックの確認日 2026-12-09</p>
+  <p class="note">このページには広告(アフィリエイトリンク)が含まれます。{g.products.length}機種を、価格帯(ロー・ミドル・ハイ)に分けて紹介します。順番は優劣ではありません。価格帯は、メーカーの定価で分けています。「こんな人に」は運営者の見立てで、実際に使った感想ではありません。スペックは、メーカー公式の情報で確認できた値です。Amazonは、在庫や販売元が日々変わります。公式ストア以外の出品は、価格が高いことがあります。購入前に、販売元と価格を確認してください。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#about">オープンイヤー(空気伝導)とは?</a></li>
+      <li><a href="#table">スペック比較表</a></li>
+      <li><a href="#picks">おすすめ{g.products.length}選(価格帯別)</a></li>
+      <li><a href="#graphs">スペックをグラフで比べる</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="about">オープンイヤー(空気伝導)とは?</h2>
+  <p>耳の穴に入れず、耳の近くに置いたスピーカーから、空気を通して音を届けるイヤホンです。周りの音が聞こえやすいので、通勤や運動、在宅ワークなどの「ながら聴き」に向いています。装着のしかたには、耳に掛ける<strong>耳かけ型</strong>と、耳の縁に挟む<strong>イヤーカフ型</strong>があります。</p>
+  <p>骨を振動させて音を届ける「骨伝導」とは、音の届け方が違います。違いは、<a href="/open-ear-vs-bone-conduction/">骨伝導・空気伝導・軟骨伝導の違い</a>で説明しています。骨伝導のイヤホンは、<a href="/bone-conduction/">初めての骨伝導イヤホン おすすめ11選</a>で紹介しています。</p>
+
+  <h2 class="band" id="table">スペック比較表</h2>
+  <p>価格の安い順に並べています。連続再生は、イヤホン本体のみの値です。ケースを使った場合の合計は、各機種のカードに書いています。</p>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="オープンイヤー13機種の比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">機種</th><th scope="col">定価</th><th scope="col">形</th><th scope="col">連続再生(本体)</th><th scope="col">片耳の重さ</th><th scope="col">防水等級</th></tr>
+      </thead>
+      <tbody>
+        {ordered.map((p) => (
+          <tr>
+            <th scope="row"><a href={`#${p.id}`}>{p.name}</a></th>
+            <td>{amount(p).toLocaleString('ja-JP')}円</td>
+            <td>{cell(p, 'shape')}</td>
+            <td>{cell(p, 'battery')}{p.batteryNote ? `(${p.batteryNote})` : ''}</td>
+            <td>{cell(p, 'weight')}</td>
+            <td>{cell(p, 'waterproof')}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">「確認中」は、メーカー公式で数値を確認できていない項目です。防水等級は、イヤホン本体の値で、充電ケースは含みません。</p>
+
+  <h2 class="band" id="picks">おすすめ{g.products.length}選(価格帯別)</h2>
+  <p>価格帯は、メーカーの定価で分けています。販売店の価格は、時期や店で変わります。</p>
+  {tiers.map((t) => t.items.length > 0 && (
+    <section aria-labelledby={`tier-${t.key}`}>
+      <h3 class="tier-title" id={`tier-${t.key}`}>{t.name}({t.range})</h3>
+      <p class="meta">{t.blurb}</p>
+      <ol class="cards">
+        {t.items.map(({ p, n }) => <ProductCard p={p} n={n} specs={specs} genre={null} />)}
+      </ol>
+    </section>
+  ))}
+
+  <h2 class="band" id="graphs">スペックをグラフで比べる</h2>
+  <SpecBars products={ordered} specKey="battery" unit="時間" better="max" title="連続再生時間(本体のみ)" note="長いほど、充電の回数が少なくて済みます(◎は最長)。AeroFit 2 Proはオープン使用時、OpenFit Proはフォーカスモードをオフにした場合の値です。" />
+  <SpecBars products={ordered} specKey="weight" unit="g" better="min" title="片耳の重さ" note="数字が小さいほど軽いです(◎は最軽量)。LinkBuds Openは、フィッティングサポーターを含む値です。Boseの2機種は、公式で数値を確認できていないため、載せていません。" />
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-09)</h2>
+  <ul class="sources">
+    {g.products.map((p) => (
+      <li><a href={p.specSource.url} target="_blank" rel="noopener nofollow">{p.name}:{p.specSource.label}</a>(価格・スペック)</li>
+    ))}
+  </ul>
+  <p class="meta">この記事は、メーカー公式の公開情報をもとにした紹介です。運営者が試した結果ではありません。価格やスペックは変わることがあります。最新の情報は、販売ページでご確認ください。ソニーのLinkBudsシリーズは、メーカー希望小売価格がオープン価格のため、ソニーストアの価格を載せています。Boseの価格は、Bose公式の通常価格です(期間限定で値下げされていることがあります)。</p>
+</Base>
+<style>
+  .tier-title { margin: 24px 0 4px; font-size: 1.15rem; border-left: 5px solid var(--accent); padding-left: 10px; }
+</style>
