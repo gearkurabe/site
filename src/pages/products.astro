@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="イヤホンの製品一覧|骨伝導・オープンイヤー" description="耳をふさがないイヤホンの製品一覧です。骨伝導とオープンイヤー(空気伝導)を、確認済みのスペックで比べられます。">
+  <Hero slot="hero" compact eyebrow="PRODUCTS" title="製品から選ぶ" lead="耳をふさがないイヤホンを、方式ごとに比べられます。" />
+  <ul class="cards">
+    <li class="card">
+      <h3 class="card-name" style="margin:0"><a href="/bone-conduction/">骨伝導イヤホンの一覧</a></h3>
+      <p class="card-tagline">骨を震わせて音を届けるタイプを、価格帯別に、確認済みのスペックで比べます。</p>
+      <div class="card-bottom">
+        <span class="meta">価格帯別に比べる</span>
+        <a class="btn" href="/bone-conduction/">見る</a>
+      </div>
+    </li>
+    <li class="card">
+      <h3 class="card-name" style="margin:0"><a href="/open-ear/">オープンイヤーイヤホンの一覧</a></h3>
+      <p class="card-tagline">空気を通して音を届けるタイプを、価格帯別に、確認済みのスペックで比べます。</p>
+      <div class="card-bottom">
+        <span class="meta">価格帯別に比べる</span>
+        <a class="btn" href="/open-ear/">見る</a>
+      </div>
+    </li>
+  </ul>
+  <p>方式の違いがわからない方は、<a href="/open-ear-vs-bone-conduction/">骨伝導・空気伝導・軟骨伝導の違い</a>から読むのがおすすめです。</p>
+</Base>

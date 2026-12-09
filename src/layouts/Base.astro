@@ -243,7 +243,7 @@ const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
       .bar-row { display: grid; grid-template-columns: 8.5em 1fr; gap: 10px; align-items: center; margin: 8px 0; font-size: 0.9rem; }
       .bar-track { background: #efefeb; border-radius: 999px; height: 22px; position: relative; overflow: hidden; }
       .bar-fill { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #f5b942, #f0a21a); }
-      .bar-val { position: absolute; right: 10px; top: 0; line-height: 22px; font-weight: 800; font-size: 0.82rem; color: #3a2800; }
+      .bar-track .bar-val { position: absolute; right: 10px; top: 0; line-height: 22px; font-weight: 800; font-size: 0.82rem; color: #3a2800; }
       .bars-note { margin: 8px 0 0; color: var(--muted); font-size: 0.8rem; line-height: 1.6; }
 
       .scenes { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); margin: 18px 0; padding: 0; list-style: none; }
@@ -289,7 +289,7 @@ const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
         <nav class="nav" aria-label="サイト内の移動">
           <a href="/what-is-bone-conduction/">基本</a>
           <a href="/scenes/">場面別</a>
-          <a href="/bone-conduction/">製品</a>
+          <a href="/products/">製品</a>
           <a href="/audible/">聴く読書</a>
         </nav>
       </div>
