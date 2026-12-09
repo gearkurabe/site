@@ -13,3 +13,10 @@
 - 公開順: **open-ear-shapes を先に公開**(この記事から /open-ear-shapes/ にリンクしているため)。
 - 公開時にやること: open-ear-shapes と同じ(src/pages/ へ移動、sitemap追加+lastmod、/open-ear/ と /exercise/ から内部リンク、表示確認、登録リクエストはフルURLで依頼)。
 - 公開前の確認: 「片耳5〜12g台が中心」は現データの範囲(5.5〜12.3g)。機種を追加したら見直す。
+
+## open-ear-model.astro(12/9作成、未公開)— オープンイヤーの個別機種ページの型
+- 公開時: src/pages/open-ear/[id].astro として置く(importのパスは、その置き場所に合わせてある)。/open-ear/<id>/ のURLになる。
+- **p.detail(open-ear.json の各機種に追加)がある機種だけ、ページを作る**。確認できた情報が少ない機種は、薄いページにしない。detail の項目: summary / features(公式で確認できたこと) / forWhom(運営者の見立て) / cautions / sources(label・url・note) / checkedAt。
+- いま detail があるのは: shokz-openfit-2-plus のみ。次の候補: Bose Ultra Open 第2世代、Sony LinkBuds Clip、Anker AeroClip 2、Shokz OpenFit Pro、OpenDots 2。
+- **根拠のない一文を入れない**(12/9: 「耳かけ型は運動向きと案内される製品が多い」を、確認できていないため削除した)。出典に書けない文は、書かない。
+- 公開時にやること: ①ルート配置 ②/open-ear/ の一覧(ProductCard)に、detailのある機種へのリンクを追加 ③sitemapに /open-ear/<id>/ を追加+lastmod ④OpenFit 2+ の文中の「13機種の中でOpenFit Proに次いで長い」は、機種を増やしたら見直す ⑤表示確認、登録リクエストはフルURLで。

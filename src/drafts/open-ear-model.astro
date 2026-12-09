@@ -1,0 +1,129 @@
+---
+// 公開時: src/pages/open-ear/[id].astro として置く(importのパスは、その置き場所に合わせてある)。
+// p.detail がある機種だけ、ページを作る(確認できた情報が少ない機種は、薄いページにしない)。
+import Base from '../../layouts/Base.astro';
+import Hero from '../../components/Hero.astro';
+import data from '../../data/open-ear.json';
+import { amazonLink } from '../../lib/amazon.js';
+
+export function getStaticPaths() {
+  return data.products.filter((p) => p.detail).map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+
+const { p } = Astro.props;
+const d = p.detail;
+const specs = [
+  { key: 'shape', label: '形', unit: '' },
+  { key: 'battery', label: '連続再生(本体のみ)', unit: '時間' },
+  { key: 'weight', label: '片耳の重さ', unit: 'g' },
+  { key: 'waterproof', label: '防水等級', unit: '' },
+];
+const unit = Object.fromEntries(specs.map((s) => [s.key, s.unit]));
+const val = (x, k) => (x.specs[k] && x.specs[k].verified === true ? x.specs[k].value : '確認中');
+const cell = (x, k) => (val(x, k) === '確認中' ? ((x.specs[k] && x.specs[k].display) || '確認中') : `${val(x, k)}${unit[k]}`);
+const link = p.link && !p.link.disabled ? p.link : null;
+const amz = amazonLink(null, p.amazonSearch);
+const others = data.products.filter((x) => x.id !== p.id).sort((a, b) => a.listPrice.amount - b.listPrice.amount);
+---
+<Base title={`${p.name}のスペックと特徴`} description={`${p.name}の確認済みスペック、公式で確認できた特徴、気をつけたい点をまとめます。${p.tagline}`}>
+  <Hero slot="hero" compact eyebrow={p.maker} title={p.name} lead={p.tagline} />
+
+  <p class="meta"><a href="/open-ear/">オープンイヤーイヤホンおすすめ{data.products.length}選</a> &gt; {p.name}</p>
+  <p class="note">{link && link.ad && 'このページには広告(アフィリエイトリンク)が含まれます。'}スペックは、メーカー公式の情報で確認できた値です。「こんな人に」と気をつけたい点は、公開情報をもとにした運営者の整理で、実際に使った感想ではありません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#summary">どんな製品か</a></li>
+      <li><a href="#spec">確認済みのスペック</a></li>
+      <li><a href="#features">公式で確認できた特徴</a></li>
+      <li><a href="#for">こんな人に向いています</a></li>
+      <li><a href="#caution">気をつけたい点</a></li>
+      <li><a href="#vs">他の製品と比べる</a></li>
+      <li><a href="#price">参考価格と販売ページ</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="summary">どんな製品か</h2>
+  <p><span class="badge">{p.badge}</span> <span class="maker">{p.maker}</span></p>
+  {p.image && (
+    <figure style="margin:12px 0;max-width:300px">
+      <a href={link ? link.url : undefined} target="_blank" rel={link && link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'} style="display:block">
+        <img src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:10px;background:#fff;border:1px solid #ddd" />
+      </a>
+      <figcaption class="meta">画像:{p.image.credit}</figcaption>
+    </figure>
+  )}
+  <p>{d.summary}</p>
+
+  <h2 class="band" id="spec">確認済みのスペック</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        {specs.map((s) => (
+          <tr><th scope="row">{s.label}</th><td>{cell(p, s.key)}</td></tr>
+        ))}
+        {p.batteryNote && <tr><th scope="row">連続再生(ケース込み)</th><td>{p.batteryNote.replace('ケース込み', '')}</td></tr>}
+        {(d.extraSpecs || []).map((r) => (
+          <tr><th scope="row">{r.label}</th><td>{r.value}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">確認できていない項目は「確認中」と表示します。スペックの見方は、<a href="/how-to-choose/">選び方5つ</a>と<a href="/open-ear-exercise/">運動で使うオープンイヤーの選び方</a>で説明しています。</p>
+
+  <h2 class="band" id="features">公式で確認できた特徴</h2>
+  <ul>
+    {d.features.map((t) => <li>{t}</li>)}
+  </ul>
+
+  <h2 class="band" id="for">こんな人に向いています</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    {d.forWhom.map((t) => <li>{t}</li>)}
+  </ul>
+  <p>形の違いは、<a href="/open-ear-shapes/">耳かけ型とイヤーカフ型の違い</a>で整理しています。</p>
+
+  <h2 class="band" id="caution">気をつけたい点</h2>
+  <ul>
+    {d.cautions.map((t) => <li>{t}</li>)}
+    <li>音量を上げすぎないようにしてください。道路や自転車での使用は、地域の規則や交通ルールを確認してください。</li>
+    <li>聞こえに不安がある場合は、自己判断せず、医師に相談してください。このページは、聞こえに関する医療的な助言ではありません。</li>
+  </ul>
+
+  <h2 class="band" id="vs">他の製品と比べる</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">製品</th>{specs.map((s) => <th scope="col">{s.label}</th>)}</tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">{p.name}(このページ)</th>{specs.map((s) => <td>{cell(p, s.key)}</td>)}</tr>
+        {others.map((x) => (
+          <tr>
+            <th scope="row">{x.detail ? <a href={`/open-ear/${x.id}/`}>{x.name}</a> : x.name}</th>
+            {specs.map((s) => <td>{cell(x, s.key)}</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>価格帯別の比較は、<a href="/open-ear/">オープンイヤーイヤホンおすすめ{data.products.length}選</a>をご覧ください。</p>
+
+  <h2 class="band" id="price">参考価格と販売ページ</h2>
+  {p.referencePrice
+    ? <p><strong>{p.referencePrice.amount.toLocaleString('ja-JP')}円</strong>(参考価格・{p.referencePrice.checkedAt}時点・{p.referencePrice.source})</p>
+    : <p>価格は、販売ページでご確認ください。</p>}
+  <p>価格・在庫・ポイントは、セールなどで変動します。購入前に、販売ページで必ずご確認ください。</p>
+  {link && <p><a class="btn" href={link.url} target="_blank" rel={link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{link.label}</a>{link.pixel && <img src={link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}{amz && <Fragment> <a class="btn btn-amz" href={amz.url} target="_blank" rel="sponsored nofollow noopener">{amz.label}</a><img src={amz.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></Fragment>}</p>}
+
+  <h2 class="band">出典(確認日 {d.checkedAt})</h2>
+  <ul class="sources">
+    {d.sources.map((s) => (
+      <li><a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a>:{s.note}</li>
+    ))}
+    {p.specSource && <li>主要スペック(連続再生・重さ・防水等級)の出典:<a href={p.specSource.url} target="_blank" rel="noopener nofollow">{p.specSource.label}</a>(確認日 {p.specSource.checkedAt})</li>}
+  </ul>
+  <p class="meta">このページは、公開情報をもとにした整理で、実際に使った感想ではありません。</p>
+</Base>
