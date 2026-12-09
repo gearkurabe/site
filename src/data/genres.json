@@ -297,7 +297,8 @@
       },
       {
         "id": "aviot-wb-p1",
-        "amazonAsin": "B0BKGJZGPT",
+        "amazonAsin": null,
+        "amazonSearch": "AVIOT WB-P1",
         "name": "AVIOT WB-P1(Openpiece Playful)",
         "maker": "AVIOT",
         "badge": "国産ブランドの定番",
