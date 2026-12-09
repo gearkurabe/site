@@ -253,12 +253,6 @@
         "badge": "内蔵メモリ32GB",
         "tagline": "32GBの内蔵メモリに音楽ファイルを入れて、スマホなしで再生できます。防水はIP68で、水泳にも使えると案内されています。",
         "bestFor": "スマホなしで聴きたい人、水泳もしたい人",
-        "link": {
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwebby%2F4582741611685.html",
-          "label": "Yahoo!ショッピングで見る",
-          "ad": true,
-          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
-        },
         "referencePrice": {
           "amount": 13980,
           "checkedAt": "2026-12-06",
@@ -290,13 +284,6 @@
             "value": "32GB",
             "verified": true
           }
-        },
-        "image": {
-          "src": "https://item-shopping.c.yimg.jp/i/n/webby_4582741611685",
-          "alt": "HACRAY SeaHorse 2の商品写真",
-          "width": 600,
-          "height": 600,
-          "credit": "webby shop(Yahoo!ショッピング)の商品ページより"
         }
       },
       {
@@ -585,15 +572,15 @@
         "tagline": "ブームマイクを備えた、通話・会議向けの骨伝導ヘッドセット。パソコン接続用のワイヤレスアダプターが付属します。",
         "bestFor": "オンライン会議や通話が多い人",
         "link": {
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmusenkeikaku%2F4571604940703.html",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fc120uc.html",
           "label": "Yahoo!ショッピングで見る",
           "ad": true,
           "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
         },
         "referencePrice": {
           "amount": 27880,
-          "checkedAt": "2026-12-06",
-          "source": "無線計画 インカムショップ(Yahoo!ショッピング)"
+          "checkedAt": "2026-12-09",
+          "source": "SHOKZ公式ストア ヤフー店(Yahoo!ショッピング)"
         },
         "listPrice": {
           "amount": 27880,
@@ -623,11 +610,11 @@
           }
         },
         "image": {
-          "src": "https://item-shopping.c.yimg.jp/i/n/musenkeikaku_4571604940703_i_20250704145741",
+          "src": "https://item-shopping.c.yimg.jp/i/n/shokz_c120uc",
           "alt": "Shokz OpenComm2 UCの商品写真",
           "width": 600,
           "height": 600,
-          "credit": "無線計画 インカムショップ(Yahoo!ショッピング)の商品ページより"
+          "credit": "SHOKZ公式ストア ヤフー店(Yahoo!ショッピング)の商品ページより"
         }
       }
     ]
