@@ -1,0 +1,102 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import ArticleImage from '../components/ArticleImage.astro';
+---
+<Base noFooterBanner title="骨伝導・空気伝導・軟骨伝導の違い|耳をふさがないイヤホン3方式の選び方" description="耳をふさがないイヤホンの3つの方式、骨伝導・空気伝導(オープンイヤー型)・軟骨伝導の違いを、メーカーの案内と報道をもとに整理します。場面別の考え方と、買う前の確認点もまとめます。">
+  <Hero slot="hero" compact eyebrow="COMPARE" title="骨伝導・空気伝導・軟骨伝導の違い" lead="耳をふさがない3つの方式を、メーカーの案内と報道をもとに整理します。" />
+
+  <p class="meta">更新日 2026-12-09 / 約6分で読めます</p>
+  <p class="note">この記事の要点:どれも耳の穴をふさぎません。違うのは、音の届け方です。骨伝導は「骨の振動」、空気伝導は「耳の近くのスピーカーから、空気を通して」、軟骨伝導は「耳の軟骨の振動」で音を届けます。「オープンイヤー」という言葉は、3つすべてを含むことがあるため、商品名や説明に書かれた方式の名前を、確認することが大切です。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#diff">3つの方式の違い</a></li>
+      <li><a href="#table">違いの比較表</a></li>
+      <li><a href="#scene">場面別の考え方</a></li>
+      <li><a href="#check">買う前の確認点</a></li>
+    </ol>
+  </nav>
+
+  <p>この記事は、Shokz日本公式サイトとオーディオテクニカ公式サイトの記載、および報道・レビュー記事をもとにしています。メーカーの説明は、自社製品の特徴を伝えるためのものです。「確認できた」と書いた部分と、運営者の見立てを、分けて書きます。</p>
+  <p>骨伝導の基本は、<a href="/what-is-bone-conduction/">骨伝導イヤホンとは</a>で説明しています。</p>
+
+  <h2 class="band" id="diff">3つの方式の違い</h2>
+  <ul>
+    <li><strong>骨伝導:</strong>こめかみ付近などの骨を振動させ、その振動を内耳へ伝えて音を届ける方式です(Shokz日本公式の解説)。当サイトで紹介している、Shokz(ショックス)のOpenRunなどが、この方式です。</li>
+    <li><strong>空気伝導(オープンイヤー型):</strong>空気の振動によって音を伝える方式です(Shokz日本公式の解説)。普通のイヤホンと同じく、音を空気の振動として鼓膜に届けます。耳の穴には入れず、耳の近くにスピーカーを置きます。ShokzのOpenFitシリーズなどが、この方式です。Shokzは、逆向きの音波を使って、耳に向かう音を強め、耳以外の方向への音を小さくする仕組み(DirectPitch)を案内しています(Shokz日本公式のOpenFit Airのページ)。</li>
+    <li><strong>軟骨伝導:</strong>耳の軟骨を振動させる方式です。軟骨の振動が外耳道に音を生み、それを鼓膜で聞きます(ITmedia、DIME)。耳に音が伝わる経路は、「気導経路」と「骨導経路」の2つが考えられていましたが、2004年に第3の経路として「軟骨伝導経路」が発見されたと、オーディオテクニカは案内しています(同社公式)。同社は、耳をふさがない世界初(民生機器において、2022年9月、CCHサウンド調べ)の軟骨伝導ヘッドホンとして、ATH-CC500BTを発売しました。</li>
+  </ul>
+  <p>ただし、1つの製品に、複数の方式を組み合わせたものもあります。Shokz OpenRun Pro 2は、中音域と高音域を処理する骨伝導スピーカーと、重低音をコントロールする空気伝導スピーカーを組み合わせた「DualPitch」を搭載しています(Shokz日本公式)。また、オーディオテクニカのATH-CC500BTは、メーカーの回答として、一般的な骨伝導ヘッドホンもこの製品も、骨伝導の成分と軟骨伝導の成分を両方含むが、この製品は軟骨伝導の成分が多くなる設計だと報じられています(PC Watch)。</p>
+
+  <ArticleImage src="/images/open-ear-1.webp" small="/images/open-ear-1-800.webp" alt="屋外のカフェテラスで、スマートフォンを手に通話する男性(イメージ画像)" pos="50% 30%" />
+
+  <h2 class="band" id="table">違いの比較表</h2>
+  <p>各社の案内と報道を、整理した表です。聞こえ方や音漏れは、製品・音量・使い方で変わります。傾向の目安として読んでください。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">比べる点</th><th scope="col">骨伝導</th><th scope="col">空気伝導(オープンイヤー型)</th><th scope="col">軟骨伝導</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">音の伝え方</th><td>骨の振動</td><td>空気の振動</td><td>耳の軟骨の振動</td></tr>
+        <tr><th scope="row">本体を当てる場所</th><td>こめかみの近く</td><td>耳の近く(耳の穴の外)</td><td>耳珠(じじゅ。耳の穴の手前の軟骨)に当てる。取扱説明書では「振動ドライバーを耳の軟骨に当てる」(オーディオテクニカ公式)</td></tr>
+        <tr><th scope="row">耳の穴</th><td>ふさがない</td><td>ふさがない</td><td>ふさがない</td></tr>
+        <tr><th scope="row">聞こえ方の傾向</th><td>振動による、独特の伝わり方</td><td>普通のイヤホンに近い仕組み。自然さや聴き疲れにくさに優れると評される(PHILE WEB)</td><td>オーディオテクニカは、軟骨伝導は耳珠に触れる程度の装着で効率よく音を伝えられ、骨伝導のように強く圧迫する必要がないと案内。左右の耳に別々の音が届くため、普通のイヤホンと同様のステレオ感が得られると説明(同社公式、ATH-CC500BTの記事)</td></tr>
+        <tr><th scope="row">音漏れ</th><td>音量を上げると、周りに音が漏れやすいと言われる(販売店の解説)</td><td>漏れ対策の技術を搭載した製品がある(DirectPitchなど)</td><td>ATH-CC500BT2は、専用アプリで「音漏れ抑制モード」を選べる(オーディオテクニカ公式)。音量を上げすぎると音が外に漏れることがあると、取扱説明書にも記載</td></tr>
+        <tr><th scope="row">製品の例</th><td>Shokz OpenRun、OpenMove、OpenSwim など</td><td>Shokz OpenFit Air 2、OpenFit Pro など</td><td>オーディオテクニカ ATH-CC500BT2</td></tr>
+        <tr><th scope="row">価格の例</th><td>1万円台〜(<a href="/bone-conduction/">11機種の価格帯</a>)</td><td>Shokz OpenFit Air 2は19,880円(2026年9月発売、AV Watch)。OpenFit Proは39,880円(Shokz日本公式の記事の表示)</td><td>ATH-CC500BT2は、メーカーの価格はオープン価格。直販サイトでは21,780円(2024年10月の発売時、PHILE WEB)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">表の「製品の例」は、当サイトが商品として紹介しているわけではありません。空気伝導・軟骨伝導の製品は、当サイトでは、まだ個別に紹介していません。価格は、記載の時点のもので、販売店や時期で変わります。</p>
+
+  <h2 class="band" id="scene">場面別の考え方</h2>
+  <p>ここは、運営者の見立てです。実際に試した感想ではありません。</p>
+  <ul>
+    <li><strong>運動・屋外が中心:</strong>落ちにくさや防水が大切です。骨伝導には、運動や水泳を想定した製品が多くあります(<a href="/exercise/">運動で使う選び方</a>、<a href="/waterproof/">防水等級の見方</a>)。</li>
+    <li><strong>室内や通話が中心:</strong>音の自然さと音漏れの少なさが大切です。空気伝導や軟骨伝導にも、通話向けの製品があります。骨伝導にも、ブームマイク付きの製品があります(<a href="/online-meeting/">オンライン会議で使う場合</a>)。</li>
+    <li><strong>音の自然さを重視:</strong>普通のイヤホンに近い聞こえ方を求めるなら、空気伝導のほうが近いと考えられます。</li>
+    <li><strong>振動の感じ方が気になる:</strong>骨伝導は、振動で音を伝えます。くすぐったさを感じる人もいるため、返品条件も確認すると安心です。</li>
+  </ul>
+  <p>どの方式でも、耳をふさがないことと、周りの音が聞こえることは、別の話です。音量が大きいと、周囲の音に気づきにくくなります。</p>
+
+  <h2 class="band" id="check">買う前の確認点</h2>
+  <ul>
+    <li><strong>方式の名前が、商品名・説明に書いてあるか。</strong>「オープンイヤー」とだけ書かれた製品は、空気伝導のこともあります。</li>
+    <li><strong>形(ネックバンド型・耳掛け型・イヤーカフ型)。</strong>骨伝導の形の違いは、<a href="/types/">骨伝導イヤホンの形の違い</a>にまとめています。</li>
+    <li><strong>防水・防塵の等級。</strong>方式にかかわらず、製品ごとに違います。</li>
+    <li><strong>返品・返金の条件。</strong>Shokz日本公式サイトでは、OpenMoveに、購入日から30日以内の返品・返金保証と、24か月の製品保証が案内されています(2026年12月に確認)。条件は、変わることがあります。</li>
+    <li><strong>補聴器ではないこと。</strong>オーディオテクニカは、ATH-CC500BT2について、難聴の方の聞こえの改善を目的とした製品(補聴器)ではない、と案内しています(同社公式の製品ページ・サポート)。</li>
+  </ul>
+  <p>当サイトでは、骨伝導の製品を紹介しています。<a href="/bone-conduction/">初めての骨伝導イヤホン おすすめ11選</a>と、<a href="/how-to-choose/">選び方の記事</a>を、見てください。</p>
+
+  <h2 class="band" id="caution">気をつけたい点</h2>
+  <ul>
+    <li>聞こえに不安がある場合は、自己判断せず、医師に相談してください。この記事は、聞こえに関する医療的な助言ではありません。</li>
+    <li>交通機関や公共の場所では、周りの人の迷惑にならないよう、音量に注意してください。音量を上げすぎると、音が外に漏れることがあります(オーディオテクニカの取扱説明書にも記載があります)。</li>
+    <li>道路や自転車での使用は、地域の規則や交通ルールを確認してください。「耳をふさがない」ことは、「使ってよい」ことを意味しません。くわしくは、<a href="/bicycle-earphone/">自転車でイヤホンは違反?骨伝導の使い方</a>をご覧ください。</li>
+  </ul>
+
+  <h2 class="band">出典(確認日 2026-12-09)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/blogs/guides/earbuds-out-of-ear" target="_blank" rel="noopener nofollow">Shokz日本公式:オープンイヤー型イヤホンとは</a>:空気伝導・骨伝導の仕組み、OpenFit Proの価格、音漏れの説明(公式)</li>
+    <li><a href="https://jp.shokz.com/products/openfit-air" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFit Air</a>:DirectPitchの説明(公式)</li>
+    <li><a href="https://jp.shokz.com/products/openrun-pro2" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun Pro 2</a>:DualPitch(骨伝導スピーカー+空気伝導スピーカー)(公式)</li>
+    <li><a href="https://www.audio-technica.co.jp/product/ATH-CC500BT2" target="_blank" rel="noopener nofollow">オーディオテクニカ公式:ATH-CC500BT2</a>:耳珠に当てて装着、補聴器ではない旨(公式)</li>
+    <li><a href="https://www.audio-technica.co.jp/news/detail/270" target="_blank" rel="noopener nofollow">オーディオテクニカ公式:ATH-CC500BT2の発表</a>:軟骨伝導経路(2004年に発見)、音漏れ抑制モード、オープン価格(公式)</li>
+    <li><a href="https://www.audio-technica.co.jp/always-listening/articles/ath-cc500bt/" target="_blank" rel="noopener nofollow">オーディオテクニカ公式:軟骨伝導と骨伝導の違い(ATH-CC500BT)</a>:耳珠に触れる程度の装着、ステレオ感(公式)</li>
+    <li><a href="https://www.audio-technica.co.jp/document/ATH-CC500BT2/ja/Content/Wireless/ATH-CC500BT2/notes-on-use/notes-on-use.html" target="_blank" rel="noopener nofollow">オーディオテクニカ公式:ATH-CC500BT2の使用上の注意</a>:補聴器ではない旨、音量と音漏れの注意(公式)</li>
+    <li><a href="https://av.watch.impress.co.jp/docs/news/2140693.html" target="_blank" rel="noopener nofollow">AV Watch:Shokz OpenFit Air 2・OpenRun Air 2</a>:OpenFit Air 2の価格19,880円</li>
+    <li><a href="https://www.phileweb.com/sp/review/column/202504/22/2563.html" target="_blank" rel="noopener nofollow">PHILE WEB:オープンイヤー型の装着スタイルの解説</a>:空気伝導の聞こえ方の自然さ(評価)</li>
+    <li><a href="https://www.itmedia.co.jp/news/article/2308/11/1230811066/" target="_blank" rel="noopener nofollow">ITmedia NEWS:軟骨伝導の解説</a>:軟骨伝導の仕組み</li>
+    <li><a href="https://pc.watch.impress.co.jp/docs/column/config/1447770.html" target="_blank" rel="noopener nofollow">PC Watch:ATH-CC500BTのコラム</a>:メーカーの回答(軟骨伝導成分が多くなる設計)</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202410/17/61327.html" target="_blank" rel="noopener nofollow">PHILE WEB:ATH-CC500BT2</a>:2024年10月発売、価格はオープン、直販21,780円</li>
+    <li><a href="https://dime.jp/genre/1868269/" target="_blank" rel="noopener nofollow">DIME:ATH-CC500BT2</a>:軟骨伝導の説明</li>
+    <li><a href="https://www.e-earphone.jp/blogs/feature/shokz" target="_blank" rel="noopener nofollow">eイヤホン:骨伝導イヤホンの解説</a>:音量を上げると音が漏れやすい点</li>
+    <li><a href="https://jp.shokz.com/products/bone-conduction-headphone-openmove" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenMove</a>:30日以内の返品・返金保証、24か月保証(公式)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした紹介です。運営者が試した結果ではありません。「(公式)」と書いた部分は、メーカーの公式ページで確認しました。それ以外の部分(メーカーの回答の引用、聞こえ方の評価など)は、報道・レビュー記事の記載です。価格や仕様は変わることがあります。</p>
+
+</Base>
