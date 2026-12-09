@@ -254,9 +254,9 @@
         "tagline": "32GBの内蔵メモリに音楽ファイルを入れて、スマホなしで再生できます。防水はIP68で、水泳にも使えると案内されています。",
         "bestFor": "スマホなしで聴きたい人、水泳もしたい人",
         "referencePrice": {
-          "amount": 13980,
-          "checkedAt": "2026-12-06",
-          "source": "webby shop(Yahoo!ショッピング)"
+          "amount": 12360,
+          "checkedAt": "2026-12-09",
+          "source": "eイヤホン Yahoo!ショッピング店"
         },
         "listPrice": {
           "amount": 13980,
@@ -284,6 +284,19 @@
             "value": "32GB",
             "verified": true
           }
+        },
+        "link": {
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-earphone%2F4582741611685.html",
+          "label": "Yahoo!ショッピングで見る",
+          "ad": true,
+          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
+        },
+        "image": {
+          "src": "https://item-shopping.c.yimg.jp/i/n/e-earphone_4582741611685_i_20241120100310",
+          "alt": "HACRAY SeaHorse 2の商品写真",
+          "width": 600,
+          "height": 600,
+          "credit": "eイヤホン Yahoo!ショッピング店(Yahoo!ショッピング)の商品ページより"
         }
       },
       {
