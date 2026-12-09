@@ -18,7 +18,7 @@ export function getStaticPaths() {
 const { g, p } = Astro.props;
 // link.disabled が true のとき(リンク切れの自動対応など)は、ボタンとリンクを出さない
 const link = p.link && !p.link.disabled ? p.link : null;
-const amz = amazonLink(p.amazonAsin);
+const amz = amazonLink(p.amazonPaused ? null : p.amazonAsin);
 const { genre } = Astro.params;
 const d = details[p.id] || {};
 const verified = (s) => {

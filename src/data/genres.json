@@ -352,6 +352,7 @@
       {
         "id": "aviot-wb-e1m",
         "amazonAsin": "B0FPW1P8CP",
+        "amazonPaused": true,
         "name": "AVIOT WB-E1M(Openpiece Elite)",
         "maker": "AVIOT",
         "badge": "ブームマイク同梱",

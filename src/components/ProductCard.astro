@@ -1,7 +1,7 @@
 ---
 import { amazonLink } from '../lib/amazon.js';
 const { p, n, specs, genre } = Astro.props;
-const amz = amazonLink(p.amazonAsin);
+const amz = amazonLink(p.amazonPaused ? null : p.amazonAsin);
 // link.disabled が true のとき(リンク切れの自動対応など)は、ボタンとリンクを出さない
 const link = p.link && !p.link.disabled ? p.link : null;
 const Photo = link ? 'a' : 'div';
