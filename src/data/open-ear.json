@@ -385,6 +385,12 @@
         "label": "ソニー公式ページ",
         "url": "https://www.sony.jp/headphone/products/LinkBuds_Clip/spec.html",
         "checkedAt": "2026-12-09"
+      },
+      "link": {
+        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4548736173675.html",
+        "label": "Yahoo!ショッピングで見る(ソフマップ)",
+        "ad": true,
+        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
       }
     },
     {
