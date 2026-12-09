@@ -50,7 +50,7 @@ const cell = (p, k) => (val(p, k) === '確認中' ? '確認中' : `${val(p, k)}$
 
   <h2 class="band" id="table">スペック比較表</h2>
   <p>価格の安い順に並べています。連続再生は、イヤホン本体のみの値です。ケースを使った場合の合計は、各機種のカードに書いています。</p>
-  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="オープンイヤー13機種の比較表(縦横にスクロールできます)">
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label={`オープンイヤー${g.products.length}機種の比較表(縦横にスクロールできます)`}>
     <table class="diff">
       <thead>
         <tr><th scope="col">機種</th><th scope="col">定価</th><th scope="col">形</th><th scope="col">連続再生(本体)</th><th scope="col">片耳の重さ</th><th scope="col">防水等級</th></tr>
@@ -85,7 +85,7 @@ const cell = (p, k) => (val(p, k) === '確認中' ? '確認中' : `${val(p, k)}$
 
   <h2 class="band" id="graphs">スペックをグラフで比べる</h2>
   <SpecBars products={ordered} specKey="battery" unit="時間" better="max" title="連続再生時間(本体のみ)" note="長いほど、充電の回数が少なくて済みます(◎は最長)。AeroFit 2 Proはオープン使用時、OpenFit Proはフォーカスモードをオフにした場合の値です。" />
-  <SpecBars products={ordered} specKey="weight" unit="g" better="min" title="片耳の重さ" note="数字が小さいほど軽いです(◎は最軽量)。LinkBuds Openは、フィッティングサポーターを含む値です。Boseの2機種は、公式で数値を確認できていないため、載せていません。" />
+  <SpecBars products={ordered} specKey="weight" unit="g" better="min" title="片耳の重さ" note="数字が小さいほど軽いです(◎は最軽量)。Boseの2機種は、公式で数値を確認できていないため、載せていません。" />
 
   <h2 class="band" id="sources">出典(確認日 2026-12-09)</h2>
   <ul class="sources">

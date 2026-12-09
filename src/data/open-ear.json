@@ -391,6 +391,13 @@
         "label": "Yahoo!ショッピングで見る(ソフマップ)",
         "ad": true,
         "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
+      },
+      "image": {
+        "src": "https://item-shopping.c.yimg.jp/i/n/y-sofmap_4548736173675_i_20260122164427",
+        "alt": "Sony LinkBuds Clipの商品写真",
+        "width": 600,
+        "height": 600,
+        "credit": "ソフマップ Yahoo!店(Yahoo!ショッピング)の商品ページより"
       }
     },
     {
@@ -448,55 +455,6 @@
         "width": 600,
         "height": 600,
         "credit": "SHOKZ公式ストア ヤフー店(Yahoo!ショッピング)の商品ページより"
-      }
-    },
-    {
-      "id": "sony-linkbuds-open",
-      "art": "open-ear",
-      "name": "Sony LinkBuds Open",
-      "maker": "ソニー",
-      "badge": "リング型ドライバー",
-      "tagline": "振動板の中心が開いた、ソニー独自のリング型ドライバーを使う機種です。単体最大8時間、片耳約5.1g(フィッティングサポーター含む)、IPX4相当の防滴です。",
-      "bestFor": "耳の穴をふさがない、リング型ドライバーの機種を選びたい人",
-      "specs": {
-        "shape": {
-          "value": "開放型(リング型ドライバー)",
-          "verified": true
-        },
-        "battery": {
-          "value": 8,
-          "verified": true
-        },
-        "weight": {
-          "value": 5.1,
-          "verified": true
-        },
-        "waterproof": {
-          "value": "IPX4相当",
-          "verified": true
-        }
-      },
-      "batteryNote": "",
-      "referencePrice": {
-        "amount": 28600,
-        "checkedAt": "2026-12-09",
-        "source": "ソニーストアの価格(メーカー希望小売価格はオープン価格)"
-      },
-      "listPrice": {
-        "amount": 28600,
-        "note": "ソニーストアの価格(メーカー希望小売価格はオープン価格)"
-      },
-      "specSource": {
-        "label": "ソニー公式ページ",
-        "url": "https://www.sony.jp/headphone/products/LinkBuds_Open/spec.html",
-        "checkedAt": "2026-12-09"
-      },
-      "amazonSearch": "Sony LinkBuds Open",
-      "link": {
-        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4548736156470.html",
-        "label": "Yahoo!ショッピングで見る(コジマ)",
-        "ad": true,
-        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
       }
     },
     {
