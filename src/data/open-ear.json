@@ -287,6 +287,62 @@
       }
     },
     {
+      "id": "anker-aeroclip-2",
+      "art": "open-ear",
+      "amazonSearch": "Anker AeroClip 2",
+      "name": "Anker AeroClip 2",
+      "maker": "Anker",
+      "badge": "2026年11月発売・IP57",
+      "tagline": "2026年11月発売のイヤーカフ型です。片耳約6.2g、単体8時間、IP57で、前モデルのAeroClipの後継にあたります。",
+      "bestFor": "イヤーカフ型で、防水を重視したい人",
+      "specs": {
+        "shape": {
+          "value": "イヤーカフ型",
+          "verified": true
+        },
+        "battery": {
+          "value": 8,
+          "verified": true
+        },
+        "weight": {
+          "value": 6.2,
+          "verified": true
+        },
+        "waterproof": {
+          "value": "IP57",
+          "verified": true
+        }
+      },
+      "batteryNote": "ケース込み最大32時間",
+      "referencePrice": {
+        "amount": 22990,
+        "checkedAt": "2026-12-09",
+        "source": "Anker公式の価格(税込)"
+      },
+      "listPrice": {
+        "amount": 22990,
+        "note": "Anker公式の価格(税込)"
+      },
+      "specSource": {
+        "label": "Anker公式ページ",
+        "url": "https://www.ankerjapan.com/products/D1105",
+        "checkedAt": "2026-12-09"
+      },
+      "link": {
+        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fd1105.html",
+        "label": "Yahoo!ショッピングで見る",
+        "ad": true,
+        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
+      },
+      "image": {
+        "src": "https://shopping.c.yimg.jp/lib/ankerdirect/d1105_normal.jpg",
+        "alt": "Anker AeroClip 2の商品写真",
+        "width": 600,
+        "height": 600,
+        "credit": "Anker 公式ストア ヤフー店(Yahoo!ショッピング)の商品ページより"
+      }
+    },
+    {
       "id": "soundcore-aerofit-2-pro",
       "art": "open-ear",
       "amazonAsin": "B0FMKFHBDY",
