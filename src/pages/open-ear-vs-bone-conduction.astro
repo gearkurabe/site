@@ -34,16 +34,16 @@ import ArticleImage from '../components/ArticleImage.astro';
 
   <h2 class="band" id="table">違いの比較表</h2>
   <p>各社の案内と報道を、整理した表です。聞こえ方や音漏れは、製品・音量・使い方で変わります。傾向の目安として読んでください。</p>
-  <div class="table-wrap">
+  <div class="table-wrap table-fix" tabindex="0" role="region" aria-label="3方式の比較表(縦横にスクロールできます)">
     <table class="diff">
       <thead>
         <tr><th scope="col">比べる点</th><th scope="col">骨伝導</th><th scope="col">空気伝導(オープンイヤー型)</th><th scope="col">軟骨伝導</th></tr>
       </thead>
       <tbody>
         <tr><th scope="row">音の伝え方</th><td>骨の振動</td><td>空気の振動</td><td>耳の軟骨の振動</td></tr>
-        <tr><th scope="row">本体を当てる場所</th><td>こめかみの近く</td><td>耳の近く(耳の穴の外)</td><td>耳珠(じじゅ。耳の穴の手前の軟骨)に当てる。取扱説明書では「振動ドライバーを耳の軟骨に当てる」(オーディオテクニカ公式)</td></tr>
+        <tr><th scope="row">本体を当てる場所</th><td>こめかみの近く</td><td>耳の近く(耳の穴の外)</td><td>耳珠(じじゅ。耳の穴の手前の軟骨)に当てる(オーディオテクニカ公式)</td></tr>
         <tr><th scope="row">耳の穴</th><td>ふさがない</td><td>ふさがない</td><td>ふさがない</td></tr>
-        <tr><th scope="row">聞こえ方の傾向</th><td>振動による、独特の伝わり方</td><td>普通のイヤホンに近い仕組み。自然さや聴き疲れにくさに優れると評される(PHILE WEB)</td><td>オーディオテクニカは、軟骨伝導は耳珠に触れる程度の装着で効率よく音を伝えられ、骨伝導のように強く圧迫する必要がないと案内。左右の耳に別々の音が届くため、普通のイヤホンと同様のステレオ感が得られると説明(同社公式、ATH-CC500BTの記事)</td></tr>
+        <tr><th scope="row">聞こえ方の傾向</th><td>振動による、独特の伝わり方</td><td>普通のイヤホンに近い仕組み。自然さや聴き疲れにくさに優れると評される(PHILE WEB)</td><td>耳珠に触れる程度の装着で、強く圧迫する必要がない。左右別々の音が届き、普通のイヤホンと同様のステレオ感が得られると、メーカーが案内(オーディオテクニカ公式、ATH-CC500BTの記事)</td></tr>
         <tr><th scope="row">音漏れ</th><td>音量を上げると、周りに音が漏れやすいと言われる(販売店の解説)</td><td>漏れ対策の技術を搭載した製品がある(DirectPitchなど)</td><td>ATH-CC500BT2は、専用アプリで「音漏れ抑制モード」を選べる(オーディオテクニカ公式)。音量を上げすぎると音が外に漏れることがあると、取扱説明書にも記載</td></tr>
         <tr><th scope="row">製品の例</th><td>Shokz OpenRun、OpenMove、OpenSwim など</td><td>Shokz OpenFit Air 2、OpenFit Pro など</td><td>オーディオテクニカ ATH-CC500BT2</td></tr>
         <tr><th scope="row">価格の例</th><td>1万円台〜(<a href="/bone-conduction/">11機種の価格帯</a>)</td><td>Shokz OpenFit Air 2は19,880円(2026年9月発売、AV Watch)。OpenFit Proは39,880円(Shokz日本公式の記事の表示)</td><td>ATH-CC500BT2は、メーカーの価格はオープン価格。直販サイトでは21,780円(2024年10月の発売時、PHILE WEB)</td></tr>
