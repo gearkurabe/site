@@ -478,7 +478,8 @@
         },
         "weight": {
           "value": "確認中",
-          "verified": false
+          "verified": false,
+          "display": "公式の表記は0.01kg(丸め)"
         },
         "waterproof": {
           "value": "IP54",
@@ -592,7 +593,8 @@
         },
         "weight": {
           "value": "確認中",
-          "verified": false
+          "verified": false,
+          "display": "公式の表記は0.01kg(丸め)"
         },
         "waterproof": {
           "value": "IPX4",
