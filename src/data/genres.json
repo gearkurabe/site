@@ -29,6 +29,7 @@
       {
         "id": "hacray-orca",
         "amazonAsin": "B0C85YNF9F",
+        "amazonSearch": "HACRAY Orca",
         "name": "HACRAY Orca",
         "maker": "HACRAY",
         "badge": "連続再生12時間",
@@ -83,6 +84,7 @@
       {
         "id": "shokz-openmove",
         "amazonAsin": "B09H6MY31J",
+        "amazonSearch": "Shokz OpenMove",
         "name": "Shokz OpenMove",
         "maker": "Shokz",
         "badge": "入門モデル",
@@ -137,6 +139,7 @@
       {
         "id": "shokz-openrun",
         "amazonAsin": "B09LQSBPWJ",
+        "amazonSearch": "Shokz OpenRun",
         "name": "Shokz OpenRun",
         "maker": "Shokz",
         "badge": "すっきりデザイン",
@@ -191,6 +194,7 @@
       {
         "id": "shokz-openrun-pro-2",
         "amazonAsin": "B0D2W63XYY",
+        "amazonSearch": "Shokz OpenRun Pro 2",
         "name": "Shokz OpenRun Pro 2",
         "maker": "Shokz",
         "badge": "上位モデル",
@@ -353,6 +357,7 @@
       {
         "id": "aviot-wb-e1m",
         "amazonAsin": "B0FPW1P8CP",
+        "amazonSearch": "AVIOT WB-E1M",
         "amazonPaused": true,
         "name": "AVIOT WB-E1M(Openpiece Elite)",
         "maker": "AVIOT",
@@ -408,6 +413,7 @@
       {
         "id": "shokz-openrun-air-2",
         "amazonAsin": "B0H4L38YMT",
+        "amazonSearch": "Shokz OpenRun Air 2",
         "name": "Shokz OpenRun Air 2",
         "maker": "Shokz",
         "badge": "軽量モデル",
@@ -462,6 +468,7 @@
       {
         "id": "shokz-openswim-pro",
         "amazonAsin": "B0CT8M58MK",
+        "amazonSearch": "Shokz OpenSwim Pro",
         "name": "Shokz OpenSwim Pro",
         "maker": "Shokz",
         "badge": "水泳対応・内蔵メモリ32GB",
@@ -516,6 +523,7 @@
       {
         "id": "suunto-sonic",
         "amazonAsin": "B0CQVLFFWJ",
+        "amazonSearch": "SUUNTO SONIC",
         "name": "SUUNTO SONIC",
         "maker": "SUUNTO",
         "badge": "Shokz以外の選択肢",
@@ -570,6 +578,7 @@
       {
         "id": "shokz-opencomm2-uc",
         "amazonAsin": "B0DSJ9KYV6",
+        "amazonSearch": "Shokz OpenComm2 UC",
         "name": "Shokz OpenComm2 UC(2025 Upgrade)",
         "maker": "Shokz",
         "badge": "会議向け・ブームマイク",

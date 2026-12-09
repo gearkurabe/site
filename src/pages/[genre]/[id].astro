@@ -18,7 +18,8 @@ export function getStaticPaths() {
 const { g, p } = Astro.props;
 // link.disabled が true のとき(リンク切れの自動対応など)は、ボタンとリンクを出さない
 const link = p.link && !p.link.disabled ? p.link : null;
-const amz = amazonLink(p.amazonPaused ? null : p.amazonAsin, p.amazonSearch);
+// Amazonは、全機種を検索結果ページへのリンクにしている(2026-12-09 方針)。amazonAsinはデータとして残し、商品ページに戻す場合に使う。
+const amz = amazonLink(null, p.amazonSearch);
 const { genre } = Astro.params;
 const d = details[p.id] || {};
 const verified = (s) => {
