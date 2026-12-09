@@ -17,6 +17,6 @@
 ## open-ear-model.astro(12/9作成、未公開)— オープンイヤーの個別機種ページの型
 - 公開時: src/pages/open-ear/[id].astro として置く(importのパスは、その置き場所に合わせてある)。/open-ear/<id>/ のURLになる。
 - **p.detail(open-ear.json の各機種に追加)がある機種だけ、ページを作る**。確認できた情報が少ない機種は、薄いページにしない。detail の項目: summary / features(公式で確認できたこと) / forWhom(運営者の見立て) / cautions / sources(label・url・note) / checkedAt。
-- いま detail があるのは: shokz-openfit-2-plus、sony-linkbuds-clip、bose-ultra-open-earbuds-2 の3機種。次の候補: Anker AeroClip 2、Shokz OpenFit Pro、OpenDots 2、Bose Sport Open。
+- いま detail があるのは: shokz-openfit-2-plus、sony-linkbuds-clip、bose-ultra-open-earbuds-2、anker-aeroclip-2 の4機種。次の候補: Shokz OpenFit Pro、OpenDots 2、Bose Sport Open。
 - **根拠のない一文を入れない**(12/9: 「耳かけ型は運動向きと案内される製品が多い」を、確認できていないため削除した)。出典に書けない文は、書かない。
 - 公開時にやること: ①ルート配置 ②/open-ear/ の一覧(ProductCard)に、detailのある機種へのリンクを追加 ③sitemapに /open-ear/<id>/ を追加+lastmod ④OpenFit 2+ の文中の「13機種の中でOpenFit Proに次いで長い」は、機種を増やしたら見直す ⑤表示確認、登録リクエストはフルURLで。
