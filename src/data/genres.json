@@ -405,6 +405,7 @@
       },
       {
         "id": "shokz-openrun-air-2",
+        "amazonAsin": "B0H4L38YMT",
         "name": "Shokz OpenRun Air 2",
         "maker": "Shokz",
         "badge": "軽量モデル",
@@ -458,6 +459,7 @@
       },
       {
         "id": "shokz-openswim-pro",
+        "amazonAsin": "B0CT8M58MK",
         "name": "Shokz OpenSwim Pro",
         "maker": "Shokz",
         "badge": "水泳対応・内蔵メモリ32GB",
