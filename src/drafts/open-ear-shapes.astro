@@ -1,0 +1,112 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+const prods = data.products;
+const val = (p, k) => p.specs[k].value;
+const nums = (list, k) => list.map((p) => val(p, k)).filter((v) => typeof v === 'number');
+const range = (list, k, u) => {
+  const n = nums(list, k);
+  return n.length ? `${Math.min(...n)}〜${Math.max(...n)}${u}` : '確認中';
+};
+const hook = prods.filter((p) => val(p, 'shape') === '耳かけ型');
+const cuff = prods.filter((p) => val(p, 'shape') === 'イヤーカフ型');
+const hookW = hook.filter((p) => typeof val(p, 'weight') === 'number').length;
+const cuffW = cuff.filter((p) => typeof val(p, 'weight') === 'number').length;
+const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof val(p, 'weight') === 'number' ? `${val(p, 'weight')}g` : '確認中');
+const rows = [...hook, ...cuff];
+---
+<Base noFooterBanner title="オープンイヤーイヤホンの形の違い|耳かけ型とイヤーカフ型" description="耳をふさがないオープンイヤーイヤホンは、耳かけ型とイヤーカフ型で、重さや連続再生時間の傾向が変わります。12機種の公式スペックをもとに、2つの形の違いと選び方を整理します。">
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="オープンイヤーイヤホンの形の違い|耳かけ型とイヤーカフ型" lead="つけ方の形で、重さや連続再生時間の傾向が変わります。12機種のデータで比べます。" />
+
+  <p class="meta">更新日 2026-12-09 / 約5分で読めます</p>
+  <p class="note">この記事の要点:このサイトの{prods.length}機種では、耳かけ型は{hook.length}機種、イヤーカフ型は{cuff.length}機種です。片耳の重さは、耳かけ型が{range(hook, 'weight', 'g')}、イヤーカフ型が{range(cuff, 'weight', 'g')}で、イヤーカフ型のほうが軽い傾向です。連続再生時間は、耳かけ型が{range(hook, 'battery', '時間')}、イヤーカフ型が{range(cuff, 'battery', '時間')}です(いずれも本体のみ、公式の表記)。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#what">2つの形とは</a></li>
+      <li><a href="#data">12機種のデータで見る違い</a></li>
+      <li><a href="#table">形ごとの機種一覧</a></li>
+      <li><a href="#note">注意:同じ名前で形の違う製品</a></li>
+      <li><a href="#choose">どちらを選ぶか</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <p>オープンイヤー型は、耳の穴に入れず、耳の近くに置いたスピーカーから、空気を通して音を届けるイヤホンです。方式の違い(骨伝導との違い)は、<a href="/open-ear-vs-bone-conduction/">骨伝導・空気伝導・軟骨伝導の違い</a>で説明しています。この記事では、そのオープンイヤー型の中の、「つけ方の形」の違いを扱います。</p>
+
+  <h2 class="band" id="what">2つの形とは</h2>
+  <ul>
+    <li><strong>耳かけ型:</strong>耳の後ろに掛けるフック(アーム)で支える形です。本体を、耳の穴の近くに置きます。</li>
+    <li><strong>イヤーカフ型:</strong>耳の縁を、アクセサリーの「イヤーカフ」のように挟んで支える形です。耳の後ろに回すフックはありません。</li>
+  </ul>
+  <p>どちらも、耳をふさがない点は同じです。形の分け方は、このサイトの一覧ページでの分類で、メーカーによって呼び方が違うことがあります。</p>
+
+  <h2 class="band" id="data">12機種のデータで見る違い</h2>
+  <p>公式ページで確認できた数値をもとにした、このサイトの{prods.length}機種での傾向です(機種が増えると、変わる可能性があります)。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">比べる点</th><th scope="col">耳かけ型({hook.length}機種)</th><th scope="col">イヤーカフ型({cuff.length}機種)</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">片耳の重さ</th><td>{range(hook, 'weight', 'g')}({hookW}機種で確認)</td><td>{range(cuff, 'weight', 'g')}({cuffW}機種で確認)</td></tr>
+        <tr><th scope="row">連続再生時間(本体のみ)</th><td>{range(hook, 'battery', '時間')}</td><td>{range(cuff, 'battery', '時間')}</td></tr>
+        <tr><th scope="row">防水等級</th><td>{[...new Set(hook.map((p) => val(p, 'waterproof')))].join('、')}</td><td>{[...new Set(cuff.map((p) => val(p, 'waterproof')))].join('、')}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>重さ:</strong>イヤーカフ型のほうが軽い傾向です。Bose 2機種は、公式の表記が「0.01kg」(丸め)で、他機種と比べられないため、範囲には入れていません。</li>
+    <li><strong>連続再生時間:</strong>耳かけ型は、バッテリーを載せやすい形のためか(運営者の推測)、長い機種が多めです。ただし、イヤーカフ型にも10時間の機種があり、形だけでは決まりません。</li>
+    <li><strong>防水:</strong>形による大きな差は、確認できていません。機種ごとの等級を確認してください。</li>
+  </ul>
+
+  <h2 class="band" id="table">形ごとの機種一覧</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">製品</th><th scope="col">形</th><th scope="col">片耳の重さ</th><th scope="col">連続再生</th><th scope="col">防水</th></tr>
+      </thead>
+      <tbody>
+        {rows.map((p) => (
+          <tr><th scope="row">{p.name}</th><td style="white-space:nowrap">{val(p, 'shape')}</td><td>{wcell(p)}</td><td>{val(p, 'battery')}時間</td><td>{val(p, 'waterproof')}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>価格や購入先を含む、製品ごとの詳しい比較は、<a href="/open-ear/">オープンイヤーイヤホンおすすめ{prods.length}選</a>にまとめています。</p>
+
+  <h2 class="band" id="note">注意:同じ名前で形の違う製品</h2>
+  <ul>
+    <li><strong>Bose Sport Open Earbuds:</strong>2026年10月発売の現行モデルは、Bose公式ページで「cuffed band」(耳を挟むバンド)と説明されています。2021〜2023年に販売された旧モデルは、耳に掛ける「earhook」型でした。中古品などで同じ名前を見つけたら、どちらか確認してください。</li>
+    <li><strong>形の呼び方:</strong>メーカーや報道で、「Cアーム型」などの別の呼び方が使われることがあります。このサイトでは、耳を挟んで支える形を、イヤーカフ型にまとめています。</li>
+  </ul>
+
+  <h2 class="band" id="choose">どちらを選ぶか</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>長く聴く、運動で使う人:</strong>連続再生時間が長い機種の多い、耳かけ型から探すと、選びやすいと考えます。</li>
+    <li><strong>軽さや、着けたときの存在感の小ささを重視する人:</strong>イヤーカフ型から探すと、軽い機種が見つかりやすいと考えます。</li>
+    <li><strong>メガネや帽子と使う人:</strong>形で一概には決められません。Boseの公式ページには、Sport Open Earbudsは、ほとんどのメガネ・帽子・ピアスの邪魔にならない場所に装着すると書かれています。ほかの機種は、購入前に公式の案内を確認してください。</li>
+  </ul>
+  <p>耳への合い方には、個人差があります。店頭で試せる機種は、試すことをおすすめします。</p>
+
+  <h2 class="band">使うときの注意</h2>
+  <ul>
+    <li>音量を上げすぎないようにしてください。</li>
+    <li>道路や自転車での使用は、地域の規則や交通ルールを確認してください。</li>
+    <li>聞こえに不安がある場合は、自己判断せず、医師に相談してください。この記事は、聞こえに関する医療的な助言ではありません。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-09)</h2>
+  <ul class="sources">
+    <li><a href="/open-ear/">このサイトの一覧(オープンイヤーイヤホンおすすめ12選)</a>:各機種の形・重さ・連続再生・防水。出典は、Anker・Shokz・ソニー・Boseの各公式ページ(一覧ページの出典欄を参照)</li>
+    <li><a href="https://www.bose.com/p/open-earbuds/bose-open-earbuds/SPORTOPN26-HEADPHONEOPN-BLK-WW.html" target="_blank" rel="noopener nofollow">Bose公式ページ(Sport Open Earbuds、米国)</a>:「cuffed band」、メガネ・帽子との併用に関する案内</li>
+    <li><a href="https://support.bose.com/s/article/sportopn-headphoneopn-wearing-and-adjusting-your-earbuds---ka08c000001brkkaai" target="_blank" rel="noopener nofollow">Boseサポート(旧Sport Open Earbudsの装着方法)</a>:2021〜2023年販売の旧モデルが、耳に掛けるearhook型であること</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202609/18/65999.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年9月18日)</a>:Bose Sport Open Earbudsを含む、イヤーカフ型2機種の発表</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>
