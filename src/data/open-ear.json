@@ -485,7 +485,13 @@
         "url": "https://www.sony.jp/headphone/products/LinkBuds_Open/spec.html",
         "checkedAt": "2026-12-09"
       },
-      "amazonSearch": "Sony LinkBuds Open"
+      "amazonSearch": "Sony LinkBuds Open",
+      "link": {
+        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4548736156470.html",
+        "label": "Yahoo!ショッピングで見る(コジマ)",
+        "ad": true,
+        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
+      }
     },
     {
       "id": "bose-sport-open-earbuds",
