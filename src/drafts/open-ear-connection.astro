@@ -1,0 +1,109 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+// 接続と充電の情報(2026-12-10確認)。open-ear.json にない項目なので、ここに持つ。出典は下の出典欄。
+// null は「確認できていない」。ov: true は、海外の公式ページの情報。
+const info = {
+  'soundcore-c50i': { codec: 'SBC / AAC / LDAC', mp: true, wl: null, quick: null },
+  'soundcore-aerofit-2': { codec: 'SBC / AAC / LDAC', mp: true, wl: '対応', quick: '10分で最大4時間' },
+  'soundcore-aeroclip': { codec: 'SBC / AAC / LDAC', mp: true, wl: null, quick: '10分で最大3時間' },
+  'shokz-opendots-air': { codec: 'SBC / AAC', mp: true, wl: '非対応', quick: '10分で約2時間' },
+  'shokz-openfit-air-2': { codec: 'SBC / AAC', mp: true, wl: '米国の公式には記載あり(日本の情報では未確認)', quick: '10分で最大3時間' },
+  'anker-aeroclip-2': { codec: 'SBC / AAC / LDAC', mp: true, wl: '対応', quick: '10分で3時間' },
+  'soundcore-aerofit-2-pro': { codec: 'SBC / AAC / LDAC', mp: true, wl: '対応', quick: null },
+  'sony-linkbuds-clip': { codec: 'SBC / AAC(海外の公式)', mp: true, mpNote: '(海外の公式)', wl: null, quick: '3分で約1時間' },
+  'shokz-openfit-2-plus': { codec: 'SBC / AAC', mp: true, wl: '対応', quick: '10分で約2時間' },
+  'bose-sport-open-earbuds': { codec: null, mp: true, mpNote: '(海外の公式)', wl: null, quick: '10分で最大1.8時間(海外の公式)' },
+  'shokz-opendots-2': { codec: 'SBC / AAC', mp: true, wl: '対応', quick: '5分で約2時間' },
+  'bose-ultra-open-earbuds-2': { codec: 'SBC / AAC / aptX Adaptive(対応するAndroid)', mp: true, wl: '対応', quick: null },
+  'shokz-openfit-pro': { codec: null, mp: true, wl: '対応', quick: '10分で最大4時間' },
+};
+const NA = '確認できていない';
+const prods = [...data.products].sort((a, b) => a.listPrice.amount - b.listPrice.amount);
+const get = (p) => info[p.id] || { codec: null, mp: null, wl: null, quick: null };
+const names = (list) => list.map((p) => p.name).join('、');
+const mp = prods.filter((p) => get(p).mp);
+const ldac = prods.filter((p) => (get(p).codec || '').includes('LDAC'));
+const wl = prods.filter((p) => get(p).wl === '対応');
+---
+<Base noFooterBanner title="オープンイヤーイヤホンのマルチポイント・LDAC・ワイヤレス充電を比べる" description={`オープンイヤーイヤホン${prods.length}機種の、マルチポイント(2台同時接続)、コーデック(LDACなど)、ワイヤレス充電、急速充電を、確認できた情報で比べます。`}>
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="マルチポイント・LDAC・ワイヤレス充電を比べる" lead="スペック表では見落としやすい、接続と充電の違いを整理します。" />
+
+  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="note">この記事の要点:このサイトの{prods.length}機種のうち、マルチポイントを確認できたのは{mp.length}機種、LDAC対応を確認できたのは{ldac.length}機種、ワイヤレス充電への対応を確認できたのは{wl.length}機種です(2026年12月10日時点)。「確認できていない」は、非対応という意味ではありません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#words">言葉の意味</a></li>
+      <li><a href="#table">比較表</a></li>
+      <li><a href="#mp">2台につないで使いたい人</a></li>
+      <li><a href="#ldac">LDACを使いたい人</a></li>
+      <li><a href="#charge">充電の手間を減らしたい人</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="words">言葉の意味</h2>
+  <ul>
+    <li><strong>マルチポイント:</strong>1つのイヤホンを、2台の機器(スマートフォンとパソコンなど)に同時に接続できる機能です。</li>
+    <li><strong>コーデック:</strong>Bluetoothで音を送るときの圧縮の方式です。SBC、AAC、LDAC、aptX Adaptiveなどがあります。使うには、イヤホンだけでなく、接続する機器の側の対応も必要です。</li>
+    <li><strong>ワイヤレス充電:</strong>充電ケースを、充電台に置いて充電する方式です。充電台は、別に用意する場合があります。</li>
+    <li><strong>急速充電:</strong>短い時間の充電で、ある程度の時間を再生できる機能です。時間は、各社の条件での値です。</li>
+  </ul>
+
+  <h2 class="band" id="table">比較表</h2>
+  <p>定価の安い順です。急速充電は「充電時間で再生できる時間」を表します。</p>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="接続と充電の比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">製品</th><th scope="col">マルチポイント</th><th scope="col">コーデック</th><th scope="col">ワイヤレス充電</th><th scope="col">急速充電</th></tr>
+      </thead>
+      <tbody>
+        {prods.map((p) => {
+          const i = get(p);
+          return (
+            <tr><th scope="row">{p.name}</th><td>{i.mp ? `対応${i.mpNote || ''}` : NA}</td><td>{i.codec || NA}</td><td>{i.wl || NA}</td><td>{i.quick || NA}</td></tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="mp">2台につないで使いたい人</h2>
+  <p>パソコンで会議をしながら、スマートフォンの着信にも出たい場合などに役立ちます。今回確認した範囲では、{mp.length === prods.length ? 'このサイトの全機種' : `${mp.length}機種`}で対応の案内がありました。ただし、使い始めるときにアプリなどで設定が必要かは、機種によって違います。たとえば、Anker公式の資料では、AeroFit 2とAeroFit 2 Proは初期状態でオンと案内されています。Shokz OpenFit ProとOpenFit Air 2は、Shokzアプリで利用・設定すると案内されています。</p>
+
+  <h2 class="band" id="ldac">LDACを使いたい人</h2>
+  <p>LDACへの対応を確認できたのは、{names(ldac)}です。接続するスマートフォンなどがLDACに対応しているかも、確認してください。コーデックだけで音の良し悪しが決まるわけではないため、この記事では音質の順位は付けません。</p>
+  <p>LDACとマルチポイントを同時に使えるかは、条件が製品ごとに違う可能性があり、当サイトでは機種ごとに確認できていません。必要な人は、取扱説明書や公式の案内を確認してください。</p>
+
+  <h2 class="band" id="charge">充電の手間を減らしたい人</h2>
+  <p>ワイヤレス充電への対応を確認できたのは、{names(wl)}です。急速充電の数値は、各社の測定条件が違うため、細かい差は比べすぎないほうがよいと考えます(運営者の見立て)。連続再生時間は、<a href="/open-ear/">一覧ページ</a>で比べられます。</p>
+
+  <h2 class="band">使うときの注意</h2>
+  <ul>
+    <li>機能は、ファームウェア(本体のソフトウェア)の更新やアプリの変更で、変わる場合があります。</li>
+    <li>ぬれた状態で充電しないでください。</li>
+    <li>音量を上げすぎないようにしてください。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li>Soundcore C50i:<a href="https://av.watch.impress.co.jp/docs/news/2086678.html" target="_blank" rel="noopener nofollow">AV Watch(2026年2月18日)</a></li>
+    <li>Soundcore AeroFit 2:<a href="https://www.phileweb.com/news/d-av/202410/03/61244.html" target="_blank" rel="noopener nofollow">PHILE WEB(2024年10月3日)</a>、<a href="https://www.ankerjapan.com/blogs/faq/soundcore-aerofit-2" target="_blank" rel="noopener nofollow">Anker公式FAQ</a></li>
+    <li>Soundcore AeroClip:<a href="https://www.phileweb.com/sp/news/d-av/202504/23/62522.html" target="_blank" rel="noopener nofollow">PHILE WEB(2025年4月23日)</a>、<a href="https://realsound.jp/tech/2025/05/post-2028515.html" target="_blank" rel="noopener nofollow">Real Sound(2025年5月23日、急速充電)</a></li>
+    <li>Shokz OpenDots Air・OpenDots 2:<a href="https://www.phileweb.com/sp/news/d-av/202606/04/65261.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年6月4日)</a></li>
+    <li>Shokz OpenFit Air 2:<a href="https://k-tai.watch.impress.co.jp/docs/news/2141327.html" target="_blank" rel="noopener nofollow">ケータイ Watch(2026年9月16日)</a>、<a href="https://shokz.com/products/openfit-air-2" target="_blank" rel="noopener nofollow">Shokz公式(米国、ワイヤレス充電。海外の公式ページで、日本の仕様とは異なる場合があります)</a></li>
+    <li>Anker AeroClip 2:<a href="https://www.ankerjapan.com/pages/aeroclip-2" target="_blank" rel="noopener nofollow">Anker公式(特長)</a></li>
+    <li>Soundcore AeroFit 2 Pro:<a href="https://prtimes.jp/main/html/rd/p/000000649.000016775.html" target="_blank" rel="noopener nofollow">Anker Japanの発表</a>、<a href="https://lp.ankerjapan.com/hubfs/aoos/manual/A3875Manual.pdf" target="_blank" rel="noopener nofollow">取扱説明書</a></li>
+    <li>Sony LinkBuds Clip:<a href="https://www.sony.jp/headphone/special/LinkBuds_Clip/" target="_blank" rel="noopener nofollow">ソニー公式(急速充電)</a>、<a href="https://www.sony.co.uk/headphones/products/linkbuds-clip/spec" target="_blank" rel="noopener nofollow">ソニー公式(英国の仕様表。海外の公式ページで、日本の仕様とは異なる場合があります)</a></li>
+    <li>Shokz OpenFit 2+:<a href="https://jp.shokz.com/products/openfit2plus" target="_blank" rel="noopener nofollow">Shokz日本公式</a></li>
+    <li>Bose Sport Open Earbuds:<a href="https://www.bose.com/p/open-earbuds/bose-open-earbuds/SPORTOPN26-HEADPHONEOPN-BLK-WW.html" target="_blank" rel="noopener nofollow">Bose公式(米国。海外の公式ページで、日本の仕様とは異なる場合があります)</a></li>
+    <li>Bose Ultra Open Earbuds 第2世代:<a href="https://www.phileweb.com/sp/news/d-av/202609/18/65999.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年9月18日)</a></li>
+    <li>Shokz OpenFit Pro:<a href="https://prtimes.jp/main/html/rd/p/000000617.000036256.html" target="_blank" rel="noopener nofollow">Shokzの発表(2026年4月22日)</a>、<a href="https://news.mynavi.jp/article/20260406-4304592/" target="_blank" rel="noopener nofollow">マイナビニュース(ワイヤレス充電)</a></li>
+    <li>OpenDots 2のコーデック:<a href="https://www.e-earphone.jp/products/737963" target="_blank" rel="noopener nofollow">e☆イヤホン(販売店の商品ページ)</a></li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。実際に接続して確かめた結果ではありません。</p>
+</Base>

@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+// 通話マイクの案内(2026-12-10確認)。open-ear.json にない項目なので、ここに持つ。出典は下の出典欄。
+// talk は、通話時間の案内を確認できた機種だけ。
+const info = {
+  'soundcore-c50i': { mic: '2つのマイクと、AIによるノイズリダクション' },
+  'soundcore-aerofit-2': { mic: '通話向けのノイズリダクション機能(マイクの数は未確認)' },
+  'soundcore-aeroclip': { mic: '4つのマイクと、AIノイズ低減' },
+  'shokz-opendots-air': { mic: '片側2つのマイクと、AIノイズリダクション' },
+  'shokz-openfit-air-2': { mic: 'デュアルマイクと、AIノイズリダクション', talk: '最大6時間(ケース併用25時間)' },
+  'anker-aeroclip-2': { mic: '4つのマイクと骨伝導センサー2基、AIチップ' },
+  'soundcore-aerofit-2-pro': { mic: 'AIノイズリダクション(マイクの数は未確認)' },
+  'sony-linkbuds-clip': { mic: 'デュアルマイクとAIによる信号処理(海外の公式。日本の仕様とは異なる場合があります)' },
+  'shokz-openfit-2-plus': { mic: '4つのビームフォーミングマイクと、AIノイズキャンセリング', talk: '最長8時間(ケース併用36時間)' },
+  'bose-sport-open-earbuds': { mic: '音声分離技術「Bose SpeechClarity」(マイクの数は未確認)' },
+  'shokz-opendots-2': { mic: '空気伝導マイク2基と骨伝導マイク1基、AIノイズリダクション' },
+  'bose-ultra-open-earbuds-2': { mic: '音声分離技術「Bose SpeechClarity」(マイクの数は未確認)' },
+  'shokz-openfit-pro': { mic: 'トリプルマイクアレイと、AI認識技術' },
+};
+const NA = '確認できていない';
+const prods = [...data.products].sort((a, b) => a.listPrice.amount - b.listPrice.amount);
+const get = (p) => info[p.id] || {};
+const bone = prods.filter((p) => (get(p).mic || '').includes('骨伝導'));
+const talk = prods.filter((p) => get(p).talk);
+const names = (list) => list.map((p) => p.name).join('、');
+---
+<Base noFooterBanner title="オープンイヤーイヤホンで通話・会議|マイクの案内を比べる" description={`オープンイヤーイヤホンを通話やオンライン会議に使う人向けに、${prods.length}機種の通話マイクとノイズ対策の案内を、確認できた情報でまとめます。`}>
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="オープンイヤーで通話・会議|マイクの案内を比べる" lead="聞こえやすさとは別に、自分の声がどう届くかを確認します。" />
+
+  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="note">この記事の要点:通話に使うなら、「マイクとノイズ対策の案内」「2台同時接続」「通話時間」を確認します。この記事は各社の案内をまとめたもので、<strong>通話の聞こえ方を実際に比べた結果ではありません</strong>。順位は付けません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#why">イヤホンの聞こえやすさと、声の届き方は別</a></li>
+      <li><a href="#table">マイクの案内の一覧</a></li>
+      <li><a href="#point">確認したい3つの点</a></li>
+      <li><a href="#choose">使い方別の考え方</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="why">聞こえやすさと、声の届き方は別</h2>
+  <p>イヤホンから聞こえる音の良さと、相手に自分の声がきれいに届くかは、別の部品と処理で決まります。オープンイヤー型は耳をふさがないので、自分の声や周りの音が聞こえやすい一方、周囲が騒がしい場所では、相手の声が聞き取りにくくなることがあります。</p>
+
+  <h2 class="band" id="table">マイクの案内の一覧</h2>
+  <p>定価の安い順です。マイクの数は、情報源によって「片側」と「合計」の書き方が違うため、数の大小で比べないでください。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">製品</th><th scope="col">マイクとノイズ対策の案内</th><th scope="col">通話時間</th></tr></thead>
+      <tbody>
+        {prods.map((p) => (
+          <tr><th scope="row">{p.name}</th><td>{get(p).mic || NA}</td><td>{get(p).talk || NA}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="point">確認したい3つの点</h2>
+  <h3>1. マイクとノイズ対策</h3>
+  <p>各社は、AIによるノイズ低減などを案内しています。今回確認した範囲で、骨の振動を拾う仕組み(骨伝導のマイクやセンサー)の案内があったのは、{names(bone)}です。仕組みの違いが、実際の聞こえ方にどう影響するかは、当サイトでは確認できていません。</p>
+  <h3>2. 2台同時接続(マルチポイント)</h3>
+  <p>パソコンの会議と、スマートフォンの電話の両方に使う人は、2台に同時接続できると便利です。</p>
+  <h3>3. 通話時間</h3>
+  <p>通話時の時間は、音楽の再生時間と違うことがあります。通話時間の案内を確認できたのは、{names(talk)}です。ほかの機種は、公式の仕様で確認してください。長い会議が続く人は、とくに注意してください。</p>
+
+  <h2 class="band" id="choose">使い方別の考え方</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>在宅の短い通話が中心:</strong>通話性能だけで高い機種を選ばず、音楽用も含めた使いやすさで選んでもよいと考えます。</li>
+    <li><strong>大事な会議が多い:</strong>返品の条件を確認して、自分の環境で相手に聞こえ方を尋ねるのが確実です。心配な場合は、会議用のマイクやヘッドセットの併用も考えてください。</li>
+    <li><strong>屋外や騒がしい場所で電話する:</strong>ノイズ対策の案内がある機種でも、環境によって聞こえ方は変わります。道路では、会話に気を取られないように注意してください。</li>
+  </ul>
+  <p>口元に伸びるマイク(ブームマイク)が必要な人は、骨伝導の記事ですが、<a href="/online-meeting/">会議・在宅で使う骨伝導の選び方</a>も参考になります。製品の紹介は、<a href="/open-ear/">オープンイヤーイヤホンおすすめ{prods.length}選</a>をご覧ください。</p>
+
+  <h2 class="band">使うときの注意</h2>
+  <ul>
+    <li>周りに人がいる場所では、通話の内容や、漏れる相手の声に注意してください。</li>
+    <li>音量を上げすぎないようにしてください。</li>
+    <li>運転中などの使用は、地域の規則や交通ルールを確認してください。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li>Soundcore C50i:<a href="https://av.watch.impress.co.jp/docs/news/2086678.html" target="_blank" rel="noopener nofollow">AV Watch(2026年2月18日)</a></li>
+    <li>Soundcore AeroFit 2:<a href="https://www.phileweb.com/news/d-av/202410/03/61244.html" target="_blank" rel="noopener nofollow">PHILE WEB(2024年10月3日)</a></li>
+    <li>Soundcore AeroClip:<a href="https://www.phileweb.com/sp/news/d-av/202504/23/62522.html" target="_blank" rel="noopener nofollow">PHILE WEB(2025年4月23日)</a></li>
+    <li>Shokz OpenDots Air・OpenDots 2:<a href="https://www.phileweb.com/sp/news/d-av/202606/04/65261.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年6月4日)</a></li>
+    <li>Shokz OpenDots 2のAIノイズリダクション:<a href="https://news.livedoor.com/article/detail/31480795/" target="_blank" rel="noopener nofollow">livedoorニュース</a></li>
+    <li>Shokz OpenFit Air 2:<a href="https://www.e-earphone.jp/collections/vendors/products/776452" target="_blank" rel="noopener nofollow">e☆イヤホン(販売店の商品ページ)</a></li>
+    <li>Anker AeroClip 2:<a href="https://www.ankerjapan.com/pages/aeroclip-2" target="_blank" rel="noopener nofollow">Anker公式(特長)</a></li>
+    <li>Soundcore AeroFit 2 Pro:<a href="https://prtimes.jp/main/html/rd/p/000000649.000016775.html" target="_blank" rel="noopener nofollow">Anker Japanの発表</a></li>
+    <li>Sony LinkBuds Clip:<a href="https://www.sony.com.tw/en/headphones/products/linkbuds-clip/features2" target="_blank" rel="noopener nofollow">ソニー公式(台湾、英語。海外の公式ページ)</a></li>
+    <li>Shokz OpenFit 2+:<a href="https://jp.shokz.com/products/openfit2plus" target="_blank" rel="noopener nofollow">Shokz日本公式</a></li>
+    <li>Bose Sport Open Earbuds・Ultra Open Earbuds 第2世代:<a href="https://www.phileweb.com/sp/news/d-av/202609/18/65999.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年9月18日)</a></li>
+    <li>Shokz OpenFit Pro:<a href="https://www.phileweb.com/news/d-av/202604/06/64888.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年4月6日)</a></li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>

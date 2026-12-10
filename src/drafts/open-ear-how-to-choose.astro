@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+const prods = [...data.products].sort((a, b) => a.listPrice.amount - b.listPrice.amount);
+const val = (p, k) => p.specs[k].value;
+const nums = (list, k) => list.map((p) => val(p, k)).filter((v) => typeof v === 'number');
+const maxOf = (k) => Math.max(...nums(prods, k));
+const minOf = (k) => Math.min(...nums(prods, k));
+const names = (list) => list.map((p) => p.name).join('、');
+const longest = prods.filter((p) => val(p, 'battery') === maxOf('battery'));
+const shortest = prods.filter((p) => val(p, 'battery') === minOf('battery'));
+const lightest = prods.filter((p) => val(p, 'weight') === minOf('weight'));
+const heaviest = prods.filter((p) => val(p, 'weight') === maxOf('weight'));
+const weighed = nums(prods, 'weight').length;
+const hook = prods.filter((p) => val(p, 'shape') === '耳かけ型');
+const cuff = prods.filter((p) => val(p, 'shape') === 'イヤーカフ型');
+const grades = ['IP57', 'IP55', 'IP54', 'IPX4'];
+const byGrade = grades.map((g) => ({ g, list: prods.filter((p) => val(p, 'waterproof') === g) }));
+const under20k = prods.filter((p) => p.listPrice.amount < 20000);
+const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof val(p, 'weight') === 'number' ? `${val(p, 'weight')}g` : '確認中');
+---
+<Base noFooterBanner title="オープンイヤーイヤホンの選び方5つ|形・重さ・防水・電池・通話" description={`耳をふさがないオープンイヤーイヤホンを選ぶときに確認したい5つの点を整理します。形、重さ、防水等級、連続再生時間、通話マイクを、${prods.length}機種の確認済みの情報で比べます。`}>
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="オープンイヤーイヤホンの選び方5つ" lead="形・重さ・防水・電池・通話の順に、確認済みの情報で絞り込みます。" />
+
+  <p class="meta">更新日 2026-12-10 / 約6分で読めます</p>
+  <p class="note">この記事の要点:確認したいのは、「形」「重さ」「防水等級」「連続再生時間」「通話マイク」の5つです。全部を満たす機種を探すより、自分が譲れない点を1〜2個決めて絞り込むと、選びやすくなります(運営者の見立て)。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#shape">1. 形(耳かけ型・イヤーカフ型)</a></li>
+      <li><a href="#weight">2. 重さ</a></li>
+      <li><a href="#water">3. 防水等級</a></li>
+      <li><a href="#battery">4. 連続再生時間</a></li>
+      <li><a href="#mic">5. 通話マイク</a></li>
+      <li><a href="#table">{prods.length}機種の一覧</a></li>
+      <li><a href="#flow">迷ったときの絞り込み方</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <p>オープンイヤー型は、耳の穴に入れず、耳の近くのスピーカーから、空気を通して音を届けるイヤホンです。骨伝導との違いは、<a href="/open-ear-vs-bone-conduction/">骨伝導・空気伝導・軟骨伝導の違い</a>で説明しています。</p>
+
+  <h2 class="band" id="shape">1. 形:耳かけ型か、イヤーカフ型か</h2>
+  <p>最初に決めやすいのが形です。このサイトの{prods.length}機種は、耳の後ろにフックを掛ける<strong>耳かけ型</strong>が{hook.length}機種、耳の縁を挟む<strong>イヤーカフ型</strong>が{cuff.length}機種です。重さや連続再生時間の傾向は、<a href="/open-ear-shapes/">耳かけ型とイヤーカフ型の違い</a>にまとめています。</p>
+  <p>耳への合い方には個人差があり、数値では分かりません。店頭で試せる場合は、試すのが確実です。</p>
+
+  <h2 class="band" id="weight">2. 重さ</h2>
+  <p>片耳の重さを公式の表記などで確認できた{weighed}機種では、最も軽いのが{names(lightest)}({minOf('weight')}g)、最も重いのが{names(heaviest)}({maxOf('weight')}g)です。Boseの2機種は、日本の公式表記が「0.01kg」(丸め)のため、比較から外しています。</p>
+
+  <h2 class="band" id="water">3. 防水等級</h2>
+  <p>汗や雨の中で使うなら、確認しておきたい点です。「IP」のあとの2つの数字は、1つ目が防塵、2つ目が防水を表し、「X」は表示なしを意味します。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">等級</th><th scope="col">このサイトの該当機種(イヤホン本体)</th></tr></thead>
+      <tbody>
+        {byGrade.filter((x) => x.list.length > 0).map((x) => (
+          <tr><th scope="row">{x.g}</th><td>{names(x.list)}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>表の等級は、イヤホン本体の値です。充電ケースは、防水ではない製品や、本体より低い等級の製品があります。たとえば、Soundcore C50i、Shokz OpenDots Air、Shokz OpenFit 2+のケースは、防水ではないと案内されています。Shokz OpenFit Air 2とOpenDots 2のケースは、IP54とされています。Soundcore AeroClipは、現在のAnker公式ページではIP55ですが、2025年4月の発売時の報道ではIPX4とされていました。</p>
+
+  <h2 class="band" id="battery">4. 連続再生時間</h2>
+  <p>充電せずに続けて聞ける時間です。この記事の表は、ケースでの充電を含まない、イヤホン本体のみの値です。最長は{names(longest)}({maxOf('battery')}時間)、最短は{names(shortest)}({minOf('battery')}時間)です。</p>
+  <ul>
+    <li><strong>見方:</strong>「1回に続けて使う時間」が、本体のみの時間に収まるかを確認します。収まらない場合は、途中でケースに戻して充電する必要があります。</li>
+    <li><strong>条件に注意:</strong>機能の使い方で変わる機種があります。OpenFit Proの12時間は、ノイズを抑える「フォーカスモード」がオフの値で、オンでは約6時間です。AeroFit 2 Proの7時間はオープンイヤーで使う場合で、インナーイヤーでは5時間です。Bose Sport Open Earbudsの7時間は、自動音量調節を使うと3.9時間です(海外の公式ページ。日本の仕様とは異なる場合があります)。</li>
+  </ul>
+
+  <h2 class="band" id="mic">5. 通話マイク</h2>
+  <p>通話やオンライン会議にも使うなら、マイクの案内を確認します。マイクの数や、ノイズを抑える仕組みは機種ごとに違いますが、<strong>数が多いほど相手に聞こえやすいとは、この記事では判断できません</strong>。各社の説明は条件や測り方がそろっておらず、当サイトは実機で比べていないためです。</p>
+  <p>大事な会議に使う場合は、購入前に返品の条件を確認し、手元の環境で聞こえ方を確かめると安心です(運営者の見立て)。</p>
+
+  <h2 class="band" id="table">{prods.length}機種の一覧</h2>
+  <p>定価の安い順です。出典は<a href="/open-ear/">一覧ページ</a>に記載しています。</p>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="オープンイヤーの比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">製品</th><th scope="col">定価</th><th scope="col">形</th><th scope="col">片耳の重さ</th><th scope="col">防水</th><th scope="col">連続再生</th></tr>
+      </thead>
+      <tbody>
+        {prods.map((p) => (
+          <tr><th scope="row">{p.name}</th><td>{p.listPrice.amount.toLocaleString('ja-JP')}円</td><td style="white-space:nowrap">{val(p, 'shape')}</td><td>{wcell(p)}</td><td>{val(p, 'waterproof')}</td><td>{val(p, 'battery')}時間</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="flow">迷ったときの絞り込み方</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ol>
+    <li><strong>予算を決める。</strong>定価2万円未満は{under20k.length}機種です({names(under20k)})。</li>
+    <li><strong>使う場面から、譲れない点を選ぶ。</strong>屋外の運動なら防水、長時間の作業なら連続再生、会議が多いなら通話マイクと、2台接続(マルチポイント)を先に確認します。</li>
+    <li><strong>残った候補を、形と重さで比べる。</strong>耳に合うかは個人差があるため、最後は試着や返品条件で確かめます。</li>
+  </ol>
+  <p>製品ごとの紹介は、<a href="/open-ear/">オープンイヤーイヤホンおすすめ{prods.length}選</a>をご覧ください。</p>
+
+  <h2 class="band">使うときの注意</h2>
+  <ul>
+    <li>音量を上げすぎないようにしてください。</li>
+    <li>道路や自転車での使用は、地域の規則や交通ルールを確認してください。耳をふさがないことは、使ってよいことを意味しません。<a href="/bicycle-earphone/">自転車とイヤホン</a>も参考にしてください。</li>
+    <li>聞こえに不安がある場合は、自己判断せず、医師に相談してください。この記事は、聞こえに関する医療的な助言ではありません。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li><a href="/open-ear/">このサイトの一覧(オープンイヤーイヤホン)</a>:各機種の定価・形・重さ・連続再生・防水。出典は、一覧ページの出典欄を参照</li>
+    <li><a href="https://www.shimamura.co.jp/update/?p=5679" target="_blank" rel="noopener nofollow">島村楽器:IPコード(保護等級)とは</a>:IPコードの読み方</li>
+    <li><a href="https://www.e-earphone.jp/products/750822" target="_blank" rel="noopener nofollow">e☆イヤホン:Soundcore C50i</a>:充電ケースが防水でないこと(販売店の商品ページ)</li>
+    <li><a href="https://www.e-earphone.jp/products/737990" target="_blank" rel="noopener nofollow">e☆イヤホン:Shokz OpenDots Air</a>:充電ケースが非防水であること(販売店の商品ページ)</li>
+    <li><a href="https://jp.shokz.com/products/openfit2plus" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFit 2+</a>:充電ケースが非防水であること</li>
+    <li><a href="https://www.e-earphone.jp/collections/vendors/products/776452" target="_blank" rel="noopener nofollow">e☆イヤホン:Shokz OpenFit Air 2</a>:ケースのIP54(販売店の商品ページ)</li>
+    <li><a href="https://www.e-earphone.jp/products/737963" target="_blank" rel="noopener nofollow">e☆イヤホン:Shokz OpenDots 2</a>:ケースのIP54(販売店の商品ページ)</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202504/23/62522.html" target="_blank" rel="noopener nofollow">PHILE WEB(2025年4月23日)</a>:AeroClipの発売時の防水表記(IPX4)</li>
+    <li><a href="https://www.ankerjapan.com/pages/soundcore-aerofit2" target="_blank" rel="noopener nofollow">Anker公式:オープンイヤーシリーズ</a>:AeroClipの現在の防水表記(IP55)</li>
+    <li><a href="https://www.phileweb.com/news/d-av/202604/06/64888.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年4月6日)</a>:OpenFit Proのフォーカスモードと再生時間</li>
+    <li><a href="https://prtimes.jp/main/html/rd/p/000000649.000016775.html" target="_blank" rel="noopener nofollow">Anker Japanの発表(AeroFit 2 Pro)</a>:オープンイヤーとインナーイヤーの再生時間</li>
+    <li><a href="https://www.bose.com/p/open-earbuds/bose-open-earbuds/SPORTOPN26-HEADPHONEOPN-BLK-WW.html" target="_blank" rel="noopener nofollow">Bose公式ページ(Sport Open Earbuds、米国)</a>:自動音量調節を使う場合の再生時間(海外の公式ページ)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>
