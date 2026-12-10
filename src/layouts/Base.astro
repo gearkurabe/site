@@ -95,6 +95,10 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .hero--photo .eyebrow { color: #f5b942; }
       .hero--photo .hero-lead { color: #c9cdd1; }
       .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+      /* 2つのボタンを同じ幅で横に並べ、入りきらない文字は区切りで折り返す */
+      .hero-actions--pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 32rem; }
+      .hero-actions--pair .btn { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; text-align: center; padding-left: 8px; padding-right: 8px; line-height: 1.5; }
+      .hero-actions--pair .btn span { display: inline-block; }
       .hero--photo .btn { background: #f5b942; border-color: #f5b942; color: #1a1304; }
       .hero--photo .btn:hover { background: #ffffff; border-color: #ffffff; color: #111111; }
 
