@@ -11,12 +11,9 @@
 ## open-ear-exercise.astro(12/10公開済み。src/pages/ へ移動、sitemap・/open-ear/ と /exercise/ から内部リンク)
 - 「片耳5〜12g台が中心」は現データの範囲(5.5〜12.3g)。機種を追加したら見直す。AeroClipの防水の注記も、公式の表記が確認できたら見直す。
 
-## open-ear-model.astro(12/9作成、未公開)— オープンイヤーの個別機種ページの型
-- 公開時: src/pages/open-ear/[id].astro として置く(importのパスは、その置き場所に合わせてある)。/open-ear/<id>/ のURLになる。
-- **p.detail(open-ear.json の各機種に追加)がある機種だけ、ページを作る**。確認できた情報が少ない機種は、薄いページにしない。detail の項目: summary / features(公式で確認できたこと) / forWhom(運営者の見立て) / cautions / sources(label・url・note) / checkedAt。
-- **detail は13機種すべてにある**(12/10に、AeroFit 2 Pro、AeroFit 2、OpenDots Air、OpenFit Air 2、C50i、旧AeroClipを追加)。公開は、1日1〜2機種ずつ。
-- **根拠のない一文を入れない**(12/9: 「耳かけ型は運動向きと案内される製品が多い」を、確認できていないため削除した)。出典に書けない文は、書かない。
-- 公開時にやること: ①ルート配置 ②/open-ear/ の一覧(ProductCard)に、detailのある機種へのリンクを追加 ③sitemapに /open-ear/<id>/ を追加+lastmod ④OpenFit 2+ の文中の「13機種の中でOpenFit Proに次いで長い」は、機種を増やしたら見直す ⑤表示確認、登録リクエストはフルURLで。
+## 機種ページ src/pages/open-ear/[id].astro(12/10に13機種を一括公開)
+- detail がある機種だけページになる。一覧のカードから自動でリンク。機種を追加したら、sitemap に /open-ear/<id>/ を足して `python3 scripts/sitemap_lastmod.py`。
+- 順位の文(「13機種の中で」など)は、機種を増やしたら見直す。根拠のない一文は入れない。
 
 ## 12/10に追加した記事の下書き(4本、未公開)
 共通の公開手順: ①src/pages/ へ移動 ②public/sitemap.xml にURL追加 → `python3 scripts/sitemap_lastmod.py` ③内部リンク ④公開後にブラウザで表示確認 ⑤登録リクエストはフルURLで。内部リンクは公開済みページにだけ張ってある(下書きどうしのリンクは、両方を公開してから足す)。1日1本程度。
@@ -46,7 +43,6 @@
 
 ## 12/10に分かった確認事項(公開前に直す・見直す)
 - **Soundcore AeroClipの防水**: 一覧のデータはIP55(Anker公式、12/9確認。12/10もシリーズページの表とアイコンでIP55)。2025年4月の発売時の報道(PHILE WEB、ケータイ Watch、Real Sound)はIPX4。理由は未確認。機種ページと選び方の記事には、食い違いを書いてある。
-- **OpenDots 2の detail の注意点**「通話用マイクの仕様は確認できていません」は古い。PHILE WEB(2026/6/4)に、空気伝導マイク2基+骨伝導マイク1基の記載がある。機種ページ公開前に直す(12/10は、detailの追加のみの指示だったので未修正)。
 - **OpenFit Air 2の価格**: PHILE WEBは19,800円、ケータイ WatchとReal Sound、e☆イヤホンは19,880円。一覧は19,880円のまま。
 - 12/10の実行では、Anker公式の商品ページ(/products/…)とShokz日本公式のガイドは、許可の確認に応答がなく開けなかった。新しい機種の detail の特徴は、メーカー発表・公式FAQ・取扱説明書・販売店・報道が出典。基本スペックの出典(`specSource`)は12/9の確認のまま。
 - この環境ではビルドできない。TypeScriptで簡易的にHTML化して構文と表示値を確認しただけなので、公開後の表示確認は必須。

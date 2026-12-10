@@ -32,6 +32,11 @@ def lastmod(path):
     if len(segs) == 2 and segs[0] == 'bone-conduction' and segs[1] in products:
         ds = [d for d in (max_dates(products[segs[1]]), max_dates(details.get(segs[1], {}))) if d]
         return max(ds) if ds else None
+    if len(segs) == 2 and segs[0] == 'open-ear':
+        op = json.loads((root / 'src/data/open-ear.json').read_text(encoding='utf-8'))
+        for p in op['products']:
+            if p['id'] == segs[1] and p.get('detail'):
+                return p['detail']['checkedAt']
     cands = []
     if not segs: cands = ['src/pages/index.astro']
     elif len(segs) == 1 and segs[0] == 'bone-conduction': cands = ['src/pages/[genre]/index.astro']

@@ -73,6 +73,7 @@ const chips = specs
       ))}
     </ul>
     {genre && <p class="card-more"><a href={`/${genre}/${p.id}/`}>{p.name}のスペックと特徴を見る</a></p>}
+    {!genre && p.detail && <p class="card-more"><a href={`/open-ear/${p.id}/`}>{p.name}のスペックと特徴を見る</a></p>}
     <div class="card-bottom">
       <div class="price">
         {p.referencePrice

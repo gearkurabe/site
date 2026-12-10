@@ -1,5 +1,5 @@
 ---
-// 公開時: src/pages/open-ear/[id].astro として置く(importのパスは、その置き場所に合わせてある)。
+// オープンイヤーの個別機種ページ。
 // p.detail がある機種だけ、ページを作る(確認できた情報が少ない機種は、薄いページにしない)。
 import Base from '../../layouts/Base.astro';
 import Hero from '../../components/Hero.astro';
@@ -36,7 +36,7 @@ const others = data.products.filter((x) => x.id !== p.id).sort((a, b) => a.listP
     <ol>
       <li><a href="#summary">どんな製品か</a></li>
       <li><a href="#spec">確認済みのスペック</a></li>
-      <li><a href="#features">公式で確認できた特徴</a></li>
+      <li><a href="#features">確認できた特徴</a></li>
       <li><a href="#for">こんな人に向いています</a></li>
       <li><a href="#caution">気をつけたい点</a></li>
       <li><a href="#vs">他の製品と比べる</a></li>
@@ -71,9 +71,10 @@ const others = data.products.filter((x) => x.id !== p.id).sort((a, b) => a.listP
       </tbody>
     </table>
   </div>
-  <p class="meta">確認できていない項目は「確認中」と表示します。スペックの見方は、<a href="/how-to-choose/">選び方5つ</a>と<a href="/open-ear-exercise/">運動で使うオープンイヤーの選び方</a>で説明しています。</p>
+  <p class="meta">確認できていない項目は「確認中」と表示します。スペックの見方は、<a href="/open-ear-exercise/">運動で使うオープンイヤーの選び方</a>で説明しています。</p>
 
-  <h2 class="band" id="features">公式で確認できた特徴</h2>
+  <h2 class="band" id="features">確認できた特徴</h2>
+  <p class="meta">メーカー公式の公開情報のほか、販売店の商品ページや報道で確認した内容を含みます。海外の公式ページの情報は、日本の仕様と異なる場合があります。それぞれの出典は、このページの下にまとめています。</p>
   <ul>
     {d.features.map((t) => <li>{t}</li>)}
   </ul>

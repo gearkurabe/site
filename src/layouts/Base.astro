@@ -16,6 +16,7 @@ if (segs.length === 0) {
 } else {
   const crumbs = [{ name: 'ギアクラブ', url: SITE }];
   if (segs.length >= 2 && segs[0] === 'bone-conduction') crumbs.push({ name: '骨伝導イヤホンおすすめ', url: `${SITE}bone-conduction/` });
+  if (segs.length >= 2 && segs[0] === 'open-ear') crumbs.push({ name: 'オープンイヤーイヤホンおすすめ', url: `${SITE}open-ear/` });
   crumbs.push({ name: shortName, url: canonical });
   graph.push({ '@type': 'WebPage', '@id': `${canonical}#webpage`, name: shortName, url: canonical, description, inLanguage: 'ja', isPartOf: { '@id': `${SITE}#website` } });
   graph.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) });
