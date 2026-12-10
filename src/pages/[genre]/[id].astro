@@ -4,6 +4,7 @@ import Hero from '../../components/Hero.astro';
 import genres from '../../data/genres.json';
 import details from '../../data/details.json';
 import { amazonLink } from '../../lib/amazon.js';
+import { rakutenLink } from '../../lib/rakuten.js';
 
 export function getStaticPaths() {
   const paths = [];
@@ -20,6 +21,7 @@ const { g, p } = Astro.props;
 const link = p.link && !p.link.disabled ? p.link : null;
 // Amazonは、全機種を検索結果ページへのリンクにしている(2026-12-09 方針)。amazonAsinはデータとして残し、商品ページに戻す場合に使う。
 const amz = amazonLink(null, p.amazonSearch);
+const rak = rakutenLink(p.id);
 const { genre } = Astro.params;
 const d = details[p.id] || {};
 const verified = (s) => {
@@ -124,7 +126,7 @@ const cell = (x, s) => {
     ? <p><strong>{p.referencePrice.amount.toLocaleString('ja-JP')}円</strong>(参考価格・{p.referencePrice.checkedAt}時点・{p.referencePrice.source})</p>
     : <p>価格は、販売ページでご確認ください。</p>}
   <p>価格・在庫・ポイントは、セールなどで変動します。購入前に、販売ページで必ずご確認ください。</p>
-  {link && <p><a class="btn" href={link.url} target="_blank" rel={link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{link.label}</a>{link.pixel && <img src={link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}{amz && <Fragment> <a class="btn btn-amz" href={amz.url} target="_blank" rel="sponsored nofollow noopener">{amz.label}</a><img src={amz.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></Fragment>}</p>}
+  {link && <p><a class="btn" href={link.url} target="_blank" rel={link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{link.label}</a>{link.pixel && <img src={link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}{amz && <Fragment> <a class="btn btn-amz" href={amz.url} target="_blank" rel="sponsored nofollow noopener">{amz.label}</a><img src={amz.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></Fragment>}{rak && <Fragment> <a class="btn btn-amz" href={rak.url} target="_blank" rel="sponsored nofollow noopener">{rak.label}</a><img src={rak.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></Fragment>}</p>}
 
   <h2 class="band">出典</h2>
   <ul class="sources">
