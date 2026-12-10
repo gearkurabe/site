@@ -60,3 +60,8 @@
 - swim-earphone / open-ear-trouble / bone-conduction-headset / shokz-lineup / open-ear-tv / open-ear-pc / open-ear-latency / earphone-lost-one / warranty-fake
 - open-ear-tv の「音の遅れ」と open-ear-latency は重なる。見比べて日を空ける。
 - 公開前: 手順の秒数・価格・在庫表示は実ページで確認(保存コピーで読んだものがある)。warranty-fake は公開前に本人の目を通す(店名と注意喚起を扱う)。
+
+## 記事の下の購入ボタン・関連記事・記事一覧(12/10)
+- src/data/articles.json に path・題名・テーマ・機種idがある。src/pages/<slug>.astro に置くと自動で /guide/ と関連記事に出る(下書き分は登録済み)。新しい記事はここに1件足す。
+- 本文や表の商品名(最初の1回)は src/middleware.js がYahoo!のリンクにする(対象は articles.json のページ)。
+- **本人の方針: スマホ優先。導線や絞り込みなどのUX/UIは、作る最初の段階で検討し、スマホ幅(375px)で確認する。**

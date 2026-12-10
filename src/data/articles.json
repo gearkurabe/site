@@ -1,0 +1,372 @@
+[
+ {
+  "path": "/what-is-bone-conduction/",
+  "title": "骨伝導イヤホンとは?",
+  "theme": "選び方・基本",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/how-to-choose/",
+  "title": "骨伝導イヤホンの選び方5つ",
+  "theme": "選び方・基本",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/demerits/",
+  "title": "骨伝導イヤホンのデメリット",
+  "theme": "選び方・基本",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/types/",
+  "title": "骨伝導イヤホンの形の違い",
+  "theme": "選び方・基本",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/waterproof/",
+  "title": "防水等級の見方",
+  "theme": "選び方・基本",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openswim-pro"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-vs-bone-conduction/",
+  "title": "骨伝導・空気伝導・軟骨伝導の違い",
+  "theme": "選び方・基本",
+  "products": [
+   "shokz-openrun",
+   "shokz-opendots-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-shapes/",
+  "title": "耳かけ型とイヤーカフ型の違い",
+  "theme": "選び方・基本",
+  "products": [
+   "shokz-openfit-air-2",
+   "shokz-opendots-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-how-to-choose/",
+  "title": "オープンイヤーの選び方5つ",
+  "theme": "選び方・基本",
+  "products": [
+   "soundcore-c50i",
+   "shokz-opendots-2",
+   "shokz-openfit-pro"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-demerits/",
+  "title": "オープンイヤーのデメリット",
+  "theme": "選び方・基本",
+  "products": [
+   "soundcore-c50i",
+   "shokz-opendots-2",
+   "shokz-openfit-pro"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/faq/",
+  "title": "よくある質問",
+  "theme": "選び方・基本",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/scenes/",
+  "title": "骨伝導を使う場面から選ぶ",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/exercise/",
+  "title": "運動で使う骨伝導イヤホン",
+  "theme": "場面別",
+  "products": [
+   "shokz-openrun",
+   "shokz-openrun-air-2",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-exercise/",
+  "title": "運動で使うオープンイヤー",
+  "theme": "場面別",
+  "products": [
+   "soundcore-c50i",
+   "shokz-openfit-2-plus",
+   "shokz-opendots-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/commute/",
+  "title": "通勤・外出で使う骨伝導",
+  "theme": "場面別",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/online-meeting/",
+  "title": "オンライン会議・在宅で使う",
+  "theme": "場面別",
+  "products": [
+   "shokz-opencomm2-uc",
+   "aviot-wb-e1m"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/swim-earphone/",
+  "title": "水泳で使えるイヤホン",
+  "theme": "場面別",
+  "products": [
+   "shokz-openswim-pro"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/bicycle-earphone/",
+  "title": "自転車とイヤホンのルール",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-tv/",
+  "title": "テレビで使うオープンイヤー",
+  "theme": "場面別",
+  "products": [
+   "soundcore-c50i",
+   "shokz-opendots-2",
+   "shokz-openfit-pro"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-calls/",
+  "title": "オープンイヤーで通話・会議",
+  "theme": "場面別",
+  "products": [
+   "soundcore-c50i",
+   "shokz-opendots-2",
+   "shokz-openfit-pro"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/bone-conduction-headset/",
+  "title": "通話向け骨伝導ヘッドセット",
+  "theme": "製品の比較",
+  "products": [
+   "shokz-opencomm2-uc",
+   "aviot-wb-e1m"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-openrun/",
+  "title": "OpenRun 3機種の違い",
+  "theme": "製品の比較",
+  "products": [
+   "shokz-openrun",
+   "shokz-openrun-air-2",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-openfit/",
+  "title": "OpenFit 3機種の違い",
+  "theme": "製品の比較",
+  "products": [
+   "shokz-openfit-air-2",
+   "shokz-openfit-2-plus",
+   "shokz-openfit-pro"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-shokz-hook-clip/",
+  "title": "Shokzの耳かけ型とイヤーカフ型",
+  "theme": "製品の比較",
+  "products": [
+   "shokz-openfit-air-2",
+   "shokz-opendots-2"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-aeroclip/",
+  "title": "AeroClipとAeroClip 2の違い",
+  "theme": "製品の比較",
+  "products": [
+   "soundcore-aeroclip",
+   "anker-aeroclip-2"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-aerofit/",
+  "title": "AeroFit 2と2 Proの違い",
+  "theme": "製品の比較",
+  "products": [
+   "soundcore-aerofit-2",
+   "soundcore-aerofit-2-pro"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-clip-premium/",
+  "title": "上位イヤーカフ型3機種の違い",
+  "theme": "製品の比較",
+  "products": [
+   "sony-linkbuds-clip",
+   "bose-ultra-open-earbuds-2",
+   "shokz-opendots-2"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/shokz-lineup/",
+  "title": "Shokzの機種一覧(早見表)",
+  "theme": "製品の比較",
+  "products": [
+   "shokz-openrun-pro-2",
+   "shokz-openfit-pro",
+   "shokz-opendots-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/care/",
+  "title": "手入れと保管",
+  "theme": "使い方・困ったとき",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/connection-trouble/",
+  "title": "骨伝導がつながらないとき",
+  "theme": "使い方・困ったとき",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-trouble/",
+  "title": "オープンイヤーがつながらないとき",
+  "theme": "使い方・困ったとき",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-connection/",
+  "title": "マルチポイント・充電などの比較",
+  "theme": "使い方・困ったとき",
+  "products": [
+   "soundcore-c50i",
+   "shokz-opendots-2",
+   "shokz-openfit-pro"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-pc/",
+  "title": "パソコン・Switchにつなぐ",
+  "theme": "使い方・困ったとき",
+  "products": [
+   "soundcore-c50i",
+   "shokz-opendots-2",
+   "shokz-openfit-pro"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/open-ear-latency/",
+  "title": "音ズレと低遅延モード",
+  "theme": "使い方・困ったとき",
+  "products": [
+   "soundcore-c50i",
+   "shokz-opendots-2",
+   "shokz-openfit-pro"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/earphone-lost-one/",
+  "title": "片耳をなくした・壊れたとき",
+  "theme": "使い方・困ったとき",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/warranty-fake/",
+  "title": "偽物の見分け方と保証",
+  "theme": "使い方・困ったとき",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audible/",
+  "title": "骨伝導で「聴く読書」",
+  "theme": "聴く読書",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ },
+ {
+  "path": "/nagara-listening/",
+  "title": "ながら聴きで本を楽しむコツ",
+  "theme": "聴く読書",
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
+  "mentioned": false
+ }
+]

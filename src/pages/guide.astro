@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { published, themes } from '../lib/articles.js';
+const groups = themes.map((t, i) => ({ t, id: `g${i + 1}`, items: published.filter((a) => a.theme === t) })).filter((g) => g.items.length);
+---
+<Base title="記事一覧|骨伝導・オープンイヤーイヤホン" description="ギアクラブの記事を、選び方・場面別・製品の比較・困ったときなどのテーマ別にまとめています。">
+  <Hero slot="hero" compact eyebrow="記事一覧" title="テーマから記事を探す" lead="知りたいことに近いテーマを選んでください。" />
+  <nav class="guide-jump" aria-label="テーマ">
+    {groups.map((g) => <a href={`#${g.id}`}>{g.t}</a>)}
+  </nav>
+  <p class="guide-products">機種から探す: <a href="/bone-conduction/">骨伝導の一覧</a> / <a href="/open-ear/">オープンイヤーの一覧</a></p>
+  {groups.map((g) => (
+    <section>
+      <h2 class="band" id={g.id}>{g.t}</h2>
+      <ul class="ax-links">{g.items.map((a) => <li><a href={a.path}>{a.title}</a></li>)}</ul>
+    </section>
+  ))}
+</Base>
+<style is:global>
+  .guide-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+  .guide-jump a { border: 1px solid var(--line); border-radius: 999px; background: var(--surface); padding: 8px 14px; font-size: 0.9rem; font-weight: 700; text-decoration: none; }
+  .ax-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .ax-links a { display: block; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; font-weight: 700; text-decoration: none; }
+  @media (min-width: 641px) { .ax-links { grid-template-columns: 1fr 1fr; } }
+</style>

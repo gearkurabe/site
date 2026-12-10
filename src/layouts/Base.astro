@@ -1,8 +1,11 @@
 ---
 import AudibleBanner from '../components/AudibleBanner.astro';
+import ArticleExtras from '../components/ArticleExtras.astro';
+import { published } from '../lib/articles.js';
 const { title, description = '', noFooterBanner = false, fullTitle = '' } = Astro.props;
 const DISCLOSURE = '私は Audible アフィリエイト・プログラムの参加者として、適格販売により収益を得ています。';
 const full = fullTitle || (title === 'ギアクラブ' ? title : `${title} | ギアクラブ`);
+const article = published.find((a) => a.path === Astro.url.pathname.replace(/\/?$/, '/'));
 const canonical = new URL(Astro.url.pathname, 'https://gearkurabe.com').href;
 const SITE = 'https://gearkurabe.com/';
 const ogImage = `${SITE}images/og.jpg`;
@@ -318,7 +321,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
         </a>
         <nav class="nav" aria-label="サイト内の移動">
           <a href="/what-is-bone-conduction/">基本</a>
-          <a href="/scenes/">場面別</a>
+          <a href="/guide/">記事</a>
           <a href="/products/">製品</a>
           <a href="/audible/">聴く読書</a>
         </nav>
@@ -326,7 +329,9 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     </header>
     <slot name="hero" />
     <main>
+      {article && article.products.length > 0 && <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。</p>}
       <slot />
+      {article && <ArticleExtras article={article} />}
       {!noFooterBanner && <AudibleBanner />}
     </main>
     <footer class="site-footer">
@@ -335,7 +340,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
         <p>{DISCLOSURE}</p>
         <p>Amazonのアソシエイトとして、ギアクラブは適格販売により収入を得ています。</p>
         <p class="links"><a href="/bone-conduction/">骨伝導イヤホンの一覧</a><a href="/open-ear/">オープンイヤーイヤホンの一覧</a></p>
-        <p class="links"><a href="/faq/">よくある質問</a><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a></p>
+        <p class="links"><a href="/guide/">記事一覧</a><a href="/faq/">よくある質問</a><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a></p>
       </div>
     </footer>
       <script is:inline>

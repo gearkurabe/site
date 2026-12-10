@@ -1,0 +1,57 @@
+---
+// 記事の下に出す「機種の購入ボタン」と「関連記事」。内容は data/articles.json で決める。
+import { byId } from '../lib/products.js';
+import { amazonLink } from '../lib/amazon.js';
+import { rakutenLink } from '../lib/rakuten.js';
+import { published } from '../lib/articles.js';
+const { article } = Astro.props;
+const items = article.products.map(byId).filter(Boolean).map((p) => ({
+  p,
+  yahoo: p.link && !p.link.disabled ? p.link : null,
+  amz: amazonLink(null, p.amazonSearch),
+  rak: rakutenLink(p.id),
+}));
+const others = published.filter((a) => a.path !== article.path);
+const related = [...others.filter((a) => a.theme === article.theme), ...others.filter((a) => a.theme !== article.theme)].slice(0, 4);
+---
+{items.length > 0 && (
+  <section class="ax" aria-labelledby="ax-buy">
+    <h2 class="band" id="ax-buy">{article.mentioned ? 'この記事の機種を見る' : '機種の例'}</h2>
+    <p class="meta">広告(アフィリエイトリンク)です。ボタンを押すと、各ショップのページに移ります。順番は優劣ではありません。価格と在庫は、販売ページで確認してください。</p>
+    <ul class="ax-items">
+      {items.map(({ p, yahoo, amz, rak }) => (
+        <li>
+          <p class="ax-name">{yahoo ? <a href={yahoo.url} target="_blank" rel="sponsored nofollow noopener">{p.name}</a> : p.name}</p>
+          <p class="ax-spec"><a href={p.page}>スペックと特徴を見る</a></p>
+          <div class="ax-btns">
+            {yahoo && <a class="btn" href={yahoo.url} target="_blank" rel="sponsored nofollow noopener">Yahoo!</a>}
+            {amz && <a class="btn" href={amz.url} target="_blank" rel="sponsored nofollow noopener">Amazon</a>}
+            {rak && <a class="btn" href={rak.url} target="_blank" rel="sponsored nofollow noopener">楽天</a>}
+          </div>
+          {[yahoo, amz, rak].map((l) => l && l.pixel && <img src={l.pixel} width="1" height="1" alt="" class="ax-px" />)}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+<nav class="ax" aria-labelledby="ax-rel">
+  <h2 class="band" id="ax-rel">関連記事</h2>
+  <ul class="ax-links">
+    {related.map((a) => <li><a href={a.path}>{a.title}</a></li>)}
+  </ul>
+  <p class="more"><a href="/guide/">記事一覧を見る →</a></p>
+</nav>
+<style is:global>
+  .ax-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .ax-items li { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 14px; }
+  .ax-name { margin: 0; font-weight: 800; }
+  .ax-spec { margin: 2px 0 10px; font-size: 0.88rem; }
+  .ax-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .ax-btns .btn { text-align: center; padding: 11px 4px; }
+  .ax-px { position: absolute; border: 0; width: 1px; height: 1px; }
+  .ax-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .ax-links a { display: block; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; font-weight: 700; text-decoration: none; }
+  @media (min-width: 641px) {
+    .ax-links { grid-template-columns: 1fr 1fr; }
+  }
+</style>
