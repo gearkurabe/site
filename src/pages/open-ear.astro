@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import ProductCard from '../components/ProductCard.astro';
 import SpecBars from '../components/SpecBars.astro';
+import FinderPicker from '../components/FinderPicker.astro';
 import data from '../data/open-ear.json';
 
 const g = data;
@@ -25,7 +26,17 @@ const tiers = tierDefs
 const ordered = tiers.flatMap((t) => t.items.map((x) => x.p));
 const val = (p, k) => (p.specs[k] && p.specs[k].verified === true ? p.specs[k].value : '確認中');
 const unit = { battery: '時間', weight: 'g', waterproof: '', shape: '' };
+const num = (p, k) => (typeof val(p, k) === 'number' ? val(p, k) : null);
+const waterDigit = (w) => Number((/^IP[0-9X]([0-9])/.exec(w) || [])[1] || 0);
 const cell = (p, k) => (val(p, k) === '確認中' ? ((p.specs[k] && p.specs[k].display) || '確認中') : `${val(p, k)}${unit[k]}`);
+const pickerItems = ordered.map((p) => ({
+  id: p.id, name: p.name,
+  tier: tiers.find((t) => t.items.some((x) => x.p.id === p.id)).key,
+  shape: val(p, 'shape') === 'イヤーカフ型' ? 'cuff' : val(p, 'shape') === '耳かけ型' ? 'hook' : 'unknown',
+  weight: num(p, 'weight'), water: waterDigit(val(p, 'waterproof')), battery: num(p, 'battery'),
+  line: `${val(p, 'shape')}・${num(p, 'weight') === null ? '重さ確認中' : cell(p, 'weight')}・${val(p, 'waterproof')}・${cell(p, 'battery')}`,
+  price: `定価 ${amount(p).toLocaleString('ja-JP')}円`,
+}));
 ---
 <Base noFooterBanner title={`オープンイヤーイヤホン おすすめ${g.products.length}選|価格帯別に比べる`} description={`耳をふさがないオープンイヤー(空気伝導)イヤホンを、メーカー公式の価格とスペックで比べます。${g.products.length}機種を、価格帯(ロー・ミドル・ハイ)に分けて紹介します。`}>
   <Hero slot="hero" compact eyebrow="オープンイヤー(空気伝導)" title={`オープンイヤーイヤホン おすすめ${g.products.length}選`} lead="耳の穴をふさがず、空気を通して音を届けるイヤホンを、メーカー公式の価格とスペックで比べます。" />
@@ -37,6 +48,7 @@ const cell = (p, k) => (val(p, k) === '確認中' ? ((p.specs[k] && p.specs[k].d
     <p class="toc-title">目次</p>
     <ol>
       <li><a href="#about">オープンイヤー(空気伝導)とは?</a></li>
+      <li><a href="#find">条件から絞り込む</a></li>
       <li><a href="#table">スペック比較表</a></li>
       <li><a href="#picks">おすすめ{g.products.length}選(価格帯別)</a></li>
       <li><a href="#graphs">スペックをグラフで比べる</a></li>
@@ -47,6 +59,10 @@ const cell = (p, k) => (val(p, k) === '確認中' ? ((p.specs[k] && p.specs[k].d
   <h2 class="band" id="about">オープンイヤー(空気伝導)とは?</h2>
   <p>耳の穴に入れず、耳の近くに置いたスピーカーから、空気を通して音を届けるイヤホンです。周りの音が聞こえやすいので、通勤や運動、在宅ワークなどの「ながら聴き」に向いています。装着のしかたには、耳に掛ける<strong>耳かけ型</strong>と、耳の縁に挟む<strong>イヤーカフ型</strong>があります。違いは、<a href="/open-ear-shapes/">耳かけ型とイヤーカフ型の違い</a>で整理しています。運動で使う場合の見方は、<a href="/open-ear-exercise/">運動で使うオープンイヤーの選び方</a>にまとめています。</p>
   <p>骨を振動させて音を届ける「骨伝導」とは、音の届け方が違います。違いは、<a href="/open-ear-vs-bone-conduction/">骨伝導・空気伝導・軟骨伝導の違い</a>で説明しています。骨伝導のイヤホンは、<a href="/bone-conduction/">初めての骨伝導イヤホン おすすめ11選</a>で紹介しています。</p>
+
+  <h2 class="band" id="find">条件から絞り込む</h2>
+  <p>価格・形・重さ・防水・連続再生を選ぶと、合う機種だけを確認できます。</p>
+  <FinderPicker items={pickerItems} kind="open" />
 
   <h2 class="band" id="table">スペック比較表</h2>
   <p>価格の安い順に並べています。連続再生は、イヤホン本体のみの値です。ケースを使った場合の合計は、各機種のカードに書いています。</p>

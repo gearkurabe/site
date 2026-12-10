@@ -1,9 +1,10 @@
 ---
 // 条件を選ぶと、合う機種の件数がすぐ変わる。「結果を見る」で一覧を出す。
 // JavaScriptが使えない場合は、非表示のまま(下の一覧がそのまま使える)。
-const { items } = Astro.props;
+// kind: 'bone'(骨伝導)か 'open'(オープンイヤー)。条件の組み合わせが変わる。
+const { items, kind = 'bone' } = Astro.props;
 ---
-<section class="picker" id="picker" aria-labelledby="picker-title" hidden>
+<section class="picker" id="picker" data-kind={kind} aria-labelledby="picker-title" hidden>
   <details id="picker-details">
   <summary class="picker-summary">
     <span class="picker-sumtitle" id="picker-title">条件から絞り込む(5項目)</span>
@@ -13,7 +14,7 @@ const { items } = Astro.props;
   <div id="picker-groups"></div>
   <div id="picker-results" class="picker-results" hidden aria-live="polite"></div>
   <div class="picker-bar" role="status" aria-live="polite">
-    <p class="picker-count"><strong id="picker-n">11</strong><span>台が条件に合います</span></p>
+    <p class="picker-count"><strong id="picker-n">{items.length}</strong><span>台が条件に合います</span></p>
     <p class="picker-msg" id="picker-msg"></p>
     <div class="picker-btns">
       <button type="button" id="picker-reset" class="picker-reset">リセット</button>
@@ -28,7 +29,7 @@ const { items } = Astro.props;
   var root = document.getElementById('picker');
   if (!root) return;
   var items = JSON.parse(document.getElementById('picker-data').textContent);
-  var groups = [
+  var boneGroups = [
     { key: 'price', title: '価格帯', opts: [
       { v: 'low', t: 'ロー(1.5万円未満)' }, { v: 'mid', t: 'ミドル(〜2.5万円)' }, { v: 'high', t: 'ハイ(2.5万円以上)' } ],
       test: function (p, v) { return p.tier === v; } },
@@ -45,6 +46,24 @@ const { items } = Astro.props;
       { v: 'boom', t: 'ブームマイク付き' }, { v: 'ok', t: 'マイクあり(確認済み)' } ],
       test: function (p, v) { return v === 'boom' ? p.mic === 'boom' : (p.mic === 'boom' || p.mic === 'ok'); } }
   ];
+  var openGroups = [
+    { key: 'price', title: '価格帯(定価)', opts: [
+      { v: 'low', t: 'ロー(2万円未満)' }, { v: 'mid', t: 'ミドル(〜3万円未満)' }, { v: 'high', t: 'ハイ(3万円以上)' } ],
+      test: function (p, v) { return p.tier === v; } },
+    { key: 'shape', title: '形', opts: [
+      { v: 'cuff', t: 'イヤーカフ型' }, { v: 'hook', t: '耳かけ型' } ],
+      test: function (p, v) { return p.shape === v; } },
+    { key: 'weight', title: '軽さ(片耳)', opts: [
+      { v: '7', t: '7g以下' }, { v: '10', t: '10g以下' } ],
+      test: function (p, v) { return p.weight !== null && p.weight <= Number(v); }, unknown: function (p) { return p.weight === null; } },
+    { key: 'water', title: '水への強さ', opts: [
+      { v: '5', t: '汗・雨に強め(IP55・IP57)' }, { v: '7', t: 'IP57のみ' } ],
+      test: function (p, v) { return p.water >= Number(v); } },
+    { key: 'battery', title: '連続再生(本体のみ)', opts: [
+      { v: '8', t: '8時間以上' }, { v: '10', t: '10時間以上' } ],
+      test: function (p, v) { return p.battery !== null && p.battery >= Number(v); } }
+  ];
+  var groups = root.dataset.kind === 'open' ? openGroups : boneGroups;
   var sel = {};
   function matchAll(p, s, skip) {
     return groups.every(function (g) { return g.key === skip || !s[g.key] || g.test(p, s[g.key]); });
