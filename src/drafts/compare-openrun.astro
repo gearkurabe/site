@@ -1,0 +1,142 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import genres from '../data/genres.json';
+
+const all = genres['bone-conduction'].products;
+const ids = ['shokz-openrun', 'shokz-openrun-air-2', 'shokz-openrun-pro-2'];
+const prods = ids.map((id) => all.find((p) => p.id === id));
+const [run, air, pro] = prods;
+const val = (p, k) => p.specs[k].value;
+const yen = (n) => `${n.toLocaleString('ja-JP')}円`;
+const price = (p) => p.listPrice.amount;
+
+// genres.json にない項目は、ここに持つ(出典は末尾)。
+const info = {
+  'shokz-openrun': {
+    mini: 'あり(バンドが21mm短い)',
+    quick: '10分で最大1.5時間',
+    port: 'マグネット式とUSB-Cの2種類',
+    bt: '5.1',
+    tech: 'PremiumPitch 2.0+(骨伝導)',
+    mic: 'デュアルノイズキャンセリングマイク',
+    multi: '日本公式の表記は「マルチペアリング」',
+    app: '非対応(海外公式の記載)',
+    warranty: '24か月',
+  },
+  'shokz-openrun-air-2': {
+    mini: 'あり(約25.9g)',
+    quick: '5分で最大2時間',
+    port: 'USB-C',
+    bt: '6.0(コーデックはSBC)',
+    tech: 'PremiumPitch 3.0(骨伝導)',
+    mic: 'デュアルマイク+AIノイズリダクション',
+    multi: '2台のマルチポイント',
+    app: '対応',
+    warranty: '確認できていない',
+  },
+  'shokz-openrun-pro-2': {
+    mini: 'あり(ミニの重さは確認できていない)',
+    quick: '最大2.5時間分(充電時間は表の下の注を参照)',
+    port: 'USB-C',
+    bt: '5.3',
+    tech: 'DualPitch(骨伝導+空気伝導)',
+    mic: 'ノイズキャンセリングマイク2基',
+    multi: '2台のマルチポイント',
+    app: '対応',
+    warranty: '24か月',
+  },
+};
+const rows = [
+  ['定価(税込)', (p) => yen(price(p))],
+  ['重さ', (p) => `${val(p, 'weight')}g`],
+  ['ミニサイズ', (p) => info[p.id].mini],
+  ['連続再生', (p) => `最大${val(p, 'battery')}時間`],
+  ['急速充電', (p) => info[p.id].quick],
+  ['充電端子', (p) => info[p.id].port],
+  ['防塵・防水', (p) => val(p, 'waterproof')],
+  ['音の出し方', (p) => info[p.id].tech],
+  ['Bluetooth', (p) => info[p.id].bt],
+  ['通話マイク', (p) => info[p.id].mic],
+  ['2台接続', (p) => info[p.id].multi],
+  ['Shokzアプリ', (p) => info[p.id].app],
+  ['保証', (p) => info[p.id].warranty],
+];
+---
+<Base noFooterBanner title="OpenRun・OpenRun Air 2・OpenRun Pro 2の違い|Shokz骨伝導3機種を比較" description="Shokzの骨伝導イヤホン、OpenRun・OpenRun Air 2・OpenRun Pro 2の違いを、公式などで確認できた情報で整理します。価格、重さ、連続再生、防水、充電端子の違いと選び分け。">
+  <Hero slot="hero" compact eyebrow="SHOKZ OPENRUN" title="OpenRun・Air 2・Pro 2の違い" lead="名前の似た3機種を、価格・防水・電池・音の出し方で比べます。" />
+
+  <p class="meta">更新日 2026-12-10 / 約5分で読めます</p>
+  <p class="note">この記事の要点:大きく分かれるのは、防水と音の出し方です。{run.name}と{air.name}は{val(run, 'waterproof')}、{pro.name}は{val(pro, 'waterproof')}で、{pro.name}は骨伝導に空気伝導を組み合わせています。連続再生は、順に{val(run, 'battery')}時間・{val(air, 'battery')}時間・{val(pro, 'battery')}時間です。3機種とも、水泳には向きません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#table">3機種の比較表</a></li>
+      <li><a href="#run-air">OpenRunとOpenRun Air 2の違い</a></li>
+      <li><a href="#air-pro">OpenRun Air 2とPro 2の違い</a></li>
+      <li><a href="#choose">どれを選ぶか</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="table">3機種の比較表</h2>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="OpenRun 3機種の比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">項目</th>{prods.map((p) => <th scope="col">{p.name.replace('Shokz ', '')}</th>)}</tr>
+      </thead>
+      <tbody>
+        {rows.map(([label, f]) => (
+          <tr><th scope="row">{label}</th>{prods.map((p) => <td>{f(p)}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>{run.name}の重さ:</strong>日本公式は26g、米国公式の比較記事は26.4gと書いています。表は日本公式の値です(海外の情報は、日本の仕様と異なる場合があります)。</li>
+    <li><strong>{pro.name}の急速充電:</strong>日本公式の製品ページには、「5分で2.5時間」と「10分間の充電で2.5時間」の両方の記載があります。どちらが正しいかは確認できていません。</li>
+    <li><strong>{run.name}の2台接続:</strong>米国公式の比較記事は「マルチポイント対応」としていますが、日本公式は「マルチペアリング」という表記です。日本の製品で、2台に同時に接続できるかは、確認できていません。</li>
+  </ul>
+
+  <h2 class="band" id="run-air">{run.name}と{air.name}の違い</h2>
+  <p>{air.name}は、2026年9月16日に発売されたモデルです。定価の差は{yen(price(air) - price(run))}です。日本公式の発表では、OpenRunと比べた改善点として、次が挙げられています。</p>
+  <ul>
+    <li>体積を9%以上小さくし、重心の位置を見直した</li>
+    <li>連続再生が25%長くなった({val(run, 'battery')}時間から{val(air, 'battery')}時間)</li>
+    <li>骨伝導ドライバーとマイクの構成を新しくし、音と通話の品質を高めた(メーカーの説明です。当サイトは聞き比べていません)</li>
+  </ul>
+  <p>重さはほぼ同じで、防塵・防水はどちらも{val(air, 'waterproof')}です。{air.name}は充電がUSB-Cで、アプリでイコライザー(音の調整)などを使えます。一方、{run.name}は、マグネット充電のタイプも選べます。</p>
+  <p>{air.name}の水泳については、海外公式ページに、水泳や水中の活動では着けないように、との注意書きがあります(日本の案内と異なる場合があります)。{run.name}は、日本公式が水泳に使えないと案内しています。</p>
+
+  <h2 class="band" id="air-pro">{air.name}と{pro.name}の違い</h2>
+  <p>定価の差は{yen(price(pro) - price(air))}です。</p>
+  <ul>
+    <li><strong>音の出し方:</strong>{pro.name}は、骨伝導のドライバーに、空気伝導のドライバーを加えた「DualPitch」です。{air.name}は骨伝導の「PremiumPitch 3.0」です。聞こえ方の良し悪しは、実機で比べていないため、判断していません。</li>
+    <li><strong>電池と重さ:</strong>{pro.name}は連続再生が{val(pro, 'battery') - val(air, 'battery')}時間長く、重さは{(val(pro, 'weight') - val(air, 'weight')).toFixed(1)}g重くなります。</li>
+    <li><strong>防水:</strong>{pro.name}は{val(pro, 'waterproof')}で、{air.name}の{val(air, 'waterproof')}より低い等級です。「IP」のあとの1つ目の数字は防塵、2つ目は防水を表します。</li>
+  </ul>
+  <p>価格が高いほうが、すべての項目で上というわけではありません。</p>
+
+  <h2 class="band" id="choose">どれを選ぶか</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>価格を抑えたい人、マグネット充電がよい人:</strong>{run.name}。定価は{yen(price(run))}です。</li>
+    <li><strong>防水を保ちつつ、長めの電池とアプリ対応がほしい人:</strong>{air.name}。{run.name}との差額で、この2点が得られると考えると、判断しやすくなります。</li>
+    <li><strong>音の方式と連続再生を重視する人:</strong>{pro.name}。防水等級が下がる点と、重くなる点を許容できるかが分かれ目です。</li>
+  </ul>
+  <p>それぞれの詳しい情報は、{prods.map((p, i) => <Fragment>{i > 0 && '、'}<a href={`/bone-conduction/${p.id}/`}>{p.name}</a></Fragment>)}のページをご覧ください。ほかのメーカーも含めて比べる場合は、<a href="/bone-conduction/">骨伝導イヤホンの一覧</a>へ。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <p class="meta">定価は変わることがあります。セール価格はこの記事に載せていません。「海外公式」の情報は、日本の仕様と異なる場合があります。</p>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/blogs/guides/shokz-openrun-series-comparison" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRunシリーズの比較</a>:定価、重さ、再生時間、急速充電、防水、Bluetooth、音の方式、2台接続</li>
+    <li><a href="https://jp.shokz.com/products/openrun" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun</a>:重さ、充電方式、ミニサイズ、マイク、水泳不可、マルチペアリング、保証</li>
+    <li><a href="https://jp.shokz.com/products/openrun-pro2" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun Pro 2</a>:急速充電、USB-C、防水、マイク、保証</li>
+    <li><a href="https://jp.shokz.com/blogs/news/openrun-air2-bone-conduction-headphones-launch" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun Air 2の発表</a>:OpenRunからの改善点、アプリ、USB-C</li>
+    <li><a href="https://www.phileweb.com/news/d-av/202609/16/65965.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年9月16日)</a>:OpenRun Air 2の発売日、ミニの重さ、コーデック</li>
+    <li><a href="https://shokz.com/blogs/news/openrun-air-2-vs-openrun-pro-2-vs-openrun" target="_blank" rel="noopener nofollow">Shokz米国公式:3機種の比較(海外公式)</a>:OpenRunの重さ、アプリ非対応、マルチポイントの記載</li>
+    <li><a href="https://ca.shokz.com/pages/openrun-air-2" target="_blank" rel="noopener nofollow">Shokzカナダ公式:OpenRun Air 2(海外公式)</a>:水泳についての注意</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>

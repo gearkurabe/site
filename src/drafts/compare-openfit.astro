@@ -1,0 +1,152 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+const ids = ['shokz-openfit-air-2', 'shokz-openfit-2-plus', 'shokz-openfit-pro'];
+const prods = ids.map((id) => data.products.find((p) => p.id === id));
+const [air, plus, pro] = prods;
+const val = (p, k) => p.specs[k].value;
+const yen = (n) => `${n.toLocaleString('ja-JP')}円`;
+const price = (p) => p.listPrice.amount;
+const short = (p) => p.name.replace('Shokz ', '');
+
+// open-ear.json にない項目は、ここに持つ(出典は末尾)。
+const info = {
+  'shokz-openfit-air-2': {
+    total: '36時間',
+    quick: '10分で最大3時間',
+    call: '最大6時間(ケース併用25時間)',
+    wireless: '日本向けの情報では確認できていない(米国公式には記載あり)',
+    caseWater: 'IP54',
+    bt: '6.1 / SBC・AAC',
+    multi: '2台のマルチポイント',
+    noise: 'なし(海外公式の記載)',
+    control: '感圧式ボタン',
+    warranty: '確認できていない',
+  },
+  'shokz-openfit-2-plus': {
+    total: '48時間',
+    quick: '10分で約2時間',
+    call: '最長8時間(ケース併用36時間)',
+    wireless: '対応(Qi。充電器は別売り)',
+    caseWater: '非防水',
+    bt: '5.4 / SBC・AAC',
+    multi: '2台のマルチポイント',
+    noise: 'フォーカスモードは非搭載',
+    control: '物理ボタン',
+    warranty: '24か月',
+  },
+  'shokz-openfit-pro': {
+    total: '50時間(フォーカスモードOFF時)',
+    quick: '10分で4時間',
+    call: '確認できていない',
+    wireless: '対応(Qi)',
+    caseWater: '非防水(海外公式の記載)',
+    bt: '6.1 / コーデックは確認できていない',
+    multi: '2台のマルチポイント(海外公式の記載)',
+    noise: 'フォーカスモードを搭載',
+    control: '物理ボタン(海外公式の記載)',
+    warranty: '確認できていない',
+  },
+};
+const rows = [
+  ['定価(税込)', (p) => yen(price(p))],
+  ['片耳の重さ', (p) => `約${val(p, 'weight')}g`],
+  ['連続再生(本体)', (p) => `最大${val(p, 'battery')}時間${p.id === 'shokz-openfit-pro' ? '(ONでは約6時間)' : ''}`],
+  ['ケース併用', (p) => `最大${info[p.id].total}`],
+  ['急速充電', (p) => info[p.id].quick],
+  ['通話時間(本体)', (p) => info[p.id].call],
+  ['ワイヤレス充電', (p) => info[p.id].wireless],
+  ['防塵・防水(本体)', (p) => val(p, 'waterproof')],
+  ['ケースの防水', (p) => info[p.id].caseWater],
+  ['Bluetooth / コーデック', (p) => info[p.id].bt],
+  ['2台接続', (p) => info[p.id].multi],
+  ['騒音を抑える機能', (p) => info[p.id].noise],
+  ['操作', (p) => info[p.id].control],
+  ['保証', (p) => info[p.id].warranty],
+];
+---
+<Base noFooterBanner title="OpenFit Air 2・OpenFit 2+・OpenFit Proの違い|Shokz耳かけ型を比較" description="Shokzの耳かけ型オープンイヤーイヤホン、OpenFit Air 2・OpenFit 2+・OpenFit Proの違いを整理します。価格、重さ、連続再生、ワイヤレス充電、フォーカスモードの違いと選び分け。">
+  <Hero slot="hero" compact eyebrow="SHOKZ OPENFIT" title="OpenFit Air 2・2+・Proの違い" lead="軽さの Air 2、電池と充電の 2+、騒音対策の Pro。確認できた情報で比べます。" />
+
+  <p class="meta">更新日 2026-12-10 / 約5分で読めます</p>
+  <p class="note">この記事の要点:3機種とも耳かけ型で、本体の防塵・防水は{val(air, 'waterproof')}です。違いは主に、重さ(約{val(air, 'weight')}g・{val(plus, 'weight')}g・{val(pro, 'weight')}g)、ワイヤレス充電やDolbyなどの機能、騒音を抑える「フォーカスモード」の有無と、定価({yen(price(air))}〜{yen(price(pro))})です。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#table">3機種の比較表</a></li>
+      <li><a href="#step">価格差で何が変わるか</a></li>
+      <li><a href="#mic">通話マイク</a></li>
+      <li><a href="#choose">どれを選ぶか</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="table">3機種の比較表</h2>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="OpenFit 3機種の比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">項目</th>{prods.map((p) => <th scope="col">{short(p)}</th>)}</tr>
+      </thead>
+      <tbody>
+        {rows.map(([label, f]) => (
+          <tr><th scope="row">{label}</th>{prods.map((p) => <td>{f(p)}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">「海外公式」の情報は、日本の仕様と異なる場合があります。OpenFitには、この記事で扱っていないOpenFit 2などのモデルもあります。型番を確認して購入してください。</p>
+
+  <h2 class="band" id="step">価格差で何が変わるか</h2>
+  <h3>{short(air)}から{short(plus)}へ(+{yen(price(plus) - price(air))})</h3>
+  <ul>
+    <li>本体の連続再生が{val(plus, 'battery') - val(air, 'battery')}時間長くなります。</li>
+    <li>日本の公式情報で、ワイヤレス充電とDolby Audio(初期値はオフ。アプリでオンにします)への対応を確認できます。</li>
+    <li>片耳は{(val(plus, 'weight') - val(air, 'weight')).toFixed(1)}g重くなります。急速充電で再生できる時間は、{short(air)}のほうが長い表記です。</li>
+    <li>ケースの防水は、{short(air)}がIP54、{short(plus)}は非防水です。</li>
+  </ul>
+  <h3>{short(plus)}から{short(pro)}へ(+{yen(price(pro) - price(plus))})</h3>
+  <ul>
+    <li>周囲の騒音を抑える「フォーカスモード」が加わります。騒音を完全に消す機能ではなく、オンにすると連続再生は約6時間になります。</li>
+    <li>Dolby Atmosに最適化され、ヘッドトラッキング(頭の向きに合わせて音の位置が変わる機能)に対応します。着け外しの検出もあります。</li>
+    <li>片耳は{(val(pro, 'weight') - val(plus, 'weight')).toFixed(1)}g重くなります。</li>
+  </ul>
+
+  <h2 class="band" id="mic">通話マイク</h2>
+  <ul>
+    <li><strong>{short(air)}:</strong>AIノイズリダクションを備えます。マイクの数は、日本公式の発表では「デュアルマイク」、日本公式の比較ガイドでは「4つ」と書かれています。数え方の違いかどうかは、確認できていません。</li>
+    <li><strong>{short(plus)}:</strong>4つのマイクとAIノイズキャンセリング。</li>
+    <li><strong>{short(pro)}:</strong>左右それぞれ3つのマイクと、AIノイズリダクション。</li>
+  </ul>
+  <p>ここでのノイズキャンセリングは通話の声を届けるための機能で、聞く側の騒音を抑える機能とは別です。マイクの数だけでは、相手への聞こえ方は判断できません。</p>
+
+  <h2 class="band" id="choose">どれを選ぶか</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>軽さと価格を優先する人:</strong>{short(air)}。ワイヤレス充電が必須なら、日本の販売ページで対応を確認できない限り、{short(plus)}以上を選ぶのが無難です。</li>
+    <li><strong>長めの電池とワイヤレス充電がほしい人:</strong>{short(plus)}。</li>
+    <li><strong>騒がしい場所で使うことが多い人:</strong>{short(pro)}。重さと価格が上がること、フォーカスモード中は電池が短くなることを確認してください。</li>
+  </ul>
+  <p>それぞれの詳しい情報は、{prods.map((p, i) => <Fragment>{i > 0 && '、'}<a href={`/open-ear/${p.id}/`}>{p.name}</a></Fragment>)}のページをご覧ください。耳を挟むイヤーカフ型も含めて比べる場合は、<a href="/open-ear/">オープンイヤーイヤホンの一覧</a>へ。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <p class="meta">定価は変わることがあります。確認日が違うものは、項目ごとに記載しています。</p>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/blogs/guides/shokz-openfit-series-comparison" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFitシリーズの比較</a>:重さ、再生時間、急速充電、ワイヤレス充電、防水、マイク</li>
+    <li><a href="https://jp.shokz.com/pages/compare-products" target="_blank" rel="noopener nofollow">Shokz日本公式:製品比較</a>:定価</li>
+    <li><a href="https://jp.shokz.com/blogs/news/openfit-air2-ear-hook-earbuds-launch" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFit Air 2の発表</a>:重さ、デュアルマイク、感圧式ボタン</li>
+    <li><a href="https://www.e-earphone.jp/collections/vendors/products/776452" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenFit Air 2(販売店)</a>:通話時間、ケースのIP54、Bluetooth、コーデック、2台接続</li>
+    <li><a href="https://jp.shokz.com/products/openfit2plus" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFit 2+</a>:再生・通話時間、防水、Bluetooth、コーデック、マイク、2台接続、保証</li>
+    <li><a href="https://www.phileweb.com/news/d-av/202508/21/63268.html" target="_blank" rel="noopener nofollow">PHILE WEB(2025年8月21日)</a>:OpenFit 2+のワイヤレス充電器が別売りであること(確認日 2026-12-09)</li>
+    <li><a href="https://realsound.jp/tech/2025/08/post-2131101.html" target="_blank" rel="noopener nofollow">Real Sound(2025年8月)</a>:Dolby Audioの初期値がオフであること(確認日 2026-12-09)</li>
+    <li><a href="https://jp.shokz.com/blogs/news/openfit-pro-open-earbuds-launch" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFit Proの発表</a>:マイクの数、Bluetooth 6.1、ワイヤレス充電、着け外しの検出、OpenFit 2+にフォーカスモードがないこと</li>
+    <li><a href="https://www.phileweb.com/news/d-av/202604/06/64888.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年4月6日)</a>:OpenFit Proの再生時間、Dolby Atmos、ヘッドトラッキング</li>
+    <li><a href="https://ca.shokz.com/products/openfit-pro" target="_blank" rel="noopener nofollow">Shokzカナダ公式:OpenFit Pro(海外公式)</a>:ケースが非防水であること、2台接続</li>
+    <li><a href="https://shokz.com/blogs/news/openfit-pro-vs-other-openfit-series" target="_blank" rel="noopener nofollow">Shokz米国公式:OpenFitシリーズの比較(海外公式)</a>:OpenFit Proの物理ボタン</li>
+    <li><a href="https://shokz.com.au/products/openfit-air-2" target="_blank" rel="noopener nofollow">Shokz豪州公式:OpenFit Air 2(海外公式)</a>:ノイズキャンセリングがないこと(確認日 2026-12-10)</li>
+    <li><a href="https://shokz.com/products/openfit-air-2" target="_blank" rel="noopener nofollow">Shokz米国公式:OpenFit Air 2(海外公式)</a>:ワイヤレス充電の記載(確認日 2026-12-10)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>

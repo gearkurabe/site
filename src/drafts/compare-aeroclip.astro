@@ -1,0 +1,114 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+const byId = (id) => data.products.find((p) => p.id === id);
+const a = byId('soundcore-aeroclip');
+const b = byId('anker-aeroclip-2');
+const val = (p, k) => p.specs[k].value;
+const yen = (p) => `${p.listPrice.amount.toLocaleString('ja-JP')}円`;
+const priceGap = (b.listPrice.amount - a.listPrice.amount).toLocaleString('ja-JP');
+const weightGap = (val(b, 'weight') - val(a, 'weight')).toFixed(1);
+
+// 違いがある項目。open-ear.json にない値は、出典欄のページで確認したもの
+const diff = [
+  ['定価(税込)', yen(a), yen(b)],
+  ['発売', '2025年4月', '2026年11月'],
+  ['防水・防塵(イヤホン)', `${val(a, 'waterproof')}(発売時の報道はIPX4)`, val(b, 'waterproof')],
+  ['片耳の重さ', `約${val(a, 'weight')}g`, `約${val(b, 'weight')}g`],
+  ['充電ケースを含む重さ', '約51.6g', '約53.7g(報道)'],
+  ['本体の操作', 'タッチ', '物理ボタン'],
+  ['ワイヤレス充電', '非対応', '対応'],
+  ['通話の構成', 'マイク4基+AI', 'マイク4基+骨伝導センサー2基+AIチップ「Thus」'],
+  ['3Dオーディオ', '非対応', '対応(Dolby非対応)'],
+  ['Bluetooth', '5.4', '6.0(報道)'],
+  ['装着の工夫', '2種類のイヤーカフキャップで調整', 'GoldenFit構造。連結部は前モデルより約20%スリム'],
+];
+const same = [
+  ['形', val(a, 'shape'), val(b, 'shape')],
+  ['連続再生(本体のみ)', `最大${val(a, 'battery')}時間`, `最大${val(b, 'battery')}時間`],
+  ['連続再生(ケース併用)', '最大32時間', '最大32時間'],
+  ['短時間充電', '約10分で最大3時間', '約10分で最大3時間'],
+  ['コーデック', 'SBC / AAC / LDAC', 'SBC / AAC / LDAC'],
+  ['2台同時接続(マルチポイント)', '対応(LDAC併用可)', '対応(LDAC併用可)'],
+];
+---
+<Base noFooterBanner title="AeroClipとAeroClip 2の違い|防水・操作・充電・価格を比較" description={`Ankerのイヤーカフ型、AeroClipとAeroClip 2の違いを公開情報で整理します。定価の差は${priceGap}円。防水、操作方法、ワイヤレス充電、通話の構成、重さと、変わらない点を比べます。`}>
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="AeroClipとAeroClip 2の違い" lead="何が変わって、何が同じかを、確認できた情報で並べます。" />
+
+  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="note">この記事の要点:AeroClip 2は、防水が{val(b, 'waterproof')}になり、操作が物理ボタンに変わり、ワイヤレス充電に対応しました。連続再生時間とコーデックは同じです。定価の差は{priceGap}円です。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#diff">違う点</a></li>
+      <li><a href="#same">同じ点</a></li>
+      <li><a href="#detail">違いの読み方</a></li>
+      <li><a href="#choose">どちらを選ぶか</a></li>
+      <li><a href="#unknown">確認できていない点</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <p>AeroClip 2は、AeroClipの後継として発売されたイヤーカフ型のオープンイヤーイヤホンです。Anker公式のシリーズページでは、確認日の時点で、両方が「販売中」と案内されています。公式の表記は、旧型が「Soundcore AeroClip」、新型が「Anker AeroClip 2」です。</p>
+
+  <h2 class="band" id="diff">違う点</h2>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="AeroClipとAeroClip 2の違いの表">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">{a.name}</th><th scope="col">{b.name}</th></tr></thead>
+      <tbody>
+        {diff.map(([k, x, y]) => <tr><th scope="row">{k}</th><td>{x}</td><td>{y}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="same">同じ点</h2>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="AeroClipとAeroClip 2で変わらない点の表">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">{a.name}</th><th scope="col">{b.name}</th></tr></thead>
+      <tbody>
+        {same.map(([k, x, y]) => <tr><th scope="row">{k}</th><td>{x}</td><td>{y}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">再生時間は、音量や使用環境で変わります。LDACは、対応する機器で使う場合の機能です。AeroClipの公式商品ページでは、LDACはiOSでは使えないと案内されています。</p>
+
+  <h2 class="band" id="detail">違いの読み方</h2>
+  <h3>防水</h3>
+  <p>AeroClipは、Anker公式の現在の表記ではIP55ですが、2025年4月の発売時の報道ではIPX4とされていました。違いの理由は確認できていません。AeroClipの充電ケースは、公式の商品ページで、防水仕様ではないと案内されています。AeroClip 2のIP57も、イヤホン本体の値です。</p>
+  <h3>重さ</h3>
+  <p>片耳の重さは、AeroClip 2のほうが約{weightGap}g重くなっています。Ankerは、AeroClip 2の充電ケースを前モデルより約20%コンパクトになったと案内していますが、ケースを含む重さは、上の表のとおり軽くなってはいません(新型の値は報道によるものです)。</p>
+  <h3>通話</h3>
+  <p>AeroClip 2は、骨伝導センサー2基とAIチップが加わっています。Anker公式ページには、通話性能の指標(G-MOS)で、オープンイヤークリップ型イヤホンとしてギネス世界記録に認定されたという記載があります。実際の聞こえ方は環境で変わります。当サイトは、両機種を実機で比べていません。</p>
+
+  <h2 class="band" id="choose">どちらを選ぶか</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>AeroClip 2が向く人:</strong>汗や雨への強さを重視する人、タッチより押して操作するボタンがよい人、ケースを置くだけで充電したい人、通話に使う機会が多い人。</li>
+    <li><strong>AeroClipが向く人:</strong>音楽や動画が中心で、価格を{priceGap}円抑えたい人。再生時間とコーデックは新型と同じです。</li>
+  </ul>
+  <p>Ankerのシリーズページには、上位の「AeroClip 2 Pro」が2027年3月の販売予定として掲載されています。急がない場合は、この予定も踏まえて検討できます。</p>
+  <p>各機種の詳しい情報は、<a href={`/open-ear/${a.id}/`}>{a.name}のページ</a>と<a href={`/open-ear/${b.id}/`}>{b.name}のページ</a>にまとめています。</p>
+
+  <h2 class="band" id="unknown">確認できていない点</h2>
+  <ul>
+    <li>AeroClip 2の製品保証の期間(AeroClipは、18ヶ月+Anker会員登録で6ヶ月と案内されています)。</li>
+    <li>AeroClip 2の充電ケースの防水性能。</li>
+    <li>AeroClipの防水表記が、発売時の報道と現在の公式で違う理由。</li>
+    <li>音質、装着感、音漏れの、実際の差。公式ページの音質の星評価は、メーカー自身の評価のため、比較の根拠にしていません。</li>
+  </ul>
+  <p>価格と在庫は変わります。購入前に、販売ページで確認してください。</p>
+
+  <h2 class="band" id="sources">出典</h2>
+  <ul class="sources">
+    <li><a href="https://www.ankerjapan.com/pages/soundcore-aerofit2" target="_blank" rel="noopener nofollow">Anker公式:オープンイヤーシリーズの比較表</a>:操作、ワイヤレス充電、短時間充電、通話の構成、3Dオーディオ、マルチポイント、防水、販売状況、AeroClip 2 Pro(確認日 2026-12-10)</li>
+    <li><a href="https://www.ankerjapan.com/products/a3388" target="_blank" rel="noopener nofollow">Anker公式:AeroClipの商品ページ</a>:定価、重さ、ケースの防水、Bluetooth、LDACの条件、保証(確認日 2026-12-10)</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202611/12/66366.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年11月12日)</a>:AeroClip 2の発売、ケース込みの重さ、Bluetooth、物理ボタン(確認日 2026-12-10)</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202504/23/62522.html" target="_blank" rel="noopener nofollow">PHILE WEB(2025年4月23日)</a>:AeroClipの発売、発売時の防水表記(確認日 2026-12-10)</li>
+    <li><a href="https://www.ankerjapan.com/pages/aeroclip-2" target="_blank" rel="noopener nofollow">Anker公式:AeroClip 2の特長</a>:GoldenFit、ケースの小型化、ギネス世界記録の記載(確認日 2026-12-09)</li>
+    <li><a href="https://www.ankerjapan.com/products/D1105" target="_blank" rel="noopener nofollow">Anker公式:AeroClip 2の商品ページ</a>:定価、重さ、再生時間、防水(確認日 2026-12-09)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>

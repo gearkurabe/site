@@ -1,0 +1,111 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+const shokz = data.products.filter((p) => p.maker === 'Shokz').sort((a, b) => a.listPrice.amount - b.listPrice.amount);
+const val = (p, k) => p.specs[k].value;
+const yen = (n) => `${n.toLocaleString('ja-JP')}円`;
+const short = (p) => p.name.replace('Shokz ', '');
+const hook = shokz.filter((p) => val(p, 'shape') === '耳かけ型');
+const cuff = shokz.filter((p) => val(p, 'shape') === 'イヤーカフ型');
+const range = (list, k, u) => {
+  const n = list.map((p) => val(p, k));
+  return `${Math.min(...n)}〜${Math.max(...n)}${u}`;
+};
+const find = (id) => data.products.find((p) => p.id === id);
+const dots2 = find('shokz-opendots-2');
+const dotsAir = find('shokz-opendots-air');
+---
+<Base noFooterBanner title="Shokzは耳かけ型とイヤーカフ型のどっち?OpenFitとOpenDotsの選び分け" description="Shokzの耳かけ型(OpenFit系)とイヤーカフ型(OpenDots系)の選び分けを整理します。重さ・電池・防水の違いと、OpenDots 2とOpenDots Airの差を、確認できた情報で比べます。">
+  <Hero slot="hero" compact eyebrow="OPENFIT / OPENDOTS" title="Shokzの耳かけ型とイヤーカフ型の選び分け" lead="先に形を決め、そのあとで機種を選びます。" />
+
+  <p class="meta">更新日 2026-12-10 / 約5分で読めます</p>
+  <p class="note">この記事の要点:Shokzのオープンイヤー(空気伝導)では、OpenFit系が耳かけ型、OpenDots系がイヤーカフ型です。このサイトの{shokz.length}機種では、片耳の重さは耳かけ型が{range(hook, 'weight', 'g')}、イヤーカフ型が{range(cuff, 'weight', 'g')}です。軽ければ必ず合う、というわけではありません。装着感には個人差があります。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#form">形で何が変わるか</a></li>
+      <li><a href="#table">{shokz.length}機種の早見表</a></li>
+      <li><a href="#dots">OpenDots 2とOpenDots Airの違い</a></li>
+      <li><a href="#choose">選び分けの順番</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="form">形で何が変わるか</h2>
+  <p>耳かけ型は耳の後ろにフックを掛けて支え、イヤーカフ型は耳の縁を挟んで固定します。Shokz日本公式のガイドは、向いている人を次のように説明しています。どちらが優れているということではなく、重視する点で選ぶ、という案内です。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">耳かけ型(OpenFit系)</th><th scope="col">イヤーカフ型(OpenDots系)</th></tr></thead>
+      <tbody>
+        <tr><td>長時間使う人</td><td>小さいイヤホンがほしい人</td></tr>
+        <tr><td>仕事やオンライン会議で使いたい人</td><td>アクセサリーのように着けたい人</td></tr>
+        <tr><td>ウォーキングや運動でも使いたい人</td><td>メガネや帽子と併用することが多い人</td></tr>
+        <tr><td>安定した装着感を重視する人</td><td>新しい形を試したい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>これはメーカーの説明で、当サイトが着けて確かめたものではありません。メガネと一緒に使う場合は、手持ちのメガネを掛けた状態で試すと確実です(運営者の見立て)。</p>
+  <p>他社の機種も含めた形の傾向は、<a href="/open-ear-shapes/">耳かけ型とイヤーカフ型の違い</a>にまとめています。</p>
+
+  <h2 class="band" id="table">{shokz.length}機種の早見表</h2>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="Shokzのオープンイヤー比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">製品</th><th scope="col">形</th><th scope="col">定価</th><th scope="col">片耳の重さ</th><th scope="col">連続再生</th><th scope="col">防塵・防水</th></tr>
+      </thead>
+      <tbody>
+        {shokz.map((p) => (
+          <tr><th scope="row"><a href={`/open-ear/${p.id}/`}>{short(p)}</a></th><td style="white-space:nowrap">{val(p, 'shape')}</td><td>{yen(p.listPrice.amount)}</td><td>約{val(p, 'weight')}g</td><td>{val(p, 'battery')}時間</td><td>{val(p, 'waterproof')}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">連続再生と防塵・防水は、イヤホン本体の値です。OpenFit Proの連続再生は、フォーカスモード(騒音を抑える機能)がオフの値です。ShokzにはOpenFit 2やOpenDots ONEなど、この表にないモデルもあります。</p>
+  <p>耳かけ型の3機種の細かい違いは、この表の各機種ページで確認できます。</p>
+
+  <h2 class="band" id="dots">OpenDots 2とOpenDots Airの違い</h2>
+  <p>イヤーカフ型を選ぶ場合は、この2機種の比較になります。定価の差は{yen(dots2.listPrice.amount - dotsAir.listPrice.amount)}です。重さは約{val(dots2, 'weight')}gと約{val(dotsAir, 'weight')}gで、ほぼ同じです。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">OpenDots 2</th><th scope="col">OpenDots Air</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">連続再生(ケース併用)</th><td>{val(dots2, 'battery')}時間(40時間)</td><td>{val(dotsAir, 'battery')}時間(36時間)</td></tr>
+        <tr><th scope="row">防塵・防水(本体)</th><td>{val(dots2, 'waterproof')}</td><td>{val(dotsAir, 'waterproof')}</td></tr>
+        <tr><th scope="row">充電ケースの防水</th><td>IP54</td><td>非防水</td></tr>
+        <tr><th scope="row">ワイヤレス充電</th><td>対応(Qi)</td><td>非対応</td></tr>
+        <tr><th scope="row">急速充電</th><td>5分で約2時間</td><td>10分で約2時間</td></tr>
+        <tr><th scope="row">Dolby Audio</th><td>対応</td><td>非対応</td></tr>
+        <tr><th scope="row">通話マイク</th><td>空気伝導2+骨伝導1</td><td>空気伝導2</td></tr>
+        <tr><th scope="row">Bluetooth / コーデック</th><td>6.1 / SBC・AAC</td><td>6.1 / SBC・AAC</td></tr>
+        <tr><th scope="row">2台接続</th><td>対応</td><td>対応</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>マイクの数だけでは、通話の聞こえ方は判断できません。当サイトは実機で比べていません。</p>
+
+  <h2 class="band" id="choose">選び分けの順番</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ol>
+    <li><strong>形を決める。</strong>運動などで安定感を優先するなら耳かけ型、フックがないことを優先するならイヤーカフ型から考えます。</li>
+    <li><strong>耳かけ型なら:</strong>軽さと価格はOpenFit Air 2、電池とワイヤレス充電はOpenFit 2+、騒音対策はOpenFit Pro。</li>
+    <li><strong>イヤーカフ型なら:</strong>価格を抑えるならOpenDots Air。防水、ワイヤレス充電、Dolby Audioが必要ならOpenDots 2。</li>
+    <li><strong>返品の条件を確認する。</strong>挟む強さやフックの当たり方は、数値では分かりません。</li>
+  </ol>
+  <p>骨伝導タイプ(OpenRun系など)は形も仕組みも違います。<a href="/open-ear-vs-bone-conduction/">方式の違い</a>を確認してください。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <p class="meta">定価は変わることがあります。販売店の仕様は、メーカーの現行の仕様と異なる場合があります。</p>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/blogs/guides/ear-cuff-vs-ear-hook-guide" target="_blank" rel="noopener nofollow">Shokz日本公式:耳掛け型とイヤーカフ型の比較</a>:装着方法と、向いている人</li>
+    <li><a href="https://jp.shokz.com/pages/compare-products" target="_blank" rel="noopener nofollow">Shokz日本公式:製品比較</a>:定価</li>
+    <li><a href="https://jp.shokz.com/blogs/guides/shokz-openfit-series-comparison" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFitシリーズの比較</a>:耳かけ型3機種の重さ・再生時間・防水</li>
+    <li><a href="https://jp.shokz.com/blogs/guides/opendots2-vs-opendots-air" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenDots 2とOpenDots Air</a>:定価、再生時間、防水、ワイヤレス充電</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202606/04/65261.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年6月4日)</a>:OpenDots 2とOpenDots Airの重さ、Dolby Audio、マイク、急速充電、ワイヤレス充電、Bluetooth、2台接続</li>
+    <li><a href="https://www.e-earphone.jp/products/737963" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenDots 2(販売店)</a>:充電ケースのIP54(確認日 2026-12-10)</li>
+    <li><a href="https://www.e-earphone.jp/products/737990" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenDots Air(販売店)</a>:充電ケースが非防水であること(確認日 2026-12-10)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>

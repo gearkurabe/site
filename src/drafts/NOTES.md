@@ -49,3 +49,9 @@
 
 ## 一覧ページの方針(12/10、本人の指示)
 - 機種が多い一覧ページは、最初から絞り込み(src/components/FinderPicker.astro、kind で条件を切り替え)を検討する。
+
+## 12/10追加の下書き(比較6本、compare-*.astro)
+- URL案はファイル名どおり(/compare-openrun/ など)。genres.json / open-ear.json にない仕様はファイル内に手書き。
+- 似た比較記事は、公開日を空ける(hook-clip と open-ear-shapes、clip-premium など)。
+- 公開前: 参考価格と在庫表示(Bose Ultra Open 第2世代は日本公式で33,600円の表示あり、期間未確認)を見直す。保存コピーで確認したページは開き直す。
+- データ側の直し候補(公式で確認してから): OpenRunの充電端子(USB-C版あり)、AeroClipのワイヤレス充電非対応と保証、LinkBuds Clip通話の出典、Bose第2世代のマイク数、AeroFit 2の発売時期。

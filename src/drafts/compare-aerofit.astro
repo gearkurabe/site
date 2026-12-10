@@ -1,0 +1,114 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+const byId = (id) => data.products.find((p) => p.id === id);
+const a = byId('soundcore-aerofit-2');
+const b = byId('soundcore-aerofit-2-pro');
+const val = (p, k) => p.specs[k].value;
+const yen = (p) => `${p.listPrice.amount.toLocaleString('ja-JP')}円`;
+const priceGap = (b.listPrice.amount - a.listPrice.amount).toLocaleString('ja-JP');
+
+// open-ear.json にない値は、出典欄のページで確認したもの
+const diff = [
+  ['定価(税込)', yen(a), yen(b)],
+  ['インナーイヤーへの切り替え', '非対応', '対応'],
+  ['ノイズキャンセリング', '記載を確認できていない', 'インナーイヤー使用時のみ'],
+  ['連続再生(本体のみ)', `最大${val(a, 'battery')}時間`, `オープン時 最大${val(b, 'battery')}時間 / インナー時 最大5時間`],
+  ['連続再生(ケース併用)', '最大42時間', 'オープン時 最大34時間 / インナー時 最大24時間'],
+  ['短時間充電', '約10分で最大4時間', '約10分で最大3.5時間'],
+  ['片耳の重さ', `約${val(a, 'weight')}g`, `約${val(b, 'weight')}g`],
+  ['角度の調整', '4段階', '5段階'],
+  ['本体の操作', 'タッチ', 'ボタン'],
+  ['ドライバー', '20×11.5mm', '11.8mm(LCP振動板)'],
+  ['Bluetooth', '5.4', '6.1'],
+  ['LDACと2台接続の併用', '不可', '可'],
+];
+const same = [
+  ['形', val(a, 'shape'), val(b, 'shape')],
+  ['防水・防塵(イヤホン)', val(a, 'waterproof'), val(b, 'waterproof')],
+  ['コーデック', 'SBC / AAC / LDAC', 'SBC / AAC / LDAC'],
+  ['2台同時接続(マルチポイント)', '最大2台', '最大2台'],
+  ['ワイヤレス充電', '対応', '対応'],
+  ['通話の構成', 'マイク4基+AI', 'マイク4基+AI'],
+];
+---
+<Base noFooterBanner title="AeroFit 2とAeroFit 2 Proの違い|切り替え・電池・価格を比較" description={`Ankerの耳かけ型、AeroFit 2とAeroFit 2 Proの違いを公開情報で整理します。定価の差は${priceGap}円。インナーイヤーへの切り替え、再生時間、重さ、操作、LDACと2台接続の併用を比べます。`}>
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="AeroFit 2とAeroFit 2 Proの違い" lead="「Pro」で増える機能と、減る数字の両方を確認します。" />
+
+  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="note">この記事の要点:大きな違いは、AeroFit 2 Proがオープンイヤーとインナーイヤー(耳に入れる形)を切り替えられることです。一方、連続再生時間はAeroFit 2のほうが長く、定価は{priceGap}円安くなっています。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#diff">違う点</a></li>
+      <li><a href="#same">同じ点</a></li>
+      <li><a href="#switch">切り替え機能の注意</a></li>
+      <li><a href="#choose">どちらを選ぶか</a></li>
+      <li><a href="#unknown">確認できていない点</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <p>どちらも、耳に掛けて使うAnkerのイヤホンです。公式ページの表記は「Soundcore AeroFit 2」「Soundcore AeroFit 2 Pro」です。似た名前の「AeroFit 2 AI Assistant」は別の製品で、この記事では扱いません。</p>
+
+  <h2 class="band" id="diff">違う点</h2>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="AeroFit 2とAeroFit 2 Proの違いの表">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">{a.name}</th><th scope="col">{b.name}</th></tr></thead>
+      <tbody>
+        {diff.map(([k, x, y]) => <tr><th scope="row">{k}</th><td>{x}</td><td>{y}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">再生時間は、音量や使用環境で変わります。</p>
+
+  <h2 class="band" id="same">同じ点</h2>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="AeroFit 2とAeroFit 2 Proで変わらない点の表">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">{a.name}</th><th scope="col">{b.name}</th></tr></thead>
+      <tbody>
+        {same.map(([k, x, y]) => <tr><th scope="row">{k}</th><td>{x}</td><td>{y}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">LDACは、対応する機器とアプリの設定が必要です。AeroFit 2の公式商品ページでは、iOSでは使えないと案内されています。</p>
+
+  <h2 class="band" id="switch">切り替え機能の注意</h2>
+  <ul>
+    <li>切り替えは、イヤーフックの角度で行います。報道では、レベル1・2がオープンイヤー、4・5がインナーイヤーとして認識され、レベル3では直前のモードが続くと説明されています。</li>
+    <li>公式の取扱説明書では、ノイズキャンセリングは、左右ともインナーイヤーの状態のときに働くとされています。オープンイヤーの状態では働きません。</li>
+    <li>インナーイヤーで使うと、連続再生は本体のみで最大5時間になります。</li>
+    <li>インナーイヤーやノイズキャンセリングを使うと、周りの音は聞こえにくくなります。移動中は、周囲の状況に注意してください。</li>
+  </ul>
+
+  <h2 class="band" id="choose">どちらを選ぶか</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>AeroFit 2 Proが向く人:</strong>周りの音を聞きたい場面と、騒音を抑えたい場面を1台で済ませたい人。LDACと2台接続を同時に使いたい人。</li>
+    <li><strong>AeroFit 2が向く人:</strong>耳をふさがずに使うことが中心の人。切り替えを使わないなら、再生時間が長く、価格も{priceGap}円低いAeroFit 2で足りる可能性があります。</li>
+  </ul>
+  <p>各機種の詳しい情報は、<a href={`/open-ear/${a.id}/`}>{a.name}のページ</a>と<a href={`/open-ear/${b.id}/`}>{b.name}のページ</a>にまとめています。</p>
+
+  <h2 class="band" id="unknown">確認できていない点</h2>
+  <ul>
+    <li>AeroFit 2の充電ケースの防水性能。AeroFit 2 Proのケースは、公式の商品ページで防水仕様ではないと案内されています。</li>
+    <li>充電ケースを含む重さの比較。AeroFit 2 Proは約109gです。AeroFit 2の公式仕様欄は「約10.0g / 約85g」という表記で、85gが何を含むかは読み取れていません。</li>
+    <li>3Dオーディオの有無。公式シリーズページは、比較表と特長の説明でAeroFit 2の扱いが一致していません。</li>
+    <li>音質、装着感、音漏れの、実際の差。当サイトは、両機種を実機で比べていません。</li>
+  </ul>
+  <p>保証は、どちらの公式商品ページも、18ヶ月に、Anker会員登録で6ヶ月が加わると案内しています。価格と在庫は変わるので、購入前に販売ページで確認してください。</p>
+
+  <h2 class="band" id="sources">出典</h2>
+  <ul class="sources">
+    <li><a href="https://www.ankerjapan.com/pages/soundcore-aerofit2" target="_blank" rel="noopener nofollow">Anker公式:オープンイヤーシリーズの比較表</a>:操作、短時間充電、通話の構成、マルチポイント、ワイヤレス充電、切り替え(確認日 2026-12-10)</li>
+    <li><a href="https://www.ankerjapan.com/products/a3874" target="_blank" rel="noopener nofollow">Anker公式:AeroFit 2の商品ページ</a>:仕様、LDACの条件、重さの表記、保証、定価(確認日 2026-12-10)</li>
+    <li><a href="https://www.ankerjapan.com/products/a3875" target="_blank" rel="noopener nofollow">Anker公式:AeroFit 2 Proの商品ページ</a>:仕様、角度調整、ケースの防水、保証、定価(確認日 2026-12-10)</li>
+    <li><a href="https://prtimes.jp/main/html/rd/p/000000649.000016775.html" target="_blank" rel="noopener nofollow">Anker Japanの発表(PR TIMES、2026年5月27日)</a>:インナーイヤー時の再生時間、ドライバー、重さ(確認日 2026-12-10)</li>
+    <li><a href="https://lp.ankerjapan.com/hubfs/aoos/manual/A3875Manual.pdf" target="_blank" rel="noopener nofollow">Anker公式の取扱説明書(AeroFit 2 Pro)</a>:ノイズキャンセリングが働く条件(確認日 2026-12-10)</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202605/27/65216.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年5月27日)</a>:角度の認識(確認日 2026-12-10)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>

@@ -1,0 +1,113 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+const byId = (id) => data.products.find((p) => p.id === id);
+const sony = byId('sony-linkbuds-clip');
+const bose = byId('bose-ultra-open-earbuds-2');
+const shokz = byId('shokz-opendots-2');
+const list = [sony, shokz, bose];
+const val = (p, k) => p.specs[k].value;
+const yen = (p) => `${p.listPrice.amount.toLocaleString('ja-JP')}円`;
+
+// open-ear.json にない値は、出典欄のページで確認したもの。順番は list と同じ(ソニー、Shokz、Bose)
+const rows = [
+  ['定価(税込)', [`${yen(sony)}(ソニーストア価格。メーカーはオープン価格)`, yen(shokz), yen(bose)]],
+  ['片耳の重さ', [`約${val(sony, 'weight')}g`, `約${val(shokz, 'weight')}g`, '公式の表記は0.01kg(丸め)']],
+  ['防水・防塵(イヤホン)', [val(sony, 'waterproof'), val(shokz, 'waterproof'), val(bose, 'waterproof')]],
+  ['連続再生(本体のみ)', [`最大約${val(sony, 'battery')}時間`, `最大約${val(shokz, 'battery')}時間`, `最大${val(bose, 'battery')}時間(機能オンで4〜5時間)`]],
+  ['ケースでの充電を含めた時間', ['最大約37時間', '最大約40時間', 'ケースで最大約19.5時間分を追加']],
+  ['短時間充電', ['3分で約1時間', '5分で最大2時間', '10分で最大2時間']],
+  ['ワイヤレス充電', ['確認できていない', '対応', '対応']],
+  ['コーデック', ['SBC / AAC', 'SBC / AAC', 'SBC / AAC / aptX Adaptive(対応するAndroid)']],
+  ['Bluetooth', ['5.3', '6.1', '5.4']],
+  ['2台同時接続', ['対応', '対応', '対応']],
+  ['通話の構成', ['マイク2基+骨伝導センサー+AI', '空気伝導マイク2基+骨伝導マイク1基(下の注記を参照)', 'マイク2基+Bose SpeechClarity']],
+  ['保証', ['3年(ソニーストア購入の場合)', '2年', '期間を確認できていない']],
+];
+---
+<Base noFooterBanner title="LinkBuds Clip・Bose Ultra Open 第2世代・OpenDots 2の違い" description="2万円台後半以上のイヤーカフ型3機種、ソニー LinkBuds Clip、Shokz OpenDots 2、Bose Ultra Open Earbuds 第2世代の違いを公開情報で比べます。防水、再生時間、充電、コーデック、保証を整理します。">
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="イヤーカフ型の上位3機種の違い" lead="LinkBuds Clip・OpenDots 2・Bose Ultra Open Earbuds 第2世代を、確認できた情報で比べます。" />
+
+  <p class="meta">更新日 2026-12-10 / 約5分で読めます</p>
+  <p class="note">この記事の要点(運営者の見立て):水への強さと保証2年ならOpenDots 2、定価を抑えて3年保証(ソニーストア購入)を選ぶならLinkBuds Clip、Androidの対応機器でaptX Adaptiveを使いたいならBose、が分かれ目です。音質の順位は付けていません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#table">3機種の比較表</a></li>
+      <li><a href="#water">防水</a></li>
+      <li><a href="#battery">再生時間と充電</a></li>
+      <li><a href="#sound">音の機能と操作</a></li>
+      <li><a href="#choose">どれを選ぶか</a></li>
+      <li><a href="#unknown">確認できていない点</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <p>3機種とも、耳の縁を挟んで使うイヤーカフ型のオープンイヤーイヤホンです。形の違いではなく、防水、電池、音の機能、保証で比べます。</p>
+
+  <h2 class="band" id="table">3機種の比較表</h2>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="イヤーカフ型3機種の比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th>{list.map((p) => <th scope="col">{p.name}</th>)}</tr></thead>
+      <tbody>
+        {rows.map(([k, cells]) => <tr><th scope="row">{k}</th>{cells.map((c) => <td>{c}</td>)}</tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">価格は確認日の定価です。Bose日本公式ページでは、確認日の時点で、33,600円への値下げ表示がありました。期間や条件は確認できていないため、購入時の価格は販売ページで確認してください。</p>
+
+  <h2 class="band" id="water">防水</h2>
+  <p>イヤホン本体の等級は、OpenDots 2がIP57、LinkBuds ClipとBoseがIPX4です。IPX4は水の飛まつ、IP57の「7」は一時的に水に沈む条件に耐える等級です。ただし、等級は水泳で使えることを意味しません。OpenDots 2の充電ケースはIP54で、Shokzは、防水性能は使用とともに低下することがあり、長時間の水没や、濡れたままの充電を避けるよう案内しています。</p>
+
+  <h2 class="band" id="battery">再生時間と充電</h2>
+  <ul>
+    <li><strong>LinkBuds Clip:</strong>約9時間は、DSEEとイコライザーをオフにし、ほかの機能を初期設定にした場合の値です。通話は最大4時間です。</li>
+    <li><strong>OpenDots 2:</strong>通話は本体のみで最大6.5時間です。ワイヤレス充電では、短時間充電は使えないと案内されています。</li>
+    <li><strong>Bose:</strong>イマーシブオーディオと自動音量調節のどちらかをオンにすると最大5時間、両方オンでは最大4時間です。</li>
+  </ul>
+  <p>各社の測定条件は同じではないため、時間の差は目安として見てください。</p>
+
+  <h2 class="band" id="sound">音の機能と操作</h2>
+  <h3>Sony LinkBuds Clip</h3>
+  <p>ドライバーは10mmです。「Sony Sound Connect」アプリで、10バンドのイコライザーや、周囲の騒音に応じた音量の自動調整を使えます。声を強調する設定や、音漏れを抑える設定を含む3つのモードを、タップで切り替えられます。</p>
+  <h3>Shokz OpenDots 2</h3>
+  <p>11.8mmドライバー2つを組み合わせた「Bassphere 2.0」を搭載し、Dolby Audioをアプリで有効にできます。タップか、バッテリー部分をつまんで操作します。左右は自動で識別されます。</p>
+  <h3>Bose Ultra Open Earbuds 第2世代</h3>
+  <p>イマーシブオーディオと、セリフを聞き取りやすくする設計の「シネマモード」があります。「ボーズアプリ」で、3バンドのイコライザーや自動音量調節を設定できます。ノイズキャンセリングには対応していません。</p>
+
+  <h2 class="band" id="choose">どれを選ぶか</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>汗や雨を重視するなら、OpenDots 2。</strong>3機種で本体の防水等級が最も高く、ワイヤレス充電にも対応します。</li>
+    <li><strong>定価を抑えたい、長い保証がほしいなら、LinkBuds Clip。</strong>3年保証はソニーストアで購入した場合の条件です。アプリで音を細かく調整したい人にも向きます。</li>
+    <li><strong>動画や、対応するAndroidでの接続を重視するなら、Bose。</strong>定価は3機種で最も高く、イマーシブオーディオを使うと再生時間が短くなる点を確認してください。</li>
+  </ul>
+  <p>装着感は耳の形で変わります。試着できる店舗や、返品の条件を確認してから選ぶと安心です。各機種の詳しい情報は、{list.map((p, i) => <Fragment>{i > 0 && '、'}<a href={`/open-ear/${p.id}/`}>{p.name}のページ</a></Fragment>)}にまとめています。</p>
+
+  <h2 class="band" id="unknown">確認できていない点</h2>
+  <ul>
+    <li>LinkBuds Clipのワイヤレス充電への対応と、充電ケースの防水性能。</li>
+    <li>Boseの充電ケースの防水性能と、製品保証の期間。</li>
+    <li>Boseの片耳の重さ(日本公式の「0.01kg」は丸めのため、ほかの2機種と比べられません)。</li>
+    <li>OpenDots 2のマイク構成。Shokz日本公式の同じページ内で、FAQ(空気伝導2基・骨伝導1基)と比較表(空気伝導4基・骨伝導2基)の記載が一致していません。表には、FAQと報道が一致するほうを載せています。</li>
+    <li>音質、通話の聞こえ方、音漏れの差。当サイトは、3機種を実機で比べていません。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/headphone/products/LinkBuds_Clip/" target="_blank" rel="noopener nofollow">ソニー公式:LinkBuds Clip</a>:価格、保証、再生時間と条件、短時間充電、通話、アプリ</li>
+    <li><a href="https://www.sony.jp/headphone/products/LinkBuds_Clip/spec.html" target="_blank" rel="noopener nofollow">ソニー公式:主な仕様</a>:重さ、ドライバー、Bluetooth、コーデック、通話時間</li>
+    <li><a href="https://www.phileweb.com/news/d-av/202601/22/64356.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年1月22日)</a>:2台接続、音のモード</li>
+    <li><a href="https://jp.shokz.com/products/opendots-2?variant=43108408197168" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenDots 2</a>:価格、仕様、防水の注意、充電、保証、マイク</li>
+    <li><a href="https://av.watch.impress.co.jp/docs/news/2114399.html" target="_blank" rel="noopener nofollow">AV Watch:OpenDots 2</a>:マイク構成、ドライバー</li>
+    <li><a href="https://www.bose.co.jp/p/earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN.html" target="_blank" rel="noopener nofollow">Bose日本公式:Ultra Open Earbuds 第2世代</a>:価格、重さ、再生時間の条件、充電、防水、マイク、アプリ</li>
+    <li><a href="https://www.bose.co.jp/pressroom/bose-sport-open-earbuds-and-bose-ultra-open-earbuds-2nd-gen" target="_blank" rel="noopener nofollow">Bose日本公式の発表</a>:コーデック、2台接続、シネマモード</li>
+    <li><a href="https://hub.yamaha.com/audio/music/what-is-an-ipx-rating-and-what-does-it-mean-for-headphones/" target="_blank" rel="noopener nofollow">Yamaha Hub:IPX等級の説明</a>:IPX4・IPX7の読み方(海外の記事。確認日 2026-12-09)</li>
+    <li><a href="https://www.e-earphone.jp/products/737963" target="_blank" rel="noopener nofollow">e☆イヤホン:Shokz OpenDots 2</a>:Dolby Audioをアプリで有効にすること(販売店の商品ページ)</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202609/18/65999.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年9月18日)</a>:ボーズアプリの3バンドイコライザー(確認日 2026-12-09)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>
