@@ -17,7 +17,7 @@ const ip57 = prods.filter((p) => val(p, 'waterproof') === 'IP57');
 <Base noFooterBanner title="運動で使うオープンイヤーイヤホンの選び方|防水・重さ・連続再生" description="ランニングやジムで使うオープンイヤーイヤホンの選び方を整理します。防水等級、重さ、連続再生時間、形を、公式で確認できたスペックで13機種比べます。">
   <Hero slot="hero" compact eyebrow="SPORTS" title="運動で使うオープンイヤーイヤホンの選び方|防水・重さ・連続再生" lead="運動中に気になる点を、確認済みのスペックで順番に比べます。" />
 
-  <p class="meta">更新日 2026-12-09 / 約5分で読めます</p>
+  <p class="meta">更新日 2026-12-10 / 約5分で読めます</p>
   <p class="note">この記事の要点:運動で使うなら、「防水等級」「重さ」「連続再生時間」「耳への安定感」の4つを確認します。このサイトの{prods.length}機種では、防水等級が最も高いのは{names(ip57)}(IP57)、連続再生が最長なのは{names(longest)}({maxBy('battery')}時間)、片耳が最も軽いのは{names(lightest)}({minBy('weight')}g)です。耳への安定感は、数値に出にくいので、形や公式の案内で確認します。</p>
 
   <nav class="toc" aria-label="目次">
@@ -53,7 +53,7 @@ const ip57 = prods.filter((p) => val(p, 'waterproof') === 'IP57');
 
   <h3>4. 耳への安定感</h3>
   <p>動いても外れにくいかは、耳の形との相性が大きく、数値で比べにくい点です。このサイトでは、形を、耳の後ろに掛ける「耳かけ型」と、耳の縁を挟む「イヤーカフ型」に分けています。違いは、<a href="/open-ear-shapes/">耳かけ型とイヤーカフ型の違い</a>にまとめています。</p>
-  <p>Bose Sport Open Earbudsは、Bose公式ページで、動いても安定して装着できるよう設計されていると案内されています(2026年10月発売の現行モデル)。安定感は、使う人によって変わるので、店頭で試せるなら試すのが確実です。</p>
+  <p>Bose Sport Open Earbudsは、Bose公式ページで、動いても安定して装着できるよう設計されていると案内されています(2026年10月発売の現行モデル。海外の公式ページの情報で、日本の仕様とは異なる場合があります)。安定感は、使う人によって変わるので、店頭で試せるなら試すのが確実です。</p>
 
   <h2 class="band" id="ours">{prods.length}機種を運動の目線で比べる</h2>
   <p>公式で確認できたスペックだけを載せます(確認日 2026-12-09、出典は<a href="/open-ear/">一覧ページ</a>に記載)。価格が安い順です。「確認中」は、公式で確認できていない項目です。</p>
@@ -69,6 +69,7 @@ const ip57 = prods.filter((p) => val(p, 'waterproof') === 'IP57');
       </tbody>
     </table>
   </div>
+  <p class="meta">Soundcore AeroClipの防水等級は、Anker公式ページの確認ではIP55ですが、2025年4月の発売時の報道ではIPX4とされていました。違いの理由は確認できていません。購入前に、販売ページの表記を確認してください。</p>
   <p>ここは、運営者の見立てです。</p>
   <ul>
     <li><strong>水への強さを重視する人:</strong>{names(ip57)}は、防水等級がIP57で、このサイトの{prods.length}機種の中で最も高い等級です。</li>
@@ -88,6 +89,7 @@ const ip57 = prods.filter((p) => val(p, 'waterproof') === 'IP57');
 
   <h2 class="band" id="sources">出典(確認日 2026-12-09)</h2>
   <ul class="sources">
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202504/23/62522.html" target="_blank" rel="noopener nofollow">PHILE WEB(2025年4月23日)</a>:Soundcore AeroClipの発売時の防水表記(IPX4)</li>
     <li><a href="/open-ear/">このサイトの一覧(オープンイヤーイヤホンおすすめ13選)</a>:各機種の形・重さ・連続再生・防水。出典は、Anker・Shokz・ソニー・Boseの各公式ページ(一覧ページの出典欄を参照)</li>
     <li><a href="https://www.bose.com/p/open-earbuds/bose-open-earbuds/SPORTOPN26-HEADPHONEOPN-BLK-WW.html" target="_blank" rel="noopener nofollow">Bose公式ページ(Sport Open Earbuds、米国)</a>:IP54、動いても安定して装着できるという案内</li>
     <li><a href="https://hub.yamaha.com/audio/music/what-is-an-ipx-rating-and-what-does-it-mean-for-headphones/" target="_blank" rel="noopener nofollow">Yamaha Hub:What is an IPX rating and what does it mean for headphones</a>:IPX4・IPX5・IPX7の説明と、使う場面の目安</li>
