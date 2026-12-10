@@ -1,0 +1,128 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import genres from '../data/genres.json';
+
+const all = genres['bone-conduction'].products;
+const prods = ['shokz-openswim-pro', 'hacray-seahorse-2'].map((id) => all.find((p) => p.id === id));
+const [swim, horse] = prods;
+const val = (p, k) => p.specs[k].value;
+const yen = (n) => `${n.toLocaleString('ja-JP')}円`;
+
+// genres.json にない項目は、ここに持つ(出典は末尾)。
+const info = {
+  'shokz-openswim-pro': {
+    water: '水深2mまで(真水。海外公式の記載)',
+    play: 'MP3モードで6時間(Bluetoothは9時間)',
+    format: 'MP3、FLAC、WAV、AAC、M4A、APE、WMA',
+    chlorine: '確認できていない',
+    sea: '海外公式の中で記載が食い違う(下で説明)',
+    dive: '推奨しない(海外公式)',
+  },
+  'hacray-seahorse-2': {
+    water: '水深1.5mで2時間(販売ページの記載)',
+    play: 'MP3モードで約9時間(Bluetoothは約13時間)',
+    format: 'MP3、FLAC、WAV、M4A、APE、WMAなど',
+    chlorine: '確認できていない',
+    sea: '確認できていない',
+    dive: '確認できていない',
+  },
+};
+const rows = [
+  ['防塵・防水', (p) => val(p, 'waterproof')],
+  ['水中の条件', (p) => info[p.id].water],
+  ['内蔵メモリ', (p) => val(p, 'memory')],
+  ['対応形式', (p) => info[p.id].format],
+  ['再生時間', (p) => info[p.id].play],
+  ['プールの塩素', (p) => info[p.id].chlorine],
+  ['海水', (p) => info[p.id].sea],
+  ['ダイビング', (p) => info[p.id].dive],
+  ['定価(税込)', (p) => yen(p.listPrice.amount)],
+];
+---
+<Base noFooterBanner title="水泳で使えるイヤホンの選び方|内蔵メモリ・防水・プールのルール" description="水泳で音楽を聴くイヤホンの選び方を整理します。水中ではBluetoothが使えないこと、IP等級だけでは塩素や海水への耐性は分からないこと、プールのルールの確認を、公開情報をもとにまとめます。">
+  <Hero slot="hero" compact eyebrow="SWIMMING" title="水泳で使えるイヤホンの選び方" lead="防水の数字より先に、「水中で何から再生するか」と「泳ぐ場所で使えるか」を確認します。" />
+
+  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="note">この記事の要点:水中ではBluetoothの電波が届きにくいため、泳ぎながら聴くなら、<strong>本体に曲を保存できる(内蔵メモリがある)機種</strong>を選びます。IPの数字が高くても、塩素の入ったプール、海水、ダイビングで使えるとは限りません。また、音楽プレーヤーの持ち込みを禁止しているプールがあります。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#memory">水中ではBluetoothが使えない</a></li>
+      <li><a href="#ip">IP等級で分かること、分からないこと</a></li>
+      <li><a href="#table">内蔵メモリのある2機種</a></li>
+      <li><a href="#pool">プールのルールを先に確認する</a></li>
+      <li><a href="#steps">買う前の確認と使ったあと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="memory">水中ではBluetoothが使えない</h2>
+  <p>Shokzの海外公式ページは、水がBluetoothの信号を妨げるため、{swim.name}を水中で使うときはMP3モード(内蔵メモリの再生)に限られる、と説明しています(海外の情報は、日本の仕様と異なる場合があります)。スマートフォンをプールサイドに置いて、泳ぎながら配信サービスを聴く、という使い方は想定できません。</p>
+  <p>そのため、水泳用では次の点が大事です。</p>
+  <ul>
+    <li><strong>曲のファイルを自分で用意して、本体に入れる必要があります。</strong>配信サービスのアプリに保存した曲は、通常のファイルとしては移せないと考えてください(運営者の見立て)。</li>
+    <li><strong>形式が対応しているかを確認します。</strong></li>
+    <li><strong>MP3モードの再生時間は、Bluetoothより短い場合があります。</strong></li>
+  </ul>
+
+  <h2 class="band" id="ip">IP等級で分かること、分からないこと</h2>
+  <p>{swim.name}の海外公式ページは、IP68は管理された試験環境で確認したもので、<strong>水深2mまでの真水</strong>に沈められること、防水性能は永久ではなく、使ううちに低下する可能性があることを注記しています。数字だけを見て、次のように判断しないでください。</p>
+  <ul>
+    <li><strong>塩素:</strong>この記事で扱う2機種について、プールの塩素に耐えるという記載は、確認できていません。</li>
+    <li><strong>海水:</strong>{swim.name}の海外公式サポートページには、ダイビングの質問への回答で海水での使用を勧めない記述と、海水の質問への回答で「使える」という記述の両方がありました(確認日時点)。海で使う予定がある人は、購入前にメーカーや販売店に確認してください。同じページは、海水に触れたあとは真水に約30分浸すよう案内しています。</li>
+    <li><strong>ダイビング:</strong>同ページは、{swim.name}をダイビングに使うことを勧めていません。2mより深い場所での使用は、想定されていません。</li>
+  </ul>
+  <p>また、IP67の機種でも水泳に使えないものがあります。たとえばShokz OpenRunは、日本公式が水泳には使えないと案内しています。等級の読み方は、<a href="/waterproof/">防水等級の見方</a>で説明しています。</p>
+
+  <h2 class="band" id="table">内蔵メモリのある2機種</h2>
+  <p>このサイトで紹介する骨伝導イヤホンのうち、内蔵メモリがあるのは次の2機種です。どちらも、水中で使えると案内されています。順位は付けません。</p>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="水泳向け2機種の比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">項目</th>{prods.map((p) => <th scope="col">{p.name}</th>)}</tr>
+      </thead>
+      <tbody>
+        {rows.map(([label, f]) => (
+          <tr><th scope="row">{label}</th>{prods.map((p) => <td>{f(p)}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">{horse.name}の値は、メーカー公式ページではなく、報道と販売ページの記載です(確認日 2026-12-06〜07)。{swim.name}の再生時間と対応形式は、公式と販売店の記載です。</p>
+  <p>詳しくは、<a href={`/bone-conduction/${swim.id}/`}>{swim.name}</a>、<a href={`/bone-conduction/${horse.id}/`}>{horse.name}</a>のページをご覧ください。</p>
+
+  <h2 class="band" id="pool">プールのルールを先に確認する</h2>
+  <p>製品が水泳に対応していても、泳ぐ場所で使えるとは限りません。確認できた例は次のとおりです。</p>
+  <ul>
+    <li><strong>横浜市スポーツ医科学センターの25m温水プール:</strong>携帯音楽プレーヤーは持ち込めないと案内されています。</li>
+    <li><strong>東京都江戸川区が公開している利用案内:</strong>携帯電話、音楽プレーヤー、腕時計などの電子機器を持ち込まないよう記載されています。</li>
+  </ul>
+  <p>これは一部の例で、すべてのプールが禁止しているわけではありません。通うプールの利用案内を見るか、受付で「内蔵メモリの骨伝導イヤホンを着けて泳いでよいか」を聞いてから買うのが確実です(運営者の見立て)。</p>
+
+  <h2 class="band" id="steps">買う前の確認と使ったあと</h2>
+  <ol>
+    <li>泳ぐ場所で、音楽プレーヤーの使用が認められているか</li>
+    <li>泳ぐ水(プール、海)と深さが、メーカーの案内の範囲内か</li>
+    <li>聴きたい曲を、対応する形式のファイルで持っているか</li>
+  </ol>
+  <p>使ったあとは、取扱説明書の案内に従って手入れします。{swim.name}は、充電やデータ転送の前に、マグネット充電端子を完全に乾かすよう案内されています(海外公式)。</p>
+  <ul>
+    <li>水中や水辺では、周りの声や笛の音が聞こえる音量にしてください。</li>
+    <li>聞こえに不安がある場合は、医師に相談してください。この記事は医療的な助言ではありません。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li><a href="https://shokz.com/pages/openswimpro-support" target="_blank" rel="noopener nofollow">Shokz公式(米国)OpenSwim Pro サポート</a>:海水、ダイビング、使用後の手入れ、MP3モード(海外公式。日本の仕様と異なる場合があります)</li>
+    <li><a href="https://shokz.com/pages/openswimpro" target="_blank" rel="noopener nofollow">Shokz公式(米国)OpenSwim Pro 製品ページ</a>:水中のBluetooth、真水2mの注記(海外公式)</li>
+    <li><a href="https://www.e-earphone.jp/collections/earphone/products/455328" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenSwim Pro</a>:再生時間、防水(確認日 2026-12-06)</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202409/18/61129.html" target="_blank" rel="noopener nofollow">PHILE WEB:SeaHorse 2の発表</a>:再生時間(確認日 2026-12-06)</li>
+    <li><a href="https://www.makuake.com/project/seahorse-002/" target="_blank" rel="noopener nofollow">Makuake:SeaHorse 2</a>:水深と時間、対応形式、水中での使い方(確認日 2026-12-06。今回は開き直していません)</li>
+    <li><a href="https://jp.shokz.com/products/openrun" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun</a>:水泳には使えないという案内(確認日 2026-11-28)</li>
+    <li><a href="https://www.yspc-ysmc.jp/guidance/pool/" target="_blank" rel="noopener nofollow">横浜市スポーツ医科学センター:25m温水プール</a>:携帯音楽プレーヤーの持ち込み</li>
+    <li><a href="https://www.city.edogawa.tokyo.jp/documents/6486/16.pdf" target="_blank" rel="noopener nofollow">江戸川区の利用案内(PDF)</a>:電子機器の持ち込み</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。実際に泳いで試した結果ではありません。</p>
+</Base>

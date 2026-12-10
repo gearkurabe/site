@@ -1,0 +1,172 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import genres from '../data/genres.json';
+
+const all = genres['bone-conduction'].products;
+const comm = all.find((p) => p.id === 'shokz-opencomm2-uc');
+const e1m = all.find((p) => p.id === 'aviot-wb-e1m');
+const val = (p, k) => p.specs[k].value;
+const yen = (n) => `${n.toLocaleString('ja-JP')}円`;
+
+// OpenMeet の2機種と、genres.json にない項目は、ここに持つ(出典は末尾)。
+const cols = [
+  {
+    name: 'Shokz OpenComm2 UC(2025 Upgrade)',
+    sound: '骨伝導',
+    mic: 'ノイズキャンセリングのブームマイク(デュアル)',
+    weight: `約${String(val(comm, 'weight')).replace('約', '')}g`,
+    talk: '最大約16時間',
+    music: `最大約${val(comm, 'battery')}時間`,
+    quick: '5分で通話約2時間',
+    water: val(comm, 'waterproof'),
+    bt: '5.1',
+    multi: '対応',
+    adapter: 'Loop120が付属',
+    cert: 'Zoom',
+    price: `${yen(comm.listPrice.amount)}(2025年3月の発売時)`,
+    warranty: '確認できていない(海外公式は2年)',
+  },
+  {
+    name: 'Shokz OpenMeet UC',
+    sound: '骨伝導+空気伝導',
+    mic: 'ブームマイク(2基)、Qualcomm cVcノイズ低減',
+    weight: '78g',
+    talk: '最大14時間(音量50%。ビジーライト使用時は約11時間)',
+    music: '最大15時間',
+    quick: '5分で通話最大2時間',
+    water: '販売店はIP55と記載。日本公式の仕様欄では確認できていない',
+    bt: '5.4',
+    multi: '対応',
+    adapter: 'Loop120(公式ページの中で同梱の記載が食い違う)',
+    cert: 'Zoom(Loop120が必要と代理店が案内)',
+    price: '日本公式の製品ページで34,880円(39,880円の表示もあり)',
+    warranty: '24か月',
+  },
+  {
+    name: 'Shokz OpenMeet 2 UC',
+    sound: '骨伝導+空気伝導',
+    mic: 'ノイズキャンセリングのブームマイク(デュアル)、AIノイズ低減',
+    weight: '約77.9g',
+    talk: '最大12時間',
+    music: '最大16時間',
+    quick: '5分で通話最大2時間',
+    water: '確認できていない',
+    bt: '6.0',
+    multi: '対応',
+    adapter: 'Loop120(注記に食い違いあり)',
+    cert: 'Zoom、Webex',
+    price: '39,880円',
+    warranty: '2年',
+  },
+  {
+    name: 'AVIOT WB-E1M',
+    sound: '骨伝導+バランスドアーマチュア',
+    mic: '着脱式の指向性ブームマイク',
+    weight: `約${String(val(e1m, 'weight')).replace('約', '')}g(ブームマイクなしのWB-E1の仕様)`,
+    talk: '約6時間(ブームマイク使用時は確認できていない)',
+    music: `最大${val(e1m, 'battery')}時間`,
+    quick: '約10分で音楽最大60分',
+    water: val(e1m, 'waterproof'),
+    bt: '5.2',
+    multi: '対応',
+    adapter: '付属は確認できていない',
+    cert: '確認できていない',
+    price: `${yen(e1m.listPrice.amount)}(販売店。確認日 2026-12-06)`,
+    warranty: '期間は確認できていない',
+  },
+];
+const rows = [
+  ['音の出し方', 'sound'],
+  ['通話マイク', 'mic'],
+  ['重さ', 'weight'],
+  ['通話時間', 'talk'],
+  ['音楽再生', 'music'],
+  ['急速充電', 'quick'],
+  ['防塵・防水', 'water'],
+  ['Bluetooth', 'bt'],
+  ['2台同時接続', 'multi'],
+  ['PC用アダプター', 'adapter'],
+  ['会議アプリの認定', 'cert'],
+  ['価格(税込)', 'price'],
+  ['保証', 'warranty'],
+];
+---
+<Base noFooterBanner title="通話向け骨伝導ヘッドセット比較|OpenComm2 UC・OpenMeet・WB-E1M" description="ブームマイクを備えた通話向けの骨伝導ヘッドセット、Shokz OpenComm2 UC・OpenMeet UC・OpenMeet 2 UCと、AVIOT WB-E1Mを、公式などで確認できた仕様で比べます。通話音質の順位は付けません。">
+  <Hero slot="hero" compact eyebrow="HEADSET" title="通話向け骨伝導ヘッドセット比較" lead="ブームマイクのある4機種を、重さ・通話時間・PCとのつなぎ方で比べます。" />
+
+  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="note">この記事の要点:大きな違いは<strong>重さ</strong>と<strong>PC用アダプターや会議アプリの認定</strong>です。OpenMeetの2機種は約78g、OpenComm2 UCは約35g、WB-E1Mは約30gです。OpenMeet 2 UC(とOpenMeet UC)は、骨伝導だけでなく<strong>空気伝導を組み合わせています</strong>。通話の聞こえ方は比べていないため、順位は付けません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#table">4機種の比較表</a></li>
+      <li><a href="#type">「骨伝導」でも中身が違う</a></li>
+      <li><a href="#check">買う前に確認したいこと</a></li>
+      <li><a href="#choose">使い方から考える</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="table">4機種の比較表</h2>
+  <p>値は各社の測定条件によるもので、そのまま横並びにできない場合があります。</p>
+  <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="通話向け4機種の比較表(縦横にスクロールできます)">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">項目</th>{cols.map((c) => <th scope="col">{c.name}</th>)}</tr>
+      </thead>
+      <tbody>
+        {rows.map(([label, k]) => (
+          <tr><th scope="row">{label}</th>{cols.map((c) => <td>{c[k]}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="type">「骨伝導」でも中身が違う</h2>
+  <ul>
+    <li><strong>OpenMeet 2 UC:</strong>「DualPitch」という構成で、空気伝導のドライバーと骨伝導を組み合わせています。報道では、低音を空気伝導、中高音を骨伝導が担当すると説明されています。</li>
+    <li><strong>OpenMeet UC:</strong>日本公式の仕様欄に、骨伝導と空気伝導の両方のドライバーが載っています。</li>
+    <li><strong>OpenComm2 UC:</strong>骨伝導のヘッドセットです。</li>
+    <li><strong>AVIOT WB-E1M:</strong>骨伝導ドライバーと、バランスドアーマチュア型ドライバーのハイブリッドと案内されています。</li>
+  </ul>
+  <p>方式の違いは、<a href="/open-ear-vs-bone-conduction/">骨伝導・空気伝導・軟骨伝導の違い</a>で説明しています。音漏れや聞こえ方の差は、当サイトでは確認していません。</p>
+
+  <h2 class="band" id="check">買う前に確認したいこと</h2>
+  <h3>アダプターの有無</h3>
+  <p>OpenMeetには、Loop120アダプターが付く構成と付かない構成があります。日本公式のページには、同梱物の一覧と注記で内容が合わない箇所があるため、注文画面の構成名(USB-A、USB-C、ドングル不要など)を確認してください。USB端子の形も、使うPCに合わせます。</p>
+  <h3>OpenMeet UCの販売状況</h3>
+  <p>日本公式の比較記事ではOpenMeet UCを現行モデルとしていますが、国内代理店フォーカルポイントの製品ページは「終息製品」と表示しています。在庫と販売元、保証の条件を確認してください。</p>
+  <h3>WB-E1Mの仕様の出どころ</h3>
+  <p>本体の仕様の多くは、ブームマイクのないWB-E1のページが元です。ブームマイクの方式は、AVIOT公式ショップを元にした当サイトのデータではECM、AV Watchの記事ではMEMSと、記載が分かれています。価格も、販売店によって差があります(e☆イヤホンの確認時の表示は21,465円)。</p>
+
+  <h2 class="band" id="choose">使い方から考える</h2>
+  <p>ここは、運営者の見立てです。通話の音質ではなく、条件の合いやすさで分けています。</p>
+  <ul>
+    <li><strong>軽いものがよい人:</strong>WB-E1MかOpenComm2 UC。</li>
+    <li><strong>PCのアダプターとZoom認定がある構成で、軽さもほしい人:</strong>OpenComm2 UC。</li>
+    <li><strong>Webexの認定も必要な人:</strong>この記事で確認できた中では、OpenMeet 2 UCです。会社で指定がある場合は、会議ツールの認定機器の一覧も確認してください。</li>
+    <li><strong>会議が主で、音楽にも使いたい人:</strong>連続再生と重さを見比べてください。ブームマイクを外せるWB-E1Mは、通話以外の場面で使いやすい可能性があります。</li>
+  </ul>
+  <p>ブームマイクなしの機種も含めた考え方は、<a href="/online-meeting/">会議・在宅で使う骨伝導の選び方</a>にあります。個別の情報は、<a href={`/bone-conduction/${comm.id}/`}>OpenComm2 UC</a>と<a href={`/bone-conduction/${e1m.id}/`}>WB-E1M</a>のページへ。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/products/openmeet2-uc-business" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenMeet2</a>:重さ、再生・通話時間、急速充電、Bluetooth、ドライバー、認定、保証</li>
+    <li><a href="https://focal.co.jp/products/shokz-openmeet2-uc" target="_blank" rel="noopener nofollow">フォーカルポイント:OpenMeet2 UC</a>:価格、仕様、アダプター</li>
+    <li><a href="https://www.phileweb.com/sp/news/mobile_pc/202607/30/3765.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年7月30日)</a>:OpenMeet 2の発売、音の方式</li>
+    <li><a href="https://jp.shokz.com/products/openmeet?variant=41769478750256" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenMeet</a>:価格、重さ、時間、Bluetooth、マイク、ドライバー、保証</li>
+    <li><a href="https://jp.shokz.com/blogs/guides/openmeet2-vs-openmeet-uc-comparison" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenMeet UCとOpenMeet 2 UCの比較</a>:販売状況、価格</li>
+    <li><a href="https://focal.co.jp/products/shokz-openmeet-uc" target="_blank" rel="noopener nofollow">フォーカルポイント:OpenMeet UC</a>:終息の表示、Zoom認定とアダプター</li>
+    <li><a href="https://www.e-earphone.jp/products/541387" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenMeet UC</a>:IP55</li>
+    <li><a href="https://www.appbank.net/?p=2761851" target="_blank" rel="noopener nofollow">AppBank:OpenComm2 UC</a>:時間、急速充電、IP55、2台接続(確認日 2026-12-06)</li>
+    <li><a href="https://shokz.com/pages/opencomm2uc-2025-upgrade" target="_blank" rel="noopener nofollow">Shokz公式(海外版):OpenComm2 UC</a>:マイク、Loop120、Zoom認定(確認日 2026-12-06。日本の仕様と異なる場合があります)</li>
+    <li><a href="https://www.e-earphone.jp/products/564985" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenComm2 UC</a>:Bluetooth、重さ(確認日 2026-12-07)</li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202503/19/62298.html" target="_blank" rel="noopener nofollow">PHILE WEB:OpenComm2 2025 Upgrade</a>:発売時の価格(確認日 2026-12-06)</li>
+    <li><a href="https://shop.aviot.jp/products/wb-e1" target="_blank" rel="noopener nofollow">AVIOT公式ショップ:WB-E1</a>:通話時間、重さ、防水、Bluetooth(確認日 2026-12-06)</li>
+    <li><a href="https://www.e-earphone.jp/products/337622" target="_blank" rel="noopener nofollow">e☆イヤホン:Openpiece Elite</a>:ブームマイク、急速充電、2台接続、価格</li>
+    <li><a href="https://av.watch.impress.co.jp/docs/series/zooma/1491047.html" target="_blank" rel="noopener nofollow">AV Watch:Openpiece Eliteの記事</a>:ブームマイク、2台接続、価格</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。実際に通話して比べた結果ではありません。価格と販売状況は変わることがあります。</p>
+</Base>

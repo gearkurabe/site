@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="テレビでオープンイヤーイヤホンを使う方法|接続・遅延・トランスミッター" description="テレビの音をオープンイヤーイヤホンで聴く方法を整理します。テレビのBluetooth接続、トランスミッターの選び方、音の遅れの注意点を、メーカーの案内をもとにまとめます。">
+  <Hero slot="hero" compact eyebrow="TV" title="テレビでオープンイヤーイヤホンを使う" lead="買う前に、テレビ側のBluetoothと、音の遅れを確認します。" />
+
+  <p class="meta">更新日 2026-12-10 / 約5分で読めます</p>
+  <p class="note">この記事の要点:テレビにBluetoothがあれば直接つなぎ、なければ送信機(トランスミッター)を足します。どちらでも、映像と音がずれることがあります。送信機の「低遅延」は、イヤホン側も同じ方式に対応していないと使えません。この記事は音楽や番組を聴くための接続方法で、聞こえを補う機器の案内ではありません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#check">最初に確認すること</a></li>
+      <li><a href="#direct">テレビに直接つなぐ</a></li>
+      <li><a href="#transmitter">トランスミッターを使う</a></li>
+      <li><a href="#delay">音の遅れ</a></li>
+      <li><a href="#home">家族と見るときの注意</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="check">最初に確認すること</h2>
+  <ul>
+    <li>テレビがBluetoothのイヤホン・ヘッドホンに対応しているか(取扱説明書の「Bluetooth」の項目)。</li>
+    <li>対応していない場合は、テレビにイヤホン端子、光デジタル音声出力があるか。</li>
+    <li>イヤホンが、スマートフォンなど別の機器につながったままになっていないか。</li>
+  </ul>
+
+  <h2 class="band" id="direct">テレビに直接つなぐ</h2>
+  <p>基本の流れは、イヤホンをペアリング(登録)の待機状態にして、テレビのBluetooth設定で機器を登録する、の順です。メニューの名前はメーカーや機種で違います。</p>
+  <h3>ソニー(ブラビア)の案内</h3>
+  <ul>
+    <li>リモコンから「設定」を開き、機種により「リモコンとアクセサリ」の「アクセサリのペア設定」、または「Bluetooth設定」の「機器登録」を選びます。</li>
+    <li>テレビとイヤホンの両方が、A2DPという音声用の方式に対応している必要があります。</li>
+    <li>同時に接続できるヘッドホンは1台です。接続中、音はヘッドホンからだけ出ます。</li>
+    <li>他社の機器は、動作が保証されていません。</li>
+  </ul>
+  <h3>REGZAの取扱説明書の例(E350Mシリーズ)</h3>
+  <ul>
+    <li>設定でBluetoothをオンにしてから、「Bluetooth機器一覧」で登録します。</li>
+    <li>音声が遅れるため、映像と音声にずれが発生する、と書かれています。</li>
+    <li>機器の登録や、登録後の動作は保証されていません。</li>
+  </ul>
+  <p>ほかのメーカーや型番は、この記事では確認できていません。お使いのテレビの取扱説明書を確認してください。</p>
+
+  <h2 class="band" id="transmitter">トランスミッターを使う</h2>
+  <p>テレビの音声出力につないで、Bluetoothで音を送る小さな機器です。例として、サンワサプライの直販サイトにある2機種の仕様を並べます。おすすめの順位ではありません。販売状況や価格は変わるので、販売ページで確認してください。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">400-BTAD010</th><th scope="col">400-BTAD011</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">テレビとの接続</th><td>3.5mm(イヤホン端子など)</td><td>3.5mm、光デジタル、同軸デジタル</td></tr>
+        <tr><th scope="row">対応方式</th><td>SBC、aptX、aptX LL</td><td>SBC、aptX、aptX LL</td></tr>
+        <tr><th scope="row">2台同時</th><td>対応(2台のときはaptX LL不可)</td><td>対応(2台ともaptX LL可と案内)</td></tr>
+        <tr><th scope="row">電源</th><td>USBから常時給電(電池なし)</td><td>USBから常時給電(電池なし)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>どちらも、音量は接続した機器の側で調整します。パスコードの入力が必要な機器とは接続できません。光デジタルでつないで一部の番組の音が出ない場合は、テレビの「デジタル音声出力」を「PCM」にするよう案内されています(400-BTAD011)。</p>
+
+  <h2 class="band" id="delay">音の遅れ</h2>
+  <p>サンワサプライは、400-BTAD010の商品ページで、方式ごとの遅れの目安を次のように示しています。メーカーの説明で、当サイトは測定していません。テレビやイヤホンによって変わります。</p>
+  <ul>
+    <li>aptX LL:0.04秒未満</li>
+    <li>aptX:0.06秒(±0.02秒)</li>
+    <li>SBC:0.22秒(±0.05秒)</li>
+  </ul>
+  <p><strong>大事な点:</strong>低遅延の方式は、送信側と受信側の両方が対応して初めて使えます。このサイトで掲載しているオープンイヤーイヤホンには、aptX LLへの対応を確認できた機種がありません。上の2機種はAACやLDACに対応していないため、イヤホンがAACやLDACに対応していても、aptX系に対応しなければSBCでつながると考えられます(対応方式の重なりからの、運営者の見立て)。「低遅延の送信機を買えば遅れがなくなる」とは考えないでください。</p>
+  <p>ずれが気になるときは、テレビに音声の遅れを調整する設定(リップシンクなど)があるかを確認します(Shokz米国公式の記事の案内。海外の情報で、日本のテレビの機能とは異なる場合があります)。口の動きとのずれが気になるかは人によるので、返品の条件を確認して試すのが現実的です(運営者の見立て)。</p>
+
+  <h2 class="band" id="home">家族と見るときの注意</h2>
+  <ul>
+    <li>テレビに直接つなぐと、テレビのスピーカーから音が出なくなる場合があります。家族と一緒に見るときは、事前に確認してください。</li>
+    <li>オープンイヤー型は耳をふさがないため、音量を上げると周りに音が漏れやすくなります。静かな部屋では音量に気をつけてください(運営者の見立て)。</li>
+    <li>音量を上げすぎないでください。聞こえに不安がある場合は、医師に相談してください。</li>
+  </ul>
+  <p>機種を選ぶ場合は、<a href="/open-ear/">オープンイヤーイヤホンの一覧</a>をご覧ください。接続がうまくいかないときは、<a href="/connection-trouble/">つながらないときの確認点</a>も参考になります。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li><a href="https://support.sony.jp/electronics/support/articles/00363893" target="_blank" rel="noopener nofollow">ソニー:ブラビアにヘッドホンを無線(Bluetooth)でつなぐ</a></li>
+    <li><a href="https://cs.regza.com/document/manual/100092_04r1.pdf" target="_blank" rel="noopener nofollow">REGZA:43E350M〜75E350M 取扱説明書</a></li>
+    <li><a href="https://direct.sanwa.co.jp/ItemPage/400-BTAD010" target="_blank" rel="noopener nofollow">サンワダイレクト:400-BTAD010</a></li>
+    <li><a href="https://direct.sanwa.co.jp/ItemPage/400-BTAD011" target="_blank" rel="noopener nofollow">サンワダイレクト:400-BTAD011</a></li>
+    <li><a href="https://shokz.com/blogs/news/how-to-connect-headphones-to-tv" target="_blank" rel="noopener nofollow">Shokz米国公式:How to Connect Headphones to TV(海外の情報)</a></li>
+    <li>このサイトのイヤホンの対応方式は、各社の公式ページ、発表、報道などで確認した範囲です(<a href="/open-ear/">一覧ページ</a>)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。実際に接続して確かめた結果ではありません。</p>
+</Base>

@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import genres from '../data/genres.json';
+import open from '../data/open-ear.json';
+
+const bone = genres['bone-conduction'].products;
+const yen = (n) => `${n.toLocaleString('ja-JP')}円`;
+const NA = '確認できていない';
+
+// このサイトにページがある機種は、データから作る。
+const site = (id, extra = {}) => {
+  const b = bone.find((p) => p.id === id);
+  const p = b || open.products.find((x) => x.id === id);
+  return {
+    name: p.name.replace('Shokz ', ''),
+    href: b ? `/bone-conduction/${id}/` : `/open-ear/${id}/`,
+    price: yen(p.listPrice.amount),
+    weight: `${p.specs.weight.value}g`,
+    battery: `${p.specs.battery.value}時間`,
+    water: p.specs.waterproof.value,
+    ...extra,
+  };
+};
+// このサイトにページがない機種(2026-12-10に日本公式で確認した内容)。
+const other = (name, url, price, weight, battery, water, note) => ({ name, url, price, weight, battery, water, note });
+
+const groups = [
+  {
+    id: 'sports', title: 'スポーツ用(公式の分類)', unit: '重さ',
+    items: [
+      site('shokz-openrun-pro-2'),
+      site('shokz-openrun-air-2'),
+      site('shokz-openrun'),
+      site('shokz-openmove'),
+      site('shokz-openswim-pro'),
+      other('OpenRun Pro', 'https://jp.shokz.com/products/openrun-pro', '23,880円', '29g', '10時間', 'IP55', '公式ページは全色・全サイズが売り切れ表示'),
+      other('OpenSwim', 'https://jp.shokz.com/products/openswim', '21,880円', '30g', '8時間', 'IP68', 'Bluetooth非対応で、内蔵4GBのメモリから再生。公式ページは売り切れ表示。同じページに19,668円の記載もある'),
+    ],
+  },
+  {
+    id: 'life', title: 'ライフスタイル用:耳かけ型・イヤーカフ型(公式の分類)', unit: '片耳の重さ',
+    items: [
+      site('shokz-openfit-pro', { note: '耳かけ型' }),
+      site('shokz-openfit-2-plus', { note: '耳かけ型' }),
+      site('shokz-openfit-air-2', { note: '耳かけ型' }),
+      other('OpenFit 2', 'https://jp.shokz.com/products/openfit2', '25,880円', '9.4g', '11時間', 'IP55', '耳かけ型。公式ページは売り切れ表示'),
+      other('OpenFit Air', 'https://jp.shokz.com/products/openfit-air', '19,880円', '8.7g', '約6時間', 'IP54', '耳かけ型。公式ページは売り切れ表示'),
+      other('OpenFit', 'https://jp.shokz.com/collections/home-page-all-products', '24,880円', NA, NA, NA, '価格だけを公式の製品一覧で確認'),
+      site('shokz-opendots-2', { note: 'イヤーカフ型' }),
+      site('shokz-opendots-air', { note: 'イヤーカフ型' }),
+      other('OpenDots ONE', 'https://jp.shokz.com/products/opendots-one', '27,880円', '約6.5g', '10時間', 'IP54', 'イヤーカフ型。公式ページはグレーが売り切れ表示'),
+    ],
+  },
+  {
+    id: 'business', title: 'ビジネス用(公式の分類)', unit: '重さ',
+    items: [
+      site('shokz-opencomm2-uc', { note: 'パソコン接続用のアダプターが付属' }),
+      other('OpenComm2(2025 Upgrade)', 'https://jp.shokz.com/products/opencomm2-2025upgrade', '22,880円', '35g', '音楽8時間・通話16時間', 'IP55', 'Loop 120アダプターは付属しない(別売り)'),
+      other('OpenMeet 2 / OpenMeet 2 UC', 'https://jp.shokz.com/products/openmeet2-uc', '34,880円(アダプターなし)/39,880円(アダプター付き)', '77.9g', '音楽16時間・通話12時間', NA, 'ブームマイクを備えたヘッドセット'),
+      other('OpenMeet / OpenMeet UC', 'https://jp.shokz.com/products/openmeet', '34,880〜39,880円(公式内で表記が一致しない)', '78g', '音楽15時間・通話14時間', NA, 'ブームマイクを備えたヘッドセット。重さと再生時間はOpenMeet UCのページの値'),
+    ],
+  },
+];
+---
+<Base noFooterBanner title="Shokz(ショックス)の機種一覧|早見表と各機種のページ" description="Shokzのイヤホン・ヘッドセットを、日本公式の分類ごとに早見表にまとめます。価格、重さ、連続再生、防水と、各機種のページへのリンク。">
+  <Hero slot="hero" compact eyebrow="SHOKZ LINEUP" title="Shokzの機種一覧と早見表" lead="どんな機種があるかを一度に確認し、気になる機種のページへ進めます。" />
+
+  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="note">この記事の要点:Shokz日本公式には、スポーツ用、ライフスタイル用(耳かけ型・イヤーカフ型)、ビジネス用の製品が載っています。名前が似ていても、骨を震わせる骨伝導と、空気を通して音を届ける型があります。公式ページで売り切れと表示されている機種もあります。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#start">先に決めること</a></li>
+      {groups.map((g) => <li><a href={`#${g.id}`}>{g.title}</a></li>)}
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="start">先に決めること</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>運動が中心:</strong>スポーツ用の表から。水泳で使いたい場合は、OpenSwim系の公式の案内を確認してください。</li>
+    <li><strong>ふだん使いが中心:</strong>耳かけ型か、イヤーカフ型かを先に決めます。<a href="/open-ear-shapes/">形の違い</a>で整理しています。</li>
+    <li><strong>会議や通話が中心:</strong>ビジネス用の表から。パソコン接続用のアダプターが付くかを確認します。</li>
+  </ul>
+  <p>骨伝導と空気伝導の違いは、<a href="/open-ear-vs-bone-conduction/">こちらの記事</a>で説明しています。</p>
+
+  {groups.map((g) => (
+    <Fragment>
+      <h2 class="band" id={g.id}>{g.title}</h2>
+      <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label={`${g.title}の早見表(縦横にスクロールできます)`}>
+        <table class="diff">
+          <thead>
+            <tr><th scope="col">製品</th><th scope="col">定価(税込)</th><th scope="col">{g.unit}</th><th scope="col">連続再生</th><th scope="col">防水等級</th><th scope="col">メモ</th></tr>
+          </thead>
+          <tbody>
+            {g.items.map((p) => (
+              <tr>
+                <th scope="row">{p.href ? <a href={p.href}>{p.name}</a> : <a href={p.url} target="_blank" rel="noopener nofollow">{p.name}(公式)</a>}</th>
+                <td>{p.price}</td><td>{p.weight}</td><td>{p.battery}</td><td>{p.water}</td><td>{p.note || ''}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </Fragment>
+  ))}
+  <ul>
+    <li>製品名のリンクは、このサイトに機種ページがあるものはサイト内へ、「(公式)」とあるものはShokz日本公式へ移動します。</li>
+    <li>連続再生は本体のみの時間です。重さの数え方は、表ごとに違います。</li>
+    <li>売り切れの表示は確認した時点のもので、販売終了かどうかは確認できていません。</li>
+  </ul>
+  <p>ほかのメーカーと比べる場合は、<a href="/bone-conduction/">骨伝導イヤホンの一覧</a>と<a href="/open-ear/">オープンイヤーイヤホンの一覧</a>をご覧ください。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/collections/home-page-all-products" target="_blank" rel="noopener nofollow">Shokz日本公式:製品一覧</a>:分類、掲載機種、価格</li>
+    <li><a href="https://jp.shokz.com/pages/compare-products" target="_blank" rel="noopener nofollow">Shokz日本公式:製品比較</a>:掲載機種</li>
+    <li>このサイトにページがない機種の数値は、表の「(公式)」のリンク先(Shokz日本公式の各製品ページ)</li>
+    <li>このサイトにページがある機種の数値は、各機種ページと一覧ページの出典欄</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>

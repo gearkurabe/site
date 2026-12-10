@@ -55,3 +55,8 @@
 - 似た比較記事は、公開日を空ける(hook-clip と open-ear-shapes、clip-premium など)。
 - 公開前: 参考価格と在庫表示(Bose Ultra Open 第2世代は日本公式で33,600円の表示あり、期間未確認)を見直す。保存コピーで確認したページは開き直す。
 - データ側の直し候補(公式で確認してから): OpenRunの充電端子(USB-C版あり)、AeroClipのワイヤレス充電非対応と保証、LinkBuds Clip通話の出典、Bose第2世代のマイク数、AeroFit 2の発売時期。
+
+## 12/10追加の下書き(読み物9本)
+- swim-earphone / open-ear-trouble / bone-conduction-headset / shokz-lineup / open-ear-tv / open-ear-pc / open-ear-latency / earphone-lost-one / warranty-fake
+- open-ear-tv の「音の遅れ」と open-ear-latency は重なる。見比べて日を空ける。
+- 公開前: 手順の秒数・価格・在庫表示は実ページで確認(保存コピーで読んだものがある)。warranty-fake は公開前に本人の目を通す(店名と注意喚起を扱う)。

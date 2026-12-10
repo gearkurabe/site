@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="オープンイヤーイヤホンをパソコン・Switchにつなぐ方法" description="オープンイヤーイヤホンをWindows、Mac、Nintendo Switch、Switch 2につなぐ手順を、公式の案内をもとに整理します。マイクの制限や、音が出ないときの確認点も。">
+  <Hero slot="hero" compact eyebrow="PC / SWITCH" title="パソコン・Switchにつなぐ" lead="手順と、つないだあとにできないことを先に確認します。" />
+
+  <p class="meta">更新日 2026-12-10 / 約5分で読めます</p>
+  <p class="note">この記事の要点:パソコンもSwitchも、イヤホンをペアリング(登録)の待機状態にして、本体側のBluetooth設定で選びます。Nintendo SwitchとSwitch 2では、Bluetooth機器のマイクは使えません。待機状態にする操作はイヤホンごとに違うので、取扱説明書を確認してください。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#windows">Windows</a></li>
+      <li><a href="#mac">Mac</a></li>
+      <li><a href="#pc-trouble">パソコンで困ったとき</a></li>
+      <li><a href="#switch">Nintendo Switch</a></li>
+      <li><a href="#switch2">Nintendo Switch 2</a></li>
+      <li><a href="#adapter">専用アダプターについて</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="windows">Windows(Windows 11)</h2>
+  <ol>
+    <li>イヤホンの電源を入れ、ペアリングの待機状態にします。</li>
+    <li>タスクバーの日付・時刻の横にある、ネットワーク・音量・バッテリーのアイコンを選びます。</li>
+    <li>Bluetoothの項目で「Bluetooth デバイスの管理」を開き、「新しいデバイス」からイヤホンを選びます。</li>
+    <li>画面の指示に従って「完了」を選びます。</li>
+  </ol>
+  <p>つないだあとは、サウンド設定の「出力」と、会議で使うなら「入力」で、イヤホンが選ばれているかを確認します(ソニー LinkBuds Clipのヘルプガイドの手順より)。</p>
+
+  <h2 class="band" id="mac">Mac</h2>
+  <ol>
+    <li>イヤホンをペアリングの待機状態にします。</li>
+    <li>Bluetoothの設定画面を開き、イヤホンの名前を選んで接続します。</li>
+  </ol>
+  <p>ソニーのヘルプガイドは「システム環境設定」の「Bluetooth」と書いています。macOSのバージョンによって、画面の名前は異なる場合があります。パソコンのスピーカーがオフだと、イヤホンから音が出ないという注意もあります。</p>
+
+  <h2 class="band" id="pc-trouble">パソコンで困ったとき</h2>
+  <h3>音が出ない(Microsoftの案内から)</h3>
+  <ul>
+    <li>サウンドの出力先に、イヤホンが選ばれているかを確認する</li>
+    <li>デバイスを削除して、もう一度追加する</li>
+    <li>Bluetoothをいったんオフにして、約10秒後にオンにする</li>
+    <li>Bluetoothのドライバー、Windows Updateを確認して、再起動する</li>
+  </ul>
+  <h3>音質が悪い、音量が変えられない</h3>
+  <p>Shokz日本公式のOpenCommのFAQは、Windowsでは通話用(ハンズフリー)と音楽用の2つのチャンネルがあり、音量を変えられるのは音楽用の側だと案内しています。ソニーも、音楽の音質が悪いときは、音楽用の接続(A2DP)が有効かを確認するよう案内しています。会議中と音楽再生で、選ばれている出力先を見比べてください。</p>
+  <h3>メーカーのFAQにある例(Anker Soundcore AeroFit 2 Pro)</h3>
+  <ul>
+    <li>パソコンとの初回接続では、音量が最大になることがあると説明されています。<strong>再生する前に、音量を下げてください。</strong></li>
+    <li>2台同時接続で機器を切り替えたとき、音が出るまで通常3〜5秒、機器によっては約20秒かかると説明されています。</li>
+    <li>Soundcoreアプリは、パソコンに対応していません。</li>
+  </ul>
+  <p>これは1機種のFAQで、ほかの機種に当てはまるとは限りません。</p>
+
+  <h2 class="band" id="switch">Nintendo Switch(任天堂サポートの案内)</h2>
+  <p>本体のシステムバージョンが13.0.0以上であることが条件です。</p>
+  <ol>
+    <li>イヤホンをペアリングの待機状態にします。</li>
+    <li>HOMEメニューで「設定」→「Bluetooth®オーディオ」→「登録する」を選びます。</li>
+    <li>表示されたイヤホンの名前を選びます。名前が出るまで約40秒かかることがあります。</li>
+  </ol>
+  <ul>
+    <li>対応するのは、A2DPの機器で、コーデックはSBCのみです。任天堂は、機器ごとの動作確認をしていないとしています。</li>
+    <li>Bluetooth機器のマイクは使えません。</li>
+    <li>TVモードでも使えます。</li>
+    <li>無線コントローラーを3個以上つないでいると接続できません。2個までにします。</li>
+    <li>ローカル通信を使うときは、Bluetoothオーディオは自動で切断されます。</li>
+    <li>音の遅れや音飛びが起きることがあります。本体の無線LANが2.4GHzの場合、5GHzにすると改善することがあります。</li>
+    <li>本体のイヤホン端子やドックのUSB端子に、別の音声機器がつながっていると、接続できない場合があります。</li>
+  </ul>
+
+  <h2 class="band" id="switch2">Nintendo Switch 2(英国任天堂の案内。海外の情報)</h2>
+  <p>次は英国の公式サポートの内容です。日本の本体の画面の表記とは異なる場合があります。日本の任天堂サポートのSwitch 2向けページは、この記事では確認できていません。</p>
+  <ul>
+    <li>本体を最新にし、無線コントローラーを2個以下にします(Joy-Con 2は左右で2個と数えます)。</li>
+    <li>イヤホンを待機状態にして、設定の「Bluetooth Audio」から機器を追加します。</li>
+    <li>同時に使えるのは1台、保存できるのは10台までです。</li>
+    <li>Bluetoothのマイクは使えません。</li>
+    <li>ローカル通信中は切断されます。音の遅れが起きる場合があります。</li>
+  </ul>
+  <p>通話しながら遊びたい場合は、Bluetoothイヤホンのマイクは使えないことを前提に考えてください。</p>
+
+  <h2 class="band" id="adapter">専用アダプターについて</h2>
+  <p>Shokzの「Loop 120」は、パソコンのUSB端子に挿すワイヤレスアダプターですが、日本公式は、対応するのはOpenMeet、OpenComm2などの通信ヘッドセットで、ほかのShokzイヤホンや他社の製品とは互換性がないと案内しています。Switchやテレビで使えるかは、確認できていません。</p>
+  <p>テレビや、Bluetoothのない機器で使うための送信機は、製品ごとに対応が違います。Switchで使えるかは、送信機のメーカーの案内を確認してください。</p>
+  <p>機種を選ぶ場合は、<a href="/open-ear/">オープンイヤーイヤホンの一覧</a>、会議での使い方は<a href="/online-meeting/">オンライン会議の記事</a>をご覧ください。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <ul class="sources">
+    <li><a href="https://support.microsoft.com/ja-jp/windows/hardware/bluetooth/pair-a-bluetooth-device-in-windows" target="_blank" rel="noopener nofollow">Microsoft:Windows で Bluetooth デバイスをペアリングする</a></li>
+    <li><a href="https://support.microsoft.com/ja-jp/windows/hardware/bluetooth/fix-bluetooth-connected-but-no-sound-issue-on-windows" target="_blank" rel="noopener nofollow">Microsoft:Bluetooth 接続時に音が出ない問題を修正する</a></li>
+    <li><a href="https://helpguide.sony.net/mdr/2999/v1/ja/contents/F030_Connecting_to_a_paired_computer_Windows_11.html" target="_blank" rel="noopener nofollow">ソニー:LinkBuds Clip ヘルプガイド(Windows 11)</a></li>
+    <li><a href="https://helpguide.sony.net/mdr/2999/v1/ja/contents/F031_Connecting_to_a_paired_computer_Mac.html" target="_blank" rel="noopener nofollow">ソニー:LinkBuds Clip ヘルプガイド(Mac)</a></li>
+    <li><a href="https://jp.shokz.com/pages/opencomm-faq" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenComm FAQ</a></li>
+    <li><a href="https://www.ankerjapan.com/blogs/faq/soundcore-aerofit-2-pro" target="_blank" rel="noopener nofollow">Anker公式FAQ:Soundcore AeroFit 2 Pro</a></li>
+    <li><a href="https://support.nintendo.com/jp/switch/accessories/bluetooth_audio.html" target="_blank" rel="noopener nofollow">任天堂サポート:Bluetoothオーディオについて(Nintendo Switch)</a></li>
+    <li><a href="https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Pair-and-Manage-Bluetooth-Audio-Devices-on-Nintendo-Switch-2-2909600.html" target="_blank" rel="noopener nofollow">英国任天堂:How to Pair and Manage Bluetooth Audio Devices on Nintendo Switch 2(海外の情報)</a></li>
+    <li><a href="https://jp.shokz.com/products/loop-120-wireless-adapter" target="_blank" rel="noopener nofollow">Shokz日本公式:Loop 120</a></li>
+  </ul>
+  <p class="meta">この記事は、公式の案内をもとにした整理です。実際に接続して確かめた結果ではありません。</p>
+</Base>

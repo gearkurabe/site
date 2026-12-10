@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="イヤホンの音ズレと低遅延モード|動画・ゲームで確認すること" description="オープンイヤーイヤホンなどで、動画やゲームの音が遅れるときに確認することを整理します。メーカーが公開している遅延の説明と、ゲームモード・低遅延モードの記載を、出典つきで紹介します。">
+  <Hero slot="hero" compact eyebrow="LATENCY" title="動画・ゲームの音ズレと低遅延モード" lead="音が映像より遅れるときの理由と、確認する順番を、公式の案内をもとに整理します。" />
+
+  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="note">この記事の要点:ワイヤレス接続では、映像と音がずれる場合があります(ソニーの取扱説明書の説明)。遅延の数値を公開している例は、今回確認した範囲ではAnker AeroClip 2で、SBCで約200ミリ秒、AACで約300ミリ秒の遅延が発生する場合がある、という案内です。数値がそろわないため、このサイトでは機種の遅延ランキングを作りません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#why">音が遅れる理由</a></li>
+      <li><a href="#official">メーカーの案内</a></li>
+      <li><a href="#steps">音がずれるときに確認すること</a></li>
+      <li><a href="#buy">買う前に確認すること</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="why">音が遅れる理由</h2>
+  <p>ソニーのLinkBuds Clipの取扱説明書には、無線技術の特性により、送信側の再生に比べてイヤホン側の再生が遅れるため、動画視聴やゲームでは映像と音声がずれる場合がある、と書かれています。これはオープンイヤー型だけの話ではなく、ワイヤレスで音を送ることに関する説明です。</p>
+
+  <h2 class="band" id="official">メーカーの案内</h2>
+  <p>今回確認できた記載は次のとおりです。確認したページが限られるため、ここにない機種が「遅れる」「遅れない」という意味ではありません。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">製品</th><th scope="col">確認できた記載</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Anker AeroClip 2</th><td>ゲーム専用の設計ではないため、SBCで約200ミリ秒、AACで約300ミリ秒の遅延が発生する場合がある(公式FAQ)。LDACでの遅延の数値は確認できていない</td></tr>
+        <tr><th scope="row">Soundcore AeroFit 2 Pro</th><td>公式FAQに、通話品質が悪いときは「ゲームモード」を無効にする手順がある。公式の製品ページには、ゲーム用イヤホンではないため、ゲームと音声通話の同時使用には適していない、との記載。ゲームモードで遅延がどれだけ減るかは確認できていない</td></tr>
+        <tr><th scope="row">Soundcore C50i</th><td>ゲーム用イヤホンではないため、ゲームと音声通話の同時使用には適していない(公式の製品ページ)。低遅延モードの記載は確認できていない</td></tr>
+        <tr><th scope="row">Sony LinkBuds Clip</th><td>映像と音がずれる場合がある(取扱説明書)。公式の仕様表のコーデックはSBC・AAC。低遅延モードの記載は確認できていない</td></tr>
+        <tr><th scope="row">Shokz OpenDots 2・OpenFit Pro</th><td>日本公式の製品ページ(OpenDots 2)と発表ページ(OpenFit Pro)では、遅延の数値や低遅延モードの記載を確認できていない</td></tr>
+        <tr><th scope="row">Boseのオープンイヤー</th><td>遅延の数値や低遅延モードの記載は確認できていない</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>骨伝導では、HACRAY Orcaの販売店の商品ページに「低遅延モードを搭載」との記載があります。遅延の数値は確認できていません。詳しくは<a href="/bone-conduction/hacray-orca/">HACRAY Orcaのページ</a>をご覧ください。</p>
+  <p>AACのほうがSBCより大きい数値になっているのは、AeroClip 2についての案内です。ほかの機種や、スマートフォンとの組み合わせでも同じとは限りません。</p>
+
+  <h2 class="band" id="steps">音がずれるときに確認すること</h2>
+  <ol>
+    <li><strong>接続し直す。</strong>ソニーのサポートは、音声が遅れて聞こえる場合、Bluetooth接続をいったん切断して再接続するよう案内しています。</li>
+    <li><strong>コーデックを切り替える。</strong>Anker公式FAQ(AeroClip 2)で、対処の一つとして挙げられています。切り替えの可否や方法は、機器によって違います。</li>
+    <li><strong>周囲の電波環境を確認する。</strong>同じく、Anker公式FAQで挙げられています。</li>
+    <li><strong>ほかのアプリや機器で試す。</strong>Anker公式FAQは、一部の動画再生アプリやゲームでは、アプリ側の処理の問題で遅延や途切れが生じることがある、としています。</li>
+  </ol>
+  <p>音が途切れる、つながらないといった症状は、<a href="/connection-trouble/">つながらないときの確認手順</a>も参考になります(骨伝導イヤホンの記事です)。</p>
+
+  <h2 class="band" id="buy">買う前に確認すること</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li><strong>動画が中心の人:</strong>同じ機種でも、端末やアプリによって感じ方が変わる可能性があります。返品条件を確認してから買うと安心です。</li>
+    <li><strong>音のタイミングが大事なゲームをする人:</strong>遅延の数値や低遅延モードが公式に確認できない機種は、ゲーム向きかどうかを判断できません。有線のイヤホンも選択肢に入れてください。</li>
+    <li><strong>通話しながらゲームをする人:</strong>公式に「同時使用には適していない」と案内している機種があります。上の表を確認してください。</li>
+  </ul>
+  <p>機種のスペックは、<a href="/open-ear/">オープンイヤーイヤホンの一覧</a>で比べられます。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <p class="meta">アプリやファームウェアの更新で、内容が変わることがあります。当サイトは、遅延を実測していません。</p>
+  <ul class="sources">
+    <li><a href="https://helpguide.sony.net/mdr/2999/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:LinkBuds Clip ヘルプガイド</a>:映像と音声がずれる場合があること</li>
+    <li><a href="https://support.sony.jp/electronics/support/articles/00294720" target="_blank" rel="noopener nofollow">ソニー サポート:音声が遅れて聞こえる</a>:再接続の案内</li>
+    <li><a href="https://www.sony.jp/headphone/products/LinkBuds_Clip/spec.html" target="_blank" rel="noopener nofollow">ソニー公式:LinkBuds Clip 主な仕様</a>:コーデック</li>
+    <li><a href="https://www.ankerjapan.com/blogs/faq/anker-aeroclip2" target="_blank" rel="noopener nofollow">Anker公式FAQ:AeroClip 2</a>:遅延の数値、コーデック、電波環境、アプリ</li>
+    <li><a href="https://www.ankerjapan.com/blogs/faq/soundcore-aerofit-2-pro" target="_blank" rel="noopener nofollow">Anker公式FAQ:AeroFit 2 Pro</a>:ゲームモードの記載</li>
+    <li><a href="https://www.ankerjapan.com/products/a3875" target="_blank" rel="noopener nofollow">Anker公式:AeroFit 2 Pro</a>:ゲーム用でない旨の注記</li>
+    <li><a href="https://www.ankerjapan.com/products/d1101" target="_blank" rel="noopener nofollow">Anker公式:C50i</a>:ゲーム用でない旨の注記</li>
+    <li><a href="https://jp.shokz.com/products/opendots-2?variant=43108408197168" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenDots 2</a>/<a href="https://jp.shokz.com/blogs/news/openfit-pro-open-earbuds-launch" target="_blank" rel="noopener nofollow">OpenFit Proの発表</a></li>
+    <li><a href="https://item.rakuten.co.jp/abbinewyork/hr62019/" target="_blank" rel="noopener nofollow">販売店の商品ページ(楽天市場):HACRAY Orca</a>:低遅延モードの記載(確認日は機種ページに記載の時点)</li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>
