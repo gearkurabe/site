@@ -16,7 +16,7 @@
 - 順位の文(「13機種の中で」など)は、機種を増やしたら見直す。根拠のない一文は入れない。
 
 ## 12/10に追加した記事の下書き(4本、未公開)
-共通の公開手順: ①src/pages/ へ移動 ②public/sitemap.xml にURL追加 → `python3 scripts/sitemap_lastmod.py` ③内部リンク ④公開後にブラウザで表示確認 ⑤登録リクエストはフルURLで。内部リンクは公開済みページにだけ張ってある(下書きどうしのリンクは、両方を公開してから足す)。1日1本程度。
+共通の公開手順: ①src/pages/ へ移動 ②public/sitemap.xml にURL追加 → `python3 scripts/sitemap_lastmod.py` ③内部リンク ④公開後にブラウザで表示確認 ⑤ページ一覧のスプレッドシート(https://claude.ai/artifact/HRhwCE7wxNiFiGpwXKCiif)の表に行を追加(リクエストは「未」。本人が変えた「済」は上書きしない)。内部リンクは公開済みページにだけ張ってある(下書きどうしのリンクは、両方を公開してから足す)。記事は内容が重なるものを続けて出さない。
 
 ### open-ear-how-to-choose.astro(予定URL /open-ear-how-to-choose/)
 - 内容: 選び方5つ(形・重さ・防水・連続再生・通話)。表と最長・最軽量などの文は自動生成。
