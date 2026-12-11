@@ -72,3 +72,6 @@
 - 機種追加の下書き10件: src/drafts/models/*.json(JBL 2・HUAWEI・Victor 2・EarFun・Nothing・Shokz 2・Philips)。未確認は各ファイルの unconfirmed、販売ページ候補は salesPageCandidates。
   - 公開時: 購入リンク(楽天・Yahoo!など)は、ページを開いて機種・価格・在庫を確認できたものだけ。確認できなければ公開せず本人に伝える。
   - 公開時: open-ear.json / genres.json へ移し、価格帯・画像・順位や件数の手書きの文を見直す。
+- 12/11 本人の回答: 「子ども向け骨伝導の選び方」は見送り(シートに反映済み)。偽物と保証・健康・運転・軟骨伝導は、シートの確認事項欄に返信を書いた(回答待ち)。偽物と保証の確認用プレビュー: https://claude.ai/artifact/1RvCErRAXkNcGvY1KcDYKm (非公開)。
+- 次の公開候補(順番): open-ear-calls → open-ear-how-to-choose(運動の記事と重なるので日を空ける)。demerits は本人の回答待ち。
+- 機種ページの下書きは、未確認の多い victor-ha-np80t(重さ)・jbl-sense-pro(防水)を後回しにする。
