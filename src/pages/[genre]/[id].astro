@@ -130,7 +130,9 @@ const cell = (x, s) => {
   <p>価格・在庫・ポイントは、セールなどで変動します。購入前に、販売ページで必ずご確認ください。</p>
   {link && <p><a class="btn" href={link.url} target="_blank" rel={link.ad ? 'sponsored nofollow noopener' : 'nofollow noopener'}>{link.label}</a>{link.pixel && <img src={link.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}{amz && <Fragment> <a class="btn btn-amz" href={amz.url} target="_blank" rel="sponsored nofollow noopener">{amz.label}</a><img src={amz.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></Fragment>}{rak && <Fragment> <a class="btn btn-amz" href={rak.url} target="_blank" rel="sponsored nofollow noopener">{rak.label}</a><img src={rak.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></Fragment>}</p>}
 
-  {rentalIds.includes(p.id) && <RentalNote text={`買う前に試したい方へ:${p.name}は、家電レンタルサービスで借りられることがあります`} />}
+  {rentalIds.includes(p.id)
+    ? <RentalNote text={`買う前に試したい方へ:${p.name}は、家電レンタルサービスで借りられることがあります`} />
+    : <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />}
 
   <h2 class="band">出典</h2>
   <ul class="sources">

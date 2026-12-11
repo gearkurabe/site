@@ -1,5 +1,5 @@
 ---
 import { rental, rentalCheckedAt } from '../lib/rental.js';
-const { text } = Astro.props;
+const { text, confirmed = true } = Astro.props;
 ---
-<p class="note rental-note">{text}(取り扱い・在庫・料金は変わります。{rentalCheckedAt}時点で商品ページを確認)<br /><a href={rental.url} target="_blank" rel="sponsored nofollow noopener">{rental.label}</a><img src={rental.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></p>
+<p class="note rental-note">{text}({confirmed ? `取り扱い・在庫・料金は変わります。${rentalCheckedAt}時点で商品ページを確認` : '取り扱いは機種や時期によって変わります。この機種があるかは、サービス側のページで確認してください'})<br /><a href={rental.url} target="_blank" rel="sponsored nofollow noopener">{rental.label}</a><img src={rental.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></p>
