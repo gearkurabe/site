@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gearkurabe.com/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://gearkurabe.com/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://gearkurabe.com/bone-conduction/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gearkurabe.com/bone-conduction/compare/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://gearkurabe.com/bone-conduction/shokz-openmove/</loc><lastmod>2026-11-30</lastmod></url>
@@ -46,8 +46,9 @@
   <url><loc>https://gearkurabe.com/open-ear/shokz-openfit-pro/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gearkurabe.com/open-ear-shapes/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gearkurabe.com/open-ear-exercise/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://gearkurabe.com/guide/</loc></url>
+  <url><loc>https://gearkurabe.com/guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://gearkurabe.com/faq/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://gearkurabe.com/about/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gearkurabe.com/privacy/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://gearkurabe.com/open-ear-connection/</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
