@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="イヤホンの音量と耳への負担の目安|WHO・厚労省の情報を整理" description="イヤホンやヘッドホンを使うときの音量と時間の目安を、WHOとITUの国際基準、厚生労働省の情報から整理します。基準の数値、その位置づけ、確認できていないことを分けて紹介します。">
+  <Hero slot="hero" compact eyebrow="EAR CARE" title="音量と耳への負担の目安" lead="公的機関が示す基準と、その読み方を整理します。診断や治療の話ではありません。" />
+
+  <p class="meta">更新日 2026-12-12 / 約4分で読めます</p>
+  <p class="note">この記事の要点:WHOとITU(国際電気通信連合)の基準では、大人の聴取は「80dBで週40時間」が、機器の設計の目安です。厚生労働省のe-ヘルスネットは、平均80dB未満に抑える対策を紹介しています。耳をふさがない型が、耳に負担がかからないという根拠は、今回は確認できていません。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#who">WHOとITUの基準</a></li>
+      <li><a href="#mhlw">厚生労働省の情報</a></li>
+      <li><a href="#how">基準の読み方</a></li>
+      <li><a href="#open">耳をふさがない型について</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="who">WHOとITUの基準</h2>
+  <p>WHO(世界保健機関)とITUは、「安全な聴取のための機器とシステム」の国際基準を公表しています。機器の作り手が、音量を管理する機能をどう備えるかを定めたものです。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead>
+        <tr><th scope="col">対象</th><th scope="col">基準の音量</th><th scope="col">時間</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">大人(Mode 1)</th><td>80dB</td><td>週40時間</td></tr>
+        <tr><th scope="row">子ども(Mode 2)</th><td>75dB</td><td>週40時間</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>基準は、音の量を音量と時間の両方で考える「等エネルギー原則」にもとづくと、ITUは説明しています(ITU-T H.870)。</li>
+    <li>基準が備えるよう求める機能として、聴取量を記録する機能、利用者への情報提供、音量を制限する選択肢、一般的な情報が挙げられています。</li>
+  </ul>
+
+  <h2 class="band" id="mhlw">厚生労働省の情報</h2>
+  <p>厚生労働省のe-ヘルスネットに、「ヘッドホン難聴(イヤホン難聴)について」というページがあります(最終更新 2024年11月)。日本耳鼻咽喉科頭頸部外科学会の理事が監修しています。</p>
+  <ul>
+    <li>対策の一つとして、音量制限や監視の機能がついたスマートフォンやヘッドホンを使い、平均80dB未満に抑えることを挙げています。</li>
+  </ul>
+  <p class="meta">この記事を書いた時点で、ページ全体の本文を読み込めませんでした。上の内容は、検索結果に表示された抜粋で確認したものです。詳しくは、出典のページで確認してください。</p>
+
+  <h2 class="band" id="how">基準の読み方</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <ul>
+    <li>WHOとITUの数値は、機器の設計向けの基準です。個人への医療的な指示ではありません。「この数字を守れば安全」と読むのは避けます。</li>
+    <li>スマートフォンの音量表示は、dBの数値ではなく目盛りの場合が多いと思われます。機器によって違うため、お使いの機器の説明書や設定で確認してください。</li>
+    <li>耳鳴りや、聞こえにくさ、耳が詰まった感じが続くときは、耳鼻咽喉科に相談してください。</li>
+  </ul>
+
+  <h2 class="band" id="open">耳をふさがない型について</h2>
+  <p>骨伝導やオープンイヤー型は、耳の穴をふさがない作りです。周りの音が聞こえるため、まわりの音に負けないよう音量を上げすぎないことが、使い方の目安になります。ただし、<strong>耳をふさがない型は難聴になりにくい、と示す公的機関の情報は、今回は確認できていません</strong>。音量と時間の考え方は、ほかのイヤホンと同じに考えてください。</p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-12)</h2>
+  <ul class="sources">
+    <li><a href="https://www.who.int/publications/i/item/9789241515276" target="_blank" rel="noopener nofollow">WHO:Safe listening devices and systems: a WHO-ITU standard</a>(確認できたのは2026年12月11日時点の保存コピー)</li>
+    <li><a href="https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=14953" target="_blank" rel="noopener nofollow">ITU:勧告 H.870</a></li>
+    <li><a href="https://kennet.mhlw.go.jp/information/information/sensory-organ/s-002" target="_blank" rel="noopener nofollow">厚生労働省 e-ヘルスネット:ヘッドホン難聴(イヤホン難聴)について</a></li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。医療の助言ではありません。体験談は含みません。</p>
+</Base>
