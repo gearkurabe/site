@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import SceneCards from '../components/SceneCards.astro';
 import ArticleImage from '../components/ArticleImage.astro';
+import ListenBanner from '../components/ListenBanner.astro';
 import genres from '../data/genres.json';
 import openEar from '../data/open-ear.json';
 const boneCount = genres['bone-conduction'].products.length;
@@ -16,6 +17,12 @@ const openCount = openEar.products.length;
     </div>
   </Hero>
   <ArticleImage src="/images/home-1.webp" small="/images/home-1-800.webp" alt="リビングのソファで、スマートフォンを見て調べものをする女性(イメージ画像)" pos="50% 32%" />
+  <nav class="entry-tiles" aria-label="このサイトの入口">
+    <a href="/open-ear-vs-bone-conduction/"><strong>はじめに</strong><span>方式の違いを知る</span></a>
+    <a href="/guide/"><strong>記事を読む</strong><span>テーマ別に探す</span></a>
+    <a href="/products/"><strong>製品を探す</strong><span>骨伝導・オープンイヤー</span></a>
+  </nav>
+
   <h2 class="band">ギアクラブの3つの約束</h2>
   <ul class="features">
     <li class="feature">
@@ -59,6 +66,8 @@ const openCount = openEar.products.length;
   <SceneCards />
   <p class="more"><a href="/scenes/">場面別の記事を、一覧で見る →</a></p>
   <p class="more"><a href="/guide/">すべての記事を、テーマ別に見る →</a></p>
+
+  <ListenBanner />
 
   <h2 class="band">選ぶ前に知る</h2>
   <ul class="cards">
@@ -112,3 +121,11 @@ const openCount = openEar.products.length;
     </li>
   </ul>
 </Base>
+<style is:global>
+  .entry-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 8px 0 0; }
+  .entry-tiles a { display: grid; gap: 2px; align-content: center; text-align: center; min-height: 72px; padding: 12px 8px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 12px; color: var(--text); text-decoration: none; }
+  .entry-tiles strong { font-size: 1.02rem; }
+  .entry-tiles span { font-size: 0.78rem; color: var(--muted); line-height: 1.4; }
+  .entry-tiles a:hover { background: var(--tint); }
+  @media (max-width: 640px) { .entry-tiles span { font-size: 0.72rem; } }
+</style>

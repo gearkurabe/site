@@ -1,0 +1,29 @@
+---
+// 「聴く読書」ページへの案内バナー(内部リンク。広告ではない)。トップと、記事の下に置く。
+---
+<aside class="listen-banner" aria-label="聴く読書のご案内">
+  <svg class="lb-art" viewBox="0 0 96 96" width="72" height="72" aria-hidden="true" focusable="false">
+    <rect x="6" y="14" width="84" height="68" rx="16" fill="#fff1cf" />
+    <path d="M26 60V48a22 22 0 0 1 44 0v12" fill="none" stroke="#444444" stroke-width="6" stroke-linecap="round" />
+    <rect x="20" y="52" width="12" height="20" rx="6" fill="#f5b942" stroke="#444444" stroke-width="4" />
+    <rect x="64" y="52" width="12" height="20" rx="6" fill="#f5b942" stroke="#444444" stroke-width="4" />
+    <path d="M42 40h12M42 47h12" stroke="#8a5a00" stroke-width="3" stroke-linecap="round" />
+  </svg>
+  <div class="lb-body">
+    <p class="lb-eyebrow">耳をふさがないイヤホンの使い方</p>
+    <p class="lb-title">家事や移動の時間に、本を「聴く」</p>
+    <p class="lb-text">耳をふさがないイヤホンなら、オーディオブックを聴きながら、周りの音も聞こえます。</p>
+  </div>
+  <a class="btn lb-btn" href="/audible/">聴く読書を知る</a>
+</aside>
+<style>
+  .listen-banner { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 18px; margin: 36px 0 8px; padding: 18px 22px; background: linear-gradient(120deg, #fff7e3 0%, #ffe9b3 100%); border: 1px solid #f0d58f; border-radius: 16px; }
+  .lb-eyebrow { margin: 0; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; color: var(--accent-text); }
+  .lb-title { margin: 2px 0 4px; font-size: 1.1rem; font-weight: 800; line-height: 1.5; }
+  .lb-text { margin: 0; font-size: 0.88rem; color: var(--muted); line-height: 1.7; }
+  @media (max-width: 640px) {
+    .listen-banner { grid-template-columns: auto 1fr; padding: 16px; gap: 12px; }
+    .lb-art { width: 56px; height: 56px; }
+    .lb-btn { grid-column: 1 / -1; }
+  }
+</style>

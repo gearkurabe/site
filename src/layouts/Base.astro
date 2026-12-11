@@ -50,7 +50,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       :root {
         --bg: #f5f5f3; --surface: #ffffff; --text: #111111; --muted: #5a5a5a; --line: #dcdcd8;
         --accent: #f5b942; --accent-text: #8a5a00; --tint: #fff7e3;
-        --badge-bg: #fff1cf; --badge-ink: #6b4a00; --btn-bg: #444444; --btn-fg: #ffffff;
+        --badge-bg: #fff1cf; --badge-ink: #6b4a00; --btn-bg: #f5b942; --btn-fg: #1a1304; --btn-hover: #e3a21a;
       }
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
@@ -70,8 +70,8 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .logo { display: inline-flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 800; color: #ffffff; text-decoration: none; letter-spacing: 0.04em; }
       .logo svg rect { fill: #f5b942; }
       .logo svg path { stroke: #111111; }
-      .nav a { margin-left: 20px; color: #bdbdbd; text-decoration: none; font-size: 0.92rem; }
-      .nav a:hover { color: #ffffff; text-decoration: underline; text-underline-offset: 4px; }
+      .nav a { margin-left: 22px; color: #e4e4e0; text-decoration: none; font-size: 0.95rem; font-weight: 700; }
+      .nav a:hover { color: #f5b942; text-decoration: underline; text-underline-offset: 4px; }
 
       .hero { background: #444444; color: #f2f2f0; }
       .hero h1 { color: #f2f2f0; }
@@ -99,6 +99,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .hero-actions--pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 32rem; }
       .hero-actions--pair .btn { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; text-align: center; padding-left: 8px; padding-right: 8px; line-height: 1.5; }
       .hero-actions--pair .btn span { display: inline-block; }
+      .hero-actions--pair .btn::after { display: none; }
       .hero--photo .btn { background: #f5b942; border-color: #f5b942; color: #1a1304; }
       .hero--photo .btn:hover { background: #ffffff; border-color: #ffffff; color: #111111; }
 
@@ -113,10 +114,17 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .lead { color: var(--muted); margin: 0 0 24px; }
       .note { background: var(--tint); border-radius: 8px; padding: 12px 16px; font-size: 0.9rem; margin: 0 0 28px; }
       .meta { color: var(--muted); font-size: 0.88rem; }
-      .btn { display: inline-block; background: var(--btn-bg); color: var(--btn-fg); padding: 10px 20px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 700; border: 2px solid var(--btn-bg); }
-      .btn:hover { background: var(--accent); border-color: var(--accent); color: #111111; }
-      .btns { display: flex; flex-wrap: wrap; gap: 8px; }
-      .btn-amz { margin-left: 8px; }
+      .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 150px; min-height: 48px; background: var(--btn-bg); color: var(--btn-fg); padding: 10px 26px; border-radius: 999px; text-decoration: none; font-size: 0.97rem; font-weight: 800; letter-spacing: 0.02em; border: 2px solid var(--btn-bg); box-shadow: 0 2px 6px rgba(138, 90, 0, 0.18); transition: background .15s, box-shadow .15s; }
+      .btn::after { content: "›"; font-size: 1.25em; line-height: 1; }
+      .btn:hover { background: var(--btn-hover); border-color: var(--btn-hover); color: #111111; box-shadow: 0 3px 10px rgba(138, 90, 0, 0.28); }
+      .btn-amz { background: var(--surface); color: var(--text); border-color: #bdbdb8; box-shadow: none; margin-left: 0; }
+      .btn-amz:hover { background: var(--tint); border-color: var(--accent); color: var(--text); box-shadow: none; }
+      .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+      .to-top { position: fixed; right: 14px; bottom: 16px; z-index: 50; width: 52px; height: 52px; border-radius: 50%; border: 2px solid #ffffff; background: rgba(68, 68, 68, 0.92); color: #ffffff; font-size: 1.15rem; line-height: 1; cursor: pointer; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .2s, transform .2s, visibility .2s; display: grid; place-items: center; padding: 0; }
+      .to-top.is-on { opacity: 1; visibility: visible; transform: none; }
+      .to-top span { display: block; font-size: 0.6rem; font-weight: 800; margin-top: -2px; letter-spacing: 0.04em; }
+      .to-top:hover { background: #111111; }
+      .to-top:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
       .band { display: flex; align-items: baseline; gap: 14px; margin: 64px 0 22px; padding: 0 0 8px; border-bottom: 2px solid var(--text); font-size: 1.55rem; font-weight: 800; letter-spacing: -0.01em; scroll-margin-top: 16px; }
       .band::before { counter-increment: sec; content: counter(sec, decimal-leading-zero); color: var(--accent-text); font-size: 0.95rem; font-weight: 800; letter-spacing: 0.1em; }
@@ -214,10 +222,16 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
         .hero-inner { grid-template-columns: 1fr; padding: 36px 20px 32px; }
         .hero-panel, .hero-panel.has-image { width: 100%; height: 200px; }
         .hero-panel svg { width: 190px; }
-        .site-header .wrap { gap: 8px; }
+        .site-header .wrap { flex-wrap: wrap; gap: 8px; padding-bottom: 10px; }
         .logo { font-size: 1.05rem; gap: 8px; white-space: nowrap; }
         .logo svg { width: 24px; height: 24px; }
-        .nav a { margin-left: 10px; font-size: .85rem; white-space: nowrap; }
+        .nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; width: 100%; }
+        .nav a { margin-left: 0; font-size: .9rem; white-space: nowrap; text-align: center; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 9px 4px; }
+        .btn { width: 100%; }
+        .btns .btn { flex: 1 1 100%; }
+        .btns .btn-amz { flex: 1 1 40%; min-width: 0; }
+        .card-bottom .btn, .pick-bottom .btn { flex: 1 1 100%; }
+        .to-top { right: 10px; bottom: 12px; }
         .hero-credit { font-size: .625rem; font-weight: 500; line-height: 1.5; padding: 1px 6px; right: 6px; bottom: 6px; background: rgba(68,68,68,0.6); }
         .hero--photo { background: var(--bg); }
         .hero--photo::before { display: none; }
@@ -313,7 +327,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
   .pick-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 4px; }
   .more { margin: 14px 0 0; text-align: right; }
   @media (max-width: 600px) { .pick-cards { grid-template-columns: 1fr; gap: 16px; } }
-  @media (max-width: 360px) { .nav a { margin-left: 8px; font-size: .78rem; } .logo svg { display: none; } }
+  @media (max-width: 360px) { .nav a { font-size: .82rem; } }
 </style>
   </head>
   <body>
@@ -324,10 +338,9 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
           ギアクラブ
         </a>
         <nav class="nav" aria-label="サイト内の移動">
-          <a href="/what-is-bone-conduction/">基本</a>
-          <a href="/guide/">記事</a>
-          <a href="/products/">製品</a>
-          <a href="/audible/">聴く読書</a>
+          <a href="/open-ear-vs-bone-conduction/">はじめに</a>
+          <a href="/bone-conduction/">骨伝導</a>
+          <a href="/open-ear/">オープンイヤー</a>
         </nav>
       </div>
     </header>
@@ -347,6 +360,22 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
         <p class="links"><a href="/guide/">記事一覧</a><a href="/faq/">よくある質問</a><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a></p>
       </div>
     </footer>
+    <button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ戻る">▲<span>TOP</span></button>
+    <script is:inline>
+      /* to-top: 少し下にスクロールしたら、右下に「ページの先頭へ戻る」ボタンを出す */
+      (function () {
+        var b = document.getElementById('to-top');
+        if (!b) return;
+        var ticking = false;
+        function update() { b.classList.toggle('is-on', window.scrollY > 500); ticking = false; }
+        window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+        b.addEventListener('click', function () {
+          var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        });
+        update();
+      })();
+    </script>
       <script is:inline>
       /* target-blank-ext: 別サイトへのリンクは新しいタブで開く */
       document.querySelectorAll('a[href^="http"], .ad-box a').forEach(function (a) {
