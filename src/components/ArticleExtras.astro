@@ -25,9 +25,9 @@ const related = [...others.filter((a) => a.theme === article.theme), ...others.f
           <p class="ax-name">{yahoo ? <a href={yahoo.url} target="_blank" rel="sponsored nofollow noopener">{p.name}</a> : p.name}</p>
           <p class="ax-spec"><a href={p.page}>スペックと特徴を見る</a></p>
           <div class="ax-btns">
-            {yahoo && <a class="btn" href={yahoo.url} target="_blank" rel="sponsored nofollow noopener">Yahoo!</a>}
-            {amz && <a class="btn" href={amz.url} target="_blank" rel="sponsored nofollow noopener">Amazon</a>}
-            {rak && <a class="btn" href={rak.url} target="_blank" rel="sponsored nofollow noopener">楽天</a>}
+            {yahoo && <a class="btn btn-yahoo" href={yahoo.url} target="_blank" rel="sponsored nofollow noopener">Yahoo!</a>}
+            {amz && <a class="btn btn-amz" href={amz.url} target="_blank" rel="sponsored nofollow noopener">Amazon</a>}
+            {rak && <a class="btn btn-rak" href={rak.url} target="_blank" rel="sponsored nofollow noopener">楽天</a>}
           </div>
           {[yahoo, amz, rak].map((l) => l && l.pixel && <img src={l.pixel} width="1" height="1" alt="" class="ax-px" />)}
         </li>
