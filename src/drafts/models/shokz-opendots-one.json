@@ -1,0 +1,80 @@
+{
+  "id": "shokz-opendots-one",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Shokz OpenDots ONE",
+  "maker": "Shokz",
+  "amazonSearch": "Shokz OpenDots ONE",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 10,
+      "verified": true
+    },
+    "weight": {
+      "value": 6.5,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP54",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 27880,
+    "note": "定価(PHILE WEB、e☆イヤホン)"
+  },
+  "specSource": {
+    "label": "PHILE WEB(2025年6月12日)",
+    "url": "https://www.phileweb.com/news/d-av/202506/12/62851.html",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "Shokz OpenDots ONEは、耳に挟むイヤーカフ型のオープンイヤー完全ワイヤレスイヤホンです。2025年6月12日に一般発売されました。",
+    "features": [
+      "片耳の重さは約6.5gです。",
+      "イヤホン本体はIP54です。",
+      "再生時間は、イヤホン単体で最大10時間、ケース併用で最大40時間です。",
+      "10分の充電で最大2時間再生できます。",
+      "ワイヤレス充電に対応しています。",
+      "最大2台の機器に同時接続できます。",
+      "左右を区別せずに装着できます。",
+      "アプリ「Shokz」でイコライザーや操作を設定できます。"
+    ],
+    "forWhom": [
+      "イヤーカフ型で、ワイヤレス充電が必要な人。"
+    ],
+    "cautions": [
+      "コーデックはSBCのみの記載です。",
+      "充電ケースの防水は、確認できていません。",
+      "後に出たOpenDots 2もあるため、価格と違いを比べてから選んでください。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(2025年6月12日)",
+        "url": "https://www.phileweb.com/news/d-av/202506/12/62851.html",
+        "note": "発売日、価格、防水、再生時間、機能"
+      },
+      {
+        "label": "e☆イヤホン(商品ページ)",
+        "url": "https://www.e-earphone.jp/products/594927",
+        "note": "重さ、定価、ワイヤレス充電、マルチポイント"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://www.e-earphone.jp/products/594927",
+      "note": "e☆イヤホン。定価27,880円、カートに入れられる状態(取得時点)"
+    }
+  ],
+  "unconfirmed": [
+    "Shokz日本公式の現在の価格と販売状況。",
+    "Yahoo!公式ストアの商品ページ。"
+  ]
+}

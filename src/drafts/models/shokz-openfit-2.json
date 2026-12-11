@@ -1,0 +1,78 @@
+{
+  "id": "shokz-openfit-2",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Shokz OpenFit 2",
+  "maker": "Shokz",
+  "amazonSearch": "Shokz OpenFit 2",
+  "specs": {
+    "shape": {
+      "value": "耳かけ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 11,
+      "verified": true
+    },
+    "weight": {
+      "value": 9.4,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP55",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 25880,
+    "note": "Shokz日本公式の通常価格"
+  },
+  "specSource": {
+    "label": "Shokz日本公式: OpenFit 2",
+    "url": "https://jp.shokz.com/products/openfit2",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "Shokz OpenFit 2は、耳に掛けるオープンイヤー型の完全ワイヤレスイヤホンです。",
+    "features": [
+      "片耳の重さは9.4gです。",
+      "イヤホン本体はIP55です。",
+      "再生時間は、イヤホン単体で最大11時間、ケース併用で最大48時間です。通話は単体で最長8時間です。",
+      "10分の充電で2時間再生できます。",
+      "2台の機器に同時接続できます。",
+      "2つのドライバーを使う「DualBoost」と、4つのマイクを備えます。",
+      "コーデックはSBCとAACです(Bluetooth 5.4)。",
+      "アプリでイコライザーやボタン操作を設定できます。"
+    ],
+    "forWhom": [
+      "再生時間の長い耳かけ型を探している人。",
+      "OpenFit 2+のワイヤレス充電が必要ない人。"
+    ],
+    "cautions": [
+      "ワイヤレス充電には対応していません。",
+      "充電ケースは防水ではありません。濡れた状態での充電、水泳やシャワーでの使用はできません。",
+      "Shokz公式は、乗車中・運転中の使用に注意を促しています。",
+      "2026年12月10日の保存コピーでは、公式ストアは「売り切れ」の表示でした。"
+    ],
+    "sources": [
+      {
+        "label": "Shokz日本公式: OpenFit 2",
+        "url": "https://jp.shokz.com/products/openfit2",
+        "note": "価格、重さ、防水、再生時間、接続、注意事項"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://jp.shokz.com/products/openfit2",
+      "note": "公式ストア。12/10の保存コピーで売り切れ表示"
+    }
+  ],
+  "unconfirmed": [
+    "現在の在庫・販売が続くかどうか。",
+    "日本の発売日。",
+    "量販店の商品ページ。"
+  ]
+}

@@ -65,3 +65,10 @@
 - src/data/articles.json に path・題名・テーマ・機種idがある。src/pages/<slug>.astro に置くと自動で /guide/ と関連記事に出る(下書き分は登録済み)。新しい記事はここに1件足す。
 - 本文や表の商品名(最初の1回)は src/middleware.js がYahoo!のリンクにする(対象は articles.json のページ)。
 - **本人の方針: スマホ優先。導線や絞り込みなどのUX/UIは、作る最初の段階で検討し、スマホ幅(375px)で確認する。**
+
+## 12/11 の作業
+- 公開: open-ear-connection(/open-ear-connection/)。記事下の「機種の例」は、楽天ページが未確認の C50i を OpenFit 2+ に差し替え。
+- open-ear-demerits は未公開のまま。厚労省リーフレットの再確認が、取得の許可待ちタイムアウトでできなかった(同じURLは再送しない)。別の方法で原文を確認できるまで保留。
+- 機種追加の下書き10件: src/drafts/models/*.json(JBL 2・HUAWEI・Victor 2・EarFun・Nothing・Shokz 2・Philips)。未確認は各ファイルの unconfirmed、販売ページ候補は salesPageCandidates。
+  - 公開時: 購入リンク(楽天・Yahoo!など)は、ページを開いて機種・価格・在庫を確認できたものだけ。確認できなければ公開せず本人に伝える。
+  - 公開時: open-ear.json / genres.json へ移し、価格帯・画像・順位や件数の手書きの文を見直す。

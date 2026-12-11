@@ -1,0 +1,76 @@
+{
+  "id": "victor-ha-np80t",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Victor nearphones HA-NP80T",
+  "maker": "Victor",
+  "amazonSearch": "Victor nearphones HA-NP80T",
+  "specs": {
+    "shape": {
+      "value": "耳かけ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 9.5,
+      "verified": true
+    },
+    "weight": {
+      "value": null,
+      "verified": false
+    },
+    "waterproof": {
+      "value": "IP55",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 19800,
+    "note": "市場想定価格の目安(オープン価格)"
+  },
+  "specSource": {
+    "label": "PHILE WEB(2026年8月25日)",
+    "url": "https://www.phileweb.com/news/d-av/202608/25/65822.html",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "Victor HA-NP80Tは、耳に掛けるイヤーフック型のオープンイヤー完全ワイヤレスイヤホンです。2026年9月上旬発売と発表されました。",
+    "features": [
+      "イヤホン本体はIP55相当の防水・防塵です。",
+      "再生時間は、イヤホン単体で最大9.5時間、ケース併用で最大28.5時間です。",
+      "10分の充電で最大60分再生できます。",
+      "2台の機器に同時接続できます。",
+      "ドライバーは17×12mmの楕円形です。",
+      "逆の位相の音を使って音漏れを抑える「音漏れ低減モード」があります。",
+      "イヤーフックは、金属の芯を入れた液状シリコンです。",
+      "コーデックはSBCとAACです(Bluetooth 6.0)。"
+    ],
+    "forWhom": [
+      "耳かけ型で、音漏れを抑える機能がある機種を探している人。"
+    ],
+    "cautions": [
+      "片耳の重さは、確認できていません。",
+      "充電ケースの防水と、ワイヤレス充電は確認できていません。",
+      "価格はオープン価格で、金額は目安です。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(2026年8月25日)",
+        "url": "https://www.phileweb.com/news/d-av/202608/25/65822.html",
+        "note": "発売時期、価格の目安、防水、再生時間、機能"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://www.ksdenki.com/shop/g/g4975769490392/",
+      "note": "ケーズデンキ(ブラック)。ページを開けず未確認"
+    }
+  ],
+  "unconfirmed": [
+    "片耳の重さ。",
+    "通話用マイクの仕様。",
+    "販売ページの価格・在庫。"
+  ]
+}

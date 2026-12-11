@@ -1,0 +1,81 @@
+{
+  "id": "earfun-clip-2",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "EarFun Clip 2",
+  "maker": "EarFun",
+  "amazonSearch": "EarFun Clip 2",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 11,
+      "verified": true
+    },
+    "weight": {
+      "value": 5.5,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP55",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 9990,
+    "note": "定価(AV Watch、e☆イヤホン)"
+  },
+  "specSource": {
+    "label": "AV Watch(2026年4月9日)",
+    "url": "https://av.watch.impress.co.jp/docs/news/2100147.html",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "EarFun Clip 2は、耳に挟むクリップ型のオープンイヤー完全ワイヤレスイヤホンです。日本では2026年4月23日に発売されました。",
+    "features": [
+      "片耳の重さは約5.5gです。",
+      "イヤホン本体はIP55相当の防塵・防水です。",
+      "再生時間は、SBC接続時で本体最大11時間、ケース併用40時間です。LDAC接続時は本体最大6時間、ケース併用22時間です。",
+      "LDACに対応します(Bluetooth 6.0)。",
+      "急速充電とワイヤレス充電に対応します。",
+      "マルチポイントと、低遅延のゲームモードに対応します。",
+      "ドライバーは12mmのチタン製振動板です。",
+      "アプリ「EarFun Audio」でイコライザーなどを設定できます。"
+    ],
+    "forWhom": [
+      "1万円未満で、LDAC対応のイヤーカフ型を探している人。"
+    ],
+    "cautions": [
+      "LDACで接続すると、再生時間が短くなります(本体最大6時間)。",
+      "充電ケースの防水は、確認できていません。",
+      "急速充電の時間は、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "AV Watch(2026年4月9日)",
+        "url": "https://av.watch.impress.co.jp/docs/news/2100147.html",
+        "note": "発売日、価格、重さ、防水、再生時間、機能"
+      },
+      {
+        "label": "e☆イヤホン(商品ページ)",
+        "url": "https://www.e-earphone.jp/products/735308",
+        "note": "定価(税込)"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://www.e-earphone.jp/products/735308",
+      "note": "e☆イヤホン。保存コピー(12/1)で定価9,990円"
+    }
+  ],
+  "unconfirmed": [
+    "在庫。",
+    "メーカー公式の商品ページ。"
+  ],
+  "batteryNote": "SBC接続時。LDAC接続時は最大6時間"
+}

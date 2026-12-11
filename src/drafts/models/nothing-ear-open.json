@@ -1,0 +1,76 @@
+{
+  "id": "nothing-ear-open",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Nothing Ear (open)",
+  "maker": "Nothing",
+  "amazonSearch": "Nothing Ear (open)",
+  "specs": {
+    "shape": {
+      "value": "耳かけ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 8,
+      "verified": true
+    },
+    "weight": {
+      "value": 8.1,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP54",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 24800,
+    "note": "発売時の価格(2024年10月、PHILE WEB)。2026年5月の新色の記事では19,800円"
+  },
+  "specSource": {
+    "label": "PHILE WEB(2024年9月26日)",
+    "url": "https://www.phileweb.com/news/d-av/202409/26/61187.html",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "Nothing Ear (open)は、耳に掛けるオープンイヤー型の完全ワイヤレスイヤホンです。日本では2024年10月1日に発売され、2026年5月に新色のブルーが追加されました。",
+    "features": [
+      "片耳の重さは約8.1gです。",
+      "イヤホン本体はIP54です。",
+      "再生時間は、イヤホン単体で約8時間、ケース併用で約30時間です。",
+      "ドライバーは14.2mmです。ドライバーを傾けて音漏れを抑える設計と紹介されています。",
+      "2台の機器と同時に待ち受けできます。",
+      "コーデックはSBCとAACです(Bluetooth 5.3)。",
+      "低遅延モードがあります。"
+    ],
+    "forWhom": [
+      "透明なデザインの耳かけ型を探している人。"
+    ],
+    "cautions": [
+      "価格は時期により異なります。現在の価格は確認できていません。",
+      "急速充電の再生時間は、出典で数値が異なります。",
+      "充電ケースの防水と、ワイヤレス充電は確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(2024年9月26日)",
+        "url": "https://www.phileweb.com/news/d-av/202409/26/61187.html",
+        "note": "発売日、価格、重さ、防水、再生時間、接続"
+      },
+      {
+        "label": "ケータイ Watch(2026年5月)",
+        "url": "https://k-tai.watch.impress.co.jp/docs/news/2109027.html",
+        "note": "新色の追加と価格"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "現在の価格(24,800円か19,800円か)。",
+    "急速充電(10分で2時間/10時間の2つの記載)。",
+    "公式または大手量販店の商品ページ(未発見)。",
+    "耳かけ型という形の表記は公開前に公式で確認。"
+  ]
+}

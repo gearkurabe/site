@@ -1,0 +1,79 @@
+{
+  "id": "jbl-soundgear-clips",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "JBL Soundgear Clips",
+  "maker": "JBL",
+  "amazonSearch": "JBL Soundgear Clips",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 8,
+      "verified": true
+    },
+    "weight": {
+      "value": 6.5,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP54",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 18700,
+    "note": "JBL直販価格(PHILE WEB、価格.comの記事)"
+  },
+  "specSource": {
+    "label": "PHILE WEB(レビュー、仕様欄)",
+    "url": "https://www.phileweb.com/review/article/202511/06/6248_2.html",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "JBL Soundgear Clipsは、耳に挟むイヤーカフ型のオープンイヤー完全ワイヤレスイヤホンです。2026年11月には新色が追加されました。",
+    "features": [
+      "片耳の重さは約6.5g、充電ケースは約39.7gです。",
+      "イヤホン本体はIP54です。",
+      "再生時間は、イヤホン単体で約8時間、ケース併用で約32時間です。通話は最大4時間です。",
+      "ドライバーは11mmで、音漏れを抑える独自技術「OpenSound」を搭載すると案内されています。",
+      "コーデックはSBCとAACです(Bluetooth 5.4)。",
+      "通話用に、ビームフォーミングマイクとAIのノイズ低減を備えます。"
+    ],
+    "forWhom": [
+      "耳の穴に入れない、クリップのような形を探している人。",
+      "2万円未満で、JBLの機種を比べたい人。"
+    ],
+    "cautions": [
+      "充電ケースの防水は、確認できていません。",
+      "急速充電、ワイヤレス充電、マルチポイントは、確認できていません。",
+      "再生時間の測定条件は、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(レビュー、仕様欄)",
+        "url": "https://www.phileweb.com/review/article/202511/06/6248_2.html",
+        "note": "重さ、再生時間、コーデック、通話"
+      },
+      {
+        "label": "価格.comの新製品ニュース(新色)",
+        "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=159402/",
+        "note": "形、防水、価格、新色の発売日"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://www.rakuten.co.jp/akkyone/contents/jbl/earphone/",
+      "note": "楽天の販売店の特集ページ。店の条件と商品ページは未確認"
+    }
+  ],
+  "unconfirmed": [
+    "最初の発売日(2025年9月ごろと見られるが、本文では確認できていない)。",
+    "日本の公式ページ、公式または大手量販店の商品ページは未確認。"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "huawei-freeclip-2",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "HUAWEI FreeClip 2",
+  "maker": "HUAWEI",
+  "amazonSearch": "HUAWEI FreeClip 2",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 9,
+      "verified": true
+    },
+    "weight": {
+      "value": 5.1,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP57",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 27280,
+    "note": "発売時の公式サイト販売価格(PHILE WEB、2026年2月)。販売店では異なる表示あり"
+  },
+  "specSource": {
+    "label": "HUAWEI日本公式(仕様)",
+    "url": "https://consumer.huawei.com/jp/audio/freeclip2/specs/",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "HUAWEI FreeClip 2は、耳の穴をふさがないイヤーカフ型の完全ワイヤレスイヤホンです。日本では2026年2月20日に一般発売されました。",
+    "features": [
+      "片耳の重さは約5.1gです。",
+      "イヤホン本体はIP57、充電ケースはIP54です。",
+      "音楽再生は、イヤホン単体で約9時間、ケース併用で約38時間です(ファーウェイの測定条件: AAC、音量50%)。通話は単体約6時間、ケース併用約25時間です。",
+      "充電ケースを使い、10分の充電で約3時間の音楽再生ができると案内されています。",
+      "ワイヤレス充電に対応しています。",
+      "2台の機器に同時接続できます。",
+      "対応コーデックはSBC、AAC、独自のL2HCです(Bluetooth 6.0)。",
+      "通話用に、2つのマイクと骨伝導センサー、AIのノイズ低減を使うと案内されています。"
+    ],
+    "forWhom": [
+      "耳の穴に入れない形で、軽いものを探している人。",
+      "汗や雨への強さを重視する人(本体IP57)。"
+    ],
+    "cautions": [
+      "IP57はイヤホン本体の等級です。水泳や、水圧の強いシャワーには向かないと公式に案内されています。防水性能は永久ではないとされています。",
+      "USB Type-Cケーブルは付属しません。",
+      "自動音量調整と、うなずき・首振りの操作は、初期状態ではオフです。",
+      "再生時間はメーカーの測定値で、使い方により変わります。"
+    ],
+    "sources": [
+      {
+        "label": "HUAWEI日本公式(仕様)",
+        "url": "https://consumer.huawei.com/jp/audio/freeclip2/specs/",
+        "note": "重さ、防水、再生時間、充電、接続"
+      },
+      {
+        "label": "HUAWEI日本公式(製品ページ)",
+        "url": "https://consumer.huawei.com/jp/audio/freeclip2/",
+        "note": "急速充電の条件、通話の機能、初期設定"
+      },
+      {
+        "label": "PHILE WEB(2026年2月13日)",
+        "url": "https://www.phileweb.com/news/d-av/202602/13/64564.html",
+        "note": "発売日、価格、コーデック"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://www.e-earphone.jp/products/694958",
+      "note": "e☆イヤホン。保存コピー(12/8)で定価24,800円の表示"
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/huaweistore/55037246.html",
+      "note": "HUAWEI公式Yahoo!店。ただし商品名は「FreeClip 2 S」(29,800円)で別の型の可能性。FreeClip 2本体のページは未確認"
+    }
+  ],
+  "unconfirmed": [
+    "価格が出典で異なる(27,280円/24,800円)。",
+    "公式Yahoo!店の「FreeClip 2 S」との違いは確認できていない。",
+    "在庫は未確認。"
+  ]
+}

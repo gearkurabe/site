@@ -1,0 +1,85 @@
+{
+  "id": "jbl-sense-pro",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "JBL Sense Pro",
+  "maker": "JBL",
+  "amazonSearch": "JBL Sense Pro",
+  "specs": {
+    "shape": {
+      "value": "耳かけ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 8,
+      "verified": true
+    },
+    "weight": {
+      "value": 11.6,
+      "verified": true
+    },
+    "waterproof": {
+      "value": null,
+      "verified": false
+    }
+  },
+  "listPrice": {
+    "amount": 24200,
+    "note": "実勢価格の目安(PHILE WEB)。公式の価格は未確認"
+  },
+  "specSource": {
+    "label": "PHILE WEB(レビュー、仕様欄)",
+    "url": "https://www.phileweb.com/review/article/202511/06/6248_2.html",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "JBL Sense Proは、耳に掛けるオープンイヤー型の完全ワイヤレスイヤホンです。日本では2025年11月に一般発売されました。",
+    "features": [
+      "片耳の重さは約11.6g、充電ケースは約72gです。",
+      "再生時間は約8時間、ケース併用で約38時間です。",
+      "コーデックはSBC、AAC、LDAC、LC3に対応します(Bluetooth 6.0)。",
+      "ワイヤレス充電に対応しています。",
+      "ドライバーは16.2mmです。",
+      "角度を20度調整できると紹介されています。",
+      "1台の音を複数の機器で受けられる「Auracast」に対応します。"
+    ],
+    "forWhom": [
+      "LDACに対応する耳かけ型を探している人。"
+    ],
+    "cautions": [
+      "防水等級は、確認できていません。",
+      "片耳の重さは、軽い部類ではありません。",
+      "価格は実勢価格の目安です。",
+      "マルチポイントと急速充電は、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(レビュー、仕様欄)",
+        "url": "https://www.phileweb.com/review/article/202511/06/6248_2.html",
+        "note": "形、重さ、再生時間、コーデック、価格の目安"
+      },
+      {
+        "label": "PHILE WEB(レビュー)",
+        "url": "https://www.phileweb.com/sp/review/article/202511/06/6248.html",
+        "note": "発売の時期"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://www.e-earphone.jp/products/651175",
+      "note": "e☆イヤホン。ページを開けず未確認"
+    },
+    {
+      "url": "https://www.yodobashi.com/store/220154/",
+      "note": "ヨドバシの特集ページ。商品ページは未確認"
+    }
+  ],
+  "unconfirmed": [
+    "発売日が記事内で食い違う(11月6日/11月20日)。",
+    "防水等級。",
+    "販売ページの価格・在庫。"
+  ]
+}

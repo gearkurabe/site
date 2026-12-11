@@ -1,0 +1,80 @@
+{
+  "id": "philips-taa7607",
+  "status": "下書き(未公開)",
+  "genre": "bone-conduction",
+  "art": "bone",
+  "name": "Philips TAA7607",
+  "maker": "Philips",
+  "amazonSearch": "Philips TAA7607",
+  "specs": {
+    "battery": {
+      "value": 9,
+      "verified": true
+    },
+    "weight": {
+      "value": 38,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP66",
+      "verified": true
+    },
+    "memory": {
+      "value": null,
+      "verified": false
+    }
+  },
+  "listPrice": {
+    "amount": 10800,
+    "note": "定価(e☆イヤホン)"
+  },
+  "specSource": {
+    "label": "Philips公式の製品資料(PDF)",
+    "url": "https://www.documents.philips.com/assets/20250118/8ef85f409fa4404a9e39b269007de0b3.pdf",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "Philips TAA7607は、骨伝導方式のワイヤレスイヤホンです。連続再生は最大9時間、防水・防塵はIP66です。",
+    "features": [
+      "本体の重さは38gです。",
+      "IP66の防水・防塵です。",
+      "音楽再生は最大9時間、充電時間は2時間です。",
+      "15分の充電で1時間再生できます。",
+      "マルチポイントに対応しています。",
+      "AIマイクと骨伝導マイクの2つのマイクを備えます。",
+      "充電は、付属のマグネット式ケーブル(20cm)を使います。"
+    ],
+    "forWhom": [
+      "約1万円で、防水・防塵の等級が高い骨伝導を探している人。"
+    ],
+    "cautions": [
+      "コーデックはSBCのみです。",
+      "充電は専用のマグネット式ケーブルが必要です。",
+      "内蔵メモリの記載は確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "Philips公式の製品資料(PDF)",
+        "url": "https://www.documents.philips.com/assets/20250118/8ef85f409fa4404a9e39b269007de0b3.pdf",
+        "note": "重さ、防水、電池、接続、マイク"
+      },
+      {
+        "label": "e☆イヤホン(商品ページ)",
+        "url": "https://www.e-earphone.jp/products/367335",
+        "note": "定価、仕様、付属品"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://www.e-earphone.jp/products/367335",
+      "note": "e☆イヤホン。定価10,800円、カートに入れられる状態(取得時点、在庫数の表示なし)"
+    }
+  ],
+  "unconfirmed": [
+    "日本の発売日と、現行品かどうか。",
+    "形(ネックバンド型)の明記。",
+    "内蔵メモリの有無。"
+  ]
+}

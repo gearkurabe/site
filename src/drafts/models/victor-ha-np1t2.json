@@ -1,0 +1,78 @@
+{
+  "id": "victor-ha-np1t2",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Victor nearphones HA-NP1T2",
+  "maker": "Victor",
+  "amazonSearch": "Victor nearphones HA-NP1T2",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 9,
+      "verified": true
+    },
+    "weight": {
+      "value": 4.6,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IPX4",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 19800,
+    "note": "市場想定価格の目安(オープン価格)"
+  },
+  "specSource": {
+    "label": "PHILE WEB(2026年11月5日)",
+    "url": "https://www.phileweb.com/sp/news/d-av/202611/05/66302.html",
+    "checkedAt": "2026-12-11"
+  },
+  "detail": {
+    "checkedAt": "2026-12-11",
+    "summary": "Victor HA-NP1T2は、イヤーカフ型の完全ワイヤレスイヤホンです。HA-NP1Tの後継として、2026年11月中旬発売と発表されました。",
+    "features": [
+      "片耳の重さは約4.6g、充電ケースは約27.4gです。",
+      "イヤホン本体はIPX4(防滴)です。",
+      "再生時間は、イヤホン単体で最大9時間、ケース併用で最大22時間です。",
+      "10分の充電で約70分再生できます。",
+      "2台の機器に同時接続できます。",
+      "音漏れを抑える「音漏れ低減モード」を新しく搭載しています。",
+      "サウンドモードは「NORMAL」「HIGH」「BASS」の3つです。",
+      "コーデックはSBCとAACです(Bluetooth 6.0)。",
+      "アプリ「Victor Headphones」で設定できます。"
+    ],
+    "forWhom": [
+      "軽いイヤーカフ型を探している人。",
+      "パソコンとスマートフォンの2台で使いたい人。"
+    ],
+    "cautions": [
+      "ケースと合わせた再生時間は最大22時間で、前の機種(24時間)より短いと紹介されています。",
+      "充電ケースの防水と、ワイヤレス充電は確認できていません。",
+      "価格はオープン価格で、金額は目安です。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(2026年11月5日)",
+        "url": "https://www.phileweb.com/sp/news/d-av/202611/05/66302.html",
+        "note": "重さ、防水、再生時間、コーデック、機能"
+      },
+      {
+        "label": "価格.comの新製品ニュース",
+        "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=160094/",
+        "note": "発売時期、価格の目安、急速充電"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "発売の具体的な日付。",
+    "メーカー公式の商品ページ。",
+    "公式または大手量販店の商品ページ(未発見)、価格、在庫。"
+  ]
+}
