@@ -1,0 +1,75 @@
+# リンク確認の結果(2026-12-11T22:01:39.733Z)
+確認した数: 322 / 正常: 299 / **切れている: 7** / 判断できない: 16
+
+## 切れているリンク
+- https://e-kennet.mhlw.go.jp/pdf/leaf-headphone.pdf
+  - 結果: ENOTFOUND / 種類: link
+  - 場所: src/drafts/open-ear-demerits.astro:113
+- https://item.rakuten.co.jp/anker/d1101/
+  - 結果: 404 / 種類: link
+  - 場所: src/data/rakuten.json:13
+- https://item.rakuten.co.jp/mobileselect/aviot_wb-e1m/
+  - 結果: 404 / 種類: link
+  - 場所: src/data/rakuten.json:8
+- https://item.rakuten.co.jp/mobileselect/aviot_wb-p1/
+  - 結果: 404 / 種類: link
+  - 場所: src/data/rakuten.json:7
+- https://news.livedoor.com/article/detail/31480795/
+  - 結果: 404 / 種類: link
+  - 場所: src/drafts/open-ear-calls.astro:93
+- https://www.city.edogawa.tokyo.jp/documents/6486/16.pdf
+  - 結果: 404 / 種類: link
+  - 場所: src/drafts/swim-earphone.astro:125
+- https://www.ksdenki.com/shop/g/g4975769490392/
+  - 結果: 404 / 種類: link
+  - 場所: src/drafts/models/victor-ha-np80t.json:67
+
+## 判断できないリンク(巡回を断られた、一時的な不調など)
+- https://shop.tsukumo.co.jp/goods/4571604941595/
+  - 結果: UND_ERR_SOCKET / 種類: link
+  - 場所: src/data/open-ear.json:1145
+- https://shopping.yahoo.co.jp/search/AVIOT+WB-P1/0/
+  - 結果: 500 / 種類: link
+  - 場所: src/data/details.json:385
+- https://support.focal.co.jp/hc/ja/articles/18412010015257-OpenFit%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99
+  - 結果: 403 / 種類: link
+  - 場所: src/drafts/open-ear-trouble.astro:129
+- https://support.focal.co.jp/hc/ja/articles/18412658903833-%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88
+  - 結果: 403 / 種類: link
+  - 場所: src/drafts/open-ear-trouble.astro:128
+- https://support.focal.co.jp/hc/ja/articles/31696046168985-OpenFit-Air%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99
+  - 結果: 403 / 種類: link
+  - 場所: src/drafts/open-ear-trouble.astro:127
+- https://support.focal.co.jp/hc/ja/articles/31914010341017-%E5%B7%A6%E5%8F%B3%E3%81%AE%E9%9F%B3%E9%87%8F%E3%81%8C%E4%B8%80%E5%AE%9A%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%83%BB%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88
+  - 結果: 403 / 種類: link
+  - 場所: src/drafts/open-ear-trouble.astro:126
+- https://support.focal.co.jp/hc/ja/articles/4409253021977-%E8%A3%BD%E5%93%81%E4%BF%9D%E8%A8%BC%E8%A6%8F%E5%AE%9A-2022%E5%B9%B4%E7%8F%BE%E5%9C%A8
+  - 結果: 403 / 種類: link
+  - 場所: src/drafts/earphone-lost-one.astro:83, src/pages/warranty-fake.astro:98
+- https://support.focal.co.jp/hc/ja/articles/45035174425369-OpenFit-2%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99
+  - 結果: 403 / 種類: link
+  - 場所: src/drafts/open-ear-trouble.astro:124
+- https://support.focal.co.jp/hc/ja/articles/45035862098585-%E5%B7%A6%E5%8F%B3%E3%81%AE%E9%9F%B3%E9%87%8F%E3%81%8C%E4%B8%80%E5%AE%9A%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%83%BB%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88
+  - 結果: 403 / 種類: link
+  - 場所: src/drafts/open-ear-trouble.astro:123
+- https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=14953
+  - 結果: timeout / 種類: link
+  - 場所: src/drafts/ear-volume.astro:61
+- https://www.sony.co.uk/headphones/products/linkbuds-clip/spec
+  - 結果: 403 / 種類: link
+  - 場所: src/pages/open-ear-connection.astro:101
+- https://www.sony.com.tw/en/headphones/products/linkbuds-clip/features2
+  - 結果: 403 / 種類: link
+  - 場所: src/data/open-ear.json:828, src/drafts/open-ear-calls.astro:97
+- https://www.yodobashi.com/product/100000001009916079/
+  - 結果: 403 / 種類: link
+  - 場所: src/data/open-ear.json:1140
+- https://www.yodobashi.com/store/220154/
+  - 結果: 403 / 種類: link
+  - 場所: src/drafts/models/jbl-sense-pro.json:76
+- https://www.yodobashi.com/store/220157/
+  - 結果: 403 / 種類: link
+  - 場所: src/data/open-ear.json:833
+- https://www.yodobashi.com/store/220163/
+  - 結果: 403 / 種類: link
+  - 場所: src/data/open-ear.json:1252

@@ -1,0 +1,4353 @@
+{
+  "summary": {
+    "checkedAt": "2026-12-11T22:01:39.733Z",
+    "total": 322,
+    "ok": 299,
+    "broken": 7,
+    "unknown": 16
+  },
+  "broken": [
+    {
+      "url": "https://e-kennet.mhlw.go.jp/pdf/leaf-headphone.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-demerits.astro:113"
+      ],
+      "result": "broken",
+      "status": null,
+      "error": "ENOTFOUND",
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/anker/d1101/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:13"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/mobileselect/aviot_wb-e1m/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:8"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/mobileselect/aviot_wb-p1/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:7"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://news.livedoor.com/article/detail/31480795/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-calls.astro:93"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.city.edogawa.tokyo.jp/documents/6486/16.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/swim-earphone.astro:125"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ksdenki.com/shop/g/g4975769490392/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/victor-ha-np80t.json:67"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    }
+  ],
+  "unknown": [
+    {
+      "url": "https://shop.tsukumo.co.jp/goods/4571604941595/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1145"
+      ],
+      "result": "unknown",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "finalUrl": null
+    },
+    {
+      "url": "https://shopping.yahoo.co.jp/search/AVIOT+WB-P1/0/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:385"
+      ],
+      "result": "unknown",
+      "status": 500,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/18412010015257-OpenFit%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:129"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/18412658903833-%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:128"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/31696046168985-OpenFit-Air%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:127"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/31914010341017-%E5%B7%A6%E5%8F%B3%E3%81%AE%E9%9F%B3%E9%87%8F%E3%81%8C%E4%B8%80%E5%AE%9A%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%83%BB%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:126"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/4409253021977-%E8%A3%BD%E5%93%81%E4%BF%9D%E8%A8%BC%E8%A6%8F%E5%AE%9A-2022%E5%B9%B4%E7%8F%BE%E5%9C%A8",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:83",
+        "src/pages/warranty-fake.astro:98"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/45035174425369-OpenFit-2%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:124"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/45035862098585-%E5%B7%A6%E5%8F%B3%E3%81%AE%E9%9F%B3%E9%87%8F%E3%81%8C%E4%B8%80%E5%AE%9A%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%83%BB%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:123"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=14953",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/ear-volume.astro:61"
+      ],
+      "result": "unknown",
+      "status": null,
+      "error": "timeout",
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.sony.co.uk/headphones/products/linkbuds-clip/spec",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-connection.astro:101"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.sony.com.tw/en/headphones/products/linkbuds-clip/features2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:828",
+        "src/drafts/open-ear-calls.astro:97"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yodobashi.com/product/100000001009916079/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1140"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yodobashi.com/store/220154/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/jbl-sense-pro.json:76"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yodobashi.com/store/220157/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:833"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yodobashi.com/store/220163/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1252"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    }
+  ],
+  "results": [
+    {
+      "url": "https://ascii.jp/elem/000/004/387/4387631/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-connection.astro:105"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/1528151.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/how-to-choose.astro:96",
+        "src/pages/online-meeting.astro:96",
+        "src/pages/types.astro:125"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/1628687.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:194"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/2042509.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:942"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/2086678.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:94",
+        "src/drafts/open-ear-calls.astro:89",
+        "src/pages/open-ear-connection.astro:94"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/2099638.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1348"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/2100147.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/earfun-clip-2.json:33",
+        "src/drafts/models/earfun-clip-2.json:60"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/2114399.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-clip-premium.astro:105"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/news/2140693.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:91"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://av.watch.impress.co.jp/docs/series/zooma/1491047.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:169"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://aviot.jp/product/wb-p1/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:379"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://ca.shokz.com/pages/open-ear-series",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1358"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://ca.shokz.com/pages/openfit-air-2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:510"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://ca.shokz.com/pages/openrun-air-2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openrun.astro:139"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://ca.shokz.com/products/openfit-pro",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openfit.astro:146"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://ca.shokz.com/products/openfit2plus",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:927"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0271/5389/1376/files/OpenFit_2_Online_User_Guide_-_JP_revision_20250716.pdf?v=1753083061",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:122"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://claude.ai/artifact/1RvCErRAXkNcGvY1KcDYKm",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/NOTES.md:75"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://claude.ai/artifact/HRhwCE7wxNiFiGpwXKCiif",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/NOTES.md:19"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://consumer.huawei.com/jp/audio/freeclip2/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/huawei-freeclip-2.json:67"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://consumer.huawei.com/jp/audio/freeclip2/specs/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/huawei-freeclip-2.json:33",
+        "src/drafts/models/huawei-freeclip-2.json:62"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://corp.ankerjapan.com/posts/623",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:725"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://corp.ankerjapan.com/news/623"
+    },
+    {
+      "url": "https://cs.regza.com/document/manual/100092_04r1.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-tv.astro:83"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://dime.jp/genre/1764659/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:657"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://dime.jp/genre/1868269/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:96"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://dime.jp/genre/874435/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/faq.astro:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://direct.sanwa.co.jp/ItemPage/400-BTAD010",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-tv.astro:84"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://direct.sanwa.co.jp/ItemPage/400-BTAD011",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-tv.astro:85"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMq2DFhLl7xb91rLrBgbUeI8TIZmp8yM37FtmuA5UEZayLjg/viewform",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/about.astro:11"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://e-kennet.mhlw.go.jp/pdf/leaf-headphone.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-demerits.astro:113"
+      ],
+      "result": "broken",
+      "status": null,
+      "error": "ENOTFOUND",
+      "finalUrl": null
+    },
+    {
+      "url": "https://en.help.shokz.com/s/article/What-to-do-if-my-headphones-fail-to-pair",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:85"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://financial-field.com/living/entry-510993/2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:76"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://financial-field.com/living/entry-510993"
+    },
+    {
+      "url": "https://focal.co.jp/products/shokz-openmeet-uc",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:161"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://focal.co.jp/products/shokz-openmeet2-uc",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:157"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://gori.me/music-accessories/earphones/172368/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:628"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://gori.me/music-accessories/earphones/172368"
+    },
+    {
+      "url": "https://help.shokz.com/s/article/Bone-Conduction-headphones-won-t-reset",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:86"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://helpguide.sony.net/mdr/2999/v1/ja/contents/F030_Connecting_to_a_paired_computer_Windows_11.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-pc.astro:95"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://helpguide.sony.net/mdr/2999/v1/ja/contents/F031_Connecting_to_a_paired_computer_Mac.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-pc.astro:96"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://helpguide.sony.net/mdr/2999/v1/ja/print.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-latency.astro:66",
+        "src/drafts/open-ear-trouble.astro:134"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://hub.yamaha.com/audio/music/what-is-an-ipx-rating-and-what-does-it-mean-for-headphones/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-clip-premium.astro:108",
+        "src/pages/exercise.astro:105",
+        "src/pages/how-to-choose.astro:95",
+        "src/pages/open-ear-exercise.astro:95",
+        "src/pages/waterproof.astro:120"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/e-earphone_4570047591398_i_20230620184021",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:73"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/e-earphone_4571604940130",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:516"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/e-earphone_4582741611685_i_20241120100310",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:295"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/joshin_4571597061249-35-1057_i_20250215103714",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:350"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/joshin_4571597061294-35-1057_i_20250215103715",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:406"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_c120uc",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:626"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_e210",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:366"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_e320",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1098"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_s610",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:461"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_s661_i_20261126174355",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:128"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_s805_i_20261126174629",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:183"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_s820_i_20261126174207",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:238"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_t010",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1308"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_t520",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:461"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/shokz_t921",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:889"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/y-sofmap_4548736173675_i_20260122164427",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:791"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/y-sofmap_6417084210241",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/genres.json:571"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/yamada-denki_1595781015",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1207"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item-shopping.c.yimg.jp/i/n/yamada-denki_1595786010",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:999"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/abbinewyork/hr62019/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:186",
+        "src/data/genres.json:51",
+        "src/data/rakuten.json:2",
+        "src/drafts/open-ear-latency.astro:74",
+        "src/pages/commute.astro:93",
+        "src/pages/online-meeting.astro:100",
+        "src/pages/types.astro:129",
+        "src/pages/waterproof.astro:123"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/aft-sp-000054/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:3"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000013/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:4"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000077/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:12"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000093/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:10"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000102/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:5"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000169/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:21"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000193/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:24"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000198/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:23"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000207/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:16"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/aftershokz-official/skz-sp-000224/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:9"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/anker/a3388/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:15"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/anker/a3874/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:14"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/anker/a3875/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:19"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/anker/d1101/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:13"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/anker/d1105/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:18"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/e-earphone/4548736175181/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:20"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/jism/4582741611685-35-1057-n/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:6"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/matsuyadenki/1595787017/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:22"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/mobileselect/aviot_wb-e1m/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:8"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/mobileselect/aviot_wb-p1/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:7"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/r-kojima/4571604941816/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:17"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://item.rakuten.co.jp/suunto-official/suunto-092/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/rakuten.json:11"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.sharp/mlp/column/023/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/faq.astro:75"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/ear-cuff-vs-ear-hook-guide",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-shokz-hook-clip.astro:102"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/earbuds-out-of-ear",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:84"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/how-to-find-earbuds",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:81"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/opendots2-vs-opendots-air",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:356",
+        "src/drafts/compare-shokz-hook-clip.astro:105"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/openmeet2-vs-openmeet-uc-comparison",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:160"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/shokz-bone-conduction-headphones-comparison",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:251"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/shokz-openfit-series-comparison",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:451",
+        "src/data/open-ear.json:1298",
+        "src/drafts/compare-openfit.astro:137",
+        "src/drafts/compare-shokz-hook-clip.astro:104"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/guides/shokz-openrun-series-comparison",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:246",
+        "src/drafts/compare-openrun.astro:133"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/news/openfit-air2-ear-hook-earbuds-launch",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openfit.astro:139"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/news/openfit-pro-open-earbuds-launch",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openfit.astro:144",
+        "src/drafts/open-ear-latency.astro:73"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/blogs/news/openrun-air2-bone-conduction-headphones-launch",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openrun.astro:136"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/collections/home-page-all-products",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/shokz-lineup.astro:49",
+        "src/drafts/shokz-lineup.astro:119"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/compare-products",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openfit.astro:138",
+        "src/drafts/compare-shokz-hook-clip.astro:103",
+        "src/drafts/shokz-lineup.astro:120"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/extended-warranty-tc",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:82",
+        "src/pages/warranty-fake.astro:97"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/opencomm-faq",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-pc.astro:97"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/openmove-faq",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:68",
+        "src/pages/connection-trouble.astro:82"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/openrun-faq",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:69",
+        "src/pages/connection-trouble.astro:83"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/pages/openrun-pro-faq",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/connection-trouble.astro:70",
+        "src/pages/connection-trouble.astro:84"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/bone-conduction-headphone-openmove",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:60",
+        "src/data/genres.json:106",
+        "src/pages/audible.astro:73",
+        "src/pages/commute.astro:91",
+        "src/pages/exercise.astro:101",
+        "src/pages/online-meeting.astro:99",
+        "src/pages/open-ear-vs-bone-conduction.astro:98",
+        "src/pages/types.astro:128",
+        "src/pages/waterproof.astro:122",
+        "src/pages/what-is-bone-conduction.astro:111"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/loop-120-wireless-adapter",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-pc.astro:101"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/opencomm2-2025upgrade",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/shokz-lineup.astro:59"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/opendots-2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1088"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/opendots-2?variant=43108408197168",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-clip-premium.astro:104",
+        "src/drafts/open-ear-latency.astro:73",
+        "src/pages/warranty-fake.astro:96"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/opendots-one",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/shokz-lineup.astro:52"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openfit-air",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-demerits.astro:114",
+        "src/drafts/shokz-lineup.astro:48",
+        "src/pages/open-ear-vs-bone-conduction.astro:85"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openfit2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/shokz-openfit-2.json:33",
+        "src/drafts/models/shokz-openfit-2.json:62",
+        "src/drafts/models/shokz-openfit-2.json:69",
+        "src/drafts/shokz-lineup.astro:47"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openfit2plus",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:879",
+        "src/data/open-ear.json:922",
+        "src/drafts/compare-openfit.astro:141",
+        "src/drafts/open-ear-calls.astro:98",
+        "src/drafts/open-ear-demerits.astro:119",
+        "src/drafts/open-ear-how-to-choose.astro:115",
+        "src/pages/open-ear-connection.astro:102"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openmeet",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/shokz-lineup.astro:61"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openmeet?variant=41769478750256",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:159"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openmeet2-uc",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/shokz-lineup.astro:60"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openmeet2-uc-business",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:156"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openmove",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/care.astro:68",
+        "src/pages/faq.astro:74"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://jp.shokz.com/products/bone-conduction-headphone-openmove"
+    },
+    {
+      "url": "https://jp.shokz.com/products/openrun",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:118",
+        "src/data/genres.json:161",
+        "src/drafts/compare-openrun.astro:134",
+        "src/drafts/swim-earphone.astro:123",
+        "src/pages/care.astro:69",
+        "src/pages/commute.astro:92",
+        "src/pages/exercise.astro:102",
+        "src/pages/online-meeting.astro:98",
+        "src/pages/types.astro:127",
+        "src/pages/waterproof.astro:121"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openrun-pro",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/shokz-lineup.astro:37"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openrun-pro2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:241",
+        "src/data/genres.json:216",
+        "src/drafts/compare-openrun.astro:135",
+        "src/pages/open-ear-vs-bone-conduction.astro:86"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://jp.shokz.com/products/openswim",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/shokz-lineup.astro:38"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2009087.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:300"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2109027.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/nothing-ear-open.json:64"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2141327.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:522",
+        "src/data/open-ear.json:500",
+        "src/pages/open-ear-connection.astro:98"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://kennet.mhlw.go.jp/information/information/sensory-organ/s-002",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/ear-volume.astro:62"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://lp.ankerjapan.com/hubfs/aoos/manual/A3875Manual.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:735",
+        "src/drafts/compare-aerofit.astro:110",
+        "src/drafts/open-ear-demerits.astro:118",
+        "src/pages/open-ear-connection.astro:100"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://motor-fan.jp/article/1530348/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:77"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://my-best.com/articles/4288",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:455",
+        "src/pages/faq.astro:71"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://my-best.com/articles/4291",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-demerits.astro:111"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://my-best.com/articles/4492",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/demerits.astro:158"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=159402/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/jbl-soundgear-clips.json:64"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=160094/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/victor-ha-np1t2.json:67"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://news.livedoor.com/article/detail/31480795/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-calls.astro:93"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://note.com/gadget_techo/n/ne511b02e076d",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/what-is-bone-conduction.astro:113"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://pc.watch.impress.co.jp/docs/column/config/1447770.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:94"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/1401778.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/demerits.astro:160"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://policies.google.com/technologies/partner-sites?hl=ja",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/privacy.astro:15"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000036.000016775.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/warranty-fake.astro:92"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000200.000036256.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/warranty-fake.astro:93"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000617.000036256.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-connection.astro:105"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000649.000016775.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:720",
+        "src/drafts/compare-aerofit.astro:109",
+        "src/drafts/open-ear-calls.astro:96",
+        "src/drafts/open-ear-how-to-choose.astro:121",
+        "src/pages/open-ear-connection.astro:100"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://realsound.jp/tech/2025/05/post-2028515.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:305",
+        "src/pages/open-ear-connection.astro:96"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://realsound.jp/tech/2025/08/post-2131101.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:937",
+        "src/drafts/compare-openfit.astro:143"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://realsound.jp/tech/2026/05/post-2384139.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:73"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://realsound.jp/tech/2026/10/post-2562717.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-demerits.astro:112"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://schema.org",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/layouts/Base.astro:27"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://schema.org/"
+    },
+    {
+      "url": "https://shokz.com.au/products/openfit-air-2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:515",
+        "src/drafts/compare-openfit.astro:148",
+        "src/drafts/open-ear-demerits.astro:116"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/blogs/news/how-to-care-for-your-aftershokz-headphones",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/care.astro:67"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/blogs/news/how-to-connect-headphones-to-tv",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-tv.astro:86"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/blogs/news/openfit-pro-vs-other-openfit-series",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openfit.astro:147"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/blogs/news/openrun-air-2-vs-openrun-pro-2-vs-openrun",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openrun.astro:138"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/pages/opencomm2-support",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:739"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://shokz.com/pages/opencomm2-2025-upgrade-support"
+    },
+    {
+      "url": "https://shokz.com/pages/opencomm2uc-2025-upgrade",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:733",
+        "src/drafts/bone-conduction-headset.astro:164"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/pages/openmove-support",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/faq.astro:73"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/pages/openrun-air-2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:516"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/pages/openswimpro",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/swim-earphone.astro:119"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/pages/openswimpro-support",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/swim-earphone.astro:118"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/products/openfit-air-2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:520",
+        "src/drafts/compare-openfit.astro:149",
+        "src/pages/open-ear-connection.astro:98"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shokz.com/products/openswimpro",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:580"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shop.aviot.jp/products/wb-e1",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:449",
+        "src/data/genres.json:384",
+        "src/drafts/bone-conduction-headset.astro:167"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shop.tsukumo.co.jp/goods/4571604941595/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1145"
+      ],
+      "result": "unknown",
+      "status": null,
+      "error": "UND_ERR_SOCKET",
+      "finalUrl": null
+    },
+    {
+      "url": "https://shopping.c.yimg.jp/lib/ankerdirect/a3388_normal.jpg",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:260"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shopping.c.yimg.jp/lib/ankerdirect/a3874_normal.jpg",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:155"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shopping.c.yimg.jp/lib/ankerdirect/a3875_normal.jpg",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:684"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shopping.c.yimg.jp/lib/ankerdirect/d1101_normal.jpg",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:54"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shopping.c.yimg.jp/lib/ankerdirect/d1105_normal.jpg",
+      "kind": "image",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:575"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://shopping.yahoo.co.jp/search/AVIOT+WB-P1/0/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:385"
+      ],
+      "result": "unknown",
+      "status": 500,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a3388.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa3388.html",
+      "where": [
+        "src/data/open-ear.json:254"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a3874.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa3874.html",
+      "where": [
+        "src/data/open-ear.json:149"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a3875.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa3875.html",
+      "where": [
+        "src/data/open-ear.json:678"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/ankerdirect/d1101.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fd1101.html",
+      "where": [
+        "src/data/open-ear.json:48"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/ankerdirect/d1105.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fd1105.html",
+      "where": [
+        "src/data/open-ear.json:569"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/e-earphone/4570047591398.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-earphone%2F4570047591398.html",
+      "where": [
+        "src/data/genres.json:39"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/e-earphone/4571604940130.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:592",
+        "src/data/genres.json:478"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/e-earphone/4582741611685.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-earphone%2F4582741611685.html",
+      "where": [
+        "src/data/genres.json:289"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/huaweistore/55037246.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/huawei-freeclip-2.json:83"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/joshin/4571597061249-35-1057.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:391",
+        "src/data/genres.json:312"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/joshin/4571597061294-35-1057.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:467",
+        "src/data/genres.json:368"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/musenkeikaku/4571604940703.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:745"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/c120uc.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fc120uc.html",
+      "where": [
+        "src/data/genres.json:588"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/e210.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fe210.html",
+      "where": [
+        "src/data/open-ear.json:360"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/e320.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fe320.html",
+      "where": [
+        "src/data/open-ear.json:1092"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/s610.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs610.html",
+      "where": [
+        "src/data/genres.json:423"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/s661.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs661.html",
+      "where": [
+        "src/data/genres.json:94"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/s805.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs805.html",
+      "where": [
+        "src/data/genres.json:149"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/s820.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fs820.html",
+      "where": [
+        "src/data/genres.json:204"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/t010.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Ft010.html",
+      "where": [
+        "src/data/open-ear.json:1302"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/t520.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Ft520.html",
+      "where": [
+        "src/data/open-ear.json:455"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/shokz/t921.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Ft921.html",
+      "where": [
+        "src/data/open-ear.json:883"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/webby/4582741611685.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:325"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/y-sofmap/4548736173675.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sofmap%2F4548736173675.html",
+      "where": [
+        "src/data/open-ear.json:785"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/y-sofmap/6417084210241.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:663",
+        "src/data/genres.json:533"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/yamada-denki/1595781015.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F1595781015.html",
+      "where": [
+        "src/data/open-ear.json:1201"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://store.shopping.yahoo.co.jp/yamada-denki/1595786010.html",
+      "kind": "affiliate-target",
+      "via": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F1595786010.html",
+      "where": [
+        "src/data/open-ear.json:993"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.bose.co.jp/article/bose-ultra-open-earbuds-no-audio-in-one-ear",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:86"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.bose.co.jp/article/ult-headphoneopn-resetting-your-product---ka08c000001bufcaaa",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:137"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.bose.co.jp/article/ultra-open-earbuds-2nd-gen-no-audio-in-one-ear",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:135"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.bose.co.jp/article/ultra-open-earbuds-cannot-connect-a-bluetooth-device",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:136"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.bose.com/s/article/sportopn-headphoneopn-wearing-and-adjusting-your-earbuds---ka08c000001brkkaai",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1042",
+        "src/pages/open-ear-shapes.astro:108"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://support.bose.com/article/sportopn-headphoneopn-wearing-and-adjusting-your-earbuds---ka08c000001brkkaai"
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/18412010015257-OpenFit%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:129"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/18412658903833-%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:128"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/31696046168985-OpenFit-Air%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:127"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/31914010341017-%E5%B7%A6%E5%8F%B3%E3%81%AE%E9%9F%B3%E9%87%8F%E3%81%8C%E4%B8%80%E5%AE%9A%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%83%BB%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:126"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/4409253021977-%E8%A3%BD%E5%93%81%E4%BF%9D%E8%A8%BC%E8%A6%8F%E5%AE%9A-2022%E5%B9%B4%E7%8F%BE%E5%9C%A8",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:83",
+        "src/pages/warranty-fake.astro:98"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/45035174425369-OpenFit-2%E3%81%AE%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E6%96%B9%E6%B3%95-%E5%B7%A5%E5%A0%B4%E5%87%BA%E8%8D%B7%E7%8A%B6%E6%85%8B%E3%81%AB%E6%88%BB%E3%81%99",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:124"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.focal.co.jp/hc/ja/articles/45035862098585-%E5%B7%A6%E5%8F%B3%E3%81%AE%E9%9F%B3%E9%87%8F%E3%81%8C%E4%B8%80%E5%AE%9A%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%83%BB%E7%89%87%E6%96%B9%E3%81%AE%E3%81%BF%E9%9F%B3%E3%81%8C%E5%87%BA%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:123"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.microsoft.com/ja-jp/windows/hardware/bluetooth/fix-bluetooth-connected-but-no-sound-issue-on-windows",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-pc.astro:94"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.microsoft.com/ja-jp/windows/hardware/bluetooth/pair-a-bluetooth-device-in-windows",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-pc.astro:93"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.nintendo.com/jp/switch/accessories/bluetooth_audio.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-pc.astro:99"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.sony.jp/electronics/support/articles/00189241",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:78"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.sony.jp/electronics/support/articles/00294720",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-latency.astro:67"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://support.sony.jp/electronics/support/articles/00363893",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-tv.astro:82"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://tools.google.com/dlpage/gaoptout?hl=ja",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/privacy.astro:15"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://uk.shokz.com/pages/shokz-single-earbud-purchase-program-terms-conditions",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:80"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://userguide.shokz.net/upload/user/20250626/b65feb1a92fcd286c0abe381fca2c905.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:125"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/blogs/faq/anker-aeroclip2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-latency.astro:69",
+        "src/drafts/open-ear-trouble.astro:133"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/blogs/faq/soundcore-aeroclip",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-trouble.astro:132"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/blogs/faq/soundcore-aerofit-2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:199",
+        "src/drafts/open-ear-trouble.astro:130",
+        "src/pages/open-ear-connection.astro:95"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/blogs/faq/soundcore-aerofit-2-pro",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:85",
+        "src/drafts/open-ear-latency.astro:70",
+        "src/drafts/open-ear-pc.astro:98",
+        "src/drafts/open-ear-trouble.astro:131"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/pages/aeroclip-2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:613",
+        "src/drafts/compare-aeroclip.astro:110",
+        "src/drafts/open-ear-calls.astro:95",
+        "src/pages/open-ear-connection.astro:99"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/pages/q-a",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/warranty-fake.astro:95"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/pages/soundcore-aerofit2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:204",
+        "src/data/open-ear.json:310",
+        "src/drafts/compare-aeroclip.astro:106",
+        "src/drafts/compare-aerofit.astro:106",
+        "src/drafts/open-ear-how-to-choose.astro:119"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://www.ankerjapan.com/pages/openear-series"
+    },
+    {
+      "url": "https://www.ankerjapan.com/pages/warranty",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:84",
+        "src/pages/warranty-fake.astro:94"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/products/a3388",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:250",
+        "src/drafts/compare-aeroclip.astro:107"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/products/a3874",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:145",
+        "src/drafts/compare-aerofit.astro:107"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/products/a3875",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:674",
+        "src/drafts/compare-aerofit.astro:108",
+        "src/drafts/open-ear-latency.astro:71"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/products/d1101",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:44",
+        "src/drafts/open-ear-latency.astro:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ankerjapan.com/products/D1105",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:565",
+        "src/data/open-ear.json:618",
+        "src/drafts/compare-aeroclip.astro:111"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.appbank.net/?p=2761851",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:727",
+        "src/data/genres.json:604",
+        "src/drafts/bone-conduction-headset.astro:163"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://www.appbank.net/2025/03/20/goods-books/2761851.php"
+    },
+    {
+      "url": "https://www.audible.co.jp/help/article/download-titles",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/nagara-listening.astro:85"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audible.co.jp/help/article/manage-your-auto-play-settings",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/nagara-listening.astro:88"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audible.co.jp/help/article/use-timer",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/nagara-listening.astro:86"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audible.co.jp/help/article/view-listening-log",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/nagara-listening.astro:87"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audio-technica.co.jp/always-listening/articles/ath-cc500bt/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:89"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audio-technica.co.jp/document/ATH-CC500BT2/ja/Content/Wireless/ATH-CC500BT2/notes-on-use/notes-on-use.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:90"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audio-technica.co.jp/news/detail/270",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:88"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.audio-technica.co.jp/product/ATH-CC500BT2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:87"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.bcnretail.com/news/detail/20240405_414986.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:651"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.bose.co.jp/legal/be-aware-of-counterfeit-products",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/warranty-fake.astro:29",
+        "src/pages/warranty-fake.astro:91"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.bose.co.jp/p/earbuds/bose-open-earbuds/SPORTOPN26-HEADPHONEOPN.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:989"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.bose.co.jp/p/earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1197",
+        "src/drafts/compare-clip-premium.astro:106"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.bose.co.jp/pressroom/bose-sport-open-earbuds-and-bose-ultra-open-earbuds-2nd-gen",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-clip-premium.astro:107"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.bose.com/p/open-earbuds/bose-open-earbuds/SPORTOPN26-HEADPHONEOPN-BLK-WW.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1032",
+        "src/drafts/open-ear-demerits.astro:115",
+        "src/drafts/open-ear-how-to-choose.astro:122",
+        "src/pages/open-ear-connection.astro:103",
+        "src/pages/open-ear-exercise.astro:94",
+        "src/pages/open-ear-shapes.astro:107"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.bose.com/p/open-earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN-WHT-WW.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1247"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://www.bose.com/p/new-arrivals-new-exclusives/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN-WHT-WW.html"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/warranty-fake.astro:100"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.city.edogawa.tokyo.jp/documents/6486/16.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/swim-earphone.astro:125"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.daylight-law.jp/criminal/earphones/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:75"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.documents.philips.com/assets/20250118/8ef85f409fa4404a9e39b269007de0b3.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/philips-taa7607.json:33",
+        "src/drafts/models/philips-taa7607.json:59"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/blogs/feature/bone-conduction-earphone/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/audible.astro:74",
+        "src/pages/commute.astro:95",
+        "src/pages/exercise.astro:104",
+        "src/pages/faq.astro:76",
+        "src/pages/online-meeting.astro:97",
+        "src/pages/types.astro:126"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/blogs/feature/neckband-earphones",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/commute.astro:94",
+        "src/pages/exercise.astro:103",
+        "src/pages/types.astro:124"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/blogs/feature/openear-earphone-demerit",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-demerits.astro:110",
+        "src/pages/demerits.astro:159",
+        "src/pages/faq.astro:70"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/blogs/feature/shokz",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:97"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/collections/2/products/776106",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:510",
+        "src/data/genres.json:439"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/collections/earphone/products/455328",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:574",
+        "src/data/genres.json:494",
+        "src/drafts/swim-earphone.astro:120"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/collections/vendors/products/776452",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:505",
+        "src/drafts/compare-openfit.astro:140",
+        "src/drafts/open-ear-calls.astro:94",
+        "src/drafts/open-ear-demerits.astro:119",
+        "src/drafts/open-ear-how-to-choose.astro:116"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://www.e-earphone.jp/products/776452"
+    },
+    {
+      "url": "https://www.e-earphone.jp/collections/wireless/products/337622",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:461"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/337622",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:168"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/367335",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/philips-taa7607.json:64",
+        "src/drafts/models/philips-taa7607.json:71"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/519213",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:331"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/541387",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:162"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/564985",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:751",
+        "src/drafts/bone-conduction-headset.astro:165"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/594927",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/shokz-opendots-one.json:65",
+        "src/drafts/models/shokz-opendots-one.json:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/651175",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/jbl-sense-pro.json:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/694958",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/huawei-freeclip-2.json:79"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/715606",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1353"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/735308",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/earfun-clip-2.json:65",
+        "src/drafts/models/earfun-clip-2.json:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/737963",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1135",
+        "src/drafts/compare-clip-premium.astro:109",
+        "src/drafts/compare-shokz-hook-clip.astro:107",
+        "src/drafts/open-ear-demerits.astro:119",
+        "src/drafts/open-ear-how-to-choose.astro:117",
+        "src/pages/open-ear-connection.astro:106"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/737990",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:405",
+        "src/drafts/compare-shokz-hook-clip.astro:108",
+        "src/drafts/open-ear-demerits.astro:119",
+        "src/drafts/open-ear-how-to-choose.astro:114"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.e-earphone.jp/products/750822",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:99",
+        "src/drafts/open-ear-demerits.astro:119",
+        "src/drafts/open-ear-how-to-choose.astro:113"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-W2Q2RFMC",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/layouts/Base.astro:32"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2308/11/1230811066/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:93"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=14953",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/ear-volume.astro:61"
+      ],
+      "result": "unknown",
+      "status": null,
+      "error": "timeout",
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/kotsu/jikoboshi/bicycle/safety_education/guide.files/guide6.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/kotsu/jikoboshi/bicycle/safety_education/guide.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.ksdenki.com/shop/g/g4975769490392/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/victor-ha-np80t.json:67"
+      ],
+      "result": "broken",
+      "status": 404,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.makuake.com/project/seahorse-002/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:319",
+        "src/drafts/swim-earphone.astro:122"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Pair-and-Manage-Bluetooth-Audio-Devices-on-Nintendo-Switch-2-2909600.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-pc.astro:100"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:71"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202409/26/61187.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/nothing-ear-open.json:33",
+        "src/drafts/models/nothing-ear-open.json:59"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202410/03/61244.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:189",
+        "src/drafts/open-ear-calls.astro:90",
+        "src/pages/open-ear-connection.astro:95"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202506/12/62851.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/shokz-opendots-one.json:33",
+        "src/drafts/models/shokz-opendots-one.json:60"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202508/21/63268.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:932",
+        "src/drafts/compare-openfit.astro:142"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202601/22/64356.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-clip-premium.astro:103"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202602/13/64564.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/huawei-freeclip-2.json:72"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202602/18/64578.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:89"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202604/06/64888.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1343",
+        "src/drafts/compare-openfit.astro:145",
+        "src/drafts/open-ear-calls.astro:100",
+        "src/drafts/open-ear-demerits.astro:117",
+        "src/drafts/open-ear-how-to-choose.astro:120"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202608/25/65822.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/victor-ha-np80t.json:33",
+        "src/drafts/models/victor-ha-np80t.json:60"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/news/d-av/202609/16/65965.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/compare-openrun.astro:137"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/review/article/202511/06/6248_2.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/jbl-sense-pro.json:33",
+        "src/drafts/models/jbl-sense-pro.json:60",
+        "src/drafts/models/jbl-soundgear-clips.json:33",
+        "src/drafts/models/jbl-soundgear-clips.json:59"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202404/01/60102.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:645",
+        "src/data/genres.json:549"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202405/09/60326.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:598"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202409/18/61129.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:307",
+        "src/data/genres.json:267",
+        "src/drafts/swim-earphone.astro:121"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202410/17/61327.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:95"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202411/27/61611.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:313"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202503/19/62298.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:721",
+        "src/drafts/bone-conduction-headset.astro:166"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202504/23/62522.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:295",
+        "src/drafts/compare-aeroclip.astro:109",
+        "src/drafts/open-ear-calls.astro:91",
+        "src/drafts/open-ear-how-to-choose.astro:118",
+        "src/pages/open-ear-connection.astro:96",
+        "src/pages/open-ear-exercise.astro:92"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202509/07/63406.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:74"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202605/27/65216.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:730",
+        "src/drafts/compare-aerofit.astro:111"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202606/04/65261.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:400",
+        "src/data/open-ear.json:1150",
+        "src/drafts/compare-shokz-hook-clip.astro:106",
+        "src/drafts/open-ear-calls.astro:92",
+        "src/pages/open-ear-connection.astro:97"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202609/16/65966.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:495"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202609/18/65999.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1037",
+        "src/data/open-ear.json:1242",
+        "src/drafts/compare-clip-premium.astro:110",
+        "src/drafts/open-ear-calls.astro:99",
+        "src/pages/open-ear-connection.astro:104",
+        "src/pages/open-ear-shapes.astro:109"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202611/05/66302.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/victor-ha-np1t2.json:33",
+        "src/drafts/models/victor-ha-np1t2.json:62"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/d-av/202611/12/66366.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:623",
+        "src/drafts/compare-aeroclip.astro:108"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/news/mobile_pc/202607/30/3765.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/bone-conduction-headset.astro:158"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/review/article/202511/06/6248.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/jbl-sense-pro.json:65"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.phileweb.com/sp/review/column/202504/22/2563.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-vs-bone-conduction.astro:92"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.police.pref.nagasaki.jp/police/wp-content/uploads/2025/09/5a967794aa476f17d3b73c8ee699c0af.pdf",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/bicycle-earphone.astro:71"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.rakuten.co.jp/akkyone/contents/jbl/earphone/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/jbl-soundgear-clips.json:71"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.shimamura.co.jp/update/?p=5679",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/open-ear-how-to-choose.astro:112",
+        "src/pages/exercise.astro:106",
+        "src/pages/how-to-choose.astro:94",
+        "src/pages/open-ear-exercise.astro:96",
+        "src/pages/waterproof.astro:119"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": "https://www.shimamura.co.jp/update/dtm-recording/2019/07/dl-131393/"
+    },
+    {
+      "url": "https://www.sony.co.uk/headphones/products/linkbuds-clip/spec",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-connection.astro:101"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.sony.com.tw/en/headphones/products/linkbuds-clip/features2",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:828",
+        "src/drafts/open-ear-calls.astro:97"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.sony.jp/headphone/products/LinkBuds_Clip/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:823",
+        "src/drafts/compare-clip-premium.astro:101",
+        "src/pages/warranty-fake.astro:99"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.sony.jp/headphone/products/LinkBuds_Clip/spec.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:781",
+        "src/drafts/compare-clip-premium.astro:102",
+        "src/drafts/open-ear-latency.astro:68"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.sony.jp/headphone/special/LinkBuds_Clip/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/open-ear-connection.astro:101"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.sony.jp/headphone/store/special/headphone-careplan/service/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/earphone-lost-one.astro:79"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.suunto.com/en-au/News/new-suunto-sonic-headphones",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:669"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.techradar.com/health-fitness/fitness-headphones/shokz-openswim-pro-review",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/details.json:586"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.who.int/publications/i/item/9789241515276",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/ear-volume.astro:60"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.wipo.int/wipo_magazine/ja/ip-at-work/2022/shenzhen-shokz.html",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/pages/what-is-bone-conduction.astro:112"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yodobashi.com/product/100000001009916079/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1140"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yodobashi.com/store/220154/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/models/jbl-sense-pro.json:76"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yodobashi.com/store/220157/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:833"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yodobashi.com/store/220163/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/data/open-ear.json:1252"
+      ],
+      "result": "unknown",
+      "status": 403,
+      "error": null,
+      "finalUrl": null
+    },
+    {
+      "url": "https://www.yspc-ysmc.jp/guidance/pool/",
+      "kind": "link",
+      "via": null,
+      "where": [
+        "src/drafts/swim-earphone.astro:124"
+      ],
+      "result": "ok",
+      "status": 200,
+      "error": null,
+      "finalUrl": null
+    }
+  ]
+}
