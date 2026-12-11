@@ -90,6 +90,7 @@ const finder = [
   },
 ];
 import AudibleBanner from '../../components/AudibleBanner.astro';
+import RentalNote from '../../components/RentalNote.astro';
 import FinderPicker from '../../components/FinderPicker.astro';
 const waterRank = (w) => (/^IP68/.test(w) ? 3 : /^IP67/.test(w) ? 2 : /^IPX?5/.test(w) ? 1 : 0);
 const pickerItems = ordered.map((p) => ({
@@ -108,6 +109,8 @@ const pickerItems = ordered.map((p) => ({
     <a href={`/${genre}/compare/`}>比較表</a>
   </nav>
   <p class="note">{hasAd && 'このページには広告(アフィリエイトリンク)が含まれます。'}タイプの違いで{g.products.length}機種を、価格帯(ロー・ミドル・ハイ)に分けて紹介します。順番は優劣ではありません。価格帯は、メーカーの定価や発売時の価格で分けています。「こんな人に」とデザインの感想は運営者の見立てで、スペックは確認した値です。{g.products.some((p) => p.amazonAsin || p.amazonSearch) && 'Amazonは、在庫や販売元が日々変わります。公式ストア以外の出品は、価格が高いことがあります。購入前に、販売元と価格を確認してください。'}</p>
+
+  {genre === 'bone-conduction' && <RentalNote text="買う前に試したい方へ:Shokz OpenMove・OpenRun・OpenRun Pro 2は、家電レンタルサービスで借りられることがあります。着け心地や音漏れは、レンタルで確かめる方法もあります" />}
 
   <nav class="toc" aria-label="目次">
     <p class="toc-title">目次</p>
