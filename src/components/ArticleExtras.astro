@@ -36,6 +36,9 @@ const related = [...others.filter((a) => a.theme === article.theme), ...others.f
   </section>
 )}
 {article.path !== '/audible/' && <ListenBanner />}
+<section class="ax" aria-label="一覧へ">
+  <p class="ax-both"><a href="/bone-conduction/">骨伝導イヤホンの一覧</a><a href="/open-ear/">オープンイヤーイヤホンの一覧</a></p>
+</section>
 <nav class="ax" aria-labelledby="ax-rel">
   <h2 class="band" id="ax-rel">関連記事</h2>
   <ul class="ax-links">
@@ -50,6 +53,9 @@ const related = [...others.filter((a) => a.theme === article.theme), ...others.f
   .ax-spec { margin: 2px 0 10px; font-size: 0.88rem; }
   .ax-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .ax-btns .btn { text-align: center; padding: 11px 4px; min-width: 0; gap: 4px; }
+  .ax-both { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 28px 0 0; }
+  .ax-both a { display: block; text-align: center; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; background: var(--surface); padding: 12px 8px; font-weight: 800; text-decoration: none; font-size: 0.9rem; line-height: 1.5; }
+  @media (max-width: 640px) { .ax-both { grid-template-columns: 1fr; } }
   .ax-px { position: absolute; border: 0; width: 1px; height: 1px; }
   .ax-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
   .ax-links a { display: block; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; font-weight: 700; text-decoration: none; }
