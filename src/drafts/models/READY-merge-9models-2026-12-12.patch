@@ -1,0 +1,838 @@
+diff --git a/src/data/genres.json b/src/data/genres.json
+index 2d29536..ed60fe0 100644
+--- a/src/data/genres.json
++++ b/src/data/genres.json
+@@ -629,7 +629,277 @@
+           "height": 600,
+           "credit": "SHOKZ公式ストア ヤフー店(Yahoo!ショッピング)の商品ページより"
+         }
++      },
++      {
++        "id": "suunto-aqua-light",
++        "art": "bone",
++        "name": "SUUNTO AQUA Light",
++        "maker": "Suunto",
++        "amazonSearch": "SUUNTO AQUA Light",
++        "specs": {
++          "shape": {
++            "value": "確認中",
++            "verified": false
++          },
++          "battery": {
++            "value": 10,
++            "verified": true
++          },
++          "weight": {
++            "value": 32,
++            "verified": true
++          },
++          "waterproof": {
++            "value": "IP68",
++            "verified": true
++          },
++          "memory": {
++            "value": "32GB",
++            "verified": true
++          }
++        },
++        "listPrice": {
++          "amount": 22800,
++          "note": "Suunto公式ページの価格(税込)"
++        },
++        "specSource": {
++          "label": "Suunto公式(APAC、日本語)",
++          "url": "https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black",
++          "checkedAt": "2026-12-12"
++        },
++        "detail": {
++          "checkedAt": "2026-12-12",
++          "summary": "SUUNTO AQUA Lightは、32GBのメモリを内蔵した、水泳でも使える骨伝導イヤホンです。",
++          "features": [
++            "重さは32gです(公式の仕様表。公式ニュースには33gとあります)。",
++            "IP68の防水です。",
++            "再生時間は最大10時間です。",
++            "32GBの内蔵メモリがあります。",
++            "Bluetooth 5.4に対応し、コーデックはSBCです。",
++            "公式の仕様表では、2台との接続(デュアルデバイス接続)に対応します。"
++          ],
++          "forWhom": [
++            "水泳でも使える骨伝導を、2万円台で探している人。"
++          ],
++          "cautions": [
++            "防水の深さの表示が、公式ページの中で分かれています(2mで2時間/5mで2時間)。泳ぎ方に合うか、購入前に公式の表示を確認してください。",
++            "急速充電の時間も表示が分かれています(5分または10分の充電で3時間)。"
++          ],
++          "sources": [
++            {
++              "label": "Suunto公式(AQUA Light、APAC日本語)",
++              "url": "https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black",
++              "note": "価格、重さ、防水、接続、内蔵メモリ"
++            },
++            {
++              "label": "Suunto公式ニュース",
++              "url": "https://www.suunto.com/ja-jp/News/suunto-introduces-aqua-light/",
++              "note": "重さ、防水、再生時間、内蔵メモリ"
++            }
++          ]
++        },
++        "badge": "水泳向け",
++        "tagline": "水泳向けの骨伝導イヤホンです。軽さと、水中での使いやすさを重視した作りです。",
++        "bestFor": "泳ぎながら聴きたい人",
++        "referencePrice": {
++          "amount": 22800,
++          "checkedAt": "2026-12-12",
++          "source": "スント公式オンラインストア"
++        },
++        "link": {
++          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuunto-official%2Fsuunto-098.html",
++          "label": "Yahoo!ショッピングで見る",
++          "ad": true,
++          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++        },
++        "image": {
++          "src": "https://item-shopping.c.yimg.jp/i/n/suunto-official_suunto-098",
++          "alt": "SUUNTO AQUA Lightの商品写真",
++          "width": 600,
++          "height": 600,
++          "credit": "スント公式オンラインストア(Yahoo!ショッピング)の商品ページより"
++        }
++      },
++      {
++        "id": "suunto-aqua",
++        "art": "bone",
++        "name": "SUUNTO AQUA",
++        "maker": "Suunto",
++        "amazonSearch": "SUUNTO AQUA",
++        "specs": {
++          "shape": {
++            "value": "ネックバンド型",
++            "verified": true
++          },
++          "battery": {
++            "value": 10,
++            "verified": true
++          },
++          "weight": {
++            "value": 35,
++            "verified": true
++          },
++          "waterproof": {
++            "value": "IP68",
++            "verified": true
++          },
++          "memory": {
++            "value": "32GB",
++            "verified": true
++          }
++        },
++        "listPrice": {
++          "amount": 32880,
++          "note": "定価(価格.com新製品ニュースの税込価格)"
++        },
++        "specSource": {
++          "label": "価格.com(SUUNTO AQUA スペック)",
++          "url": "https://kakaku.com/item/K0001682152/spec/",
++          "checkedAt": "2026-12-12"
++        },
++        "detail": {
++          "checkedAt": "2026-12-12",
++          "summary": "SUUNTO AQUAは、32GBのメモリを内蔵した、水泳でも使える骨伝導イヤホンです。日本では2025年3月21日に発売されました。",
++          "features": [
++            "重さは35gです。",
++            "IP68の防水・防塵です。水深5mで最大2時間と報じられています。",
++            "連続再生は最大10時間です。専用のモバイルバッテリーで、20時間分を追加できます。",
++            "32GBの内蔵メモリがあります。",
++            "Bluetooth 5.3に対応し、2台同時接続(マルチポイント)に対応します。",
++            "マイクを備えます。"
++          ],
++          "forWhom": [
++            "スマートフォンを持たずに、泳ぎながら音楽を聴きたい人。"
++          ],
++          "cautions": [
++            "Bluetoothのコーデックは、SBCのみです。",
++            "水中では、Bluetoothではなく内蔵メモリの音楽を使う前提で考えてください(Bluetoothの電波は水中で届きにくいためで、運営者の見立てです)。"
++          ],
++          "sources": [
++            {
++              "label": "価格.com(SUUNTO AQUA スペック)",
++              "url": "https://kakaku.com/item/K0001682152/spec/",
++              "note": "発売日、価格、重さ、防水、再生時間、接続、内蔵メモリ"
++            }
++          ]
++        },
++        "badge": "ヘッドジェスチャー",
++        "tagline": "水泳向けの骨伝導イヤホンです。頭の動きで操作する、ヘッドジェスチャーに対応します。",
++        "bestFor": "泳ぎながら操作もしたい人",
++        "referencePrice": {
++          "amount": 32880,
++          "checkedAt": "2026-12-12",
++          "source": "スント公式オンラインストア"
++        },
++        "link": {
++          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuunto-official%2Fsuunto-093.html",
++          "label": "Yahoo!ショッピングで見る",
++          "ad": true,
++          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++        },
++        "image": {
++          "src": "https://item-shopping.c.yimg.jp/i/n/suunto-official_suunto-093",
++          "alt": "SUUNTO AQUAの商品写真",
++          "width": 600,
++          "height": 600,
++          "credit": "スント公式オンラインストア(Yahoo!ショッピング)の商品ページより"
++        }
++      },
++      {
++        "id": "suunto-wing-2",
++        "art": "bone",
++        "name": "SUUNTO WING 2",
++        "maker": "Suunto",
++        "amazonSearch": "SUUNTO WING 2",
++        "specs": {
++          "shape": {
++            "value": "確認中",
++            "verified": false
++          },
++          "battery": {
++            "value": 12,
++            "verified": true
++          },
++          "weight": {
++            "value": 35,
++            "verified": true
++          },
++          "waterproof": {
++            "value": "IP66",
++            "verified": true
++          },
++          "memory": {
++            "value": null,
++            "verified": false
++          }
++        },
++        "listPrice": {
++          "amount": 27880,
++          "note": "価格.comの新製品ニュースの価格(Impress Watchは27,800円)"
++        },
++        "specSource": {
++          "label": "Suunto公式",
++          "url": "https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/",
++          "checkedAt": "2026-12-12"
++        },
++        "detail": {
++          "checkedAt": "2026-12-12",
++          "summary": "SUUNTO WING 2は、運動向けの骨伝導イヤホンです。日本では2025年9月26日に発売されました。",
++          "features": [
++            "重さは35gです。",
++            "IP66の防水・防塵です。",
++            "連続再生は最大12時間です。公式は、モバイルバッテリーで24時間分を追加できると案内しています。",
++            "5分の充電で、約1.5時間再生できると報じられています。",
++            "Bluetooth 5.3に対応すると報じられています。",
++            "通話用に2つのマイクを備えます。"
++          ],
++          "forWhom": [
++            "屋外で運動するときに使う、再生時間の長い骨伝導を探している人。"
++          ],
++          "cautions": [
++            "IP66は、水に沈めて使う等級ではありません。水泳には向きません。",
++            "2台同時接続(マルチポイント)と内蔵メモリは、確認できていません。"
++          ],
++          "sources": [
++            {
++              "label": "Suunto公式(WING 2)",
++              "url": "https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/",
++              "note": "重さ、防水、再生時間、マイク"
++            },
++            {
++              "label": "価格.com新製品ニュース(2025年8月28日)",
++              "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=151108/",
++              "note": "発売日、価格、Bluetooth、急速充電"
++            },
++            {
++              "label": "Impress Watch(2025年8月31日)",
++              "url": "https://www.watch.impress.co.jp/docs/news/2043098.html",
++              "note": "重さ、防水、再生時間、価格"
++            }
++          ]
++        },
++        "badge": "12時間再生",
++        "tagline": "運動向けの骨伝導イヤホンです。連続再生は12時間、防水はIP66です。",
++        "bestFor": "ランニングで使う人",
++        "referencePrice": {
++          "amount": 27880,
++          "checkedAt": "2026-12-12",
++          "source": "スント公式オンラインストア"
++        },
++        "link": {
++          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuunto-official%2Fsuunto-099.html",
++          "label": "Yahoo!ショッピングで見る",
++          "ad": true,
++          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++        },
++        "image": {
++          "src": "https://item-shopping.c.yimg.jp/i/n/suunto-official_suunto-099",
++          "alt": "SUUNTO WING 2の商品写真",
++          "width": 600,
++          "height": 600,
++          "credit": "スント公式オンラインストア(Yahoo!ショッピング)の商品ページより"
++        }
+       }
+     ]
+   }
+-}
++}
+\ No newline at end of file
+diff --git a/src/data/open-ear.json b/src/data/open-ear.json
+index 0b5d380..6c5bd07 100644
+--- a/src/data/open-ear.json
++++ b/src/data/open-ear.json
+@@ -1360,6 +1360,547 @@
+           }
+         ]
+       }
++    },
++    {
++      "id": "ambie-am-tw02",
++      "art": "open-ear",
++      "name": "ambie sound earcuffs AM-TW02",
++      "maker": "ambie",
++      "amazonSearch": "ambie sound earcuffs AM-TW02",
++      "specs": {
++        "shape": {
++          "value": "イヤーカフ型",
++          "verified": true
++        },
++        "battery": {
++          "value": 6,
++          "verified": true
++        },
++        "weight": {
++          "value": 4.4,
++          "verified": true
++        },
++        "waterproof": {
++          "value": "IPX5",
++          "verified": true
++        }
++      },
++      "listPrice": {
++        "amount": 17000,
++        "note": "定価(税込、PHILE WEB)"
++      },
++      "specSource": {
++        "label": "PHILE WEB(2024年9月26日)",
++        "url": "https://www.phileweb.com/sp/news/d-av/202409/26/61185.html",
++        "checkedAt": "2026-12-12"
++      },
++      "detail": {
++        "checkedAt": "2026-12-12",
++        "summary": "ambie sound earcuffs AM-TW02は、耳に挟んで使う、イヤーカフ型の完全ワイヤレスイヤホンです。2024年10月17日に発売されました。",
++        "features": [
++          "片耳の重さは約4.4gです。",
++          "防水は、イヤホン本体がIPX5、充電ケースがIPX4です。",
++          "連続再生は最大約6時間、ケース併用で約24時間です。",
++          "5分の充電で約1時間再生できます。",
++          "Bluetooth 5.3に対応し、コーデックはSBCとAACです。",
++          "2台の機器に同時接続できます。"
++        ],
++        "forWhom": [
++          "片耳の重さが軽いイヤーカフ型を探している人。"
++        ],
++        "cautions": [
++          "連続再生は約6時間です。長時間つけ続ける使い方では、ケースでの充電が必要になります。",
++          "通話用マイクの仕様は、確認できていません。",
++          "インカム向けの派生モデル(AM-TW02COM)があります。型番を確認して選んでください。"
++        ],
++        "sources": [
++          {
++            "label": "PHILE WEB(2024年9月26日)",
++            "url": "https://www.phileweb.com/sp/news/d-av/202409/26/61185.html",
++            "note": "発売日、価格、重さ、防水、再生時間"
++          },
++          {
++            "label": "AV Watch(2024年9月26日)",
++            "url": "https://av.watch.impress.co.jp/docs/news/1626471.html",
++            "note": "接続、コーデック、急速充電"
++          }
++        ]
++      },
++      "badge": "4.4gの軽さ",
++      "tagline": "片耳約4.4gの、イヤーカフ型です。連続再生は最大約6時間、ケース併用で約24時間です。",
++      "bestFor": "とにかく軽いものを探す人",
++      "referencePrice": {
++        "amount": 17000,
++        "checkedAt": "2026-12-12",
++        "source": "ambie STORE(Yahoo!ショッピング)"
++      },
++      "link": {
++        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fambie%2Fam-tw02.html",
++        "label": "Yahoo!ショッピングで見る",
++        "ad": true,
++        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++      },
++      "image": {
++        "src": "https://item-shopping.c.yimg.jp/i/n/ambie_am-tw02",
++        "alt": "ambie sound earcuffs AM-TW02の商品写真",
++        "width": 600,
++        "height": 600,
++        "credit": "ambie STORE(Yahoo!ショッピング)の商品ページより"
++      }
++    },
++    {
++      "id": "earfun-clip-2",
++      "art": "open-ear",
++      "name": "EarFun Clip 2",
++      "maker": "EarFun",
++      "amazonSearch": "EarFun Clip 2",
++      "specs": {
++        "shape": {
++          "value": "イヤーカフ型",
++          "verified": true
++        },
++        "battery": {
++          "value": 11,
++          "verified": true
++        },
++        "weight": {
++          "value": 5.5,
++          "verified": true
++        },
++        "waterproof": {
++          "value": "IP55",
++          "verified": true
++        }
++      },
++      "listPrice": {
++        "amount": 9990,
++        "note": "定価(AV Watch、e☆イヤホン)"
++      },
++      "specSource": {
++        "label": "AV Watch(2026年4月9日)",
++        "url": "https://av.watch.impress.co.jp/docs/news/2100147.html",
++        "checkedAt": "2026-12-11"
++      },
++      "detail": {
++        "checkedAt": "2026-12-12",
++        "summary": "EarFun Clip 2は、耳に挟むクリップ型のオープンイヤー完全ワイヤレスイヤホンです。日本では2026年4月23日に発売されました。",
++        "features": [
++          "片耳の重さは約5.5gです。",
++          "イヤホン本体はIP55相当の防塵・防水です。",
++          "再生時間は、SBC接続時で本体最大11時間、ケース併用40時間です。LDAC接続時は本体最大6時間、ケース併用22時間です。",
++          "LDACに対応します(Bluetooth 6.0)。",
++          "急速充電とワイヤレス充電に対応します。",
++          "マルチポイントと、低遅延のゲームモードに対応します。",
++          "ドライバーは12mmのチタン製振動板です。",
++          "アプリ「EarFun Audio」でイコライザーなどを設定できます。"
++        ],
++        "forWhom": [
++          "1万円未満で、LDAC対応のイヤーカフ型を探している人。"
++        ],
++        "cautions": [
++          "LDACで接続すると、再生時間が短くなります(本体最大6時間)。",
++          "充電ケースの防水は、確認できていません。",
++          "急速充電の時間は、確認できていません。"
++        ],
++        "sources": [
++          {
++            "label": "AV Watch(2026年4月9日)",
++            "url": "https://av.watch.impress.co.jp/docs/news/2100147.html",
++            "note": "発売日、価格、重さ、防水、再生時間、機能"
++          },
++          {
++            "label": "e☆イヤホン(商品ページ)",
++            "url": "https://www.e-earphone.jp/products/735308",
++            "note": "定価(税込)"
++          }
++        ]
++      },
++      "batteryNote": "SBC接続時。LDAC接続時は最大6時間",
++      "badge": "LDAC対応",
++      "tagline": "イヤーカフ型で、LDAC対応・最大約40時間再生をうたう機種です。防水・防塵はIP55です。",
++      "bestFor": "音質と電池持ちを両立したい人",
++      "referencePrice": {
++        "amount": 10990,
++        "checkedAt": "2026-12-12",
++        "source": "eイヤホン Yahoo!ショッピング店"
++      },
++      "link": {
++        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-earphone%2F6974173980978.html",
++        "label": "Yahoo!ショッピングで見る",
++        "ad": true,
++        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++      },
++      "image": {
++        "src": "https://item-shopping.c.yimg.jp/i/n/e-earphone_6974173980978",
++        "alt": "EarFun Clip 2の商品写真",
++        "width": 600,
++        "height": 600,
++        "credit": "eイヤホン Yahoo!ショッピング店(Yahoo!ショッピング)の商品ページより"
++      }
++    },
++    {
++      "id": "huawei-freearc",
++      "art": "open-ear",
++      "name": "HUAWEI FreeArc",
++      "maker": "HUAWEI",
++      "amazonSearch": "HUAWEI FreeArc",
++      "specs": {
++        "shape": {
++          "value": "耳かけ型",
++          "verified": true
++        },
++        "battery": {
++          "value": 7,
++          "verified": false
++        },
++        "weight": {
++          "value": 8.9,
++          "verified": true
++        },
++        "waterproof": {
++          "value": "IP57",
++          "verified": true
++        }
++      },
++      "listPrice": {
++        "amount": 18800,
++        "note": "市場想定価格の目安(PHILE WEB、2025年2月)。公式の価格は未確認"
++      },
++      "specSource": {
++        "label": "HUAWEI公式の仕様ページ",
++        "url": "https://consumer.huawei.com/jp/audio/freearc/specs/",
++        "checkedAt": "2026-12-12"
++      },
++      "detail": {
++        "checkedAt": "2026-12-12",
++        "summary": "HUAWEI FreeArcは、耳にかけて使う、オープンイヤーの完全ワイヤレスイヤホンです。2025年2月に、クラウドファンディングで先行販売が始まりました。",
++        "features": [
++          "重さはイヤホン約8.9gです。",
++          "イヤホン本体はIP57の防塵・防水です。",
++          "Bluetooth 5.2に対応し、コーデックはSBCとAACです。",
++          "通話のノイズを抑える機能があります。",
++          "充電はUSB Type-Cです。"
++        ],
++        "forWhom": [
++          "防塵・防水の等級が高い耳かけ型を探している人。"
++        ],
++        "cautions": [
++          "充電ケースは、防水ではありません。",
++          "再生時間は、公式の製品ページ(単体最大7時間、ケース併用28時間)と仕様ページ(約8時間、約36時間)で表示が違います。",
++          "ワイヤレス充電の記載は確認できていません。"
++        ],
++        "sources": [
++          {
++            "label": "HUAWEI公式の仕様ページ",
++            "url": "https://consumer.huawei.com/jp/audio/freearc/specs/",
++            "note": "重さ、防水、再生時間、接続"
++          },
++          {
++            "label": "HUAWEI公式の製品ページ",
++            "url": "https://consumer.huawei.com/jp/audio/freearc/",
++            "note": "形、防水、再生時間"
++          },
++          {
++            "label": "PHILE WEB(2025年2月7日)",
++            "url": "https://www.phileweb.com/sp/news/d-av/202502/07/62080.html",
++            "note": "形、重さ、価格の目安、先行販売"
++          }
++        ]
++      },
++      "badge": "IP57防水",
++      "tagline": "耳かけ型で、片耳約8.9g、防水はIP57です。",
++      "bestFor": "運動中に使う人",
++      "referencePrice": {
++        "amount": 11800,
++        "checkedAt": "2026-12-12",
++        "source": "HUAWEI 公式 Yahoo!店"
++      },
++      "link": {
++        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhuaweistore%2F55038105.html",
++        "label": "Yahoo!ショッピングで見る",
++        "ad": true,
++        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++      },
++      "image": {
++        "src": "https://item-shopping.c.yimg.jp/i/n/huaweistore_55038105",
++        "alt": "HUAWEI FreeArcの商品写真",
++        "width": 600,
++        "height": 600,
++        "credit": "HUAWEI 公式 Yahoo!店(Yahoo!ショッピング)の商品ページより"
++      }
++    },
++    {
++      "id": "huawei-freeclip-2",
++      "art": "open-ear",
++      "name": "HUAWEI FreeClip 2",
++      "maker": "HUAWEI",
++      "amazonSearch": "HUAWEI FreeClip 2",
++      "specs": {
++        "shape": {
++          "value": "イヤーカフ型",
++          "verified": true
++        },
++        "battery": {
++          "value": 9,
++          "verified": true
++        },
++        "weight": {
++          "value": 5.1,
++          "verified": true
++        },
++        "waterproof": {
++          "value": "IP57",
++          "verified": true
++        }
++      },
++      "listPrice": {
++        "amount": 27280,
++        "note": "発売時の公式サイト販売価格(PHILE WEB、2026年2月)。販売店では異なる表示あり"
++      },
++      "specSource": {
++        "label": "HUAWEI日本公式(仕様)",
++        "url": "https://consumer.huawei.com/jp/audio/freeclip2/specs/",
++        "checkedAt": "2026-12-11"
++      },
++      "detail": {
++        "checkedAt": "2026-12-12",
++        "summary": "HUAWEI FreeClip 2は、耳の穴をふさがないイヤーカフ型の完全ワイヤレスイヤホンです。日本では2026年2月20日に一般発売されました。",
++        "features": [
++          "片耳の重さは約5.1gです。",
++          "イヤホン本体はIP57、充電ケースはIP54です。",
++          "音楽再生は、イヤホン単体で約9時間、ケース併用で約38時間です(ファーウェイの測定条件: AAC、音量50%)。通話は単体約6時間、ケース併用約25時間です。",
++          "充電ケースを使い、10分の充電で約3時間の音楽再生ができると案内されています。",
++          "ワイヤレス充電に対応しています。",
++          "2台の機器に同時接続できます。",
++          "対応コーデックはSBC、AAC、独自のL2HCです(Bluetooth 6.0)。",
++          "通話用に、2つのマイクと骨伝導センサー、AIのノイズ低減を使うと案内されています。"
++        ],
++        "forWhom": [
++          "耳の穴に入れない形で、軽いものを探している人。",
++          "汗や雨への強さを重視する人(本体IP57)。"
++        ],
++        "cautions": [
++          "IP57はイヤホン本体の等級です。水泳や、水圧の強いシャワーには向かないと公式に案内されています。防水性能は永久ではないとされています。",
++          "USB Type-Cケーブルは付属しません。",
++          "自動音量調整と、うなずき・首振りの操作は、初期状態ではオフです。",
++          "再生時間はメーカーの測定値で、使い方により変わります。"
++        ],
++        "sources": [
++          {
++            "label": "HUAWEI日本公式(仕様)",
++            "url": "https://consumer.huawei.com/jp/audio/freeclip2/specs/",
++            "note": "重さ、防水、再生時間、充電、接続"
++          },
++          {
++            "label": "HUAWEI日本公式(製品ページ)",
++            "url": "https://consumer.huawei.com/jp/audio/freeclip2/",
++            "note": "急速充電の条件、通話の機能、初期設定"
++          },
++          {
++            "label": "PHILE WEB(2026年2月13日)",
++            "url": "https://www.phileweb.com/news/d-av/202602/13/64564.html",
++            "note": "発売日、価格、コーデック"
++          }
++        ]
++      },
++      "badge": "最長38時間再生",
++      "tagline": "イヤーカフ型で、Bluetooth 6.0、IP57に対応します。公式は最大38時間の再生をうたっています。",
++      "bestFor": "長時間使いたい人",
++      "referencePrice": {
++        "amount": 29280,
++        "checkedAt": "2026-12-12",
++        "source": "HUAWEI 公式 Yahoo!店"
++      },
++      "link": {
++        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhuaweistore%2F55037342.html",
++        "label": "Yahoo!ショッピングで見る",
++        "ad": true,
++        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++      },
++      "image": {
++        "src": "https://item-shopping.c.yimg.jp/i/n/huaweistore_55037342",
++        "alt": "HUAWEI FreeClip 2の商品写真",
++        "width": 600,
++        "height": 600,
++        "credit": "HUAWEI 公式 Yahoo!店(Yahoo!ショッピング)の商品ページより"
++      }
++    },
++    {
++      "id": "nothing-ear-open",
++      "art": "open-ear",
++      "name": "Nothing Ear (open)",
++      "maker": "Nothing",
++      "amazonSearch": "Nothing Ear (open)",
++      "specs": {
++        "shape": {
++          "value": "耳かけ型",
++          "verified": true
++        },
++        "battery": {
++          "value": 8,
++          "verified": true
++        },
++        "weight": {
++          "value": 8.1,
++          "verified": true
++        },
++        "waterproof": {
++          "value": "IP54",
++          "verified": true
++        }
++      },
++      "listPrice": {
++        "amount": 24800,
++        "note": "発売時の価格(2024年10月、PHILE WEB)。2026年5月の新色の記事では19,800円"
++      },
++      "specSource": {
++        "label": "PHILE WEB(2024年9月26日)",
++        "url": "https://www.phileweb.com/news/d-av/202409/26/61187.html",
++        "checkedAt": "2026-12-11"
++      },
++      "detail": {
++        "checkedAt": "2026-12-12",
++        "summary": "Nothing Ear (open)は、耳に掛けるオープンイヤー型の完全ワイヤレスイヤホンです。日本では2024年10月1日に発売され、2026年5月に新色のブルーが追加されました。",
++        "features": [
++          "片耳の重さは約8.1gです。",
++          "イヤホン本体はIP54です。",
++          "再生時間は、イヤホン単体で約8時間、ケース併用で約30時間です。",
++          "ドライバーは14.2mmです。ドライバーを傾けて音漏れを抑える設計と紹介されています。",
++          "2台の機器と同時に待ち受けできます。",
++          "コーデックはSBCとAACです(Bluetooth 5.3)。",
++          "低遅延モードがあります。"
++        ],
++        "forWhom": [
++          "透明なデザインの耳かけ型を探している人。"
++        ],
++        "cautions": [
++          "価格は時期により異なります。現在の価格は確認できていません。",
++          "急速充電の再生時間は、出典で数値が異なります。",
++          "充電ケースの防水と、ワイヤレス充電は確認できていません。"
++        ],
++        "sources": [
++          {
++            "label": "PHILE WEB(2024年9月26日)",
++            "url": "https://www.phileweb.com/news/d-av/202409/26/61187.html",
++            "note": "発売日、価格、重さ、防水、再生時間、接続"
++          },
++          {
++            "label": "ケータイ Watch(2026年5月)",
++            "url": "https://k-tai.watch.impress.co.jp/docs/news/2109027.html",
++            "note": "新色の追加と価格"
++          }
++        ]
++      },
++      "badge": "最長30時間",
++      "tagline": "耳かけ型のオープンイヤーです。公式Yahoo!店の表示では、最長30時間、デュアル接続に対応します。",
++      "bestFor": "デザインも重視したい人",
++      "referencePrice": {
++        "amount": 19800,
++        "checkedAt": "2026-12-12",
++        "source": "Nothing Japan(Yahoo!ショッピング)"
++      },
++      "link": {
++        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnothingagentbls%2Fnothingearopen.html",
++        "label": "Yahoo!ショッピングで見る",
++        "ad": true,
++        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++      },
++      "image": {
++        "src": "https://item-shopping.c.yimg.jp/i/n/nothingagentbls_nothingearopen",
++        "alt": "Nothing Ear (open)の商品写真",
++        "width": 600,
++        "height": 600,
++        "credit": "Nothing Japan(Yahoo!ショッピング)(Yahoo!ショッピング)の商品ページより"
++      }
++    },
++    {
++      "id": "shokz-opendots-one",
++      "art": "open-ear",
++      "name": "Shokz OpenDots ONE",
++      "maker": "Shokz",
++      "amazonSearch": "Shokz OpenDots ONE",
++      "specs": {
++        "shape": {
++          "value": "イヤーカフ型",
++          "verified": true
++        },
++        "battery": {
++          "value": 10,
++          "verified": true
++        },
++        "weight": {
++          "value": 6.5,
++          "verified": true
++        },
++        "waterproof": {
++          "value": "IP54",
++          "verified": true
++        }
++      },
++      "listPrice": {
++        "amount": 27880,
++        "note": "定価(PHILE WEB、e☆イヤホン)"
++      },
++      "specSource": {
++        "label": "PHILE WEB(2025年6月12日)",
++        "url": "https://www.phileweb.com/news/d-av/202506/12/62851.html",
++        "checkedAt": "2026-12-11"
++      },
++      "detail": {
++        "checkedAt": "2026-12-12",
++        "summary": "Shokz OpenDots ONEは、耳に挟むイヤーカフ型のオープンイヤー完全ワイヤレスイヤホンです。2025年6月12日に一般発売されました。",
++        "features": [
++          "片耳の重さは約6.5gです。",
++          "イヤホン本体はIP54です。",
++          "再生時間は、イヤホン単体で最大10時間、ケース併用で最大40時間です。",
++          "10分の充電で最大2時間再生できます。",
++          "ワイヤレス充電に対応しています。",
++          "最大2台の機器に同時接続できます。",
++          "左右を区別せずに装着できます。",
++          "アプリ「Shokz」でイコライザーや操作を設定できます。"
++        ],
++        "forWhom": [
++          "イヤーカフ型で、ワイヤレス充電が必要な人。"
++        ],
++        "cautions": [
++          "コーデックはSBCのみの記載です。",
++          "充電ケースの防水は、確認できていません。",
++          "後に出たOpenDots 2もあるため、価格と違いを比べてから選んでください。"
++        ],
++        "sources": [
++          {
++            "label": "PHILE WEB(2025年6月12日)",
++            "url": "https://www.phileweb.com/news/d-av/202506/12/62851.html",
++            "note": "発売日、価格、防水、再生時間、機能"
++          },
++          {
++            "label": "e☆イヤホン(商品ページ)",
++            "url": "https://www.e-earphone.jp/products/594927",
++            "note": "重さ、定価、ワイヤレス充電、マルチポイント"
++          }
++        ]
++      },
++      "badge": "イヤーカフ型",
++      "tagline": "耳に挟むイヤーカフ型です。片耳約6.5g、防水はIP54です。",
++      "bestFor": "耳に挟むタイプを試したい人",
++      "referencePrice": {
++        "amount": 27880,
++        "checkedAt": "2026-12-12",
++        "source": "SHOKZ公式ストア ヤフー店"
++      },
++      "link": {
++        "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshokz%2Fe310.html",
++        "label": "Yahoo!ショッピングで見る",
++        "ad": true,
++        "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
++      },
++      "image": {
++        "src": "https://item-shopping.c.yimg.jp/i/n/shokz_e310",
++        "alt": "Shokz OpenDots ONEの商品写真",
++        "width": 600,
++        "height": 600,
++        "credit": "SHOKZ公式ストア ヤフー店(Yahoo!ショッピング)の商品ページより"
++      }
+     }
+   ]
+-}
++}
+\ No newline at end of file

@@ -90,3 +90,9 @@
 - 機種データの下書き7件(src/drafts/models/): suunto-aqua、suunto-aqua-light、suunto-wing-2、shokz-openswim、huawei-freearc、ambie-am-tw02、victor-ha-np50t。累計17件(オープンイヤー12、骨伝導5)。未確認は各ファイルの unconfirmed。shape の「確認中」と memory の null は、公開前に表示を確認する。
   - 掲載を急がないもの: shokz-openswim(2022年の情報、現行か不明)、victor-ha-np50t(2023年発売、現行か不明)。
 - 気づき: レンティオの OpenRun Pro 2 オレンジは「取り扱い終了」。他の色は未確認なので、機種ページの案内は変えていない。次に機会があれば確認する。
+
+## 機種ページ17件の販売ページ確認(2026-12-12、ブラウザで実施)
+- 確認済み(公式または大手のYahoo!ページ、価格・カート表示を確認): ambie AM-TW02(ambie STORE 17,000円)/EarFun Clip 2(eイヤホン 10,990円)/HUAWEI FreeArc(公式 11,800円)/HUAWEI FreeClip 2(公式 29,280円。「FreeClip 2 S」とは別ページ)/Nothing Ear (open)(Nothing Japan 19,800円)/Shokz OpenDots ONE(公式 27,880円)/SUUNTO AQUA Light 22,800円/AQUA 32,880円/WING 2 27,880円(スント公式)
+- 取り込み用パッチ: READY-merge-9models-2026-12-12.patch(src/data へ9機種を追加する差分。まだ適用していない)
+- 見送り(Yahoo!の公式・大手ページなし): JBL Sense Pro / JBL Soundgear Clips / Philips TAA7607 / Shokz OpenFit 2(OpenFit 2+は別機種) / Shokz OpenSwim(OpenSwim Proのみ。既存) / Victor HA-NP1T2 / NP50T / NP80T(販売店はいずれも大手ではない)
+- 取り込み前に必要な作業: 既存ページの「11機種」「13機種」の数え方と「最も軽い/最長」などの最上級の表現(約40か所)、手書きの比較表を、機種追加後の数に合わせて直す
