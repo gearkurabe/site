@@ -1,0 +1,71 @@
+{
+  "id": "shokz-openswim",
+  "status": "下書き(未公開)",
+  "genre": "bone-conduction",
+  "art": "bone",
+  "name": "Shokz OpenSwim",
+  "maker": "Shokz",
+  "amazonSearch": "Shokz OpenSwim",
+  "specs": {
+    "shape": {
+      "value": "確認中",
+      "verified": false
+    },
+    "battery": {
+      "value": 8,
+      "verified": true
+    },
+    "weight": {
+      "value": 30,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP68",
+      "verified": true
+    },
+    "memory": {
+      "value": "4GB",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 21880,
+    "note": "2022年5月の直販サイト価格(PHILE WEB)。現在の価格は未確認"
+  },
+  "specSource": {
+    "label": "PHILE WEB(2022年5月30日)",
+    "url": "https://www.phileweb.com/news/d-av/202205/30/55546.html",
+    "checkedAt": "2026-12-12"
+  },
+  "detail": {
+    "checkedAt": "2026-12-12",
+    "summary": "Shokz OpenSwimは、4GBのメモリに入れた音楽を聴く、水泳向けの骨伝導イヤホンです。OpenSwim Proより前に出たモデルです。",
+    "features": [
+      "本体の重さは約30gです。",
+      "IP68の防水・防塵で、水深2mで最大2時間と報じられています。",
+      "再生時間は最大8時間です。",
+      "内蔵メモリは4GBで、約1,200曲(1曲3MBの想定)と報じられています。",
+      "ペアリングなしで、本体だけで音楽を再生できます。"
+    ],
+    "forWhom": [
+      "スマートフォンにつながず、プールで音楽を聴きたい人。"
+    ],
+    "cautions": [
+      "ストリーミング再生や通話に使いたい場合は、OpenSwim Proなど、Bluetooth対応を明記した機種を確認してください。",
+      "2022年の情報です。現在も販売されているかは、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(2022年5月30日)",
+        "url": "https://www.phileweb.com/news/d-av/202205/30/55546.html",
+        "note": "価格、重さ、防水、再生時間、内蔵メモリ"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "現行品かどうか、現在の価格と在庫。",
+    "Bluetoothの対応の有無。",
+    "公式の商品ページ。"
+  ]
+}

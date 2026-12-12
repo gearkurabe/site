@@ -82,3 +82,11 @@
 - 公開時にやること: ①src/pages/ へ移動 ②sitemap追加→sitemap_lastmod.py ③内部リンク(/care/ と /open-ear/ から) ④表示確認 ⑤シート更新。公開は1日1本まで(12/12は偽物記事を公開済み→12/13以降)。
 - 公開前に可能なら: 厚労省ページ本文(JavaScript表示で未読)を読めたら、抜粋の記述を本文と照合する。読めない間は「検索結果の抜粋で確認」の注記を残す。
 - open-ear-demerits の80dB・週40時間の記述(リーフレット)は、この記事と同じ根拠。WHOの数値は確認済み、リーフレット原文は未確認。
+
+## 12/12 の定期実行(下書きのみ。12/12は偽物記事を公開済みのため公開なし)
+- 記事の下書き: try-before-buy.astro(予定URL /try-before-buy/、articles.json に登録済み)。
+  - 公開時: ①src/pages/ へ移動 ②sitemap追加→sitemap_lastmod.py ③内部リンク(/open-ear/・/how-to-choose/ から) ④表示確認 ⑤シート更新。
+  - タイトル・URL・見出しに社名を入れない。料金は載せない。レンタル条件の例は、OpenRun Pro 2(オレンジ)の商品ページ(12/12確認、この色は取り扱い終了の表示)。
+- 機種データの下書き7件(src/drafts/models/): suunto-aqua、suunto-aqua-light、suunto-wing-2、shokz-openswim、huawei-freearc、ambie-am-tw02、victor-ha-np50t。累計17件(オープンイヤー12、骨伝導5)。未確認は各ファイルの unconfirmed。shape の「確認中」と memory の null は、公開前に表示を確認する。
+  - 掲載を急がないもの: shokz-openswim(2022年の情報、現行か不明)、victor-ha-np50t(2023年発売、現行か不明)。
+- 気づき: レンティオの OpenRun Pro 2 オレンジは「取り扱い終了」。他の色は未確認なので、機種ページの案内は変えていない。次に機会があれば確認する。

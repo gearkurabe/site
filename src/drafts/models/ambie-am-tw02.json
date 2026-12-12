@@ -1,0 +1,74 @@
+{
+  "id": "ambie-am-tw02",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "ambie sound earcuffs AM-TW02",
+  "maker": "ambie",
+  "amazonSearch": "ambie sound earcuffs AM-TW02",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 6,
+      "verified": true
+    },
+    "weight": {
+      "value": 4.4,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IPX5",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 17000,
+    "note": "定価(税込、PHILE WEB)"
+  },
+  "specSource": {
+    "label": "PHILE WEB(2024年9月26日)",
+    "url": "https://www.phileweb.com/sp/news/d-av/202409/26/61185.html",
+    "checkedAt": "2026-12-12"
+  },
+  "detail": {
+    "checkedAt": "2026-12-12",
+    "summary": "ambie sound earcuffs AM-TW02は、耳に挟んで使う、イヤーカフ型の完全ワイヤレスイヤホンです。2024年10月17日に発売されました。",
+    "features": [
+      "片耳の重さは約4.4gです。",
+      "防水は、イヤホン本体がIPX5、充電ケースがIPX4です。",
+      "連続再生は最大約6時間、ケース併用で約24時間です。",
+      "5分の充電で約1時間再生できます。",
+      "Bluetooth 5.3に対応し、コーデックはSBCとAACです。",
+      "2台の機器に同時接続できます。"
+    ],
+    "forWhom": [
+      "片耳の重さが軽いイヤーカフ型を探している人。"
+    ],
+    "cautions": [
+      "連続再生は約6時間です。長時間つけ続ける使い方では、ケースでの充電が必要になります。",
+      "通話用マイクの仕様は、確認できていません。",
+      "インカム向けの派生モデル(AM-TW02COM)があります。型番を確認して選んでください。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(2024年9月26日)",
+        "url": "https://www.phileweb.com/sp/news/d-av/202409/26/61185.html",
+        "note": "発売日、価格、重さ、防水、再生時間"
+      },
+      {
+        "label": "AV Watch(2024年9月26日)",
+        "url": "https://av.watch.impress.co.jp/docs/news/1626471.html",
+        "note": "接続、コーデック、急速充電"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "メーカー公式の商品ページ。",
+    "現行品かどうか。",
+    "販売ページの価格・在庫。"
+  ]
+}

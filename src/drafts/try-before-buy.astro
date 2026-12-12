@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { rental } from '../lib/rental.js';
+---
+<Base noFooterBanner title="イヤホンを買う前に試す方法|店頭の試聴とレンタル" description="骨伝導やオープンイヤーのイヤホンを、買う前に試す方法を整理します。店頭で試すときに持っていくもの、確認すること、家電レンタルを使うときに見ておきたい条件をまとめます。">
+  <Hero slot="hero" compact eyebrow="TRY FIRST" title="イヤホンを買う前に試す方法" lead="つけ心地は、仕様表だけでは分かりません。" />
+
+  <p class="meta">更新日 2026-12-12 / 約4分で読めます</p>
+  <p class="note">この記事の要点:試す方法は、主に<strong>店頭の試聴</strong>と<strong>レンタル</strong>の2つです。装着感をその場で比べたいなら店頭、通勤や運動など実際の場面で確かめたいならレンタルが向いています(運営者の見立て)。レンタルは、解約料や破損時の負担などの条件を先に確認します。この記事には広告(アフィリエイトリンク)が含まれます。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#compare">2つの方法の違い</a></li>
+      <li><a href="#store">店頭で試す</a></li>
+      <li><a href="#check">試すときに確認すること</a></li>
+      <li><a href="#rental">レンタルで試す</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="compare">2つの方法の違い</h2>
+  <p>ここは、運営者の見立てです。</p>
+  <h3>店頭の試聴</h3>
+  <ul>
+    <li><strong>向いていること:</strong>複数の機種の装着感を、続けて比べる。</li>
+    <li><strong>試せる時間:</strong>店にいる間です。</li>
+    <li><strong>注意:</strong>目当ての機種を置いていないことがあります。</li>
+  </ul>
+  <h3>レンタル</h3>
+  <ul>
+    <li><strong>向いていること:</strong>気になる1台を、ふだんの場面で使う。</li>
+    <li><strong>試せる時間:</strong>借りている間です。</li>
+    <li><strong>注意:</strong>レンタル料などがかかります。解約料や破損時の負担も確認します。</li>
+  </ul>
+
+  <h2 class="band" id="store">店頭で試す</h2>
+  <ul>
+    <li><strong>Shokzの販売店を探す:</strong>Shokzの日本公式サイトには、製品を体験・試聴できる正規販売店を案内する<a href="https://jp.shokz.com/pages/where-to-buy" target="_blank" rel="noopener nofollow">店舗案内のページ</a>があります。行きたい機種が置いてあるかは、店に確認してください。</li>
+    <li><strong>イヤホン専門店の例:</strong>e☆イヤホンの公式ブログ(2022年の記事)は、店舗で自由に試聴できること、プレイヤーの貸し出しがあることを案内しています。ふだん聴いている環境で試すのがよいとして、手持ちの機器と曲を持っていくことも勧めています。現在の対応は、店舗で確認してください。</li>
+  </ul>
+
+  <h2 class="band" id="check">試すときに確認すること</h2>
+  <p>ここは、運営者の見立てです。耳をふさがないイヤホンは、次の点が使い勝手に影響します。</p>
+  <ul>
+    <li><strong>つけ心地:</strong>耳かけ型は、メガネのつると重ならないか。イヤーカフ型は、挟む力が気にならないか(<a href="/open-ear-shapes/">耳かけ型とイヤーカフ型の違い</a>)。</li>
+    <li><strong>ふだんの持ち物との相性:</strong>メガネ、マスク、帽子をつけた状態でも試します。</li>
+    <li><strong>ずれにくさ:</strong>首を振ったり、下を向いたりしてみます。</li>
+    <li><strong>聞こえ方:</strong>店内は騒がしいことがあります。電車などでの聞こえ方は、店頭だけでは分かりません。</li>
+    <li><strong>操作:</strong>ボタンやタッチの位置が分かりやすいか。</li>
+  </ul>
+  <p>機種を絞ってから行くと、比べやすくなります。<a href="/bone-conduction/">骨伝導イヤホンの一覧</a>と<a href="/open-ear/">オープンイヤーの一覧</a>で、形や重さを確認できます。</p>
+
+  <h2 class="band" id="rental">レンタルで試す</h2>
+  <p>家電レンタルサービスには、イヤホンを扱うところがあります。条件はサービスや商品によって違います。次は、ある家電レンタルサービスの骨伝導イヤホンの商品ページで、2026年12月12日に確認した内容の一例です(確認したページの色は、取り扱いを終了していました)。</p>
+  <ul>
+    <li>新品か、点検済みの中古(リユース品)かを選ぶ形になっていました。</li>
+    <li>返却された商品は、動作確認と清掃、アルコールでの除菌(使えない製品はノンアルコールの素材)をしてから保管すると案内されています。</li>
+    <li>返却は、コンビニや宅配ロッカーから送れると案内されています。</li>
+    <li>過失のない故障は費用の請求がない一方、落下など利用者の過失による破損は、負担が発生します。水没や修理できない場合の負担は、より大きくなります。</li>
+    <li>月額制のプランは、早く返すと解約料がかかる形でした。<strong>数日だけ試すつもりなら、期間を決めて借りるプランがあるかを先に確認してください。</strong></li>
+    <li>利用中に、そのまま購入できる仕組みが案内されていました。</li>
+  </ul>
+  <p>申し込む前に、次の4つを確認すると安心です。料金の総額(送料と解約料を含む)、借りられる期間、破損・紛失のときの負担、返却の期限です。</p>
+  <p class="note rental-note">取り扱いの有無は、機種や時期で変わります。サービス側のページで確認してください(広告リンクです)。<br /><a href={rental.url} target="_blank" rel="sponsored nofollow noopener">{rental.label}</a><img src={rental.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></p>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-12)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/pages/where-to-buy" target="_blank" rel="noopener nofollow">Shokz日本公式:店舗案内</a>(店舗の一覧は読み込めなかったため、ページの説明文で確認)</li>
+    <li><a href="https://e-earphone.blog/?p=1439472" target="_blank" rel="noopener nofollow">e☆イヤホンのブログ:試聴の案内</a>(2022年の記事)</li>
+    <li><a href="https://www.rentio.jp/products/openrun-pro2/variants/openrun-pro2-or" target="_blank" rel="noopener nofollow">レンティオ:Shokz OpenRun Pro 2(オレンジ)の商品ページ</a></li>
+  </ul>
+  <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
+</Base>

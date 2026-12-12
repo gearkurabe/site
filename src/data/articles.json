@@ -97,6 +97,13 @@
   "mentioned": false
  },
  {
+  "path": "/try-before-buy/",
+  "title": "買う前に試す方法",
+  "theme": "選び方・基本",
+  "products": [],
+  "mentioned": false
+ },
+ {
   "path": "/faq/",
   "title": "よくある質問",
   "theme": "選び方・基本",

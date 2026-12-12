@@ -1,0 +1,87 @@
+{
+  "id": "suunto-wing-2",
+  "status": "下書き(未公開)",
+  "genre": "bone-conduction",
+  "art": "bone",
+  "name": "SUUNTO WING 2",
+  "maker": "Suunto",
+  "amazonSearch": "SUUNTO WING 2",
+  "specs": {
+    "shape": {
+      "value": "確認中",
+      "verified": false
+    },
+    "battery": {
+      "value": 12,
+      "verified": true
+    },
+    "weight": {
+      "value": 35,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP66",
+      "verified": true
+    },
+    "memory": {
+      "value": null,
+      "verified": false
+    }
+  },
+  "listPrice": {
+    "amount": 27880,
+    "note": "価格.comの新製品ニュースの価格(Impress Watchは27,800円)"
+  },
+  "specSource": {
+    "label": "Suunto公式",
+    "url": "https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/",
+    "checkedAt": "2026-12-12"
+  },
+  "detail": {
+    "checkedAt": "2026-12-12",
+    "summary": "SUUNTO WING 2は、運動向けの骨伝導イヤホンです。日本では2025年9月26日に発売されました。",
+    "features": [
+      "重さは35gです。",
+      "IP66の防水・防塵です。",
+      "連続再生は最大12時間です。公式は、モバイルバッテリーで24時間分を追加できると案内しています。",
+      "5分の充電で、約1.5時間再生できると報じられています。",
+      "Bluetooth 5.3に対応すると報じられています。",
+      "通話用に2つのマイクを備えます。"
+    ],
+    "forWhom": [
+      "屋外で運動するときに使う、再生時間の長い骨伝導を探している人。"
+    ],
+    "cautions": [
+      "IP66は、水に沈めて使う等級ではありません。水泳には向きません。",
+      "2台同時接続(マルチポイント)と内蔵メモリは、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "Suunto公式(WING 2)",
+        "url": "https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/",
+        "note": "重さ、防水、再生時間、マイク"
+      },
+      {
+        "label": "価格.com新製品ニュース(2025年8月28日)",
+        "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=151108/",
+        "note": "発売日、価格、Bluetooth、急速充電"
+      },
+      {
+        "label": "Impress Watch(2025年8月31日)",
+        "url": "https://www.watch.impress.co.jp/docs/news/2043098.html",
+        "note": "重さ、防水、再生時間、価格"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/",
+      "note": "Suunto公式。価格は本文を読み込めず未確認"
+    }
+  ],
+  "unconfirmed": [
+    "定価(27,880円/27,800円)。公式の価格。",
+    "マルチポイント、内蔵メモリ、形。",
+    "在庫。"
+  ]
+}

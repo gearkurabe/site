@@ -1,0 +1,72 @@
+{
+  "id": "suunto-aqua",
+  "status": "下書き(未公開)",
+  "genre": "bone-conduction",
+  "art": "bone",
+  "name": "SUUNTO AQUA",
+  "maker": "Suunto",
+  "amazonSearch": "SUUNTO AQUA",
+  "specs": {
+    "shape": {
+      "value": "ネックバンド型",
+      "verified": true
+    },
+    "battery": {
+      "value": 10,
+      "verified": true
+    },
+    "weight": {
+      "value": 35,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP68",
+      "verified": true
+    },
+    "memory": {
+      "value": "32GB",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 32880,
+    "note": "定価(価格.com新製品ニュースの税込価格)"
+  },
+  "specSource": {
+    "label": "価格.com(SUUNTO AQUA スペック)",
+    "url": "https://kakaku.com/item/K0001682152/spec/",
+    "checkedAt": "2026-12-12"
+  },
+  "detail": {
+    "checkedAt": "2026-12-12",
+    "summary": "SUUNTO AQUAは、32GBのメモリを内蔵した、水泳でも使える骨伝導イヤホンです。日本では2025年3月21日に発売されました。",
+    "features": [
+      "重さは35gです。",
+      "IP68の防水・防塵です。水深5mで最大2時間と報じられています。",
+      "連続再生は最大10時間です。専用のモバイルバッテリーで、20時間分を追加できます。",
+      "32GBの内蔵メモリがあります。",
+      "Bluetooth 5.3に対応し、2台同時接続(マルチポイント)に対応します。",
+      "マイクを備えます。"
+    ],
+    "forWhom": [
+      "スマートフォンを持たずに、泳ぎながら音楽を聴きたい人。"
+    ],
+    "cautions": [
+      "Bluetoothのコーデックは、SBCのみです。",
+      "水中では、Bluetoothではなく内蔵メモリの音楽を使う前提で考えてください(Bluetoothの電波は水中で届きにくいためで、運営者の見立てです)。"
+    ],
+    "sources": [
+      {
+        "label": "価格.com(SUUNTO AQUA スペック)",
+        "url": "https://kakaku.com/item/K0001682152/spec/",
+        "note": "発売日、価格、重さ、防水、再生時間、接続、内蔵メモリ"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "メーカー公式の商品ページ(日本)の表示。",
+    "販売ページ(公式または大手量販店)の価格・在庫。",
+    "後継機や販売終了の有無。"
+  ]
+}

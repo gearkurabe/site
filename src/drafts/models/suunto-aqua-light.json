@@ -1,0 +1,84 @@
+{
+  "id": "suunto-aqua-light",
+  "status": "下書き(未公開)",
+  "genre": "bone-conduction",
+  "art": "bone",
+  "name": "SUUNTO AQUA Light",
+  "maker": "Suunto",
+  "amazonSearch": "SUUNTO AQUA Light",
+  "specs": {
+    "shape": {
+      "value": "確認中",
+      "verified": false
+    },
+    "battery": {
+      "value": 10,
+      "verified": true
+    },
+    "weight": {
+      "value": 32,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP68",
+      "verified": true
+    },
+    "memory": {
+      "value": "32GB",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 22800,
+    "note": "Suunto公式ページの価格(税込)"
+  },
+  "specSource": {
+    "label": "Suunto公式(APAC、日本語)",
+    "url": "https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black",
+    "checkedAt": "2026-12-12"
+  },
+  "detail": {
+    "checkedAt": "2026-12-12",
+    "summary": "SUUNTO AQUA Lightは、32GBのメモリを内蔵した、水泳でも使える骨伝導イヤホンです。",
+    "features": [
+      "重さは32gです(公式の仕様表。公式ニュースには33gとあります)。",
+      "IP68の防水です。",
+      "再生時間は最大10時間です。",
+      "32GBの内蔵メモリがあります。",
+      "Bluetooth 5.4に対応し、コーデックはSBCです。",
+      "公式の仕様表では、2台との接続(デュアルデバイス接続)に対応します。"
+    ],
+    "forWhom": [
+      "水泳でも使える骨伝導を、2万円台で探している人。"
+    ],
+    "cautions": [
+      "防水の深さの表示が、公式ページの中で分かれています(2mで2時間/5mで2時間)。泳ぎ方に合うか、購入前に公式の表示を確認してください。",
+      "急速充電の時間も表示が分かれています(5分または10分の充電で3時間)。"
+    ],
+    "sources": [
+      {
+        "label": "Suunto公式(AQUA Light、APAC日本語)",
+        "url": "https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black",
+        "note": "価格、重さ、防水、接続、内蔵メモリ"
+      },
+      {
+        "label": "Suunto公式ニュース",
+        "url": "https://www.suunto.com/ja-jp/News/suunto-introduces-aqua-light/",
+        "note": "重さ、防水、再生時間、内蔵メモリ"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black",
+      "note": "Suunto公式。価格22,800円。在庫は未確認"
+    }
+  ],
+  "unconfirmed": [
+    "日本の発売日(2025年3月21日との報道と、公式ニュースの日付2025年6月24日が一致しない)。",
+    "重さ(32g/33g)。",
+    "防水の深さ(2m/5m)。",
+    "在庫。",
+    "形(ネックバンド型)の明記。"
+  ]
+}

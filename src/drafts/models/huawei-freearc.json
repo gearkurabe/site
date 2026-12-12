@@ -1,0 +1,84 @@
+{
+  "id": "huawei-freearc",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "HUAWEI FreeArc",
+  "maker": "HUAWEI",
+  "amazonSearch": "HUAWEI FreeArc",
+  "specs": {
+    "shape": {
+      "value": "耳かけ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 7,
+      "verified": false
+    },
+    "weight": {
+      "value": 8.9,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP57",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 18800,
+    "note": "市場想定価格の目安(PHILE WEB、2025年2月)。公式の価格は未確認"
+  },
+  "specSource": {
+    "label": "HUAWEI公式の仕様ページ",
+    "url": "https://consumer.huawei.com/jp/audio/freearc/specs/",
+    "checkedAt": "2026-12-12"
+  },
+  "detail": {
+    "checkedAt": "2026-12-12",
+    "summary": "HUAWEI FreeArcは、耳にかけて使う、オープンイヤーの完全ワイヤレスイヤホンです。2025年2月に、クラウドファンディングで先行販売が始まりました。",
+    "features": [
+      "重さはイヤホン約8.9gです。",
+      "イヤホン本体はIP57の防塵・防水です。",
+      "Bluetooth 5.2に対応し、コーデックはSBCとAACです。",
+      "通話のノイズを抑える機能があります。",
+      "充電はUSB Type-Cです。"
+    ],
+    "forWhom": [
+      "防塵・防水の等級が高い耳かけ型を探している人。"
+    ],
+    "cautions": [
+      "充電ケースは、防水ではありません。",
+      "再生時間は、公式の製品ページ(単体最大7時間、ケース併用28時間)と仕様ページ(約8時間、約36時間)で表示が違います。",
+      "ワイヤレス充電の記載は確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "HUAWEI公式の仕様ページ",
+        "url": "https://consumer.huawei.com/jp/audio/freearc/specs/",
+        "note": "重さ、防水、再生時間、接続"
+      },
+      {
+        "label": "HUAWEI公式の製品ページ",
+        "url": "https://consumer.huawei.com/jp/audio/freearc/",
+        "note": "形、防水、再生時間"
+      },
+      {
+        "label": "PHILE WEB(2025年2月7日)",
+        "url": "https://www.phileweb.com/sp/news/d-av/202502/07/62080.html",
+        "note": "形、重さ、価格の目安、先行販売"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    {
+      "url": "https://consumer.huawei.com/jp/audio/freearc/",
+      "note": "公式の製品ページ。価格の表示なし"
+    }
+  ],
+  "unconfirmed": [
+    "再生時間(公式の2ページで違う)。",
+    "公式の価格。",
+    "小売の発売日と、現行品かどうか。",
+    "販売ページの価格・在庫。"
+  ]
+}

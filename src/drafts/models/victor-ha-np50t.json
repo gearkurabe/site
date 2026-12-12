@@ -1,0 +1,74 @@
+{
+  "id": "victor-ha-np50t",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Victor nearphones HA-NP50T",
+  "maker": "Victor",
+  "amazonSearch": "Victor nearphones HA-NP50T",
+  "specs": {
+    "shape": {
+      "value": "耳かけ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 9.5,
+      "verified": true
+    },
+    "weight": {
+      "value": 8,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IPX4",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 19800,
+    "note": "市場想定価格の目安(オープン価格)"
+  },
+  "specSource": {
+    "label": "PHILE WEB(2023年11月1日)",
+    "url": "https://www.phileweb.com/news/d-av/202311/01/59221.html",
+    "checkedAt": "2026-12-12"
+  },
+  "detail": {
+    "checkedAt": "2026-12-12",
+    "summary": "Victor nearphones HA-NP50Tは、短いフックで耳にかける、オープンイヤーの完全ワイヤレスイヤホンです。2023年11月に発売されました。",
+    "features": [
+      "片耳の重さは約8gです。",
+      "IPX4の防水です。",
+      "連続再生は本体最大9.5時間、ケース併用で最大38時間です。",
+      "10分の充電で、最大70分再生できます。",
+      "Bluetooth 5.3に対応し、コーデックはSBCとAACです。",
+      "2台の機器に同時接続できます。",
+      "低遅延モードと、3つのサウンドモードがあります。"
+    ],
+    "forWhom": [
+      "2台同時接続に対応する耳かけ型を探している人。"
+    ],
+    "cautions": [
+      "2023年に発売されたモデルです。現在も販売されているかは、確認できていません。",
+      "ワイヤレス充電の記載は確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "AV Watch(2023年11月1日)",
+        "url": "https://av.watch.impress.co.jp/docs/news/1543747.html",
+        "note": "重さ、再生時間、価格の目安"
+      },
+      {
+        "label": "PHILE WEB(2023年11月1日)",
+        "url": "https://www.phileweb.com/news/d-av/202311/01/59221.html",
+        "note": "発売日、防水、接続"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "メーカー公式の商品ページ。",
+    "現行品かどうか。",
+    "販売ページの価格・在庫。"
+  ]
+}
