@@ -17,8 +17,8 @@ const cuffW = cuff.filter((p) => typeof val(p, 'weight') === 'number').length;
 const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof val(p, 'weight') === 'number' ? `${val(p, 'weight')}g` : '確認中');
 const rows = [...hook, ...cuff];
 ---
-<Base noFooterBanner title="オープンイヤーイヤホンの形の違い|耳かけ型とイヤーカフ型" description="耳をふさがないオープンイヤーイヤホンは、耳かけ型とイヤーカフ型で、重さや連続再生時間の傾向が変わります。13機種の公式スペックをもとに、2つの形の違いと選び方を整理します。">
-  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="オープンイヤーイヤホンの形の違い|耳かけ型とイヤーカフ型" lead="つけ方の形で、重さや連続再生時間の傾向が変わります。13機種のデータで比べます。" />
+<Base noFooterBanner title="オープンイヤーイヤホンの形の違い|耳かけ型とイヤーカフ型" description="耳をふさがないオープンイヤーイヤホンは、耳かけ型とイヤーカフ型で、重さや連続再生時間の傾向が変わります。19機種の公式スペックをもとに、2つの形の違いと選び方を整理します。">
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="オープンイヤーイヤホンの形の違い|耳かけ型とイヤーカフ型" lead="つけ方の形で、重さや連続再生時間の傾向が変わります。19機種のデータで比べます。" />
 
   <p class="meta">更新日 2026-12-09 / 約5分で読めます</p>
   <p class="note">この記事の要点:このサイトの{prods.length}機種では、耳かけ型は{hook.length}機種、イヤーカフ型は{cuff.length}機種です。片耳の重さは、耳かけ型が{range(hook, 'weight', 'g')}、イヤーカフ型が{range(cuff, 'weight', 'g')}で、イヤーカフ型のほうが軽い傾向です。連続再生時間は、耳かけ型が{range(hook, 'battery', '時間')}、イヤーカフ型が{range(cuff, 'battery', '時間')}です(いずれも本体のみ、公式の表記)。</p>
@@ -27,7 +27,7 @@ const rows = [...hook, ...cuff];
     <p class="toc-title">目次</p>
     <ol>
       <li><a href="#what">2つの形とは</a></li>
-      <li><a href="#data">13機種のデータで見る違い</a></li>
+      <li><a href="#data">19機種のデータで見る違い</a></li>
       <li><a href="#table">形ごとの機種一覧</a></li>
       <li><a href="#note">注意:同じ名前で形の違う製品</a></li>
       <li><a href="#choose">どちらを選ぶか</a></li>
@@ -44,7 +44,7 @@ const rows = [...hook, ...cuff];
   </ul>
   <p>どちらも、耳をふさがない点は同じです。形の分け方は、このサイトの一覧ページでの分類で、メーカーによって呼び方が違うことがあります。</p>
 
-  <h2 class="band" id="data">13機種のデータで見る違い</h2>
+  <h2 class="band" id="data">19機種のデータで見る違い</h2>
   <p>公式ページで確認できた数値をもとにした、このサイトの{prods.length}機種での傾向です(機種が増えると、変わる可能性があります)。</p>
   <div class="table-wrap">
     <table class="diff">
@@ -103,7 +103,7 @@ const rows = [...hook, ...cuff];
 
   <h2 class="band" id="sources">出典(確認日 2026-12-09)</h2>
   <ul class="sources">
-    <li><a href="/open-ear/">このサイトの一覧(オープンイヤーイヤホンおすすめ13選)</a>:各機種の形・重さ・連続再生・防水。出典は、Anker・Shokz・ソニー・Boseの各公式ページ(一覧ページの出典欄を参照)</li>
+    <li><a href="/open-ear/">このサイトの一覧(オープンイヤーイヤホンおすすめ19選)</a>:各機種の形・重さ・連続再生・防水。出典は、Anker・Shokz・ソニー・Bose・HUAWEIなどの各公式ページ(一覧ページの出典欄を参照)</li>
     <li><a href="https://www.bose.com/p/open-earbuds/bose-open-earbuds/SPORTOPN26-HEADPHONEOPN-BLK-WW.html" target="_blank" rel="noopener nofollow">Bose公式ページ(Sport Open Earbuds、米国)</a>:「cuffed band」、メガネ・帽子との併用に関する案内</li>
     <li><a href="https://support.bose.com/s/article/sportopn-headphoneopn-wearing-and-adjusting-your-earbuds---ka08c000001brkkaai" target="_blank" rel="noopener nofollow">Boseサポート(旧Sport Open Earbudsの装着方法)</a>:2021〜2023年販売の旧モデルが、耳に掛けるearhook型であること</li>
     <li><a href="https://www.phileweb.com/sp/news/d-av/202609/18/65999.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年9月18日)</a>:Bose Sport Open Earbudsを含む、イヤーカフ型2機種の発表</li>
