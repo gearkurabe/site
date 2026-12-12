@@ -43,6 +43,8 @@ const micText = {
   'shokz-openrun-air-2': 'マイク搭載(詳細は確認中)',
   'suunto-sonic': 'デュアルマイクとノイズキャンセリングのアルゴリズムと案内',
   'shokz-opencomm2-uc': 'デュアルノイズキャンセリング・ブームマイク。Loop120(PC用アダプター)付属',
+  'suunto-aqua': 'マイク搭載(詳細は確認中)',
+  'suunto-wing-2': '通話用に2つのマイクを備えると案内',
 };
 const short = (p) => p.name.replace(/\(.*?\)/, '');
 const num = (p, k) => { const v = parseFloat(String(val(p, k)).replace(/[^0-9.]/g, '')); return Number.isNaN(v) ? null : v; };
@@ -63,11 +65,11 @@ const finder = [
   },
   {
     title: '水への強さで選ぶ', use: '運動・雨・汗', href: '/waterproof/',
-    lead: '防水等級(IP)は、後ろの数字が大きいほど水に強い目安です(5=あらゆる方向からの水の噴射、7=一時的な水没、8=継続的な水没。条件はメーカー表記による)。',
+    lead: '防水等級(IP)は、後ろの数字が大きいほど水に強い目安です(5=あらゆる方向からの水の噴射、6=より強い噴射、7=一時的な水没、8=継続的な水没。条件はメーカー表記による)。',
     rows: byBand([
-      { label: 'IPX5・IP55(汗・雨の日に)', test: (w) => /^IPX?5/.test(w) },
+      { label: 'IPX5・IP55・IP66(汗・雨の日に)', test: (w) => /^IP[X0-9][56]/.test(w) },
       { label: 'IP67(水没にも一時的に耐える)', test: (w) => /^IP67/.test(w) },
-      { label: 'IP68(水泳用の2機種)', test: (w) => /^IP68/.test(w) },
+      { label: `IP68(水泳対応と案内の${ordered.filter((p) => /^IP68/.test(val(p, 'waterproof'))).length}機種)`, test: (w) => /^IP68/.test(w) },
     ], ordered, (p) => val(p, 'waterproof')).map((r) => ({ ...r, items: r.items.map((p) => ({ p, tag: val(p, 'waterproof') + (['shokz-openrun', 'shokz-openrun-air-2'].includes(p.id) ? '(水泳は不可と公式に記載)' : '') })) })),
   },
   {
@@ -84,7 +86,7 @@ const finder = [
     lead: 'マイクは、公式・販売ページの表記です。聞こえ方や音質は、実際に使った評価ではありません。',
     rows: [
       { label: 'ブームマイク付き(会議向け)', items: ordered.filter((p) => ['aviot-wb-e1m', 'shokz-opencomm2-uc'].includes(p.id)).map((p) => ({ p, tag: p.id === 'aviot-wb-e1m' ? '着脱式' : 'PC用アダプター付き' })) },
-      { label: '本体マイク(ノイズ低減などの案内あり)', items: ordered.filter((p) => micText[p.id] && micText[p.id] !== '確認中' && !['aviot-wb-e1m', 'shokz-opencomm2-uc'].includes(p.id)).map((p) => ({ p, tag: p.id === 'shokz-openrun-air-2' ? '詳細確認中' : '' })) },
+      { label: '本体マイク(ノイズ低減などの案内あり)', items: ordered.filter((p) => micText[p.id] && micText[p.id] !== '確認中' && !['aviot-wb-e1m', 'shokz-opencomm2-uc'].includes(p.id)).map((p) => ({ p, tag: ['shokz-openrun-air-2', 'suunto-aqua'].includes(p.id) ? '詳細確認中' : '' })) },
       { label: '確認中', items: ordered.filter((p) => !micText[p.id] || micText[p.id] === '確認中').map((p) => ({ p, tag: '' })) },
     ].filter((r) => r.items.length > 0),
   },
@@ -93,7 +95,7 @@ import AudibleBanner from '../../components/AudibleBanner.astro';
 import CrossLink from '../../components/CrossLink.astro';
 import RentalNote from '../../components/RentalNote.astro';
 import FinderPicker from '../../components/FinderPicker.astro';
-const waterRank = (w) => (/^IP68/.test(w) ? 3 : /^IP67/.test(w) ? 2 : /^IPX?5/.test(w) ? 1 : 0);
+const waterRank = (w) => (/^IP68/.test(w) ? 3 : /^IP67/.test(w) ? 2 : /^IP[X0-9][56]/.test(w) ? 1 : 0);
 const pickerItems = ordered.map((p) => ({
   id: p.id, name: short(p),
   tier: tiers.find((t) => t.items.some((x) => x.p.id === p.id)).key,
@@ -148,7 +150,7 @@ const pickerItems = ordered.map((p) => ({
     ))}
     <section class="finder-box" aria-labelledby="f-memory">
       <h3 id="f-memory">スマホなしで聴きたい<span class="finder-use">内蔵メモリ</span></h3>
-      <p class="meta">内蔵メモリがあるのは、{memoryModels.map((p) => short(p)).join('と')}(いずれも{memoryModels.map((p) => val(p, 'memory'))[0]})。</p>
+      <p class="meta">内蔵メモリがあるのは、{memoryModels.map((p) => short(p)).join('、')}(いずれも{memoryModels.map((p) => val(p, 'memory'))[0]})。</p>
       <p class="finder-more"><a href="#memory">くわしく見る →</a></p>
     </section>
   </div>

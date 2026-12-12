@@ -1,7 +1,7 @@
 {
   "bone-conduction": {
     "name": "骨伝導イヤホン",
-    "headline": "初めての骨伝導イヤホン おすすめ11選",
+    "headline": "初めての骨伝導イヤホン おすすめ14選",
     "description": "耳をふさがず使える骨伝導イヤホンを、確認済みのスペックで比べます。まずは1万円台前半から手に取りやすいモデルを。",
     "specs": [
       {
@@ -628,6 +628,183 @@
           "width": 600,
           "height": 600,
           "credit": "SHOKZ公式ストア ヤフー店(Yahoo!ショッピング)の商品ページより"
+        }
+      },
+      {
+        "id": "suunto-aqua-light",
+        "art": "bone",
+        "name": "SUUNTO AQUA Light",
+        "maker": "Suunto",
+        "amazonSearch": "SUUNTO AQUA Light",
+        "specs": {
+          "shape": {
+            "value": "確認中",
+            "verified": false
+          },
+          "battery": {
+            "value": 10,
+            "verified": true
+          },
+          "weight": {
+            "value": 32,
+            "verified": true
+          },
+          "waterproof": {
+            "value": "IP68",
+            "verified": true
+          },
+          "memory": {
+            "value": "32GB",
+            "verified": true
+          }
+        },
+        "listPrice": {
+          "amount": 22800,
+          "note": "Suunto公式ページの価格(税込)"
+        },
+        "specSource": {
+          "label": "Suunto公式(APAC、日本語)",
+          "url": "https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black",
+          "checkedAt": "2026-12-12"
+        },
+        "badge": "水泳向け",
+        "tagline": "水泳向けの骨伝導イヤホンです。32GBの内蔵メモリがあり、同じシリーズのAQUAより軽いモデルです。",
+        "bestFor": "泳ぎながら聴きたい人",
+        "referencePrice": {
+          "amount": 22800,
+          "checkedAt": "2026-12-12",
+          "source": "スント公式オンラインストア"
+        },
+        "link": {
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuunto-official%2Fsuunto-098.html",
+          "label": "Yahoo!ショッピングで見る",
+          "ad": true,
+          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
+        },
+        "image": {
+          "src": "https://item-shopping.c.yimg.jp/i/n/suunto-official_suunto-098",
+          "alt": "SUUNTO AQUA Lightの商品写真",
+          "width": 600,
+          "height": 600,
+          "credit": "スント公式オンラインストア(Yahoo!ショッピング)の商品ページより"
+        }
+      },
+      {
+        "id": "suunto-aqua",
+        "art": "bone",
+        "name": "SUUNTO AQUA",
+        "maker": "Suunto",
+        "amazonSearch": "SUUNTO AQUA",
+        "specs": {
+          "shape": {
+            "value": "ネックバンド型",
+            "verified": true
+          },
+          "battery": {
+            "value": 10,
+            "verified": true
+          },
+          "weight": {
+            "value": 35,
+            "verified": true
+          },
+          "waterproof": {
+            "value": "IP68",
+            "verified": true
+          },
+          "memory": {
+            "value": "32GB",
+            "verified": true
+          }
+        },
+        "listPrice": {
+          "amount": 32880,
+          "note": "定価(価格.com新製品ニュースの税込価格)"
+        },
+        "specSource": {
+          "label": "価格.com(SUUNTO AQUA スペック)",
+          "url": "https://kakaku.com/item/K0001682152/spec/",
+          "checkedAt": "2026-12-12"
+        },
+        "badge": "ヘッドジェスチャー",
+        "tagline": "水泳向けの骨伝導イヤホンです。頭の動きで操作する、ヘッドジェスチャーに対応します。",
+        "bestFor": "泳ぎながら操作もしたい人",
+        "referencePrice": {
+          "amount": 32880,
+          "checkedAt": "2026-12-12",
+          "source": "スント公式オンラインストア"
+        },
+        "link": {
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuunto-official%2Fsuunto-093.html",
+          "label": "Yahoo!ショッピングで見る",
+          "ad": true,
+          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
+        },
+        "image": {
+          "src": "https://item-shopping.c.yimg.jp/i/n/suunto-official_suunto-093",
+          "alt": "SUUNTO AQUAの商品写真",
+          "width": 600,
+          "height": 600,
+          "credit": "スント公式オンラインストア(Yahoo!ショッピング)の商品ページより"
+        }
+      },
+      {
+        "id": "suunto-wing-2",
+        "art": "bone",
+        "name": "SUUNTO WING 2",
+        "maker": "Suunto",
+        "amazonSearch": "SUUNTO WING 2",
+        "specs": {
+          "shape": {
+            "value": "確認中",
+            "verified": false
+          },
+          "battery": {
+            "value": 12,
+            "verified": true
+          },
+          "weight": {
+            "value": 35,
+            "verified": true
+          },
+          "waterproof": {
+            "value": "IP66",
+            "verified": true
+          },
+          "memory": {
+            "value": null,
+            "verified": false
+          }
+        },
+        "listPrice": {
+          "amount": 27880,
+          "note": "価格.comの新製品ニュースの価格(Impress Watchは27,800円)"
+        },
+        "specSource": {
+          "label": "Suunto公式",
+          "url": "https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/",
+          "checkedAt": "2026-12-12"
+        },
+        "badge": "12時間再生",
+        "tagline": "運動向けの骨伝導イヤホンです。連続再生は12時間、防水はIP66です。",
+        "bestFor": "ランニングで使う人",
+        "referencePrice": {
+          "amount": 27880,
+          "checkedAt": "2026-12-12",
+          "source": "スント公式オンラインストア"
+        },
+        "link": {
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892767323&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuunto-official%2Fsuunto-099.html",
+          "label": "Yahoo!ショッピングで見る",
+          "ad": true,
+          "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
+        },
+        "image": {
+          "src": "https://item-shopping.c.yimg.jp/i/n/suunto-official_suunto-099",
+          "alt": "SUUNTO WING 2の商品写真",
+          "width": 600,
+          "height": 600,
+          "credit": "スント公式オンラインストア(Yahoo!ショッピング)の商品ページより"
         }
       }
     ]

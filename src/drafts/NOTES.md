@@ -96,3 +96,8 @@
 - 取り込み用パッチ: READY-merge-9models-2026-12-12.patch(src/data へ9機種を追加する差分。まだ適用していない)
 - 見送り(Yahoo!の公式・大手ページなし): JBL Sense Pro / JBL Soundgear Clips / Philips TAA7607 / Shokz OpenFit 2(OpenFit 2+は別機種) / Shokz OpenSwim(OpenSwim Proのみ。既存) / Victor HA-NP1T2 / NP50T / NP80T(販売店はいずれも大手ではない)
 - 取り込み前に必要な作業: 既存ページの「11機種」「13機種」の数え方と「最も軽い/最長」などの最上級の表現(約40か所)、手書きの比較表を、機種追加後の数に合わせて直す
+
+## 12/12 骨伝導3機種の追加(SUUNTO AQUA Light / AQUA / WING 2。骨伝導は14機種)
+- READY-merge パッチの genres.json 部分を適用済み。同じパッチを再適用しない。機種ページの本文は details.json(order 12〜14)に移した。オープンイヤー6機種分も公開済み。
+- AQUA Light の通話マイク、WING 2 の内蔵メモリ・マルチポイント、3機種の形(AQUAは価格.comの表記のみ)は「確認中」。
+- 水泳の下書き(swim-earphone など)は、公開前に IP68 の機種(SUUNTO AQUA / AQUA Light)が増えたことを反映する。

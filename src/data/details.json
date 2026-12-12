@@ -50,7 +50,7 @@
       "価格を抑えて、骨伝導を選びたい人"
     ],
     "cautions": [
-      "連続再生時間は最大6時間で、紹介する11機種の中では最も短い値です。",
+      "連続再生時間は最大6時間で、紹介する14機種の中では最も短い値です。",
       "公式ページでは、急速充電は非推奨と案内されています。充電器は、案内に沿ったものを使ってください。",
       "対応コーデックとして記載されているのは、SBCです。"
     ],
@@ -231,7 +231,7 @@
       "頭の大きさに合わせて、サイズ(スタンダード/ミニ)を選びたい人"
     ],
     "cautions": [
-      "参考価格は、ハイの帯の中でも高めです(確認日の時点)。セールで価格が変わることがあります。",
+      "参考価格は、ハイの帯です(確認日の時点)。セールで価格が変わることがあります。",
       "防水等級はIP55です。水泳には向きません。Shokzの古い解説記事には、別の等級(IP68)と読める記述がありますが、当サイトでは、製品ページと最新の比較記事に合わせて、IP55と記載しています。",
       "骨伝導と空気伝導を組み合わせた方式のため、「骨伝導だけ」の聞こえ方を期待する人は、仕組みを確認してください。"
     ],
@@ -751,6 +751,153 @@
         "url": "https://www.e-earphone.jp/products/564985",
         "note": "Bluetooth 5.1、ミュートボタン、マイク感度、重さ、IP55",
         "checkedAt": "2026-12-07"
+      }
+    ]
+  },
+  "suunto-aqua-light": {
+    "order": 12,
+    "summary": "SUUNTO AQUA Lightは、32GBのメモリを内蔵した、水泳でも使える骨伝導イヤホンです。",
+    "extraSpecs": [
+      {
+        "label": "重さの表示",
+        "value": "公式の仕様表は32g。公式ニュースと、スント公式Yahoo!店の表示は33g"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.4。コーデックはSBC"
+      },
+      {
+        "label": "接続",
+        "value": "公式の仕様表では、2台との接続(デュアルデバイス接続)に対応"
+      },
+      {
+        "label": "通話マイク",
+        "value": "確認中"
+      }
+    ],
+    "forWhom": [
+      "水泳でも使える骨伝導を、2万円台で探している人。"
+    ],
+    "cautions": [
+      "防水の深さの表示が、公式ページの中で分かれています(2mで2時間/5mで2時間)。泳ぎ方に合うか、購入前に公式の表示を確認してください。",
+      "急速充電の時間も表示が分かれています(5分または10分の充電で3時間)。"
+    ],
+    "sources": [
+      {
+        "label": "Suunto公式(AQUA Light、APAC日本語)",
+        "url": "https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black",
+        "note": "価格、重さ、防水、接続、内蔵メモリ",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "label": "Suunto公式ニュース",
+        "url": "https://www.suunto.com/ja-jp/News/suunto-introduces-aqua-light/",
+        "note": "重さ、防水、再生時間、内蔵メモリ",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "label": "スント公式オンラインストア(Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/suunto-official/suunto-098.html",
+        "note": "価格、カート表示、重さ(33g)",
+        "checkedAt": "2026-12-12"
+      }
+    ]
+  },
+  "suunto-aqua": {
+    "order": 13,
+    "summary": "SUUNTO AQUAは、32GBのメモリを内蔵した、水泳でも使える骨伝導イヤホンです。日本では2025年3月21日に発売されました。",
+    "extraSpecs": [
+      {
+        "label": "形",
+        "value": "価格.comの仕様欄に「ネックバンド型」と記載。メーカー公式での形の明記は確認できていません"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "5.3。コーデックはSBC。2台同時接続(マルチポイント)に対応"
+      },
+      {
+        "label": "連続再生の追加",
+        "value": "専用のモバイルバッテリーで、20時間分を追加できる"
+      },
+      {
+        "label": "防水の深さ",
+        "value": "水深5mで最大2時間と報じられています"
+      },
+      {
+        "label": "マイク",
+        "value": "マイクを備える(詳細は確認中)"
+      }
+    ],
+    "forWhom": [
+      "スマートフォンを持たずに、泳ぎながら音楽を聴きたい人。"
+    ],
+    "cautions": [
+      "Bluetoothのコーデックは、SBCのみです。",
+      "水中では、Bluetoothではなく内蔵メモリの音楽を使う前提で考えてください(Bluetoothの電波は水中で届きにくいためで、運営者の見立てです)。"
+    ],
+    "sources": [
+      {
+        "label": "価格.com(SUUNTO AQUA スペック)",
+        "url": "https://kakaku.com/item/K0001682152/spec/",
+        "note": "発売日、価格、重さ、防水、再生時間、接続、内蔵メモリ",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "label": "スント公式オンラインストア(Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/suunto-official/suunto-093.html",
+        "note": "価格、カート表示、重さ、内蔵メモリ",
+        "checkedAt": "2026-12-12"
+      }
+    ]
+  },
+  "suunto-wing-2": {
+    "order": 14,
+    "summary": "SUUNTO WING 2は、運動向けの骨伝導イヤホンです。日本では2025年9月26日に発売されました。",
+    "extraSpecs": [
+      {
+        "label": "Bluetooth",
+        "value": "5.3に対応すると報じられています"
+      },
+      {
+        "label": "充電",
+        "value": "5分の充電で約1.5時間再生できると報じられています。モバイルバッテリーで24時間分を追加できる(公式の案内)"
+      },
+      {
+        "label": "マイク",
+        "value": "通話用に2つのマイクを備える"
+      }
+    ],
+    "forWhom": [
+      "屋外で運動するときに使う、再生時間の長い骨伝導を探している人。"
+    ],
+    "cautions": [
+      "IP66は、水に沈めて使う等級ではありません。水泳には向きません。",
+      "2台同時接続(マルチポイント)と内蔵メモリは、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "Suunto公式(WING 2)",
+        "url": "https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/",
+        "note": "重さ、防水、再生時間、マイク",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "label": "価格.com新製品ニュース(2025年8月28日)",
+        "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=151108/",
+        "note": "発売日、価格、Bluetooth、急速充電",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "label": "Impress Watch(2025年8月31日)",
+        "url": "https://www.watch.impress.co.jp/docs/news/2043098.html",
+        "note": "重さ、防水、再生時間、価格",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "label": "スント公式オンラインストア(Yahoo!ショッピング)",
+        "url": "https://store.shopping.yahoo.co.jp/suunto-official/suunto-099.html",
+        "note": "価格、カート表示、重さ、再生時間",
+        "checkedAt": "2026-12-12"
       }
     ]
   }
