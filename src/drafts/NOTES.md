@@ -109,3 +109,10 @@
 - ビルド確認: この環境で npm install / astro build が通った(作業コピーで実行する)。
 - 機種データの下書きを追加(5件): panasonic-rb-c10、sennheiser-accentum-clip、hacray-cuffair、ugreen-clipbuds-pro2、kashimura-bl-147(骨伝導)。販売ページの価格・在庫は未確認。掲載には Yahoo! の公式・大手ページの確認が必要(rb-c10 と accentum-clip は候補URLあり。cuffair・ugreen・bl-147 は検索で見つからず)。
 - Shokz OpenRun Air 2 Mini は、サイズ違い(約25.9g、他の仕様と価格は同等)のため別ページを作らない。OpenRun Air 2 のページに一文追記する候補(出典: https://www.phileweb.com/news/d-av/202609/16/65965.html )。
+
+## earphone-battery-safety.astro(12/13作成、予定URL /earphone-battery-safety/)
+- 内容: ワイヤレスイヤホンの電池の発火を防ぐ使い方・充電と、捨て方。出典は公的機関だけ(消費者庁・東京都環境局と東京消防庁・環境省・NITE。research-log.md のB)。12/13に4件とも開き直して照合した。
+- 公開の方針: 公的機関の出典を明示した記事なので、本人の確認なしで公開してよい(12/12 本人決定)。articles.json に登録済み(テーマ「使い方・困ったとき」)。
+- 書いていないこと(出典にないため): 骨伝導・オープンイヤーだけの事故件数、充電ケースに限った注意、メーカーごとの回収・下取り。消費者庁の「充電中 37件(75.5%)」は、割合の分母がページに書かれていないので、数字をそのまま載せ、その旨を注記した。
+- 公開時にやること: ①src/pages/ へ移動 ②public/sitemap.xml に追加 → `python3 scripts/sitemap_lastmod.py` ③/care/ の「充電で気をつけること」からリンク(この記事からは /care/ へリンク済み) ④表示確認 ⑤シート「ページ一覧」の行を更新。飛行機の記事(/airplane-earphone/)を公開したら、互いにリンクする。
+- 公開前に可能なら: 消費者庁ページと NITE の PDF は保存コピーで読んだ。公開の直前に開き直して、件数と文言が変わっていないか確かめる。
