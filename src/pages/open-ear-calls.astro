@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import data from '../data/open-ear.json';
 
-// 通話マイクの案内(2026-12-10確認)。open-ear.json にない項目なので、ここに持つ。出典は下の出典欄。
+// 通話マイクの案内(2026-12-10、HUAWEIの2機種は12-12確認)。open-ear.json にない項目なので、ここに持つ。出典は下の出典欄。
 // talk は、通話時間の案内を確認できた機種だけ。
 const info = {
   'soundcore-c50i': { mic: '2つのマイクと、AIによるノイズリダクション' },
@@ -19,6 +19,8 @@ const info = {
   'shokz-opendots-2': { mic: '空気伝導マイク2基と骨伝導マイク1基、AIノイズリダクション' },
   'bose-ultra-open-earbuds-2': { mic: '音声分離技術「Bose SpeechClarity」(マイクの数は未確認)' },
   'shokz-openfit-pro': { mic: 'トリプルマイクアレイと、AI認識技術' },
+  'huawei-freearc': { mic: '通話のノイズを抑える機能(マイクの数は未確認)' },
+  'huawei-freeclip-2': { mic: '2つのマイクと骨伝導センサー、AIのノイズ低減', talk: 'イヤホン単体約6時間(ケース併用約25時間)' },
 };
 const NA = '確認できていない';
 const prods = [...data.products].sort((a, b) => a.listPrice.amount - b.listPrice.amount);
@@ -30,7 +32,7 @@ const names = (list) => list.map((p) => p.name).join('、');
 <Base noFooterBanner title="オープンイヤーイヤホンで通話・会議|マイクの案内を比べる" description={`オープンイヤーイヤホンを通話やオンライン会議に使う人向けに、${prods.length}機種の通話マイクとノイズ対策の案内を、確認できた情報でまとめます。`}>
   <Hero slot="hero" compact eyebrow="OPEN-EAR" title="オープンイヤーで通話・会議|マイクの案内を比べる" lead="聞こえやすさとは別に、自分の声がどう届くかを確認します。" />
 
-  <p class="meta">更新日 2026-12-10 / 約4分で読めます</p>
+  <p class="meta">更新日 2026-12-13 / 約4分で読めます</p>
   <p class="note">この記事の要点:通話に使うなら、「マイクとノイズ対策の案内」「2台同時接続」「通話時間」を確認します。この記事は各社の案内をまとめたもので、<strong>通話の聞こえ方を実際に比べた結果ではありません</strong>。順位は付けません。</p>
 
   <nav class="toc" aria-label="目次">
@@ -62,7 +64,7 @@ const names = (list) => list.map((p) => p.name).join('、');
 
   <h2 class="band" id="point">確認したい3つの点</h2>
   <h3>1. マイクとノイズ対策</h3>
-  <p>各社は、AIによるノイズ低減などを案内しています。今回確認した範囲で、骨の振動を拾う仕組み(骨伝導のマイクやセンサー)の案内があったのは、{names(bone)}です。仕組みの違いが、実際の聞こえ方にどう影響するかは、当サイトでは確認できていません。</p>
+  <p>確認できた案内では、AIによるノイズ低減などが挙げられています。今回確認した範囲で、骨の振動を拾う仕組み(骨伝導のマイクやセンサー)の案内があったのは、{names(bone)}です。仕組みの違いが、実際の聞こえ方にどう影響するかは、当サイトでは確認できていません。</p>
   <h3>2. 2台同時接続(マルチポイント)</h3>
   <p>パソコンの会議と、スマートフォンの電話の両方に使う人は、2台に同時接続できると便利です。</p>
   <h3>3. 通話時間</h3>
@@ -84,7 +86,7 @@ const names = (list) => list.map((p) => p.name).join('、');
     <li>運転中などの使用は、地域の規則や交通ルールを確認してください。</li>
   </ul>
 
-  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <h2 class="band" id="sources">出典(確認日 2026-12-10〜13)</h2>
   <ul class="sources">
     <li>Soundcore C50i:<a href="https://av.watch.impress.co.jp/docs/news/2086678.html" target="_blank" rel="noopener nofollow">AV Watch(2026年2月18日)</a></li>
     <li>Soundcore AeroFit 2:<a href="https://www.phileweb.com/news/d-av/202410/03/61244.html" target="_blank" rel="noopener nofollow">PHILE WEB(2024年10月3日)</a></li>
@@ -98,6 +100,8 @@ const names = (list) => list.map((p) => p.name).join('、');
     <li>Shokz OpenFit 2+:<a href="https://jp.shokz.com/products/openfit2plus" target="_blank" rel="noopener nofollow">Shokz日本公式</a></li>
     <li>Bose Sport Open Earbuds・Ultra Open Earbuds 第2世代:<a href="https://www.phileweb.com/sp/news/d-av/202609/18/65999.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年9月18日)</a></li>
     <li>Shokz OpenFit Pro:<a href="https://www.phileweb.com/news/d-av/202604/06/64888.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年4月6日)</a></li>
+    <li>HUAWEI FreeArc:<a href="https://consumer.huawei.com/jp/audio/freearc/specs/" target="_blank" rel="noopener nofollow">HUAWEI公式の仕様ページ</a></li>
+    <li>HUAWEI FreeClip 2:<a href="https://consumer.huawei.com/jp/audio/freeclip2/" target="_blank" rel="noopener nofollow">HUAWEI日本公式の製品ページ</a>、<a href="https://consumer.huawei.com/jp/audio/freeclip2/specs/" target="_blank" rel="noopener nofollow">仕様ページ</a></li>
   </ul>
   <p class="meta">この記事は、公開情報をもとにした整理と、運営者の見立てで構成しています。体験談は含みません。</p>
 </Base>

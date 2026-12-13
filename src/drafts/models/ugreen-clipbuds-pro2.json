@@ -1,0 +1,80 @@
+{
+  "id": "ugreen-clipbuds-pro2",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "UGREEN ClipBuds Pro2",
+  "maker": "UGREEN",
+  "amazonSearch": "UGREEN ClipBuds Pro2",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 10,
+      "verified": true
+    },
+    "weight": {
+      "value": 6,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "確認中",
+      "verified": false
+    }
+  },
+  "listPrice": {
+    "amount": 15980,
+    "note": "参考価格(税込、発表時)"
+  },
+  "specSource": {
+    "label": "UGREEN Japanの発表(2026年10月5日)",
+    "url": "https://www.zaikei.co.jp/releases/3646387/",
+    "checkedAt": "2026-12-13"
+  },
+  "detail": {
+    "checkedAt": "2026-12-13",
+    "summary": "UGREEN ClipBuds Pro2は、耳に挟むCの形のオープンイヤー完全ワイヤレスイヤホン(型番WS223)です。2026年10月に国内で発表されました。",
+    "features": [
+      "片耳の重さは約6gです。",
+      "再生時間は、イヤホン単体約10時間、ケース併用で約46時間です。",
+      "10分の充電で約3時間の音楽再生ができると案内されています。",
+      "Bluetooth 6.1で、LDACに対応します。",
+      "ドライバーは11mmです。",
+      "通話用に、片耳につきマイク2基と骨伝導センサー1基を使うと案内されています。",
+      "充電端子はUSB-Cです。"
+    ],
+    "forWhom": [
+      "1万円台で、LDAC対応のイヤーカフ型を探している人。"
+    ],
+    "cautions": [
+      "防塵・防水の等級は、発表内でIP65とIP56の2通りの表記があり、確認できていません。",
+      "ワイヤレス充電とマルチポイントは、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "UGREEN Japanの発表(2026年10月5日)",
+        "url": "https://www.zaikei.co.jp/releases/3646387/",
+        "note": "型番、接続、コーデック、マイク、販売先"
+      },
+      {
+        "label": "Real Sound(2026年10月7日)",
+        "url": "https://realsound.jp/tech/2026/10/post-2544684.html",
+        "note": "価格、重さ、再生時間、充電"
+      },
+      {
+        "label": "価格.com(2026年10月5日)",
+        "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=159320/",
+        "note": "型番、価格"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "防水等級(IP65かIP56か)。",
+    "メーカー公式の商品ページ。",
+    "Yahoo!の公式・大手ストアのページ(検索で見つからなかった)。",
+    "販売ページの価格・在庫。"
+  ]
+}

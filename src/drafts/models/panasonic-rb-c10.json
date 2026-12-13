@@ -1,0 +1,77 @@
+{
+  "id": "panasonic-rb-c10",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Panasonic RB-C10",
+  "maker": "Panasonic",
+  "amazonSearch": "Panasonic RB-C10",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 7,
+      "verified": true
+    },
+    "weight": {
+      "value": 5.5,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "確認中",
+      "verified": false
+    }
+  },
+  "listPrice": {
+    "amount": 14850,
+    "note": "オープン価格。Panasonic Storeの14,850円は12/12の調査の値(12/13に開いた公式ページでは価格の数字を確認できず)"
+  },
+  "specSource": {
+    "label": "パナソニックの発表(2026年6月)",
+    "url": "https://panasonic.jp/topics/2026/06/000001217.html",
+    "checkedAt": "2026-12-13"
+  },
+  "detail": {
+    "checkedAt": "2026-12-13",
+    "summary": "Panasonic RB-C10は、耳に挟んで使う、イヤーカフ型の完全ワイヤレスイヤホンです。発表では2026年7月下旬の発売予定と案内されています。",
+    "features": [
+      "片耳の重さは約5.5gです。",
+      "再生時間は、AAC・SBCで、イヤホン単体7時間、充電ケース併用26時間です。",
+      "15分の充電で約60分使えると案内されています。",
+      "2台の機器に同時接続できます。",
+      "ドライバーは11mmです。",
+      "音漏れを抑えるモードと、通話時の雑音を抑える機能(ENC)があります。"
+    ],
+    "forWhom": [
+      "片耳の重さが軽いイヤーカフ型を探している人。"
+    ],
+    "cautions": [
+      "防水・防塵の等級は、確認できていません。",
+      "対応コーデックとBluetoothのバージョンは、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "パナソニックの発表(2026年6月)",
+        "url": "https://panasonic.jp/topics/2026/06/000001217.html",
+        "note": "重さ、再生時間、急速充電、マルチポイント、ドライバー、発売時期"
+      },
+      {
+        "label": "パナソニック公式の製品ページ",
+        "url": "https://panasonic.jp/headphone/products/RB-C10.html",
+        "note": "形、音漏れを抑えるモード"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    "https://store.shopping.yahoo.co.jp/panasonic-store/y-rb-c10-w.html",
+    "https://store.shopping.yahoo.co.jp/yamada-denki/1595443012.html",
+    "https://store.shopping.yahoo.co.jp/y-sofmap/4550719166130.html"
+  ],
+  "unconfirmed": [
+    "防水等級(公式の仕様ページは未確認)。",
+    "Bluetoothのバージョン、充電端子、マイクの数。",
+    "販売ページの価格・在庫。"
+  ]
+}

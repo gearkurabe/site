@@ -101,3 +101,11 @@
 - READY-merge パッチの genres.json 部分を適用済み。同じパッチを再適用しない。機種ページの本文は details.json(order 12〜14)に移した。オープンイヤー6機種分も公開済み。
 - AQUA Light の通話マイク、WING 2 の内蔵メモリ・マルチポイント、3機種の形(AQUAは価格.comの表記のみ)は「確認中」。
 - 水泳の下書き(swim-earphone など)は、公開前に IP68 の機種(SUUNTO AQUA / AQUA Light)が増えたことを反映する。
+
+## 12/13 の定期実行
+- 公開: open-ear-demerits(/open-ear-demerits/)、open-ear-calls(/open-ear-calls/)。19機種に合わせて表と出典を追記。記事下の機種例は、楽天ページ未確認の C50i を OpenFit 2+ に差し替え(購入リンクは公開済みの機種の既存リンクのみ。新規のリンクなし)。
+- calls の表で「確認できていない」の4機種(ambie / EarFun / Nothing / OpenDots ONE)は、出典の取得が許可待ちで失敗。次の機会に別の出典で追記。
+- 次の公開候補: ear-volume(予定URL /ear-volume/。公的機関の出典で公開可)、open-ear-how-to-choose。ear-volume の80dBの話は demerits と少し重なる。
+- ビルド確認: この環境で npm install / astro build が通った(作業コピーで実行する)。
+- 機種データの下書きを追加(5件): panasonic-rb-c10、sennheiser-accentum-clip、hacray-cuffair、ugreen-clipbuds-pro2、kashimura-bl-147(骨伝導)。販売ページの価格・在庫は未確認。掲載には Yahoo! の公式・大手ページの確認が必要(rb-c10 と accentum-clip は候補URLあり。cuffair・ugreen・bl-147 は検索で見つからず)。
+- Shokz OpenRun Air 2 Mini は、サイズ違い(約25.9g、他の仕様と価格は同等)のため別ページを作らない。OpenRun Air 2 のページに一文追記する候補(出典: https://www.phileweb.com/news/d-av/202609/16/65965.html )。

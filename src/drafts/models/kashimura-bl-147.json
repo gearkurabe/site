@@ -1,0 +1,77 @@
+{
+  "id": "kashimura-bl-147",
+  "status": "下書き(未公開)",
+  "genre": "bone-conduction",
+  "art": "bone",
+  "name": "カシムラ BL-147",
+  "maker": "カシムラ",
+  "amazonSearch": "カシムラ BL-147",
+  "specs": {
+    "shape": {
+      "value": "ネックバンド型",
+      "verified": true
+    },
+    "battery": {
+      "value": 10,
+      "verified": true
+    },
+    "weight": {
+      "value": 26,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IPX5相当",
+      "verified": true
+    },
+    "memory": {
+      "value": null,
+      "verified": false
+    }
+  },
+  "listPrice": {
+    "amount": 4280,
+    "note": "想定売価(税込、オープン価格。2026年11月の発表)"
+  },
+  "specSource": {
+    "label": "価格.com(2026年11月30日)",
+    "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=160690/",
+    "checkedAt": "2026-12-13"
+  },
+  "detail": {
+    "checkedAt": "2026-12-13",
+    "summary": "カシムラ BL-147は、左右がつながったネックバンド型の骨伝導イヤホンです。2026年12月4日の発売と案内されています。",
+    "features": [
+      "重さは約26gです。",
+      "防水はIPX5相当です。",
+      "約2時間の充電で、最大約10時間再生できます。",
+      "Bluetooth 6.0で、コーデックはAACとSBCです。",
+      "本体のボタンで、音量と再生を操作します。"
+    ],
+    "forWhom": [
+      "4,000円台で骨伝導を試したい人。"
+    ],
+    "cautions": [
+      "内蔵メモリと2台同時接続は、確認できていません。",
+      "メーカー公式の仕様ページは、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "carcareplus(2026年11月30日)",
+        "url": "https://carcareplus.jp/article/2026/11/30/16712.html",
+        "note": "重さ、防水、再生時間、接続、発売日、価格"
+      },
+      {
+        "label": "価格.com(2026年11月30日)",
+        "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=160690/",
+        "note": "型番、仕様、価格"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "メーカー公式ページ。",
+    "内蔵メモリ、マルチポイント、本体側の充電端子、通話マイク。",
+    "Yahoo!の公式・大手ストアのページ(検索で見つからなかった)。",
+    "販売ページの価格・在庫。"
+  ]
+}

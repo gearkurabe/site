@@ -1,0 +1,82 @@
+{
+  "id": "sennheiser-accentum-clip",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Sennheiser ACCENTUM Clip",
+  "maker": "Sennheiser",
+  "amazonSearch": "Sennheiser ACCENTUM Clip",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 9,
+      "verified": true
+    },
+    "weight": {
+      "value": 6.8,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP54",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 35200,
+    "note": "オープン価格。2026年6月の報道の想定価格(税込35,200円前後)。現在の実売は未確認"
+  },
+  "specSource": {
+    "label": "Sennheiser公式の仕様表",
+    "url": "https://support.sennheiser-hearing.com/hc/en-jp/articles/37865818325661-ACCENTUM-Clip-Specifications",
+    "checkedAt": "2026-12-13"
+  },
+  "detail": {
+    "checkedAt": "2026-12-13",
+    "summary": "Sennheiser ACCENTUM Clipは、ゼンハイザーで初めてのイヤーカフ型の完全ワイヤレスイヤホンです。日本では2026年8月ごろの発売と報じられました。",
+    "features": [
+      "片耳の重さは6.8gです。",
+      "防塵・防水はIP54です(イヤホン本体)。",
+      "再生時間は、イヤホン単体で最大9時間、ケース併用で最大36時間です(公式の条件: iPhone、AAC、中音量)。",
+      "10分の充電で約2時間再生できます。",
+      "Bluetooth 6.0で、コーデックはSBC、AAC、LDACです。",
+      "ドライバーは12mmです。",
+      "マイクはイヤホン1個につき2基で、AIのノイズ低減を使います。"
+    ],
+    "forWhom": [
+      "LDACに対応したイヤーカフ型を探している人。"
+    ],
+    "cautions": [
+      "充電ケースの防水等級は、確認できていません。",
+      "ワイヤレス充電の記載は、確認できていません。",
+      "ケース併用の再生時間は、国内の報道では最大38時間、公式の仕様表では36時間です。"
+    ],
+    "sources": [
+      {
+        "label": "Sennheiser公式の仕様表",
+        "url": "https://support.sennheiser-hearing.com/hc/en-jp/articles/37865818325661-ACCENTUM-Clip-Specifications",
+        "note": "重さ、防水、再生時間、接続、ドライバー、マイク"
+      },
+      {
+        "label": "PHILE WEB(2026年6月18日)",
+        "url": "https://www.phileweb.com/news/d-av/202606/18/65355.html",
+        "note": "日本の発売時期、価格の目安"
+      },
+      {
+        "label": "Sennheiser公式の製品ページ(オーストラリア、英語)",
+        "url": "https://au.sennheiser-hearing.com/products/accentum-clip",
+        "note": "2台同時接続(海外の公式)"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    "https://store.shopping.yahoo.co.jp/ksdenki/4260752334341.html",
+    "https://store.shopping.yahoo.co.jp/joshin/4260752334341-35-43896.html"
+  ],
+  "unconfirmed": [
+    "日本の公式ページの価格。",
+    "販売ページの価格・在庫。"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "hacray-cuffair",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "HACRAY CuffAir",
+  "maker": "HACRAY",
+  "amazonSearch": "HACRAY CuffAir",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 7,
+      "verified": true
+    },
+    "weight": {
+      "value": "確認中",
+      "verified": false
+    },
+    "waterproof": {
+      "value": "IPX4",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 4890,
+    "note": "税込(PHILE WEB、e☆イヤホン)"
+  },
+  "specSource": {
+    "label": "PHILE WEB(2026年4月28日)",
+    "url": "https://www.phileweb.com/news/d-av/202604/28/65040.html",
+    "checkedAt": "2026-12-13"
+  },
+  "detail": {
+    "checkedAt": "2026-12-13",
+    "summary": "HACRAY CuffAirは、耳に挟んで使う、5,000円を切るイヤーカフ型の完全ワイヤレスイヤホンです。2026年4月に発表されました。",
+    "features": [
+      "防水はIPX4です(イヤホン本体)。",
+      "再生時間は、音量50%で、イヤホン単体約7時間、ケース併用で最大約24時間です。",
+      "Bluetooth 6.0で、コーデックはAACとSBCです。",
+      "2台の機器に同時接続できます。",
+      "ドライバーは11mmです。",
+      "操作は、タッチではなく物理ボタンです。",
+      "充電はUSB Type-Cで、充電時間はイヤホン約2.5時間、ケース約2時間です。"
+    ],
+    "forWhom": [
+      "価格を抑えて、ボタンで操作するイヤーカフ型を探している人。"
+    ],
+    "cautions": [
+      "充電ケースは防滴に対応していません。",
+      "片耳の重さは、確認できていません。",
+      "通話用マイクの仕様は、確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "PHILE WEB(2026年4月28日)",
+        "url": "https://www.phileweb.com/news/d-av/202604/28/65040.html",
+        "note": "価格、再生時間、接続、防水、充電端子"
+      },
+      {
+        "label": "e☆イヤホン(商品ページ)",
+        "url": "https://www.e-earphone.jp/products/730019",
+        "note": "価格、ケースは防滴非対応"
+      }
+    ]
+  },
+  "salesPageCandidates": [
+    "https://www.e-earphone.jp/products/730019"
+  ],
+  "unconfirmed": [
+    "メーカー公式ページ(開けなかった)。",
+    "片耳の重さ。",
+    "Yahoo!の公式・大手ストアのページ(検索で見つからなかった)。",
+    "販売ページの価格・在庫。"
+  ]
+}
