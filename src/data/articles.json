@@ -79,7 +79,7 @@
   "title": "オープンイヤーの選び方5つ",
   "theme": "選び方・基本",
   "products": [
-   "soundcore-c50i",
+   "shokz-openfit-2-plus",
    "shokz-opendots-2",
    "shokz-openfit-pro"
   ],
@@ -364,6 +364,13 @@
  {
   "path": "/earphone-lost-one/",
   "title": "片耳をなくした・壊れたとき",
+  "theme": "使い方・困ったとき",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/giteki-earphone/",
+  "title": "イヤホンの技適マークの確認",
   "theme": "使い方・困ったとき",
   "products": [],
   "mentioned": false

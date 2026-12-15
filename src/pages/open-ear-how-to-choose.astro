@@ -16,7 +16,9 @@ const heaviest = prods.filter((p) => val(p, 'weight') === maxOf('weight'));
 const weighed = nums(prods, 'weight').length;
 const hook = prods.filter((p) => val(p, 'shape') === '耳かけ型');
 const cuff = prods.filter((p) => val(p, 'shape') === 'イヤーカフ型');
-const grades = ['IP57', 'IP55', 'IP54', 'IPX4'];
+const grades = ['IP57', 'IP55', 'IP54', 'IPX5', 'IPX4'];
+const noGrade = prods.filter((p) => val(p, 'waterproof') === '確認中');
+const noWeight = prods.filter((p) => typeof val(p, 'weight') !== 'number');
 const byGrade = grades.map((g) => ({ g, list: prods.filter((p) => val(p, 'waterproof') === g) }));
 const under20k = prods.filter((p) => p.listPrice.amount < 20000);
 const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof val(p, 'weight') === 'number' ? `${val(p, 'weight')}g` : '確認中');
@@ -24,7 +26,7 @@ const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof v
 <Base noFooterBanner title="オープンイヤーイヤホンの選び方5つ|形・重さ・防水・電池・通話" description={`耳をふさがないオープンイヤーイヤホンを選ぶときに確認したい5つの点を整理します。形、重さ、防水等級、連続再生時間、通話マイクを、${prods.length}機種の確認済みの情報で比べます。`}>
   <Hero slot="hero" compact eyebrow="OPEN-EAR" title="オープンイヤーイヤホンの選び方5つ" lead="形・重さ・防水・電池・通話の順に、確認済みの情報で絞り込みます。" />
 
-  <p class="meta">更新日 2026-12-10 / 約6分で読めます</p>
+  <p class="meta">更新日 2026-12-15 / 約6分で読めます</p>
   <p class="note">この記事の要点:確認したいのは、「形」「重さ」「防水等級」「連続再生時間」「通話マイク」の5つです。全部を満たす機種を探すより、自分が譲れない点を1〜2個決めて絞り込むと、選びやすくなります(運営者の見立て)。</p>
 
   <nav class="toc" aria-label="目次">
@@ -48,7 +50,7 @@ const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof v
   <p>耳への合い方には個人差があり、数値では分かりません。店頭で試せる場合は、試すのが確実です。</p>
 
   <h2 class="band" id="weight">2. 重さ</h2>
-  <p>片耳の重さを公式の表記などで確認できた{weighed}機種では、最も軽いのが{names(lightest)}({minOf('weight')}g)、最も重いのが{names(heaviest)}({maxOf('weight')}g)です。Boseの2機種は、日本の公式表記が「0.01kg」(丸め)のため、比較から外しています。</p>
+  <p>片耳の重さを公式の表記などで確認できた{weighed}機種では、最も軽いのが{names(lightest)}({minOf('weight')}g)、最も重いのが{names(heaviest)}({maxOf('weight')}g)です。{names(noWeight)}は、比較から外しています(Boseは日本の公式表記が「0.01kg」の丸めた値、ほかは数値を確認できていないためです)。</p>
 
   <h2 class="band" id="water">3. 防水等級</h2>
   <p>汗や雨の中で使うなら、確認しておきたい点です。「IP」のあとの2つの数字は、1つ目が防塵、2つ目が防水を表し、「X」は表示なしを意味します。</p>
@@ -62,6 +64,7 @@ const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof v
       </tbody>
     </table>
   </div>
+  {noGrade.length > 0 && <p>{names(noGrade)}の防水等級は、確認できていません。</p>}
   <p>表の等級は、イヤホン本体の値です。充電ケースは、防水ではない製品や、本体より低い等級の製品があります。たとえば、Soundcore C50i、Shokz OpenDots Air、Shokz OpenFit 2+のケースは、防水ではないと案内されています。Shokz OpenFit Air 2とOpenDots 2のケースは、IP54とされています。Soundcore AeroClipは、現在のAnker公式ページではIP55ですが、2025年4月の発売時の報道ではIPX4とされていました。</p>
 
   <h2 class="band" id="battery">4. 連続再生時間</h2>
@@ -76,11 +79,11 @@ const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof v
   <p>大事な会議に使う場合は、購入前に返品の条件を確認し、手元の環境で聞こえ方を確かめると安心です(運営者の見立て)。</p>
 
   <h2 class="band" id="table">{prods.length}機種の一覧</h2>
-  <p>定価の安い順です。出典は<a href="/open-ear/">一覧ページ</a>に記載しています。</p>
+  <p>価格の目安の安い順です。価格は、メーカーの公式価格のほか、発売時の報道や販売店の表示価格を含みます。確認した条件は機種ごとに違うため、出典は<a href="/open-ear/">一覧ページ</a>と各機種のページで確認してください。</p>
   <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="オープンイヤーの比較表(縦横にスクロールできます)">
     <table class="diff">
       <thead>
-        <tr><th scope="col">製品</th><th scope="col">定価</th><th scope="col">形</th><th scope="col">片耳の重さ</th><th scope="col">防水</th><th scope="col">連続再生</th></tr>
+        <tr><th scope="col">製品</th><th scope="col">価格の目安</th><th scope="col">形</th><th scope="col">片耳の重さ</th><th scope="col">防水</th><th scope="col">連続再生</th></tr>
       </thead>
       <tbody>
         {prods.map((p) => (
@@ -93,7 +96,7 @@ const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof v
   <h2 class="band" id="flow">迷ったときの絞り込み方</h2>
   <p>ここは、運営者の見立てです。</p>
   <ol>
-    <li><strong>予算を決める。</strong>定価2万円未満は{under20k.length}機種です({names(under20k)})。</li>
+    <li><strong>予算を決める。</strong>価格の目安が2万円未満なのは{under20k.length}機種です({names(under20k)})。</li>
     <li><strong>使う場面から、譲れない点を選ぶ。</strong>屋外の運動なら防水、長時間の作業なら連続再生、会議が多いなら通話マイクと、2台接続(マルチポイント)を先に確認します。</li>
     <li><strong>残った候補を、形と重さで比べる。</strong>耳に合うかは個人差があるため、最後は試着や返品条件で確かめます。</li>
   </ol>
@@ -106,7 +109,7 @@ const wcell = (p) => (p.specs.weight.display ? p.specs.weight.display : typeof v
     <li>聞こえに不安がある場合は、自己判断せず、医師に相談してください。この記事は、聞こえに関する医療的な助言ではありません。</li>
   </ul>
 
-  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <h2 class="band" id="sources">出典(確認日 2026-12-10。機種の追加分は各機種のページに記載)</h2>
   <ul class="sources">
     <li><a href="/open-ear/">このサイトの一覧(オープンイヤーイヤホン)</a>:各機種の定価・形・重さ・連続再生・防水。出典は、一覧ページの出典欄を参照</li>
     <li><a href="https://www.shimamura.co.jp/update/?p=5679" target="_blank" rel="noopener nofollow">島村楽器:IPコード(保護等級)とは</a>:IPコードの読み方</li>
