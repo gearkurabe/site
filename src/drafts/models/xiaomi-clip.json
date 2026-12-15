@@ -1,0 +1,71 @@
+{
+  "id": "xiaomi-clip",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "Xiaomi Clip",
+  "maker": "Xiaomi",
+  "amazonSearch": "Xiaomi Clip",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 9,
+      "verified": true
+    },
+    "weight": {
+      "value": 5.5,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IP57",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 19800,
+    "note": "発売時の直販価格(AV Watch、2026-11-18)。公式の価格表示は未確認"
+  },
+  "specSource": {
+    "label": "Xiaomi日本公式(保存コピー、2026-11-28取得)",
+    "url": "https://www.mi.com/jp/product/xiaomi-clip/",
+    "checkedAt": "2026-12-13"
+  },
+  "detail": {
+    "checkedAt": "2026-12-13",
+    "summary": "Xiaomi Clipは、耳に挟んで使うイヤーカフ型のオープンイヤーイヤホンです。2026年11月27日に発売されました。",
+    "features": [
+      "片耳の重さは5.5gです。",
+      "連続再生は、イヤホン単体で最大9時間、ケース併用で最大38時間です(AAC接続・音量50%などの試験条件)。",
+      "防水・防塵は、イヤホンがIP57です(ケースは対象外)。",
+      "LHDC 5.0に対応します。",
+      "2台の機器に同時接続できます。"
+    ],
+    "forWhom": [],
+    "cautions": [
+      "IP57でも、入浴や水泳には使えません。",
+      "48kHzのLHDC 5.0は、現時点ではAndroid 17以降が必要との注記があります。"
+    ],
+    "sources": [
+      {
+        "label": "Xiaomi日本公式",
+        "url": "https://www.mi.com/jp/product/xiaomi-clip/",
+        "note": "重さ、再生時間、防水、コーデック、接続"
+      },
+      {
+        "label": "AV Watch(2026年11月18日)",
+        "url": "https://av.watch.impress.co.jp/docs/news/2157389.html",
+        "note": "発売日、価格"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "公式の価格。",
+    "Bluetoothのバージョン(AV Watchでは5.4)。",
+    "Yahoo!ショッピングの公式・大手ストアのページ(2026-12-15の検索では見つからず)。",
+    "2026-12-15の実行では公式ページを開けず、内容は research-log.md の12/13の確認分。公開前に開き直す。"
+  ]
+}

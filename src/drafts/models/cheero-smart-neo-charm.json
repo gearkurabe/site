@@ -1,0 +1,69 @@
+{
+  "id": "cheero-smart-neo-charm",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "cheero Smart Neo Charm CHE-646-R",
+  "maker": "cheero",
+  "amazonSearch": "cheero CHE-646-R",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 6,
+      "verified": true
+    },
+    "weight": {
+      "value": 4.6,
+      "verified": true
+    },
+    "waterproof": {
+      "value": "IPX5",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 3980,
+    "note": "通常価格(税込・送料込み、cheeroのプレスリリース 2026-12-03)。公式ページの表示は未確認"
+  },
+  "specSource": {
+    "label": "cheero公式(保存コピー、2026-12-13取得)",
+    "url": "https://cheero.shop/products/che-646-r",
+    "checkedAt": "2026-12-13"
+  },
+  "detail": {
+    "checkedAt": "2026-12-13",
+    "summary": "cheero Smart Neo Charm CHE-646-Rは、イヤーカフ型のオープンイヤーイヤホンです。2026年12月10日に発売されました。",
+    "features": [
+      "片耳の重さは約4.6gです。",
+      "連続再生は、イヤホン単体で最大約6時間、ケース併用で約24時間です。",
+      "防水は、イヤホンがIPX5です(ケースは非防水)。",
+      "Bluetooth 5.4、コーデックはSBCとAACです。"
+    ],
+    "forWhom": [],
+    "cautions": [
+      "充電ケースは防水ではありません。"
+    ],
+    "sources": [
+      {
+        "label": "cheero公式",
+        "url": "https://cheero.shop/products/che-646-r",
+        "note": "重さ、再生時間、防水、接続"
+      },
+      {
+        "label": "@Press(2026年12月3日)",
+        "url": "https://www.atpress.ne.jp/news/9028528",
+        "note": "発売日、価格"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "現在の価格と在庫(12/13の公式ページは売り切れ表示)。",
+    "マルチポイント。",
+    "Yahoo!ショッピングの公式・大手ストアのページ(2026-12-15の検索では見つからず)。",
+    "2026-12-15の実行では公式ページを開けず、内容は research-log.md の12/13の確認分。公開前に開き直す。"
+  ]
+}

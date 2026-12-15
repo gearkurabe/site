@@ -1,0 +1,70 @@
+{
+  "id": "aviot-te-c1",
+  "status": "下書き(未公開)",
+  "genre": "open-ear",
+  "art": "open-ear",
+  "name": "AVIOT TE-C1",
+  "maker": "AVIOT",
+  "amazonSearch": "AVIOT TE-C1",
+  "specs": {
+    "shape": {
+      "value": "イヤーカフ型",
+      "verified": true
+    },
+    "battery": {
+      "value": 8,
+      "verified": true
+    },
+    "weight": {
+      "value": "確認中",
+      "verified": false
+    },
+    "waterproof": {
+      "value": "IPX4",
+      "verified": true
+    }
+  },
+  "listPrice": {
+    "amount": 9900,
+    "note": "税込(AVIOT公式)"
+  },
+  "specSource": {
+    "label": "AVIOT公式",
+    "url": "https://aviot.jp/product/te-c1/",
+    "checkedAt": "2026-12-13"
+  },
+  "detail": {
+    "checkedAt": "2026-12-13",
+    "summary": "AVIOT TE-C1は、AVIOT初のイヤーカフ型イヤホンです。ブラックは2026年12月25日、ペールグレージュは2027年1月14日に発売予定です。",
+    "features": [
+      "連続再生は、イヤホン単体で最大約8時間、ケース併用で最大約44時間です。",
+      "防水は、イヤホンがIPX4相当です。",
+      "Bluetooth 6.0、コーデックはAAC・SBC・LDACです。",
+      "2台の機器に同時接続できます。"
+    ],
+    "forWhom": [],
+    "cautions": [
+      "片耳の重さは確認できていません。"
+    ],
+    "sources": [
+      {
+        "label": "AVIOT公式",
+        "url": "https://aviot.jp/product/te-c1/",
+        "note": "価格、再生時間、防水、接続"
+      },
+      {
+        "label": "PHILE WEB(2026年12月11日)",
+        "url": "https://www.phileweb.com/news/d-av/202612/11/66591.html",
+        "note": "発売日"
+      }
+    ]
+  },
+  "salesPageCandidates": [],
+  "unconfirmed": [
+    "片耳の重さ。",
+    "発売(ブラックは12/25)後の在庫。",
+    "ピエール中野監修の TE-C1-PNK(14,850円、2027-01-14)は別モデル。仕様は未確認。",
+    "Yahoo!ショッピングの公式・大手ストアのページ(2026-12-15の検索では見つからず)。",
+    "2026-12-15の実行では公式ページを開けず、内容は research-log.md の12/13の確認分。公開前に開き直す。"
+  ]
+}
