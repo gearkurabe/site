@@ -124,3 +124,11 @@
 - 内部リンク: /care/ → 両記事、/open-ear/ と /open-ear-demerits/ → /ear-volume/。
 - sitemap: 2件を追加(lastmod 2026-12-14)。浅いcloneで sitemap_lastmod.py を回すと、git履歴が足りず他のページの日付が変わるため、今回は2行だけ手で足した。
 - 次の公開候補: open-ear-how-to-choose(22機種に合わせて手書きの文を見直してから)、try-before-buy。
+
+## 12/15 の定期実行
+- 公開: giteki-earphone(/giteki-earphone/)、open-ear-how-to-choose(/open-ear-how-to-choose/、22機種に対応)。コミット dbdf230。Cloudflare Pagesのビルド成功。公開ページの表示は未確認(この環境からサイトに接続できない)。
+- how-to-choose の充電ケース防水・IPコードの出典は、開き直せなかった(許可待ち)。ケース防水と再生条件は、公開中の機種ページのデータと一致することを確認。
+- 機種データの下書き3件を追加: xiaomi-clip、aviot-te-c1、cheero-smart-neo-charm。内容は research-log 12/13 の確認分。Yahoo!の公式・大手ページは未確認。
+- Audibleの再生速度ヘルプ(https://www.audible.co.jp/help/article/set-narration-speed )は、本文が取得できなかった。/nagara-listening/ は「確認できなかった」のまま。聴く読書の拡充は、公式ページを読める手段(ブラウザ)が必要。
+- 次の公開候補: try-before-buy、earphone-lost-one。
+- scripts/check-links.mjs は外部リンクを確認するので、この環境では終わらない。
