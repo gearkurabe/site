@@ -132,3 +132,21 @@
 - Audibleの再生速度ヘルプ(https://www.audible.co.jp/help/article/set-narration-speed )は、本文が取得できなかった。/nagara-listening/ は「確認できなかった」のまま。聴く読書の拡充は、公式ページを読める手段(ブラウザ)が必要。
 - 次の公開候補: try-before-buy、earphone-lost-one。
 - scripts/check-links.mjs は外部リンクを確認するので、この環境では終わらない。
+
+## 12/16 の定期実行
+- 公開: audible-plan(/audible-plan/、聴く読書)、neck-speaker-tv(/neck-speaker-tv/、ネックスピーカーの1本目。広告リンクなし)。出典はどちらもメーカー・サービスの公式ページ(12/16確認)。内部リンク: /audible/・/nagara-listening/ → audible-plan、/products/・/online-meeting/ → neck-speaker-tv。
+- Audibleの退会後の扱いは、調査ログ(12/16)の確認内容。スタンダード880円の税込表記は確認できていない。
+- AN-SX8の本体重量は、仕様表の約260gと「使いやすさ」ページの約92gが食い違う(記事に注記)。
+- 公式ページは、先にWeb検索でURLを出してから取得すると開ける(直接指定は許可待ちで失敗)。
+- sitemap: 浅いcloneのため、2行を手で追加(sitemap_lastmod.py は未実行)。
+- 次の公開候補: try-before-buy、earphone-lost-one。
+
+### 検索タイトルの変更(12/16。効果は12/22ごろ以降のCSVで比べる)
+理由: 表示回数が多いのにクリック率が低いページを、実際の検索語(search-console-log 12/15)に合わせた。本文の事実は変えていないので、更新日は据え置き。
+| ページ | 変更前 | 変更後 |
+|---|---|---|
+| /connection-trouble/(表示131・クリック1) | 骨伝導イヤホンがつながらないとき\|ペアリングとリセットの確認手順 | 骨伝導イヤホンがペアリングできない・つながらないとき\|Shokz公式の手順とリセット |
+| /bone-conduction/shokz-openmove/(表示99・クリック2) | Shokz OpenMoveのスペックと特徴 | Shokz OpenMoveのスペック\|価格・重さ29g・防水IP55・再生6時間 |
+| /demerits/(表示50・クリック1) | 骨伝導イヤホンのデメリット6つと、向かない人\|買う前に知っておきたいこと | 骨伝導イヤホンのデメリット6つ\|音漏れ・低音・聞こえにくさと向かない人 |
+
+説明文も3ページとも変更。OpenMoveは details.json の seoTitle / seoDescription(未指定の機種は従来のまま)。価格や仕様を直すときは、この2つも直す。

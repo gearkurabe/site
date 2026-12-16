@@ -38,7 +38,7 @@ const cell = (x, s) => {
   return v && v.verified === true ? `${v.value}${s.unit}` : '確認中';
 };
 ---
-<Base title={`${p.name}のスペックと特徴`} description={`${p.name}の確認済みスペック、特徴、気をつけたい点をまとめます。${p.tagline}`}>
+<Base title={d.seoTitle || `${p.name}のスペックと特徴`} description={d.seoDescription || `${p.name}の確認済みスペック、特徴、気をつけたい点をまとめます。${p.tagline}`}>
   <Hero slot="hero" compact eyebrow={p.maker} title={p.name} lead={p.tagline} />
 
   <p class="meta"><a href={`/${genre}/`}>{g.headline}</a> &gt; {p.name}</p>

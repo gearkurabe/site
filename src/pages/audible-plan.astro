@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+const AUDIBLE = 'https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790391&pid=892764121';
+const PIXEL = 'https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892764121';
+const DISCLOSURE = '私は Audible アフィリエイト・プログラムの参加者として、適格販売により収益を得ています。';
+---
+<Base noFooterBanner title="Audibleのプレミアムとスタンダードの違い|料金・聴ける本・退会後" description="Audible(オーディブル)のプレミアムプラン(月額1,500円)とスタンダードプラン(月額880円)の違いを、公式ページをもとに整理します。聴ける範囲、無料体験、退会後に聴ける本を2026年12月16日に確認しました。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="Audibleのプレミアムとスタンダードの違い" lead="申し込む前に知りたい、料金・聴ける範囲・退会後の扱いを整理します。" />
+
+  <p class="meta">更新日 2026-12-16 / 約3分で読めます</p>
+  <p class="note">このページには広告(アフィリエイトリンク)が含まれます。{DISCLOSURE}</p>
+  <p class="note">この記事の要点:大きな違いは聴き方です。<strong>プレミアムは対象作品が聴き放題、スタンダードは毎月1冊を選ぶ</strong>形です。料金や内容は変わることがあるため、申し込む前に公式ページで確認してください。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#table">2つのプランの比較</a></li>
+      <li><a href="#cancel">退会すると聴けなくなる本</a></li>
+      <li><a href="#which">どちらを選ぶか</a></li>
+      <li><a href="#unconfirmed">確認していないこと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="table">2つのプランの比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">プレミアム</th><th scope="col">スタンダード</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">月額</th><td>1,500円(税込)</td><td>880円(公式ページの表示。税込の表記は確認できていません)</td></tr>
+        <tr><th scope="row">聴き方</th><td>対象の作品とポッドキャストが聴き放題</td><td>毎月、すべての作品から1冊を選ぶ</td></tr>
+        <tr><th scope="row">選ばなかった月</th><td>—</td><td>翌月に持ち越せない</td></tr>
+        <tr><th scope="row">単品購入の割引・会員限定セール</th><td>利用できる</td><td>対象外(プレミアム会員のみと案内)</td></tr>
+        <tr><th scope="row">無料体験</th><td>30日間</td><td>30日間</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>無料体験は、新規の対象となる人だけが使えます。期間が終わると、月額料金で自動的に更新されます。料金がかかる前にやめたい場合は、終了日を控えておくと安心です。</p>
+  <p class="meta">時期によって、期間限定のキャンペーンが表示されることがあります。条件と期限は公式ページで確認してください。</p>
+
+  <h2 class="band" id="cancel">退会すると聴けなくなる本</h2>
+  <ul>
+    <li><strong>単品で購入した作品:</strong>退会後も聴けます。</li>
+    <li><strong>聴き放題の作品:</strong>退会すると聴けなくなります。</li>
+    <li><strong>スタンダードで選んだ作品:</strong>退会すると聴けなくなります。</li>
+  </ul>
+  <p>公式ページでは、聴けなくなった作品も、再入会するとまた利用できると案内されています。手元に残したい本は、単品購入を選ぶ方法があります。</p>
+
+  <h2 class="band" id="which">どちらを選ぶか</h2>
+  <p>ここは、運営者の見立てです。実際に使った感想ではありません。</p>
+  <ul>
+    <li><strong>月に1冊くらいで足りる人:</strong>スタンダードから考えると、月の支払いを抑えられます。</li>
+    <li><strong>何冊も聴きたい人、気になる本をつまみ聴きしたい人:</strong>聴き放題のプレミアムが向いています。</li>
+    <li><strong>聴きたい本が決まっている人:</strong>申し込む前に、その本が聴き放題の対象かを確認してください。対象でない本は、単品購入などになります。</li>
+  </ul>
+  <p><a class="btn" href={AUDIBLE} rel="nofollow sponsored noopener" target="_blank">Audibleの公式ページを見る</a><img src={PIXEL} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></p>
+  <p class="meta">{DISCLOSURE}</p>
+  <p>耳をふさがずに聴きたい人は、<a href="/audible/">骨伝導イヤホンで「聴く読書」</a>と<a href="/nagara-listening/">ながら聴きで本を楽しむコツ</a>もあわせて読んでください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認していないこと</h2>
+  <ul>
+    <li>個別の本が、どのプランでいくらになるか。</li>
+    <li>プランを切り替えたとき、いつから反映されるか。切り替えは、対象の会員であればAudibleのサイトからできると案内されています。</li>
+    <li>スタンダードプランがいつ始まったか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-16)</h2>
+  <ul class="sources">
+    <li><a href="https://www.audible.co.jp/ep/audible" target="_blank" rel="noopener nofollow">Audible公式ページ</a>:料金、聴ける範囲、無料体験、退会後の扱い</li>
+    <li><a href="https://www.audible.co.jp/help/article/switch-plans" target="_blank" rel="noopener nofollow">Audibleヘルプ:会員プランを切り替える</a>:切り替えの案内</li>
+  </ul>
+</Base>
