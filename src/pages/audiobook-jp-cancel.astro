@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="audiobook.jpの解約方法|Web決済は解約した時点で聴けなくなる" description="audiobook.jpの聴き放題プランの解約を、支払い方法ごとに公式ヘルプをもとに整理します。Webで解約すると期間が残っていても聴けなくなる点、退会やアプリ削除では止まらない場合、解約できたかの確認方法を紹介します。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="audiobook.jpの解約方法と注意点" lead="支払い方法で、手順と解約後の扱いが変わります。" />
+
+  <p class="meta">更新日 2026-12-17 / 約4分で読めます</p>
+  <p class="note">この記事の要点:Webサイトで支払っている場合、公式ヘルプは<strong>解約の操作をすると、購読期間中でも聴き放題の作品を再生・ダウンロードできなくなる</strong>と案内しています。解約する日は、聴き終えたい本を確認してから決めてください。購入済みのオーディオブックは、解約後も利用できると案内されています。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#route">まず支払い方法を確かめる</a></li>
+      <li><a href="#web">Web決済の場合</a></li>
+      <li><a href="#store">App Store・Google Play決済の場合</a></li>
+      <li><a href="#check">解約できたかの確認</a></li>
+      <li><a href="#after">解約後に使えるもの</a></li>
+      <li><a href="#unconfirmed">確認できていないこと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="route">まず支払い方法を確かめる</h2>
+  <p>アプリの「その他」タブから「聴き放題プラン」を開き、「聴き放題プランの解約」に進むと、画面下のボタンの表示で見分けられます。</p>
+  <ul>
+    <li><strong>「確認ページに進む」:</strong>Web決済です。</li>
+    <li><strong>「解約に進む」:</strong>アプリ内課金です。iOSまたはAndroidの定期購入の画面に移動して解約します。</li>
+  </ul>
+  <p>IIJmioのオプションサービスで利用している場合は、解約方法が別に案内されています。</p>
+
+  <h2 class="band" id="web">Web決済の場合</h2>
+  <ol>
+    <li>audiobook.jpのアカウントページで「聴き放題」を開きます。アプリからは「その他」タブの「聴き放題プラン」を開きます。</li>
+    <li>解約時の注意事項を確認して、解約ページに進みます。</li>
+    <li>アンケートに答えて、「解約する」を押し、確認の画面で「OK」を押します。</li>
+    <li>解約が完了したという表示が出れば終わりです。</li>
+  </ol>
+  <p class="meta">画面の名前や順番は変わることがあります。表示に従ってください。</p>
+  <p><strong>年払いの人は特に注意してください。</strong>公式ヘルプは、1月1日〜12月31日が購読期間の年割プランを10月1日に解約すると、残りの10月1日〜12月31日は聴き放題を使えない、という例を挙げています。返金についての記載は、確認したページにはありません。</p>
+  <p>解約を申し込んだあとに取り消すと、聴き放題を利用できるとも案内されています。</p>
+
+  <h2 class="band" id="store">App Store・Google Play決済の場合</h2>
+  <p>公式ヘルプは、この2つの決済では<strong>audiobook.jpを退会しても課金は続く</strong>と案内しています。アプリを削除しても解約になりません。ストア側で解約してください。</p>
+  <h3>App Store(iPhone・iPad)</h3>
+  <ol>
+    <li>「設定」を開き、アカウント名を押します。</li>
+    <li>「サブスクリプション」から「オーディオブック」を選びます。</li>
+    <li>「サブスクリプションをキャンセルする」を押し、確認します。</li>
+  </ol>
+  <h3>Google Play(Android)</h3>
+  <ol>
+    <li>Google Playストアを開き、右上のアイコンを押します。</li>
+    <li>「お支払いと定期購入」の「定期購入」で「オーディオブック(audiobook.jp)」を選びます。</li>
+    <li>「解約」を押し、理由を選んで定期購入を解約します。</li>
+  </ol>
+  <p>どちらも、操作の直後は「解約待ち」の状態で、実際の解約は画面に表示される日に行われると案内されています。audiobook.jpの側から強制的に解約することはできないため、ストアの手続きが必要です。</p>
+
+  <h2 class="band" id="check">解約できたかの確認</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">支払い方法</th><th scope="col">確認する表示</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">App Store</th><td>サブスクリプション画面から「サブスクリプションをキャンセルする」が消え、終了予定の日が表示される。アプリ上の表示は「登録中」のままでも、解約はできていると案内されています</td></tr>
+        <tr><th scope="row">Google Play</th><td>定期購入の画面に「○年○月○日に解約されます」と表示される。アプリでは「購読解除申し込み中」と表示されます</td></tr>
+        <tr><th scope="row">Web決済</th><td>解約完了の表示。あとから確認する方法は、案内が画像のみのため、この記事では確認できていません</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="after">解約後に使えるもの</h2>
+  <ul>
+    <li><strong>購入済みのオーディオブック:</strong>聴き放題プランを解約した後も利用できると案内されています。</li>
+    <li><strong>聴き放題の作品(Web決済):</strong>解約の操作をした時点から、再生もダウンロードもできなくなります。</li>
+  </ul>
+  <p>プランの料金や無料体験の条件は<a href="/audiobook-jp-plan/">audiobook.jpの聴き放題と月額会員の違い</a>に、別のサービスとの比較は<a href="/audible-vs-audiobook-jp/">Audibleとaudiobook.jpの違い</a>にまとめています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>App Store・Google Play決済で、解約の日まで聴き放題を使い続けられるか。解約の日が表示されることは案内されていますが、それまでの利用について明記した文は確認できていません。</li>
+    <li>月額会員プランの解約と、ポイントの扱い。この記事は聴き放題プランだけを扱います。</li>
+    <li>アカウントの退会の手順。</li>
+    <li>実際の操作画面(運営者は解約の操作を試していません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(audiobook.jp公式ヘルプ)</h2>
+  <p class="meta">2026年12月17日に取得しました。取得できたのは、2026年9月下旬〜10月時点の保存された内容です。手続きの前に、最新のページを確認してください。</p>
+  <ul class="sources">
+    <li><a href="https://otobankhelp.zendesk.com/hc/ja/articles/360008648314" target="_blank" rel="noopener nofollow">聴き放題プランの解約方法</a>:決済方法の見分け方、購入済みの本の扱い</li>
+    <li><a href="https://otobankhelp.zendesk.com/hc/ja/articles/360013437874" target="_blank" rel="noopener nofollow">聴き放題プランの解約(Webサイトで登録している方)</a></li>
+    <li><a href="https://otobankhelp.zendesk.com/hc/ja/articles/360008647634" target="_blank" rel="noopener nofollow">聴き放題プランの解約(App Store決済で登録している方)</a></li>
+    <li><a href="https://otobankhelp.zendesk.com/hc/ja/articles/360019064734" target="_blank" rel="noopener nofollow">聴き放題プランの解約(Google Play決済で登録している方)</a></li>
+    <li><a href="https://otobankhelp.zendesk.com/hc/ja/articles/45481561244953" target="_blank" rel="noopener nofollow">解約ができているかを確認する方法</a></li>
+  </ul>
+</Base>

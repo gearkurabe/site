@@ -445,5 +445,19 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/audiobook-jp-cancel/",
+  "title": "audiobook.jpの解約方法",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-vs-open-ear/",
+  "title": "ネックスピーカーとオープンイヤーの違い",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
  }
 ]

@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import data from '../data/open-ear.json';
+
+// イヤホン側の数値は open-ear.json から計算する(確認できた数値だけ)
+const nums = (key) => data.products.map((p) => p.specs?.[key]?.value).filter((v) => typeof v === 'number');
+const weights = nums('weight');
+const battery = nums('battery');
+const count = data.products.length;
+---
+<Base noFooterBanner title="ネックスピーカーとオープンイヤーイヤホンの違い|重さ・再生時間・使う場面" description="首にかけるネックスピーカーと、耳をふさがないオープンイヤーイヤホンを、重さ・連続再生時間・テレビや会議での使い方・周りへの音で比べます。メーカー公式の仕様をもとに整理します。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーとオープンイヤー、どちらを選ぶ?" lead="どちらも耳をふさがず使えますが、得意な場面が違います。" />
+
+  <p class="meta">更新日 2026-12-17 / 約4分で読めます</p>
+  <p class="note">この記事の要点:<strong>家の中でテレビや会議の音を聞き、耳に何も着けたくないならネックスピーカー</strong>、<strong>外出や運動にも使い、周りへの音を小さくしたいならオープンイヤーイヤホン</strong>が向いています(運営者の見立て)。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#table">主な違い</a></li>
+      <li><a href="#models">ネックスピーカーの例</a></li>
+      <li><a href="#scene">場面ごとの選び方</a></li>
+      <li><a href="#unconfirmed">確認していないこと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="table">主な違い</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">ネックスピーカー(4機種)</th><th scope="col">オープンイヤーイヤホン({count}機種)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">着ける場所</th><td>首にかける</td><td>耳にかける、または挟む</td></tr>
+        <tr><th scope="row">重さ</th><td>本体で約88〜268g</td><td>片耳で約{Math.min(...weights)}〜{Math.max(...weights)}g</td></tr>
+        <tr><th scope="row">連続再生</th><td>約12〜20時間</td><td>約{Math.min(...battery)}〜{Math.max(...battery)}時間(本体のみ。充電ケースは含まない)</td></tr>
+        <tr><th scope="row">テレビ用の送信機</th><td>付属する機種がある</td><td>テレビ側のBluetoothなど、接続方法の確認が必要</td></tr>
+        <tr><th scope="row">音の出方</th><td>首元のスピーカーから出るので、周りの人にも聞こえる</td><td>耳の近くで鳴らす。耳をふさがないので、音漏れはある</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">数値は、当サイトが公式情報を確認した機種の範囲です。市販品すべての範囲ではありません。重さは、本体の形が違うため、単純な着け心地の比較にはなりません。連続再生時間は、各社の条件で測った値です。</p>
+
+  <h2 class="band" id="models">ネックスピーカーの例</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">重さ</th><th scope="col">連続再生</th><th scope="col">防水・防滴</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">シャープ AN-SS3</th><td>約88g</td><td>約16時間</td><td>生活防水(IPX4相当)</td></tr>
+        <tr><th scope="row">ソニー SRS-NB10</th><td>約113g</td><td>約20時間</td><td>防滴(IPX4)</td></tr>
+        <tr><th scope="row">シャープ AN-SX8</th><td>約260g(公式の別ページには約92gの記載もあり、食い違っています)</td><td>約16時間</td><td>確認できていません</td></tr>
+        <tr><th scope="row">ソニー HT-AN7</th><td>約268g</td><td>約12時間</td><td>防滴(IPX4)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>イヤホン側の機種は<a href="/open-ear/">オープンイヤーイヤホンの一覧</a>で、重さや防水を比べられます。</p>
+
+  <h2 class="band" id="scene">場面ごとの選び方</h2>
+  <p>ここは、運営者の見立てです。実際に使った感想ではありません。</p>
+  <h3>テレビを手元で聞く</h3>
+  <ul>
+    <li>耳に着けるのがわずらわしい人は、ネックスピーカーが向いています。家族がそばにいるなら、首元から鳴る音が気にならないかを考えてください。</li>
+    <li>つなぎ方は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、音の遅れは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>で確認できます。</li>
+  </ul>
+  <h3>在宅会議</h3>
+  <ul>
+    <li>相手の声を家族に聞かれたくないなら、イヤホンを選ぶほうが安心です。ネックスピーカーは相手の声が周りに聞こえます。</li>
+    <li>詳しくは<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカー</a>と<a href="/open-ear-calls/">オープンイヤーで通話・会議</a>を見てください。</li>
+  </ul>
+  <h3>通勤・運動</h3>
+  <ul>
+    <li>電車の中などでは、首元のスピーカーから音を鳴らすのは周りの迷惑になります。イヤホンを選んでください。</li>
+    <li>運動に使う機種の考え方は<a href="/open-ear-exercise/">運動で使うオープンイヤー</a>にまとめています。</li>
+  </ul>
+  <p>どちらを使う場合も、音量を上げすぎないでください(<a href="/ear-volume/">音量と耳への負担の目安</a>)。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認していないこと</h2>
+  <ul>
+    <li>音漏れの大きさの比較。測定した数値はありません。</li>
+    <li>聞こえ方や音質、長時間の着け心地(運営者は試していません)。</li>
+    <li>ここで挙げた以外の機種。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典</h2>
+  <p class="meta">ネックスピーカーの仕様は、2026年12月16日に各社の公式ページで確認しました。イヤホンの仕様の出典は、各機種ページに確認日つきで載せています。</p>
+  <ul class="sources">
+    <li><a href="https://jp.sharp/soundpartner/products/anss3/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 仕様</a>、<a href="https://jp.sharp/soundpartner/products/anss3/useful/" target="_blank" rel="noopener nofollow">使いやすさ</a></li>
+    <li><a href="https://jp.sharp/soundpartner/products/ansx8/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 仕様</a>、<a href="https://jp.sharp/soundpartner/products/ansx8/useful/" target="_blank" rel="noopener nofollow">使いやすさ</a></li>
+    <li><a href="https://www.sony.jp/active-speaker/products/SRS-NB10/spec.html" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 主な仕様</a>、<a href="https://www.sony.jp/products/catalog/SRS-NB10.pdf" target="_blank" rel="noopener nofollow">製品カタログ(2021年6月版)</a></li>
+    <li><a href="https://www.sony.jp/active-speaker/products/HT-AN7/spec/" target="_blank" rel="noopener nofollow">ソニー:HT-AN7 主な仕様</a></li>
+  </ul>
+</Base>

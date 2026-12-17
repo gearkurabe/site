@@ -178,3 +178,10 @@
 | /bone-conduction/shokz-opencomm2-uc/ | Shokz OpenComm2 UCのスペック\|ブームマイク・通話約16時間・約35g |
 | /bone-conduction/shokz-openswim-pro/ | Shokz OpenSwim Proのスペック\|防水IP68・32GB・水中はMP3モード |
 | /bone-conduction/suunto-sonic/ | SUUNTO SONICのスペック\|重さ約31g・防水IP55・再生10時間 |
+
+## 12/17 2回目の定期実行(19時台)
+- 公開: audiobook-jp-cancel(/audiobook-jp-cancel/、聴く読書)、neck-speaker-vs-open-ear(/neck-speaker-vs-open-ear/、ネックスピーカー)。この日の公開は計4本(上限)。
+- audiobook.jpの公式ヘルプ(otobankhelp.zendesk.com)は、検索に出たURLから開けた(保存内容は2026年10月ごろのもの)。購入済みの本は解約後も使える、Web決済は解約操作で聴き放題が止まる。audiobook-jp-plan と audible-vs-audiobook-jp の「確認できていない」を直し、更新日を12/17にした。
+- Audibleの公式ページは、この回も許可の応答なしで開けなかった。
+- 検索タイトルの変更は、この回はなし(12/15のデータで表示が多いページは対応済み。12/22のCSVで比べる)。
+- 次の公開候補: try-before-buy、earphone-lost-one。
