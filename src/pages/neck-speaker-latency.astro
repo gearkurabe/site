@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ネックスピーカーの音の遅れ(遅延)|テレビ・ゲームでのつなぎ方" description="ネックスピーカー(首にかけるスピーカー)で映像と音がずれるのが心配な人向けに、有線、送信機、Bluetooth直接接続の違いと、ソニー・シャープ・ビクターの機種で案内されている内容を整理します。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの音の遅れ(遅延)" lead="テレビやゲームで使う前に、つなぎ方ごとの違いを確認します。" />
+
+  <p class="meta">更新日 2026-12-17 / 約4分で読めます</p>
+  <p class="note">この記事の要点:今回確認した案内の中に、<strong>遅れの大きさを数値で示したものはありません</strong>。ゲームのようにタイミングが大事な使い方なら、有線でつなげる機種を候補に入れるのが分かりやすい方法です。無線の場合は、送信機と本体の組み合わせ、テレビとの相性で変わります。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#way">つなぎ方は3通り</a></li>
+      <li><a href="#models">機種ごとの案内</a></li>
+      <li><a href="#check">ずれが気になるときの確認</a></li>
+      <li><a href="#use">使い方別の考え方</a></li>
+      <li><a href="#unconfirmed">確認できていないこと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="way">つなぎ方は3通り</h2>
+  <ul>
+    <li><strong>有線:</strong>ケーブルでつなぎます。無線で送る工程がないぶん、遅れを抑えやすい方法です。ただし、対応する機種は限られます。</li>
+    <li><strong>専用の送信機:</strong>テレビなどに送信機をつなぎ、本体へ無線で飛ばします。テレビがBluetoothに対応していなくても使える場合があります。</li>
+    <li><strong>Bluetoothで直接:</strong>テレビやスマートフォンと本体をそのままつなぎます。手軽ですが、遅れ方は機器の組み合わせで変わります。</li>
+  </ul>
+  <p>音を圧縮して送る方式(コーデック)には、遅れを抑えることをうたう「aptX Low Latency」などがあります。こうした方式は、<strong>送る側と受ける側の両方が対応していないと使われません</strong>。本体の仕様だけでなく、送る側の対応も確認してください。</p>
+
+  <h2 class="band" id="models">機種ごとの案内</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">テレビなどとのつなぎ方</th><th scope="col">遅れについて確認できた記載</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">ソニー HT-AN7</th><td>有線、Bluetooth、別売の送信機WLA-NS7</td><td>付属の専用ケーブルと専用アダプターの有線接続で、低遅延でゲームを楽しめると案内。有線のときはマイクが使えない</td></tr>
+        <tr><th scope="row">ソニー SRS-NB10</th><td>Bluetooth</td><td>Bluetoothの特性上、映像などを送る側より、スピーカー側の再生がわずかに遅れると説明</td></tr>
+        <tr><th scope="row">シャープ AN-SS3</th><td>付属の送信機、Bluetooth</td><td>独自の通信方式で音の遅れが少ないと案内(数値の記載はない)</td></tr>
+        <tr><th scope="row">シャープ AN-SX8</th><td>付属の送信機、Bluetooth</td><td>遅れについての記載は確認できていない</td></tr>
+        <tr><th scope="row">ビクター SP-A7WT</th><td>付属の送信機、Bluetooth</td><td>発売時の報道で、aptX Low Latencyに対応し、映像と音のずれを抑えて楽しめると紹介。2019年発売の機種</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>SP-A7WTは、送信機の側がaptX Low Latencyに対応するかまでは、確認した記事の文章からは読み取れませんでした。発売が2019年なので、現在の販売状況もメーカーや店舗で確認してください。</p>
+  <p>重さや再生時間、防水の比較は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、マイクやミュートは<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>にまとめています。</p>
+
+  <h2 class="band" id="check">ずれが気になるときの確認</h2>
+  <p>ここは、運営者の見立てです。実際に試した結果ではありません。</p>
+  <ol>
+    <li><strong>いまのつなぎ方を確認する。</strong>送信機が付いている機種を、テレビのBluetoothに直接つないでいないかを確かめます。</li>
+    <li><strong>接続し直す。</strong>電源を入れ直し、ペアリングをやり直すと、状態が変わることがあります。</li>
+    <li><strong>テレビやゲーム機の音声設定を見る。</strong>音を出すタイミングを調整する項目がある機器もあります。説明書で確認してください。</li>
+    <li><strong>別の機器でも試す。</strong>特定のテレビやアプリだけでずれるのかを切り分けます。</li>
+  </ol>
+
+  <h2 class="band" id="use">使い方別の考え方</h2>
+  <p>ここも、運営者の見立てです。</p>
+  <ul>
+    <li><strong>ドラマや映画:</strong>口の動きと声のずれが気になりやすい場面です。返品の条件を確認してから買うと安心です。</li>
+    <li><strong>ゲーム:</strong>音に合わせて操作するゲームでは、有線接続ができる機種か、ゲーム機の出力にケーブルでつなぐイヤホンを検討してください。</li>
+    <li><strong>ニュースの聞き流しや音楽:</strong>画面を見ないなら、遅れはあまり問題になりません。</li>
+  </ul>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>各機種の遅れの数値。運営者は測っていません。</li>
+    <li>特定のテレビやゲーム機との組み合わせで使えるかどうか。</li>
+    <li>ここで挙げた以外の機種。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/active-speaker/products/HT-AN7/" target="_blank" rel="noopener nofollow">ソニー:HT-AN7 製品ページ</a>:有線接続の低遅延とマイクの制限(2026年12月16日確認)</li>
+    <li><a href="https://www.sony.jp/active-speaker/products/SRS-NB10/feature_4.html" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 Bluetooth接続</a>(2026年12月16日確認)</li>
+    <li><a href="https://jp.sharp/soundpartner/products/anss3/tv/" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 テレビ視聴の案内</a>、<a href="https://jp.sharp/soundpartner/products/ansx8/spec/" target="_blank" rel="noopener nofollow">AN-SX8 仕様</a>(2026年12月16日確認)</li>
+    <li><a href="https://av.watch.impress.co.jp/docs/news/1218783.html" target="_blank" rel="noopener nofollow">AV Watch:ビクター SP-A7WTの発売(2019年11月15日)</a>(2026年12月17日確認)</li>
+  </ul>
+</Base>

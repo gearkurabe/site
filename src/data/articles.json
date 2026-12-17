@@ -431,5 +431,19 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/audible-vs-audiobook-jp/",
+  "title": "Audibleとaudiobook.jpの違い",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-latency/",
+  "title": "ネックスピーカーの音の遅れ",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
  }
 ]

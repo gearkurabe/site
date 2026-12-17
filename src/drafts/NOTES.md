@@ -163,3 +163,18 @@
 |---|---|---|
 | /care/(表示28・クリック0) | 骨伝導イヤホンの手入れと保管\|汗・水濡れ・充電で気をつけること | 骨伝導イヤホンの手入れ方法\|汗の拭き方・水濡れ後の乾かし方と保管 |
 | /waterproof/(表示33・クリック1) | 骨伝導イヤホンの防水等級の見方\|IPX4・IPX5・IP67の違い | 骨伝導イヤホンの防水はIPX4で足りる?IPX5・IP67との違いと目安 |
+
+## 12/17 1回目の定期実行(13時台)
+- 公開: audible-vs-audiobook-jp(/audible-vs-audiobook-jp/、聴く読書。広告はAudibleのみ)、neck-speaker-latency(/neck-speaker-latency/、ネックスピーカーの音の遅れ)。**この日の公開は2本(残り2本)。**
+- /audible-plan/ に「Amazon Music Unlimitedの会員が聴く方法」の節を追加(2025-06-26の発表の報道。現在の条件は公式で未確認と明記)。更新日を12/17に。
+- この回は、公式ページ(Sharp・Sony・Audible・audiobook.jp)の取得が許可の応答なしで開けなかった。新記事の公式の事実は、12/16に確認して公開したページと、調査ログ(12/16・12/17)の値を使った(出典欄に確認日を記載)。報道(AV Watch・PHILE WEB・ケータイ Watch)は12/17に取得。
+- jbl-soundgear-clips.json の発売日を、報道の「2025年9月25日から順次発売」に直した。
+- 次の公開候補: try-before-buy、earphone-lost-one(どちらも下書き)。聴く読書とネックスピーカーの割合をそろえる。
+
+### 検索タイトルの変更(12/17。効果は1週間以上あとのCSVで比べる)
+理由: 骨伝導の機種ページで表示がある残り(opencomm2-uc 表示25・クリック1、検索語 openswim pro 5、suunto sonic 5)。型番のあとに、主な仕様を出す。本文の事実は変えていないので更新日は据え置き。変更前はいずれも「<機種名>のスペックと特徴」。
+| ページ | 変更後 |
+|---|---|
+| /bone-conduction/shokz-opencomm2-uc/ | Shokz OpenComm2 UCのスペック\|ブームマイク・通話約16時間・約35g |
+| /bone-conduction/shokz-openswim-pro/ | Shokz OpenSwim Proのスペック\|防水IP68・32GB・水中はMP3モード |
+| /bone-conduction/suunto-sonic/ | SUUNTO SONICのスペック\|重さ約31g・防水IP55・再生10時間 |
