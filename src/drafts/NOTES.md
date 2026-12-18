@@ -185,3 +185,11 @@
 - Audibleの公式ページは、この回も許可の応答なしで開けなかった。
 - 検索タイトルの変更は、この回はなし(12/15のデータで表示が多いページは対応済み。12/22のCSVで比べる)。
 - 次の公開候補: try-before-buy、earphone-lost-one。
+
+## 12/18 1回目の定期実行(13時台)
+- 公開: neck-speaker-discontinued(/neck-speaker-discontinued/、ネックスピーカー。公式の生産完了・売り切れ表示と、現行かの確かめ方)。/neck-speaker-tv/ から内部リンク。
+- 更新: /audible-plan/ に「プレミアム最初の3か月99円(12/23まで)」の節を追加(報道 PHILE WEB 12/11・ゴリミー 11/19で確認。Amazon・Audibleの公式は未確認と明記)。**12/24以降にこの節と目次の行を削除すること。**
+- 見送り: ネタO(ゲーム)は /neck-speaker-latency/ と重なる。ネタV(送信機)は /neck-speaker-tv/ と重なる。ネタW(IPX4)は /waterproof/ と重なる。
+- 調査ログの「/open-ear/ の表とカードの価格の食い違い」は誤りではない: 表は定価(listPrice)、カードは販売店の参考価格(referencePrice)で、出典と確認日が別。変更なし。
+- ソニー SRS-NS7 は公式で「生産完了」(12/18確認)。WLA-NS7 は現行か未確認。
+- 検索タイトルの変更: なし(12/22のCSV比較待ち。新しい検索語のデータなし)。
