@@ -207,3 +207,9 @@
 - SC-GNW10: 防水・価格・発売日・遅延の数値は公式に記載なし。Bluetooth欄は「ー」。
 - 検索タイトルの変更: なし(12/22のCSV比較待ち。候補はすべて対応済み)。
 - 下書きの try-before-buy はレンタル案内の広告リンクを外す作業が残っている。
+
+## 12/19 2回目の定期実行(19時台)
+- 公開: compare-aeroclip(/compare-aeroclip/)、compare-aerofit(/compare-aerofit/)。12/10の下書きを src/pages/ へ移動。Anker公式を出典。仕様は調査ログ12/17の再照合(AeroClip・AeroClip 2・AeroFit 2 Pro は合っている)を使用。更新日を12/19に。/open-ear/ から内部リンク。sitemap 追加(sitemap_lastmod.py が /bone-conduction/compare/ の日付を変えたため、元に戻した)。今日の公開は計3本(残り1本)。
+- 見送り: Audibleの解約記事。Audible公式の退会ヘルプは今回も検索に出ず(第三者の解説のみ)。公式を開ける回に再挑戦。
+- 検索タイトルの変更: なし(12/22のCSV比較待ち。新しい検索語のデータなし)。
+- 次の公開候補: compare-openrun、compare-openfit、compare-shokz-hook-clip、compare-clip-premium(下書き。ほかは「確認できていない」項目あり)。try-before-buy はレンタルの広告リンクを外す作業が残っている。
