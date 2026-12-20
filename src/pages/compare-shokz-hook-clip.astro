@@ -20,7 +20,7 @@ const dotsAir = find('shokz-opendots-air');
 <Base noFooterBanner title="Shokzは耳かけ型とイヤーカフ型のどっち?OpenFitとOpenDotsの選び分け" description="Shokzの耳かけ型(OpenFit系)とイヤーカフ型(OpenDots系)の選び分けを整理します。重さ・電池・防水の違いと、OpenDots 2とOpenDots Airの差を、確認できた情報で比べます。">
   <Hero slot="hero" compact eyebrow="OPENFIT / OPENDOTS" title="Shokzの耳かけ型とイヤーカフ型の選び分け" lead="先に形を決め、そのあとで機種を選びます。" />
 
-  <p class="meta">更新日 2026-12-10 / 約5分で読めます</p>
+  <p class="meta">更新日 2026-12-20 / 約5分で読めます</p>
   <p class="note">この記事の要点:Shokzのオープンイヤー(空気伝導)では、OpenFit系が耳かけ型、OpenDots系がイヤーカフ型です。このサイトの{shokz.length}機種では、片耳の重さは耳かけ型が{range(hook, 'weight', 'g')}、イヤーカフ型が{range(cuff, 'weight', 'g')}です。軽ければ必ず合う、というわけではありません。装着感には個人差があります。</p>
 
   <nav class="toc" aria-label="目次">
@@ -63,11 +63,11 @@ const dotsAir = find('shokz-opendots-air');
       </tbody>
     </table>
   </div>
-  <p class="meta">連続再生と防塵・防水は、イヤホン本体の値です。OpenFit Proの連続再生は、フォーカスモード(騒音を抑える機能)がオフの値です。ShokzにはOpenFit 2やOpenDots ONEなど、この表にないモデルもあります。</p>
-  <p>耳かけ型の3機種の細かい違いは、この表の各機種ページで確認できます。</p>
+  <p class="meta">連続再生と防塵・防水は、イヤホン本体の値です。OpenFit Proの連続再生は、フォーカスモード(騒音を抑える機能)がオフの値です。ShokzにはOpenFit 2など、この表にないモデルもあります。</p>
+  <p>耳かけ型の{hook.length}機種、イヤーカフ型の{cuff.length}機種の細かい違いは、この表の各機種ページで確認できます。</p>
 
   <h2 class="band" id="dots">OpenDots 2とOpenDots Airの違い</h2>
-  <p>イヤーカフ型を選ぶ場合は、この2機種の比較になります。定価の差は{yen(dots2.listPrice.amount - dotsAir.listPrice.amount)}です。重さは約{val(dots2, 'weight')}gと約{val(dotsAir, 'weight')}gで、ほぼ同じです。</p>
+  <p>イヤーカフ型は、この表にOpenDots ONEも載っています。ここでは、同じ2026年6月に発表された2機種を比べます。定価の差は{yen(dots2.listPrice.amount - dotsAir.listPrice.amount)}です。重さは約{val(dots2, 'weight')}gと約{val(dotsAir, 'weight')}gで、ほぼ同じです。</p>
   <div class="table-wrap">
     <table class="diff">
       <thead><tr><th scope="col">項目</th><th scope="col">OpenDots 2</th><th scope="col">OpenDots Air</th></tr></thead>
@@ -91,12 +91,12 @@ const dotsAir = find('shokz-opendots-air');
   <ol>
     <li><strong>形を決める。</strong>運動などで安定感を優先するなら耳かけ型、フックがないことを優先するならイヤーカフ型から考えます。</li>
     <li><strong>耳かけ型なら:</strong>軽さと価格はOpenFit Air 2、電池とワイヤレス充電はOpenFit 2+、騒音対策はOpenFit Pro。</li>
-    <li><strong>イヤーカフ型なら:</strong>価格を抑えるならOpenDots Air。防水、ワイヤレス充電、Dolby Audioが必要ならOpenDots 2。</li>
+    <li><strong>イヤーカフ型なら:</strong>価格を抑えるならOpenDots Air。防水、ワイヤレス充電、Dolby Audioが必要ならOpenDots 2。OpenDots ONEは、上の早見表と<a href="/open-ear/shokz-opendots-one/">機種ページ</a>で確認してください。</li>
     <li><strong>返品の条件を確認する。</strong>挟む強さやフックの当たり方は、数値では分かりません。</li>
   </ol>
   <p>骨伝導タイプ(OpenRun系など)は形も仕組みも違います。<a href="/open-ear-vs-bone-conduction/">方式の違い</a>を確認してください。</p>
 
-  <h2 class="band" id="sources">出典(確認日 2026-12-10)</h2>
+  <h2 class="band" id="sources">出典(確認日 2026-12-10。OpenDots 2・Airの重さ・再生時間・防水・ワイヤレス充電・Dolby・マイクは2026-12-20にShokz豪州公式ガイドで再照合)</h2>
   <p class="meta">定価は変わることがあります。販売店の仕様は、メーカーの現行の仕様と異なる場合があります。</p>
   <ul class="sources">
     <li><a href="https://jp.shokz.com/blogs/guides/ear-cuff-vs-ear-hook-guide" target="_blank" rel="noopener nofollow">Shokz日本公式:耳掛け型とイヤーカフ型の比較</a>:装着方法と、向いている人</li>
@@ -104,6 +104,7 @@ const dotsAir = find('shokz-opendots-air');
     <li><a href="https://jp.shokz.com/blogs/guides/shokz-openfit-series-comparison" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFitシリーズの比較</a>:耳かけ型3機種の重さ・再生時間・防水</li>
     <li><a href="https://jp.shokz.com/blogs/guides/opendots2-vs-opendots-air" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenDots 2とOpenDots Air</a>:定価、再生時間、防水、ワイヤレス充電</li>
     <li><a href="https://www.phileweb.com/sp/news/d-av/202606/04/65261.html" target="_blank" rel="noopener nofollow">PHILE WEB(2026年6月4日)</a>:OpenDots 2とOpenDots Airの重さ、Dolby Audio、マイク、急速充電、ワイヤレス充電、Bluetooth、2台接続</li>
+    <li><a href="https://shokz.com.au/blogs/guides/opendots-2-vs-opendots-air" target="_blank" rel="noopener nofollow">Shokz豪州公式(海外公式):OpenDots 2とOpenDots Air</a>:重さ6.4g・6.3g、再生時間10時間・9時間(ケース併用40時間・36時間)、防水IP57・IP55、ワイヤレス充電、Dolby Audio、マイク数(確認日 2026-12-20)</li>
     <li><a href="https://www.e-earphone.jp/products/737963" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenDots 2(販売店)</a>:充電ケースのIP54(確認日 2026-12-10)</li>
     <li><a href="https://www.e-earphone.jp/products/737990" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenDots Air(販売店)</a>:充電ケースが非防水であること(確認日 2026-12-10)</li>
   </ul>

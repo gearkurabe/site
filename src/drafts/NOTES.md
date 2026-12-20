@@ -213,3 +213,9 @@
 - 見送り: Audibleの解約記事。Audible公式の退会ヘルプは今回も検索に出ず(第三者の解説のみ)。公式を開ける回に再挑戦。
 - 検索タイトルの変更: なし(12/22のCSV比較待ち。新しい検索語のデータなし)。
 - 次の公開候補: compare-openrun、compare-openfit、compare-shokz-hook-clip、compare-clip-premium(下書き。ほかは「確認できていない」項目あり)。try-before-buy はレンタルの広告リンクを外す作業が残っている。
+
+## 12/20 1回目の定期実行(13時台)
+- 公開: compare-shokz-hook-clip(/compare-shokz-hook-clip/、Shokzの耳かけ型とイヤーカフ型)。12/10の下書きを src/pages/ へ。OpenDots ONEが機種に加わっていたため、「この2機種の比較」「ONEなど表にないモデル」の文を直した。OpenDots 2・Airの重さ・再生時間・防水・ワイヤレス充電・Dolby・マイクは、Shokz豪州公式ガイド(海外公式)で再照合し一致(Bluetooth・コーデック・ケース防水は豪州ページに記載なし=従来の出典のまま)。OpenFit系の重さ(7.2/9.4/12.3g)は取得が不完全で、日本公式での再照合は未了。/open-ear-shapes/ から内部リンク。今日の公開は1本(残り3本)。
+- 見送り: Nothing Ear (open) の比較表(open-ear.json の listPrice 24,800円は発売時の価格で、noteに2026年5月は19,800円とある)。e☆イヤホンは「定価19,800円・税込」と表示(日付なし)。Nothing公式は開けず。ソート順・「定価が低い順」の文に影響するため、公式を確認できる回に直す。
+- 見送り: compare-openrun / compare-openfit / compare-clip-premium(「確認できていない」項目あり)、try-before-buy(レンタルの広告リンクを外す作業が残る)、AA(audiobook.jpの料金。公式の料金ページを開けず、報道・比較LPのみ)、AB(Audible退会。公式ヘルプを開けず)。
+- 検索タイトルの変更: なし(12/22のCSV比較待ち)。
