@@ -473,5 +473,33 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-multipoint/",
+  "title": "ネックスピーカーをパソコンとスマホに同時につなぐには(マルチポイント)",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-weight/",
+  "title": "ネックスピーカーの重さは何グラム?公式の質量で比べる",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-kids/",
+  "title": "子どもにオーディオブックを聴かせるときに知っておきたいこと",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-mp3-cd/",
+  "title": "オーディオブックをスマホ以外で聴く方法(mp3プレーヤー・CD)",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

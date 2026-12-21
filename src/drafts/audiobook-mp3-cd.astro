@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="オーディオブックをウォークマンやCDで聴ける?audiobook.jp の公式の案内からわかること" description="オーディオブックはスマホのアプリで聴くのが基本ですが、audiobook.jp ではパソコンからダウンロードした音声をmp3プレーヤーに入れたり、自分でCDに書き込んだりできると案内されています。できることと確認したい点をまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="オーディオブックをスマホ以外で聴く方法" lead="audiobook.jp の公式の案内で、mp3プレーヤーやCDについてわかることを整理します。" />
+
+  <p class="meta">更新日 2026-12-21 / 約3分で読めます</p>
+  <p class="note">この記事の要点:audiobook.jp の案内では、パソコンからダウンロードした音声ファイルをmp3対応の端末に転送して聴けます。CDの発送はなく、自分で書き込む形です。</p>
+
+  <h2 class="band" id="app">スマホのアプリで聴く</h2>
+  <p>アプリは iOS 10.0 以上、Android 5.0 以上に対応しています。先にダウンロードしておけば、オフラインでも再生できます。ダウンロードは何度でもでき、通信量以外の料金はかからないと案内されています。</p>
+  <h2 class="band" id="mp3">mp3プレーヤーで聴く</h2>
+  <p>パソコンからダウンロードした音声ファイルを転送すれば、ウォークマンや iPod などの mp3 に対応した端末で再生できると案内されています。</p>
+  <h2 class="band" id="cd">CDで聴く</h2>
+  <p>audiobook.jp は CD の発送をしていません。ダウンロードした音声ファイルを、自分で CD に書き込むことはできると案内されています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>購入した作品をパソコンでダウンロードする具体的な手順とファイル形式(公式ヘルプで要確認)。</li>
+    <li>聴き放題の作品を、mp3プレーヤーやCDで聴けるか。子ども向けページと料金ページで、聴き放題の使える端末の案内が食い違っており、書けません。聴き放題の条件は<a href="/audiobook-jp-plan/">audiobook.jpの聴き放題と月額会員の違い</a>で確認してください。</li>
+    <li>Audible の作品を mp3 プレーヤーやCDで聴けるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-21)</h2>
+  <ul class="sources">
+    <li><a href="https://audiobook.jp/beginner_guide" target="_blank" rel="noopener nofollow">audiobook.jp:はじめての方へ</a></li>
+  </ul>
+</Base>

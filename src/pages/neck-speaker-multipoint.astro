@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ネックスピーカーをパソコンとスマホに同時につなぐには?マルチポイントの仕組みと注意点" description="ネックスピーカーの「マルチポイント」は、2台の機器と同時につなぐ機能です。ソニー SRS-NB10 とシャープのサウンドパートナーを例に、使い分けの仕組みと、Mac と iPhone の組み合わせの注意点をメーカーの案内からまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーをパソコンとスマホに同時につなぐには" lead="マルチポイントの仕組みと、組み合わせによる注意点を、メーカーの案内から整理します。" />
+
+  <p class="meta">更新日 2026-12-21 / 約4分で読めます</p>
+  <p class="note">この記事の要点:マルチポイントは、Bluetoothの機器を<strong>2台同時につなぐ</strong>機能です。ソニー SRS-NB10 では、1台を音楽の再生用、もう1台を通話用として使い分けると案内されています。<strong>2台で同時に音楽を流す機能ではありません</strong>。また、ソニーは SRS-NB10 で Mac と iPhone の組み合わせはマルチポイント接続できないとしています。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#what">マルチポイントとは</a></li>
+      <li><a href="#models">対応している機種の例</a></li>
+      <li><a href="#before">つなぐ前に知っておきたいこと</a></li>
+      <li><a href="#check">買う前に確かめること</a></li>
+      <li><a href="#unconfirmed">確認できていないこと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="what">マルチポイントとは</h2>
+  <p>マルチポイントは、Bluetooth(近くの機器を無線でつなぐ規格)の機器を2台同時につなぐ機能です。ソニーの SRS-NB10 では、1台を音楽の再生用、もう1台を通話用として使い分けられると案内されています。たとえば、パソコンで会議の音を聞きながら、スマートフォンの着信を受ける使い方が考えられます(これは運営者の想定で、実際に試した結果ではありません)。</p>
+
+  <h2 class="band" id="models">対応している機種の例</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">マルチポイント</th><th scope="col">公式の情報</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">ソニー SRS-NB10</th><td>対応(2台。音楽用と通話用で使い分け)</td><td>ソニー公式の製品ページ</td></tr>
+        <tr><th scope="row">シャープ AN-SS3</th><td>対応(Bluetoothマルチポイント接続)</td><td>シャープのカタログ(2023年)</td></tr>
+        <tr><th scope="row">シャープ AN-SX8</th><td>対応(Bluetoothマルチポイント接続)</td><td>シャープのカタログ(2023年)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>ソニー HT-AN7 は、<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>では2台同時接続に対応と書いていますが、今回確認した仕様ページにはマルチポイントの記載がなく、この表には入れていません。</p>
+
+  <h2 class="band" id="before">つなぐ前に知っておきたいこと</h2>
+  <ul>
+    <li>2台とも、先にそれぞれネックスピーカーとペアリング(最初の登録)しておく必要があります。</li>
+    <li>ソニーのヘルプガイドでは、Windows のパソコンとつなぐ場合、パソコン側で音楽用(A2DP)か通話用(HFP)のどちらかを使わない設定にしてから、スマートフォン、パソコンの順につなぐ手順が案内されています。</li>
+    <li><strong>ソニーは、SRS-NB10 で Mac と iPhone の組み合わせはマルチポイント接続できないとしています。</strong></li>
+    <li>同じヘルプガイドには、Mac と組み合わせたとき、ビデオ通話のアプリが正しく動かないことがあり、その場合はスマートフォンとの接続を切るように、とあります。</li>
+  </ul>
+  <p>会議での使い方全般は<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>、音の遅れは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>、イヤホン型のマルチポイントは<a href="/open-ear-connection/">オープンイヤーの接続機能の比較</a>で確認できます。</p>
+
+  <h2 class="band" id="check">買う前に確かめること</h2>
+  <ol>
+    <li>使う予定の2台(パソコンとスマホなど)の組み合わせが、メーカーの案内で使えるとされているか。</li>
+    <li>2台で同時に音楽を流すのではなく、「音楽用」と「通話用」に分かれる仕組みかどうか。</li>
+  </ol>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>シャープ AN-SX8・AN-SS3 の、パソコンと iPhone など具体的な組み合わせごとの可否(カタログには対応とだけあります)。</li>
+    <li>ソニー HT-AN7 のマルチポイントの公式の記載(仕様ページに記載なし)。</li>
+    <li>ソニーのヘルプガイドは英語版で確認しました。日本語版の該当ページは確認できていません。</li>
+    <li>シャープのカタログは2023年のものです。現在の製品ページと同じかは未確認です。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-21)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/active-speaker/products/SRS-NB10/feature_4.html" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 Bluetooth接続の特長</a></li>
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/en/contents/TP1000466584.html" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(英語。パソコンとスマホのマルチポイント接続)</a></li>
+    <li><a href="https://jp.sharp/catalog/pdf/av/SHARP-soundpartner-AN-SX8_AN-SS3.pdf" target="_blank" rel="noopener nofollow">シャープ:サウンドパートナー カタログ(AN-SX8・AN-SS3)</a></li>
+  </ul>
+</Base>

@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ネックスピーカーの重さは何グラム?ソニー・シャープの公式の質量で比べる" description="ネックスピーカーは首にのせて使うので、重さが気になる人もいます。ソニーとシャープの4機種の質量を、メーカー公式の仕様から表にしました。送信機の重さや、重さ以外に見ておきたい点もまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの重さは何グラム?" lead="ソニー・シャープの4機種の質量を、公式の仕様で比べます。" />
+
+  <p class="meta">更新日 2026-12-21 / 約3分で読めます</p>
+  <p class="note">この記事の要点:本体の質量は、軽い順に シャープ AN-SS3 約88g、ソニー SRS-NB10 約113g、シャープ AN-SX8 約260g、ソニー HT-AN7 約268g です(メーカー公式の記載)。表は軽い順で、おすすめの順位ではありません。</p>
+
+  <h2 class="band" id="table">4機種の質量</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">本体の質量(公式)</th><th scope="col">送信機</th><th scope="col">連続再生(公式)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">シャープ AN-SS3</th><td>約88g</td><td>約12g(付属)</td><td>約16時間</td></tr>
+        <tr><th scope="row">ソニー SRS-NB10</th><td>約113g</td><td>なし(Bluetoothで直接つなぐ)</td><td>約20時間</td></tr>
+        <tr><th scope="row">シャープ AN-SX8</th><td>約260g(公式の別ページに約92gの記載もあり、食い違っています)</td><td>約85g(付属)</td><td>約16時間</td></tr>
+        <tr><th scope="row">ソニー HT-AN7</th><td>約268g</td><td>別売のWLA-NS7でテレビの立体音響に対応</td><td>約12時間</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="diff">重さの違いが出るところ</h2>
+  <p>軽い2機種(AN-SS3、SRS-NB10)と、重い2機種(AN-SX8、HT-AN7)では、2倍以上の差があります。重い2機種は、テレビとつないで使う機能が多い機種です。<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>で、つなぎ方と合わせて比べています。</p>
+  <p>重さ以外に見ておきたい点は、連続再生の時間(各社の条件で測った目安)、テレビとのつなぎ方(送信機が付くか)、防水の等級です。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>シャープの2機種の質量は、2023年のカタログの値です。今の製品ページと同じかは未確認です。</li>
+    <li>AN-SX8 は、公式の別ページに約92gの記載があり、食い違いの理由は確認できていません。</li>
+    <li>JVC・JBL・パナソニックなど、ほかのメーカーの機種の質量。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-21)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/active-speaker/products/SRS-NB10/spec.html" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 主な仕様</a></li>
+    <li><a href="https://www.sony.jp/active-speaker/products/HT-AN7/spec.html" target="_blank" rel="noopener nofollow">ソニー:HT-AN7 主な仕様</a></li>
+    <li><a href="https://jp.sharp/catalog/pdf/av/SHARP-soundpartner-AN-SX8_AN-SS3.pdf" target="_blank" rel="noopener nofollow">シャープ:サウンドパートナー カタログ(AN-SX8・AN-SS3)</a></li>
+  </ul>
+</Base>
