@@ -2,28 +2,60 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 ---
-<Base noFooterBanner title="オーディオブックをウォークマンやCDで聴ける?audiobook.jp の公式の案内からわかること" description="オーディオブックはスマホのアプリで聴くのが基本ですが、audiobook.jp ではパソコンからダウンロードした音声をmp3プレーヤーに入れたり、自分でCDに書き込んだりできると案内されています。できることと確認したい点をまとめます。">
-  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="オーディオブックをスマホ以外で聴く方法" lead="audiobook.jp の公式の案内で、mp3プレーヤーやCDについてわかることを整理します。" />
+<Base noFooterBanner title="オーディオブックをパソコン・ウォークマン・CDで聴ける?audiobook.jp の公式の案内からわかること" description="オーディオブックはスマホのアプリで聴くのが基本ですが、audiobook.jp ではパソコンのブラウザで聴き放題を再生したり、パソコンでダウンロードした音声をmp3プレーヤーに入れたり、自分でCDに書き込んだりできると案内されています。作品の種類による違いもまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="オーディオブックをスマホ以外で聴く方法" lead="パソコン、mp3プレーヤー、CD。audiobook.jp の公式の案内と発表で、できることを整理します。" />
 
   <p class="meta">更新日 2026-12-21 / 約3分で読めます</p>
-  <p class="note">この記事の要点:audiobook.jp の案内では、パソコンからダウンロードした音声ファイルをmp3対応の端末に転送して聴けます。CDの発送はなく、自分で書き込む形です。</p>
+  <p class="note">この記事の要点:audiobook.jp では、①スマホ・タブレットのアプリ、②パソコンのブラウザ(聴き放題の作品のストリーミング再生)、③パソコンでダウンロードした音声ファイルを、mp3プレーヤーやCDに移す、という聴き方が案内されています。CDの発送はありません。</p>
 
-  <h2 class="band" id="app">スマホのアプリで聴く</h2>
-  <p>アプリは iOS 10.0 以上、Android 5.0 以上に対応しています。先にダウンロードしておけば、オフラインでも再生できます。ダウンロードは何度でもでき、通信量以外の料金はかからないと案内されています。</p>
-  <h2 class="band" id="mp3">mp3プレーヤーで聴く</h2>
-  <p>パソコンからダウンロードした音声ファイルを転送すれば、ウォークマンや iPod などの mp3 に対応した端末で再生できると案内されています。</p>
-  <h2 class="band" id="cd">CDで聴く</h2>
-  <p>audiobook.jp は CD の発送をしていません。ダウンロードした音声ファイルを、自分で CD に書き込むことはできると案内されています。</p>
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#summary">聴き方の一覧</a></li>
+      <li><a href="#app">スマホ・タブレットのアプリ</a></li>
+      <li><a href="#pc">パソコンのブラウザ</a></li>
+      <li><a href="#mp3">mp3プレーヤー・CD</a></li>
+      <li><a href="#unconfirmed">確認できていないこと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="summary">聴き方の一覧</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">聴き方</th><th scope="col">公式の案内・発表</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">スマホ・タブレットのアプリ</th><td>iOS 10.0以上、Android 5.0以上。ダウンロードしてオフラインでも聴ける(聴き放題でもダウンロード可)</td></tr>
+        <tr><th scope="row">パソコンのブラウザ</th><td>聴き放題の対象作品をストリーミング再生(2024年1月から)</td></tr>
+        <tr><th scope="row">mp3プレーヤー</th><td>パソコンでダウンロードした音声ファイルを転送して再生</td></tr>
+        <tr><th scope="row">CD</th><td>発送はなし。ダウンロードした音声ファイルを自分で書き込む</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="app">スマホ・タブレットのアプリ</h2>
+  <p>audiobook.jp の「はじめての方へ」では、専用のアプリで聴けると案内しています。対応は iOS 10.0 以上、Android 5.0 以上です。ダウンロードは何度でもでき、通信量のほかに料金はかかりません(作品を買う代金は別)。聴き放題プランの作品もダウンロードできます。</p>
+
+  <h2 class="band" id="pc">パソコンのブラウザ</h2>
+  <p>運営会社のオトバンクは、2024年1月16日に、パソコンのブラウザとスマホのアプリでストリーミング再生ができるようにしたと発表しました。この発表では、ストリーミング再生の対象は「聴き放題プラン対象作品」のみとされています。</p>
+  <p>なお、audiobook.jp の子ども向けページのよくある質問には「聴き放題プランはスマートフォンアプリのみ」という記載が残っています。パソコンで聴き放題を使う前に、公式のヘルプで今の対応を確かめると安心です。</p>
+
+  <h2 class="band" id="mp3">mp3プレーヤー・CD</h2>
+  <p>「はじめての方へ」では、パソコンからダウンロードした音声ファイルを転送すれば、ウォークマンや iPod などの mp3 に対応した端末で再生できると案内しています。CDでの発送はしていませんが、パソコンでダウンロードした音声ファイルを、自分でCDに書き込めます。</p>
+  <p>イヤホンで聴く場合の機器選びは、<a href="/nagara-listening/">ながら聴きの記事</a>を参考にしてください。</p>
 
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>
-    <li>購入した作品をパソコンでダウンロードする具体的な手順とファイル形式(公式ヘルプで要確認)。</li>
-    <li>聴き放題の作品を、mp3プレーヤーやCDで聴けるか。子ども向けページと料金ページで、聴き放題の使える端末の案内が食い違っており、書けません。聴き放題の条件は<a href="/audiobook-jp-plan/">audiobook.jpの聴き放題と月額会員の違い</a>で確認してください。</li>
-    <li>Audible の作品を mp3 プレーヤーやCDで聴けるか。</li>
+    <li>パソコンで音声ファイルをダウンロードできる作品の範囲。聴き放題の作品を音声ファイルとして持ち出せるかは、公式の案内で確認できていません。</li>
+    <li>パソコンでダウンロードする具体的な手順とファイルの形式(公式ヘルプのページを開けませんでした)。</li>
+    <li>Audible の作品をパソコン・mp3プレーヤー・CDで聴けるか(日本の公式ヘルプを確認できていません)。</li>
   </ul>
+  <p>料金と2つのプランの違いは<a href="/audiobook-jp-plan/">audiobook.jpの聴き放題と月額会員の違い</a>にまとめています。</p>
 
   <h2 class="band" id="sources">出典(確認日 2026-12-21)</h2>
   <ul class="sources">
     <li><a href="https://audiobook.jp/beginner_guide" target="_blank" rel="noopener nofollow">audiobook.jp:はじめての方へ</a></li>
+    <li><a href="https://prtimes.jp/main/html/rd/p/000000370.000034798.html" target="_blank" rel="noopener nofollow">オトバンク:PC・スマホアプリでのストリーミング再生が可能に(2024-01-16、PR TIMES)</a></li>
+    <li><a href="https://pages.audiobook.jp/lp/kids/index.html" target="_blank" rel="noopener nofollow">audiobook.jp:子ども向けページ(よくある質問)</a></li>
   </ul>
 </Base>

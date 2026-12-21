@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="目が見えにくい人の「聴く読書」|サピエ図書館と国立国会図書館で無料で使える音声の本" description="視覚障害などで活字の本を読むのが難しい人は、サピエ図書館や国立国会図書館のサービスで、録音図書(音声DAISYなど)を無料で使えます。使える人、データの種類と数、問い合わせ先を、公的機関の情報でまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="目が見えにくい人の「聴く読書」" lead="サピエ図書館と国立国会図書館の、無料で使える音声の本を、公的機関の案内で整理します。" />
+
+  <p class="meta">更新日 2026-12-21 / 約3分で読めます</p>
+  <p class="note">この記事の要点:視覚障害など、活字の印刷物での読書が難しい人は、①サピエ図書館(登録費・利用料は無料)、②国立国会図書館の「視覚障害者等用データ送信サービス」で、録音図書などのデータを使えます。どちらも利用には登録が必要で、市販のオーディオブック(Audible・audiobook.jp)とは対象の人が違います。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#sapie">サピエ図書館</a></li>
+      <li><a href="#ndl">国立国会図書館のデータ送信サービス</a></li>
+      <li><a href="#diff">市販のオーディオブックとの違い</a></li>
+      <li><a href="#unconfirmed">確認できていないこと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="sapie">サピエ図書館</h2>
+  <p>福岡県の案内によると、サピエ図書館は全国視覚障害者情報提供施設協会が運営し、点字図書と録音図書のデータを提供しています。小説、実用書、専門書、週刊誌など、いろいろな種類の本があります。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">使える人</th><td>視覚障害のある人や、活字での読書が難しい本人で、「サピエ」加盟の施設・団体に利用登録している人(家族・ボランティア・支援者は登録できない)</td></tr>
+        <tr><th scope="row">費用</th><td>登録費・利用料は無料</td></tr>
+        <tr><th scope="row">使い方</th><td>個人会員になると、インターネットで点字図書・録音図書を探してダウンロードできる</td></tr>
+        <tr><th scope="row">聴く・読む機器</th><td>スマートフォン、パソコン、専用の再生機、点字ディスプレイなど(一部の機器・ソフトは有料)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>登録の相談は、近くの点字図書館(視覚障害者情報提供施設)が窓口です。福岡県の案内では、福岡点字図書館が登録の相談や代理での個人登録の手伝いをしています。</p>
+
+  <h2 class="band" id="ndl">国立国会図書館のデータ送信サービス</h2>
+  <p>国立国会図書館の「視覚障害者等用データ送信サービス」は、視覚障害その他の理由で、通常の活字の印刷物の読書が難しい人(プリントディスアビリティのある人)が対象です。2026年9月末時点で、次のようなデータがあります(一部)。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">データの種類</th><th scope="col">件数(2026年9月末)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">音声DAISY</th><td>49,309</td></tr>
+        <tr><th scope="row">マルチメディアDAISY</th><td>1,417</td></tr>
+        <tr><th scope="row">音声付き電子書籍(EPUB)</th><td>142</td></tr>
+        <tr><th scope="row">点字データ</th><td>3,750</td></tr>
+        <tr><th scope="row">テキストDAISY</th><td>528</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>利用には国立国会図書館への利用者登録が必要です。登録の方法は、国立国会図書館の案内ページから確認できます。</p>
+  <p>問い合わせ先(国立国会図書館の案内より):関西館 図書館協力課 障害者図書館協力係、電話 0774-98-1458(月〜金 9時〜17時45分。国民の休日・年末年始を除く)。</p>
+
+  <h2 class="band" id="diff">市販のオーディオブックとの違い</h2>
+  <p>Audible や audiobook.jp は、だれでも申し込める有料のサービスです。サピエ図書館と国立国会図書館のサービスは、活字での読書が難しい人のためのもので、使える人に条件があります。市販のサービスは<a href="/audible-vs-audiobook-jp/">Audibleとaudiobook.jpの違い</a>、公立図書館の電子書籍サービスは<a href="/audiobook-library/">図書館でオーディオブックを借りるには</a>で紹介しています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>サピエ図書館の今のデータ件数(サピエ図書館の公式サイトを開けていません)。</li>
+    <li>国立国会図書館の利用者登録に必要な書類と手続きの詳細。</li>
+    <li>福岡県の案内ページの更新日は2022年11月29日です。内容が今も同じかは、サピエ図書館の公式サイトで確かめる必要があります。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-21)</h2>
+  <ul class="sources">
+    <li><a href="https://www.pref.fukuoka.lg.jp/contents/sapie.html" target="_blank" rel="noopener nofollow">福岡県:「サピエ図書館」のご案内(更新日 2022-11-29)</a></li>
+    <li><a href="https://www.ndl.go.jp/jp/service/support/send.html" target="_blank" rel="noopener nofollow">国立国会図書館:視覚障害者等用データ送信サービス(視覚障害者等個人の方向けのご案内)</a></li>
+  </ul>
+</Base>

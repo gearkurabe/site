@@ -247,3 +247,15 @@
 - 量: 3ページ(公開2・下書き1)。目標の10ページに届かない理由は、出典を開き直せず、既存の未公開下書き11本・記事案の残りを見直せないため。薄いページは作らない。
 - 検索タイトルの変更: なし(12/22のCSV比較待ち)。
 - 足りない素材: 公式ページを開ける回、または記事案に本文の保存コピー。調査ログ(Claude Docs)は本文を取得できなかった。
+
+## 12/21 3回目の定期実行(23時台)
+- **この回は出典のページを開けた**(WebFetch が使えた。検索に出たURLから開く)。
+- 公開: neck-speaker-ipx4(/neck-speaker-ipx4/、ネックスピーカー。ソニー SRS-NB10 ヘルプガイド日本語版PDFと製品ページ、12/21確認。IPX4は JIS C 0920 の表記で書いた)、audiobook-library(/audiobook-library/、聴く読書。横浜市ページの最終更新日 2026-11-27 を確認、KinoDen の利用案内(岐阜県図書館のサイトのPDF)で聴き方の例を追加)。今日の公開は計5本。
+- 内部リンク: /neck-speaker-tv/ → ipx4、/audible-vs-audiobook-jp/ → audiobook-library。
+- 下書き(新規): audiobook-barrier-free(サピエ図書館・国立国会図書館。福岡県の案内 2022-11-29 更新と NDL の件数 2026年9月末。サピエ公式は未確認)、neck-pillow-speaker(ニトリ SNP-11。報道3件で一致、ニトリ公式の商品ページは見つからず)。
+- 下書き(見直し): audiobook-kids と audiobook-mp3-cd の食い違いを解消。オトバンクの発表(2024-01-16、PR TIMES)で、PCブラウザでは聴き放題作品をストリーミング再生できる。子ども向けページのFAQの「アプリのみ」は古い記載とみて、両方を本文に書いた。mp3-cd はパソコンの節を足して、題を「スマホ以外で聴く方法(パソコン・mp3プレーヤー・CD)」に。どちらも公開してよい状態。
+- audiobook.jp ヘルプ(otobankhelp.zendesk.com)は、この回は client_error で開けなかった。
+- sitemap: 2行を手で追加(sitemap_lastmod.py は無関係の3ページの日付を変えるため戻した)。
+- 検索タイトルの変更: なし(12/22のCSV比較待ち)。
+- 次の公開候補: audiobook-kids、audiobook-mp3-cd(聴く読書)、neck-pillow-speaker、neck-speaker-weight(ネックスピーカー)。audiobook-barrier-free は読者層に合うかの判断が残る(公的情報なので公開は可)。
+- 注意: dist/ がgit管理下にある。ローカルで astro build すると dist が書き換わるので、コミット前に `git checkout -- dist` で戻す。

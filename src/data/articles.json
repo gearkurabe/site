@@ -497,7 +497,7 @@
  },
  {
   "path": "/audiobook-mp3-cd/",
-  "title": "オーディオブックをスマホ以外で聴く方法(mp3プレーヤー・CD)",
+  "title": "オーディオブックをスマホ以外で聴く方法(パソコン・mp3プレーヤー・CD)",
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
@@ -520,6 +520,27 @@
   "path": "/audiobook-library/",
   "title": "図書館でオーディオブックを借りるには",
   "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-ipx4/",
+  "title": "ネックスピーカーの防水「IPX4」とは",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-barrier-free/",
+  "title": "目が見えにくい人の「聴く読書」(サピエ図書館・国立国会図書館)",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-pillow-speaker/",
+  "title": "ネックピロー型スピーカーとは(ニトリ SNP-11)",
+  "theme": "場面別",
   "products": [],
   "mentioned": false
  }
