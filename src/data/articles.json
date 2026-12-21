@@ -501,5 +501,26 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/audible-cancel-after/",
+  "title": "Audibleを退会したら買った本は聴ける?",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-srs-nb10-exchange/",
+  "title": "ソニー SRS-NB10の無償交換と製造番号",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-library/",
+  "title": "図書館でオーディオブックを借りるには",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="図書館でオーディオブックを借りるには?電子図書館の仕組みと横浜市の例" description="一部の公立図書館は、電子書籍サービスでオーディオブックも貸し出しています。導入している自治体の数と、横浜市立図書館の例で、使える人・借りられる数と期間を公的な情報で紹介します。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="図書館でオーディオブックを借りるには" lead="電子図書館(電子書籍サービス)の仕組みと、横浜市の例を紹介します。" />
+
+  <p class="meta">更新日 2026-12-21 / 約3分で読めます</p>
+  <p class="note">この記事の要点:電子図書館(電子書籍サービス)を入れている自治体は、2026年1月1日時点で611です。ただしこの数は電子書籍サービス全体で、オーディオブックを扱う図書館の数は確認できていません。</p>
+
+  <h2 class="band" id="count">電子図書館を入れている自治体は611</h2>
+  <p>電子出版制作・流通協議会の調べでは、電子図書館(電子書籍サービス)を入れている自治体は、2026年1月1日時点で611、図書館は491館です(国立国会図書館のカレントアウェアネス・ポータルが2026年1月28日に紹介)。</p>
+
+  <h2 class="band" id="yokohama">例:横浜市立図書館電子書籍サービス</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">使える人</th><td>横浜市内に住む人、通勤・通学する人で、有効な利用者番号がある人</td></tr>
+        <tr><th scope="row">使えない番号</th><td>広域利用の利用者番号(909で始まるもの)</td></tr>
+        <tr><th scope="row">借りられる数と期間</th><td>2点まで、2週間。予約がなければ1回だけ延長できる</td></tr>
+        <tr><th scope="row">予約</th><td>2点まで</td></tr>
+        <tr><th scope="row">オーディオブック</th><td>あり。テキスト版サイトの「ジャンルで探す」→「12オーディオブック」</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="check">自分の町の図書館で確かめること</h2>
+  <ul>
+    <li>電子書籍サービスがあるか(図書館のホームページ)</li>
+    <li>オーディオブックが含まれるか</li>
+    <li>利用者番号のほかに登録が必要か</li>
+  </ul>
+  <p>図書館は借りられる点数と期間に決まりがあります。有料サービスは<a href="/audible-plan/">Audibleのプランの違い</a>、<a href="/audiobook-jp-plan/">audiobook.jpの2プラン</a>で紹介しています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>オーディオブックを貸し出している図書館の数。</li>
+    <li>横浜市のページの最終更新日(URLは2023年のもの。今の内容かは未確認)。</li>
+    <li>横浜市のオーディオブックの作品数と、聴けるアプリ・端末。</li>
+    <li>2026年1月より後の導入数。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-21)</h2>
+  <ul class="sources">
+    <li><a href="https://current.ndl.go.jp/car/270265" target="_blank" rel="noopener nofollow">カレントアウェアネス・ポータル:電流協「電子図書館(電子書籍サービス)導入図書館(2026年01月01日)」を公表</a></li>
+    <li><a href="https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/shogaigakushu/sonota/bokku/shimindokusho/default202308181710.html" target="_blank" rel="noopener nofollow">横浜市:横浜市立図書館電子書籍サービス</a></li>
+  </ul>
+</Base>
