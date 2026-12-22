@@ -259,3 +259,11 @@
 - 検索タイトルの変更: なし(12/22のCSV比較待ち)。
 - 次の公開候補: audiobook-kids、audiobook-mp3-cd(聴く読書)、neck-pillow-speaker、neck-speaker-weight(ネックスピーカー)。audiobook-barrier-free は読者層に合うかの判断が残る(公的情報なので公開は可)。
 - 注意: dist/ がgit管理下にある。ローカルで astro build すると dist が書き換わるので、コミット前に `git checkout -- dist` で戻す。
+
+## 12/22 1回目の定期実行(13時台)
+- 出典は今回も開けた(WebFetch)。
+- 公開: neck-speaker-noise(/neck-speaker-noise/、ネックスピーカー。ソニー SRS-NB10 ヘルプガイド、パナソニック SC-WN10 のFAQ・仕様)、audiobook-mp3-cd(/audiobook-mp3-cd/、聴く読書。12/21に見直し済み)。内部リンク: /neck-speaker-latency/ → noise、/audiobook-jp-plan/ → mp3-cd。今日の公開は2本(残り4本)。
+- 下書き(新規、記事案 12/22 10:23 から): neck-speaker-sc-wn10(パナソニック公式の仕様。価格・販売状況・マイクは未確認)、iphone-speak-screen(Apple公式ガイド、iOS 27のページで確認)、audiobook-data(文化庁の読書調査と米APAの売上を1本に統合。どちらも単独では薄いため)。
+- SRS-NB10 の「接続優先」は、ヘルプガイドでは「充電中に」再生/通話ボタンとマイクミュートを約2秒押す手順。書いてあるとおりに載せた。
+- 検索タイトルの変更: なし。12/22の比較に必要なSearch ConsoleのCSV(本人から)がまだ届いていない(search-console-log.md は12/15のデータのまま)。
+- 次の公開候補: audiobook-kids、iphone-speak-screen(聴く読書)、neck-pillow-speaker、neck-speaker-sc-wn10、neck-speaker-weight(ネックスピーカー)。audiobook-barrier-free は本人の回答待ち。

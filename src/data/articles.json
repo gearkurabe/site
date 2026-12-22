@@ -543,5 +543,33 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-noise/",
+  "title": "ネックスピーカーの音が途切れる・雑音がするとき",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-sc-wn10/",
+  "title": "パナソニック SC-WN10の仕様",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/iphone-speak-screen/",
+  "title": "iPhoneの「画面の読み上げ」で文章を耳で聴く方法",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-data/",
+  "title": "数字で見る「聴く読書」(文化庁の調査と海外の市場)",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

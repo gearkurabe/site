@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ネックスピーカーの音が途切れる・雑音がするとき|ソニー・パナソニック公式の確認ポイント" description="ネックスピーカーの音が途切れる、雑音が入るときに、ソニー SRS-NB10 のヘルプガイドとパナソニック SC-WN10 のよくある質問に書かれている確認ポイントをまとめます。電子レンジや無線LANとの距離、接続優先の設定、送信機の電源の取り方など。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの音が途切れる・雑音がするとき" lead="メーカーの公式の案内に書かれている確認ポイントを、上から順に試せる形でまとめます。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Bluetoothやテレビ用送信機の無線は、電子レンジや無線LANと同じ2.4GHz帯を使います。音が途切れるときは、①電子レンジ・無線LANから離す ②つなぐ機器を近づける ③接続を優先する設定にする、の順に確かめます。雑音は、テレビやラジオから離す、送信機の電源をテレビのUSB端子から取らない、が公式の案内です。</p>
+
+  <nav class="toc" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ol>
+      <li><a href="#cut">音が途切れるとき</a></li>
+      <li><a href="#noise">雑音がするとき</a></li>
+      <li><a href="#other">そのほかの確認</a></li>
+      <li><a href="#unconfirmed">確認できていないこと</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ol>
+  </nav>
+
+  <h2 class="band" id="cut">音が途切れるとき</h2>
+  <ol>
+    <li><strong>電子レンジや無線LANから離す。</strong>ソニーの SRS-NB10 のヘルプガイドは、Bluetooth機器と無線LAN(2.4GHz帯)は同じ周波数を使うため、近くでは電波が干渉することがあると説明しています。パナソニックの SC-WN10 のよくある質問も、2.4GHz帯を使うため、電子レンジやデジタルコードレス電話機の近くでは音が途切れることがあるとしています。</li>
+    <li><strong>つなぐ機器を近づけ、間のものをどける。</strong>SRS-NB10 の通信距離は見通しで約30mですが、人の体、金属、壁などがあると短くなります。テレビ用送信機を使う SC-WN10 の送信機との通信距離は、見通しで約10mです。</li>
+    <li><strong>「接続優先」に切り替える(SRS-NB10)。</strong>初期設定は「音質優先」(AACかSBCを自動で選ぶ)で、「接続優先」にするとSBCを使います。ヘルプガイドでは、充電中に再生/通話ボタンとマイクミュートボタンを同時に約2秒押し続けて切り替えると案内しています(青いランプが3回点滅で接続優先、2回で音質優先)。環境によっては改善しない場合もあるとされています。つないでいるスマホなどにワイヤレス再生品質の設定がある場合は、そちらも接続優先(SBC)にするよう案内しています。</li>
+  </ol>
+  <p>音そのものの遅れ(動画と口の動きのずれ)は、途切れとは別の話です。<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>で説明しています。</p>
+
+  <h2 class="band" id="noise">雑音がするとき</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">公式の案内</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">ソニー SRS-NB10</th><td>テレビやラジオ・チューナーなどから離して使う。テレビやラジオの近くで使うと、それらの音声に雑音が入ることがある</td></tr>
+        <tr><th scope="row">パナソニック SC-WN10</th><td>送信機の電源をテレビのUSB端子から取ると、雑音が多くなる場合がある。同梱の送信機用ACアダプターを使う</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="other">そのほかの確認</h2>
+  <ul>
+    <li>スマホなどがHFP/HSP(通話用のつなぎ方)で接続されていると音質が下がります。SRS-NB10 のヘルプガイドは、機器側でA2DP(音楽用)の接続に切り替えるよう案内しています。</li>
+    <li>パソコンでは、つないだ直後の数秒間だけ音質が悪いことがあり、故障ではないとされています。数秒たっても直らなければ、パソコン側でA2DPの接続を選び直します。</li>
+    <li>機器のイコライザーをオフにする、ペアリングをし直す、も案内されています。</li>
+    <li>SRS-NB10 は、充電中は電源が入らず、Bluetoothも使えません。</li>
+  </ul>
+  <p>テレビにつなぐ方法や送信機の有無は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、イヤホンのつながらないトラブルは<a href="/connection-trouble/">骨伝導イヤホンがつながらないとき</a>も参考になります。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>シャープ AN-SS3・AN-SX8、ソニー HT-AN7 の同じ趣旨の案内(この記事では調べていません)。</li>
+    <li>SC-WN10 の価格と、今も販売中か(仕様ページに記載なし)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(PDF。音切れ・雑音、通信距離、接続優先、充電)</a></li>
+    <li><a href="https://av.jpn.support.panasonic.com/support/audio/faq/sc_wn10/index.html" target="_blank" rel="noopener nofollow">パナソニック:SC-WN10 よくあるご質問</a></li>
+    <li><a href="https://panasonic.jp/compo/c-db/products/SC-WN10/spec.html" target="_blank" rel="noopener nofollow">パナソニック:SC-WN10 仕様</a></li>
+  </ul>
+</Base>

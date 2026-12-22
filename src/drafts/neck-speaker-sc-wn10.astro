@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="パナソニック SC-WN10の仕様|重さ約108g・再生約13時間・テレビ用送信機のつなぎ方" description="パナソニックのネックスピーカー SC-WN10 は、テレビ用の送信機が付き、Bluetoothでスマホにもつなげます。公式の仕様ページとよくある質問をもとに、重さ、再生時間、防滴、送信機の端子と電源をまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="パナソニック SC-WN10 の仕様" lead="テレビ用の送信機が付いたネックスピーカー。公式の仕様ページの値を整理します。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:SC-WN10 は、本体約108g、連続再生約13時間、防滴はIPX4相当です。送信機はテレビのΦ3.5mmの音声出力につなぎ、本体とは2.4GHz帯の無線で通信します(見通し約10m)。スマホなどとはBluetooth 5.0(SBC・AAC)でつなげます。</p>
+
+  <h2 class="band" id="spec">主な仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">公式の値</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">本体の質量</th><td>約108g</td></tr>
+        <tr><th scope="row">連続再生時間</th><td>約13時間</td></tr>
+        <tr><th scope="row">充電時間</th><td>約6時間(周囲温度25℃、電池を使い切った状態から)</td></tr>
+        <tr><th scope="row">充電の端子</th><td>USB Type-C(DC5V 500mA、充電専用)</td></tr>
+        <tr><th scope="row">防滴</th><td>IPX4相当</td></tr>
+        <tr><th scope="row">スピーカー</th><td>フルレンジ 11mm×34mm ×2</td></tr>
+        <tr><th scope="row">送信機の質量</th><td>約29g</td></tr>
+        <tr><th scope="row">送信機の音声入力</th><td>Φ3.5mmステレオミニ</td></tr>
+        <tr><th scope="row">送信機の電源</th><td>USB micro-B(DC5V)。ACアダプター付属</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>Ver.5.0、SBC・AAC、プロファイル AVRCP・A2DP・HFP・HSP</td></tr>
+        <tr><th scope="row">通信距離</th><td>見通し約10m(2.4GHz帯)</td></tr>
+        <tr><th scope="row">付属品</th><td>送信機、ACアダプター、DCケーブル(1.2m 送信機用、0.5m 充電用)、音声接続コード(1.0m)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="connect">テレビとスマホのつなぎ方</h2>
+  <p>送信機を、付属の音声接続コードでテレビの音声出力(Φ3.5mm)につなぎます。本体と送信機は2.4GHz帯の無線で通信し、スマホなどとはBluetoothでつなぎます。</p>
+  <p>パナソニックのよくある質問では、送信機の電源をテレビのUSB端子から取ると雑音が多くなる場合があるとして、付属のACアダプターを使うよう案内しています。また、電子レンジやデジタルコードレス電話機の近くでは音が途切れることがあるとしています。対処は<a href="/neck-speaker-noise/">ネックスピーカーの音が途切れる・雑音がするとき</a>にまとめました。</p>
+
+  <h2 class="band" id="check">買う前に確かめること</h2>
+  <ul>
+    <li>テレビにΦ3.5mmの音声出力(ヘッドホン端子など)があるか。</li>
+    <li>マイクの有無。仕様ページにマイクの記載はありません(HFP・HSPのプロファイルには対応)。通話に使いたい人は、販売ページやメーカーで確かめてください。</li>
+  </ul>
+  <p>ほかの機種との重さ・再生時間の比較は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、防水の範囲は<a href="/neck-speaker-ipx4/">ネックスピーカーの「IPX4」とは</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>価格、発売日、今も販売中か(仕様ページに記載なし)。</li>
+    <li>マイクの有無と通話への対応。</li>
+    <li>光デジタル出力しかないテレビでのつなぎ方。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://panasonic.jp/compo/c-db/products/SC-WN10/spec.html" target="_blank" rel="noopener nofollow">パナソニック:SC-WN10 仕様</a></li>
+    <li><a href="https://av.jpn.support.panasonic.com/support/audio/faq/sc_wn10/index.html" target="_blank" rel="noopener nofollow">パナソニック:SC-WN10 よくあるご質問</a></li>
+  </ul>
+</Base>

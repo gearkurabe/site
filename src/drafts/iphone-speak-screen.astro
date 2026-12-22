@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="iPhoneの「画面の読み上げ」で文章を耳で聴く方法|オンにする場所と始め方" description="オーディオブックになっていない本や記事も、iPhoneの「画面の読み上げ」を使えば音声で聴けます。Appleの公式ユーザガイドに沿って、オンにする場所、始め方、速さの変え方、一部だけ聴く方法をまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="iPhoneの「画面の読み上げ」で耳で聴く" lead="Appleの公式ユーザガイドに沿って、設定と使い方を整理します。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:設定 →「アクセシビリティ」→「リーダーと読み上げ」で「画面の読み上げ」をオンにし、画面の上から2本指で下にスワイプすると、表示中の文章を読み上げます。速さは読み上げ中に出るコントロールで変えられます。</p>
+
+  <h2 class="band" id="on">「画面の読み上げ」をオンにする</h2>
+  <ol>
+    <li>設定アプリを開く。</li>
+    <li>「アクセシビリティ」→「リーダーと読み上げ」へ進む。</li>
+    <li>「画面の読み上げ」をオンにする。</li>
+  </ol>
+
+  <h2 class="band" id="start">読み上げを始める・操作する</h2>
+  <ul>
+    <li>画面の上部から、2本指で下にスワイプすると読み上げが始まります。Siriに「画面を読み上げて」と頼むこともできます。</li>
+    <li>読み上げ中に出るコントロールで、一時停止、速度の調整、前後への移動ができます。</li>
+    <li>「コントローラを表示」をオンにすると、コントロールを画面に出したままにできます。</li>
+  </ul>
+
+  <h2 class="band" id="select">一部だけ聴きたいとき</h2>
+  <p>同じ「リーダーと読み上げ」の画面で「選択項目の読み上げ」をオンにすると、文章を選んで「読み上げ」をタップしたところだけを聴けます。</p>
+
+  <h2 class="band" id="diff">オーディオブックとの違い</h2>
+  <p>画面の読み上げは、iPhoneの合成音声が画面の文字を読みます。オーディオブックは、ナレーターなどが朗読した音声です。朗読で聴きたい人は、<a href="/audible-plan/">Audibleのプランの違い</a>や<a href="/audiobook-jp-plan/">audiobook.jpの2プラン</a>、無料で借りる方法は<a href="/audiobook-library/">図書館でオーディオブックを借りるには</a>を見てください。耳をふさがずに聴くコツは<a href="/nagara-listening/">ながら聴きの記事</a>にまとめています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Kindle などの電子書籍アプリで、ページをめくりながら続けて読み上げられるか(公式の記載を確認できていません)。</li>
+    <li>この記事は iOS 27 のユーザガイドで確認しました。古いiOSでは、項目の名前や場所が違う場合があります。</li>
+    <li>Androidの読み上げ機能。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://support.apple.com/ja-jp/guide/iphone/speak-selection-speak-screen-typing-feedback-iph96b214f0/ios" target="_blank" rel="noopener nofollow">Apple:iPhoneユーザガイド「iPhoneで画面、選択したテキスト、入力したテキストを読み上げる」</a></li>
+  </ul>
+</Base>
