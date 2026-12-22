@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ネックスピーカーを使ってはいけない場所|運転中・病院・飛行機など、メーカーの説明書の注意" description="ネックスピーカーは耳をふさがないぶん、どこでも使えると思いがちです。シャープ AN-SS3 とソニー SRS-NB10 の取扱説明書・ヘルプガイドに書かれている、使ってはいけない場所や電源を切る場所をまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーを使ってはいけない場所" lead="運転中、病院、飛行機の中など。メーカーの説明書に書かれている注意を整理します。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:シャープ AN-SS3 の取扱説明書は、運転中や、交差点・踏切・工事現場など周りの音が聞こえないと危ない場所では使わないよう書いています。ソニー SRS-NB10 のヘルプガイドは、病院、電車の中、飛行機の中、引火性ガスのある場所、自動ドアや火災報知機の近くでは、電源を切るよう案内しています。</p>
+
+  <h2 class="band" id="list">説明書に書かれている場所</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">場所・場面</th><th scope="col">シャープ AN-SS3</th><th scope="col">ソニー SRS-NB10</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">運転中</th><td>使用しない(落としたときや、緊急時の音が聞き取りにくいことによる事故を防ぐため)</td><td>このヘルプガイドでは確認できず</td></tr>
+        <tr><th scope="row">交差点・踏切・工事現場</th><td>使用しない(交通事故の原因になる)</td><td>このヘルプガイドでは確認できず</td></tr>
+        <tr><th scope="row">病院</th><td>Bluetooth機能を使わない(医療機器の誤作動の原因になる)</td><td>電源を切る</td></tr>
+        <tr><th scope="row">飛行機の中</th><td>使わない(電波による誤動作のおそれ)</td><td>電源を切る</td></tr>
+        <tr><th scope="row">電車の中</th><td>記載なし</td><td>電源を切る</td></tr>
+        <tr><th scope="row">引火性ガスのある場所</th><td>記載なし</td><td>電源を切る</td></tr>
+        <tr><th scope="row">自動ドア・火災報知機の近く</th><td>記載なし</td><td>電源を切る</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>ソニーは理由として、Bluetooth機器の電波が電子医療機器などの動作に影響を与える可能性を挙げています。電車の中は、ソニーのヘルプガイドに書かれている場所です。混雑した車内など、どんな場面を想定しているかは書かれていません。</p>
+
+  <h2 class="band" id="medical">埋め込み型の医療機器を使っている人</h2>
+  <p>シャープ AN-SS3 の取扱説明書は、Bluetooth機能を使うときは、心臓ペースメーカーなどの埋め込み型医療機器の装着部位から22cm以上離すよう書いています。ネックスピーカーは首にかけて使うので、使う前に医師や機器のメーカーに相談してください。</p>
+
+  <h2 class="band" id="volume">音量の注意</h2>
+  <ul>
+    <li>シャープは、大きな音で長い時間続けて聞かないこと、はじめから音量を上げすぎないことを求めています(聴力障害のおそれ)。</li>
+    <li>ソニーは、突然大きな音が出るのを防ぐため、つなぐ機器とネックスピーカーの音量を小さくしておくよう案内しています。</li>
+  </ul>
+  <p>音量の目安は、WHO・ITUの基準をまとめた<a href="/ear-volume/">音量と耳への負担の目安</a>を見てください。</p>
+
+  <h2 class="band" id="broadcast">シャープの「ブロードキャストモード」</h2>
+  <p>シャープ AN-SS3 の取扱説明書には、ブロードキャストモードでは音声が暗号化されておらず、届く範囲なら誰でも受信できるため、傍受に注意するよう書かれています。</p>
+
+  <h2 class="band" id="related">関連する記事</h2>
+  <p>飛行機の中でのイヤホンの扱いは、航空会社と国の案内をまとめた<a href="/airplane-earphone/">飛行機の中でイヤホンは使える?</a>、防水の範囲は<a href="/neck-speaker-ipx4/">ネックスピーカーの「IPX4」とは</a>で説明しています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ソニー SRS-NB10 の、運転中・歩行中についての注意(付属の「使用上のご注意」は開けていません)。</li>
+    <li>ほかのメーカーの機種の注意。</li>
+    <li>航空会社ごとの、機内でのネックスピーカーの扱い。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.sharp/support/soundpartner/doc/anss3_mn.pdf?productId=AN-SS3" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 取扱説明書(PDF)</a></li>
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(PDF)</a></li>
+  </ul>
+</Base>
