@@ -284,3 +284,10 @@
 - sitemap: 12/16にタイトルを変えた3ページ(connection-trouble・shokz-openmove・demerits)の lastmod を 2026-12-16 に直した(別スレッドの依頼。12/16のタイトル変更を反映)。
 - Search Console(12/17〜12/22のCSV、search-console-log.md 末尾): 12/16に変えた3ページは表示1回で判定不能。次のCSV(1/5ごろ)まで、この3ページのタイトルは戻さず変えない。
 - サピエ図書館の記事(audiobook-barrier-free)は公開で進める(本人「進められるものは進めて」を受けたコーディネーターの判断)。23:17の回で公開。
+
+## 12/22 3回目(23:17)
+- 公開(2本。今日の合計6本): /audiobook-barrier-free/(サピエ図書館・国立国会図書館。NDLと福岡県のページを開き直して一致、更新日・確認日を12/22に)、/neck-speaker-where/(使ってはいけない場所)。
+- 内部リンク: /neck-speaker-ipx4/ → where、/audiobook-library/ → barrier-free。ipx4 の sitemap lastmod を12/22に。
+- 下書き(新規5本、記事案 12/22 4回目の5案): neck-speaker-pairing(SRS-NB10・AN-SS3。記事案の「はじめては音声ガイダンスのあとも押し続ける」は誤り。ヘルプガイドでは、ペアリング情報がなければ電源を入れると自動でペアリングモード → 直した)、neck-speaker-ht-an7(仕様ページ+特長ページ。記事案の「有線接続ではマイクが使えない」は今回のページで確認できず削除。**WLA-NS7の下書きにリンクしているので、WLA-NS7を先か同時に公開**)、neck-speaker-codec(ソニー WH-1000XM5 ヘルプガイドの説明「すべてのBluetooth機器がSBCに対応」とLDAC解説ページを出典に追加。記事案の「LDAC非対応ならSBCかAACでつながる」という推測の文は書いていない)、google-play-audiobook、audiobook-car(警察庁。イヤホンの規則は都道府県ごとで未確認と明記)。
+- 下書きのリンク文を、リンク先の今のタイトルに合わせた(care・sc-wn10 ほか)。
+- 検索の改善: 今回はなし。12/17〜12/22のCSVは表示が1日約31と少なく、waterproof・care など未対応の候補は今回の一覧で表示がほとんどない。データが足りないので、次のCSV(1/5ごろ)で選び直す。12/16に変えた3ページは変えていない。

@@ -620,5 +620,40 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-pairing/",
+  "title": "ネックスピーカーのペアリングと初期化の方法",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-ht-an7/",
+  "title": "ソニー BRAVIA Theatre U(HT-AN7)の仕様",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-codec/",
+  "title": "ネックスピーカーのコーデックとは",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/google-play-audiobook/",
+  "title": "Google Play ブックスでオーディオブックを聴く方法",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-car/",
+  "title": "車でオーディオブックを聴くときの注意",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

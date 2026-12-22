@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ネックスピーカーのペアリングと初期化の方法|SRS-NB10・AN-SS3の手順を説明書で確かめる" description="ネックスピーカーをスマホやテレビにつなぐペアリングの手順と、つながらないときの初期化・リセットの方法を、ソニー SRS-NB10 とシャープ AN-SS3 の取扱説明書から機種ごとにまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーのペアリングと初期化" lead="つなぎ方と、つながらないときの初期化・リセットを機種ごとに整理します。" />
+
+  <p class="meta">更新日 2026-12-22 / 約4分で読めます</p>
+  <p class="note">この記事の要点:ペアリング(機器どうしの登録)は、はじめてつなぐときに1回します。登録できる台数は SRS-NB10 が8台、AN-SS3 が10台で、超えると古い登録が消えます。つながらないときは、登録をすべて消す「初期化」と、固まったときの「リセット」を使い分けます。</p>
+
+  <nav class="toc" aria-label="目次">
+    <ul>
+      <li><a href="#basics">ペアリングとは</a></li>
+      <li><a href="#sony">ソニー SRS-NB10 の手順</a></li>
+      <li><a href="#sharp">シャープ AN-SS3 の手順</a></li>
+      <li><a href="#reset">初期化とリセットの違い</a></li>
+      <li><a href="#unconfirmed">確認できていないこと</a></li>
+    </ul>
+  </nav>
+
+  <h2 class="band" id="basics">ペアリングは「最初の1回」</h2>
+  <p>Bluetoothの機器は、はじめてつなぐときに「ペアリング」(機器どうしの登録)をします。登録できる台数には上限があり、超えると古い登録から消えます。消えた機器でまた聴くには、ペアリングをやり直します。</p>
+
+  <h2 class="band" id="sony">ソニー SRS-NB10 の手順</h2>
+  <ul>
+    <li><strong>はじめて:</strong>電源ボタンを約2秒押して電源を入れると、自動でペアリングモードになります(ペアリングの情報がないあいだ、ランプが青で2回ずつ点滅)。スマホの一覧から選び、パスキーを求められたら「0000」を入れます。</li>
+    <li><strong>2台目から:</strong>電源が切れた状態から、ペアリングモードの音声ガイダンスが流れるまで、電源ボタンを約5秒押し続けます。ペアリングモードは約5分で解除されます。</li>
+    <li><strong>登録できる台数:</strong>8台まで。8台登録したあとに新しく登録すると、最後に接続した日時がいちばん古い機器の情報が上書きされます。</li>
+    <li><strong>同時接続:</strong>2台まで(マルチポイント)。詳しくは<a href="/neck-speaker-multipoint/">ネックスピーカーをパソコンとスマホに同時につなぐには?</a>で説明しています。</li>
+  </ul>
+
+  <h2 class="band" id="sharp">シャープ AN-SS3 の手順</h2>
+  <ol>
+    <li>電源ボタンを約2秒長押しして電源を入れます。</li>
+    <li>ランプが緑で点滅しているときは、Bluetoothボタンを押してBluetoothに切り換えます(ランプが青の点滅に変わります)。</li>
+    <li>Bluetoothボタンを約2秒長押しすると、ペアリングモードになります(青のランプが約1秒ごとに1回点滅)。</li>
+    <li>スマホの一覧で「AN-SS3 SHARP」を選びます。終わると音声で知らせます。</li>
+  </ol>
+  <ul>
+    <li><strong>登録できる台数:</strong>10台まで。11台目からは、最初に登録した機器の情報が消えます。</li>
+    <li><strong>同時接続:</strong>Bluetoothボタンと「+」ボタンを約5秒同時に長押しすると有効、同じ操作で無効になります。</li>
+  </ul>
+
+  <h2 class="band" id="reset">つながらないとき:初期化とリセットの違い</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">初期化(登録をすべて消す)</th><th scope="col">リセット(固まったとき)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">ソニー SRS-NB10</th><td>電源が切れた状態で、電源ボタンと再生/通話ボタンを約7秒同時に押す。青のランプが4回点滅したら完了。充電中はできない。ペアリング情報がすべて消え、音量などの設定も工場出荷の状態に戻る</td><td>充電中に、電源ボタンとマイクミュートボタンを同時に押す。ペアリング情報は消えない(音量や機能の設定は変わることがある)</td></tr>
+        <tr><th scope="row">シャープ AN-SS3</th><td>Bluetoothでつなげる状態で、Bluetoothボタンと「−」ボタンを約5秒同時に長押し。機器と接続中はできないので、先に機器側で切断する</td><td>操作を受け付けないとき、電源ボタンを約10秒長押し</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>初期化したあとは、スマホ側に残っている古い登録も消してから、もう一度ペアリングすると、つながりやすくなります。音が途切れるときは<a href="/neck-speaker-noise/">ネックスピーカーの音が途切れる・雑音がするとき</a>、テレビとのつなぎ方は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>AN-SS3 で、1台だけ登録を消す方法(取扱説明書に記載がありません)。</li>
+    <li>スマホ側で登録を消す手順(iPhone・Androidの公式ヘルプは今回開いていません)。</li>
+    <li>パナソニックなど、ほかのメーカーの機種の手順。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(PDF)</a></li>
+    <li><a href="https://jp.sharp/support/soundpartner/doc/anss3_mn.pdf?productId=AN-SS3" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 取扱説明書(PDF)</a></li>
+  </ul>
+</Base>
