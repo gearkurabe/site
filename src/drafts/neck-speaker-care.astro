@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ネックスピーカーのお手入れ方法|汗や汚れの拭き方と、使ってはいけないもの(メーカーの説明書から)" description="首にかけるネックスピーカーは、汗や皮脂で汚れやすい道具です。シャープとパナソニックの取扱説明書から、拭き方、使ってはいけないもの、水と保管の注意をまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーのお手入れ方法" lead="拭き方と、使ってはいけないものを、メーカーの取扱説明書で確かめます。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:基本は柔らかい布で拭きます。シャープとパナソニックはどちらも、ベンジン・シンナー・アルコールを使わないよう書いています。シャープは化学雑巾(ウェットシートを含む)も避けるよう案内しています。</p>
+
+  <h2 class="band" id="wipe">拭き方</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">取扱説明書の案内</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">シャープ AN-SS3・AN-SX8</th><td>汚れは柔らかい布で軽く拭き取る。汗などで湿ったときは、柔らかく乾いた布で拭く(AN-SX8)</td></tr>
+        <tr><th scope="row">パナソニック SC-GNW10S</th><td>乾いた柔らかい布で拭く。汚れがひどいときは、水に浸してよく絞った布で拭き、そのあと乾いた布で拭く</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="ng">使ってはいけないもの</h2>
+  <ul>
+    <li>ベンジン、シンナー、アルコールなどの化学薬品(シャープ・パナソニック)。</li>
+    <li>化学雑巾。シャープは変質やひび割れの原因になるとしています。</li>
+    <li>台所洗剤(パナソニック)。外装が変質・変色するおそれがあるとしています。</li>
+    <li>香水、クリーム、日焼け止め、虫よけ剤などを付けない(シャープ AN-SX8)。</li>
+  </ul>
+
+  <h2 class="band" id="water">水の注意</h2>
+  <ul>
+    <li>シャープ AN-SS3 の防水は生活防水です。水に浸けたり、強い水圧をかけたりすると、壊れるおそれがあります。ぬれたら拭き取り、乾かしてから充電します。</li>
+    <li>パナソニック SC-GNW10S は屋内で使う機器で、台所や洗濯場など水のかかるおそれのある場所、風呂場などの湿気の多い場所では使わないよう書かれています。</li>
+  </ul>
+  <p>IPX4の機種で守られる範囲は<a href="/neck-speaker-ipx4/">ネックスピーカーの「IPX4」とは</a>で説明しています。</p>
+
+  <h2 class="band" id="keep">保管</h2>
+  <p>直射日光の当たる所、暖房器具の近く、夏の締め切った車内など、高温になる場所に置かないよう、両社が書いています。長く使わないときの充電は<a href="/neck-speaker-charging/">ネックスピーカーの充電と電池</a>にまとめました。イヤホンの手入れは<a href="/care/">骨伝導イヤホンの手入れ方法</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ソニー SRS-NB10 など、ほかのメーカーのお手入れの説明。</li>
+    <li>SC-GNW10S の防水の等級(取扱説明書に記載なし)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.sharp/support/soundpartner/doc/anss3_mn.pdf?productId=AN-SS3" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 取扱説明書(PDF)</a></li>
+    <li><a href="https://jp.sharp/support/soundpartner/doc/ansx8_mn.pdf?productId=AN-SX8" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 取扱説明書(PDF)</a></li>
+    <li><a href="https://panasonic.jp/pim-assets/support/manual/000000003473289/sc_gnw10s.pdf" target="_blank" rel="noopener nofollow">パナソニック:SC-GNW10S 取扱説明書(PDF)</a></li>
+  </ul>
+</Base>

@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="スマホで本や記事を読み上げて耳で聴く方法|iPhoneの「画面の読み上げ」とAndroidの「選択して読み上げ」" description="オーディオブックになっていない本や記事も、スマホの読み上げ機能で音声で聴けます。iPhoneの「画面の読み上げ」、Androidの「選択して読み上げ」、Google Play ブックスの「読み上げ」を、AppleとGoogleの公式ヘルプに沿ってまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="スマホの読み上げ機能で耳で聴く" lead="iPhoneとAndroidの読み上げ機能を、公式ヘルプに沿って整理します。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:設定 →「アクセシビリティ」→「リーダーと読み上げ」で「画面の読み上げ」をオンにし、画面の上から2本指で下にスワイプすると、表示中の文章を読み上げます。速さは読み上げ中に出るコントロールで変えられます。Androidでは、設定 →「ユーザー補助」→「選択して読み上げ」のショートカットをオンにし、2本指で上にスワイプして使います。</p>
+
+  <h2 class="band" id="on">iPhone:「画面の読み上げ」をオンにする</h2>
+  <ol>
+    <li>設定アプリを開く。</li>
+    <li>「アクセシビリティ」→「リーダーと読み上げ」へ進む。</li>
+    <li>「画面の読み上げ」をオンにする。</li>
+  </ol>
+
+  <h2 class="band" id="start">iPhone:読み上げを始める・操作する</h2>
+  <ul>
+    <li>画面の上部から、2本指で下にスワイプすると読み上げが始まります。Siriに「画面を読み上げて」と頼むこともできます。</li>
+    <li>読み上げ中に出るコントロールで、一時停止、速度の調整、前後への移動ができます。</li>
+    <li>「コントローラを表示」をオンにすると、コントロールを画面に出したままにできます。</li>
+  </ul>
+
+  <h2 class="band" id="select">iPhone:一部だけ聴きたいとき</h2>
+  <p>同じ「リーダーと読み上げ」の画面で「選択項目の読み上げ」をオンにすると、文章を選んで「読み上げ」をタップしたところだけを聴けます。</p>
+
+  <h2 class="band" id="android">Android:「選択して読み上げ」</h2>
+  <ol>
+    <li>設定アプリで「ユーザー補助」→「選択して読み上げ」を開き、「選択して読み上げ」のショートカットをオンにする。見当たらないときは、Google Play で「Android ユーザー補助設定ツール」を更新するよう案内されています。</li>
+    <li>2本指で画面を上にスワイプする(TalkBack がオンのときは3本指)か、ユーザー補助機能ボタンをタップする。</li>
+    <li>読み上げたい文字をタップするか、指でなぞって選ぶ。再生ボタンで画面全体を読み上げます。</li>
+  </ol>
+  <p>読み上げのプレーヤーで、一時停止、前後へのスキップ、速さの調整ができます。手順の一部は Android 11 以降で動きます。判読できる文字に限られ、一部のブラウザでは使えないことがあります。</p>
+
+  <h2 class="band" id="playbooks">Android:Google Play ブックスの「読み上げ」</h2>
+  <ol>
+    <li>Play ブックスで本を開き、ページをタップする。</li>
+    <li>右上のメニューから「読み上げ」をタップする。</li>
+  </ol>
+  <ul>
+    <li>本をフローテキスト(文字の大きさに合わせて行が流れる表示)にする必要があります。</li>
+    <li>すべての本で使えるわけではなく、使えるかどうかは出版社が決めます。</li>
+    <li>速さは、設定 →「ユーザー補助」→「テキスト読み上げの設定」→「読み上げ速度」で変えます。</li>
+    <li>より自然な音声での読み上げは、インターネットにつながっているときだけ使えます。</li>
+  </ul>
+
+  <h2 class="band" id="diff">オーディオブックとの違い</h2>
+  <p>スマホの読み上げ機能は、合成音声が画面の文字を読みます。オーディオブックは、ナレーターなどが朗読した音声です。朗読で聴きたい人は、<a href="/audible-plan/">Audibleのプランの違い</a>や<a href="/audiobook-jp-plan/">audiobook.jpの2プラン</a>、無料で借りる方法は<a href="/audiobook-library/">図書館でオーディオブックを借りるには</a>を見てください。耳をふさがずに聴くコツは<a href="/nagara-listening/">ながら聴きの記事</a>にまとめています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Kindle などの電子書籍アプリで、ページをめくりながら続けて読み上げられるか(公式の記載を確認できていません)。</li>
+    <li>この記事は iOS 27 のユーザガイドで確認しました。古いiOSでは、項目の名前や場所が違う場合があります。</li>
+    <li>Play ブックスの読み上げが、日本語の本で使えるか(ヘルプに記載がありません)。</li>
+    <li>Androidは、機種(メーカー)によって設定の名前や場所が違う場合があります。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://support.apple.com/ja-jp/guide/iphone/speak-selection-speak-screen-typing-feedback-iph96b214f0/ios" target="_blank" rel="noopener nofollow">Apple:iPhoneユーザガイド「iPhoneで画面、選択したテキスト、入力したテキストを読み上げる」</a></li>
+    <li><a href="https://support.google.com/accessibility/android/answer/7349565?hl=ja" target="_blank" rel="noopener nofollow">Google:「選択して読み上げ」を使用する</a></li>
+    <li><a href="https://support.google.com/googleplay/answer/11938821?hl=ja&amp;co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener nofollow">Google:Google Play ブックスで書籍の読み上げを聴く</a></li>
+  </ul>
+</Base>

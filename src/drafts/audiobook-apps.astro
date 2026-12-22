@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="Audibleとaudiobook.jpのアプリでできること|再生速度・スリープタイマー・オフライン再生を公式の説明で比べる" description="Audibleのアプリは最速3.5倍、audiobook.jpのアプリは0.5〜4倍で再生できます。スリープタイマーやオフライン再生、対応OSなど、App Storeに開発元が載せている説明で比べます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="Audibleとaudiobook.jpのアプリでできること" lead="App Storeの公式の説明に書かれている機能を、並べて比べます。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:再生速度の上限は、Audibleが3.5倍、audiobook.jpが4倍です(audiobook.jpは0.5倍から)。どちらもダウンロードしてオフラインで聴けます。スリープタイマーとカーモードはAudibleの説明にあり、audiobook.jpの説明には書かれていません。</p>
+
+  <h2 class="band" id="table">機能の比較(iPhone版)</h2>
+  <p>App Storeに開発元が載せている説明をもとにしています。説明にない機能は「説明に記載なし」とし、ないとは言い切りません。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機能</th><th scope="col">Audible</th><th scope="col">audiobook.jp</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">再生速度</th><td>最速3.5倍</td><td>0.5〜4倍</td></tr>
+        <tr><th scope="row">スリープタイマー</th><td>あり</td><td>説明に記載なし</td></tr>
+        <tr><th scope="row">オフライン再生</th><td>あり(ダウンロード)</td><td>あり(すべてオフライン再生対応)</td></tr>
+        <tr><th scope="row">車で聴く</th><td>カーモード</td><td>説明に記載なし</td></tr>
+        <tr><th scope="row">そのほか</th><td>クリップ、キッズプロフィール、スマホ・タブレット・Apple Watch間の切り替え</td><td>本の中の図表やイラストを表示</td></tr>
+        <tr><th scope="row">対応OS(iPhone)</th><td>iOS 26.0以降</td><td>iOS 15.1以降</td></tr>
+        <tr><th scope="row">開発元</th><td>Audible, Inc.</td><td>OTOBANK Inc.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="choose">選ぶときの考え方</h2>
+  <ul>
+    <li>寝る前に聴くなら、スリープタイマーが説明にあるかを確かめます。</li>
+    <li>古いiPhoneを使っているなら、対応OSに注意します。Audibleは iOS 26.0 以降です。</li>
+    <li>料金と作品の違いは<a href="/audible-vs-audiobook-jp/">Audibleとaudiobook.jpの違い</a>、各プランは<a href="/audible-plan/">Audibleのプラン</a>・<a href="/audiobook-jp-plan/">audiobook.jpの2プラン</a>で比べています。</li>
+  </ul>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Audibleの再生速度の下限と刻み、スリープタイマーで選べる時間。</li>
+    <li>audiobook.jpのスリープタイマーとCarPlay(説明に記載なし)。</li>
+    <li>Android版の機能。</li>
+    <li>App Storeの説明は変わることがあります(この記事は2026-12-22の内容)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://apps.apple.com/jp/app/audible-%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%83%96%E3%83%83%E3%82%AF-%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/id379693831" target="_blank" rel="noopener nofollow">App Store:Audible(Audible, Inc.)</a></li>
+    <li><a href="https://apps.apple.com/jp/app/%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%83%96%E3%83%83%E3%82%AF-%E8%80%B3%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E8%AA%AD%E6%9B%B8%E3%82%A2%E3%83%97%E3%83%AA/id1357581573" target="_blank" rel="noopener nofollow">App Store:オーディオブック(audiobook)耳で楽しむ読書アプリ(OTOBANK Inc.)</a></li>
+  </ul>
+</Base>

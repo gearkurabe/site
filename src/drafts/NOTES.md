@@ -267,3 +267,12 @@
 - SRS-NB10 の「接続優先」は、ヘルプガイドでは「充電中に」再生/通話ボタンとマイクミュートを約2秒押す手順。書いてあるとおりに載せた。
 - 検索タイトルの変更: なし。12/22の比較に必要なSearch ConsoleのCSV(本人から)がまだ届いていない(search-console-log.md は12/15のデータのまま)。
 - 次の公開候補: audiobook-kids、iphone-speak-screen(聴く読書)、neck-pillow-speaker、neck-speaker-sc-wn10、neck-speaker-weight(ネックスピーカー)。audiobook-barrier-free は本人の回答待ち。
+
+## 12/22 2回目の定期実行(19時台)
+- 公開: neck-speaker-charging(/neck-speaker-charging/、ネックスピーカー。記事案「充電しながら使える?」と「電池の寿命・交換・捨て方」を1本に統合。シャープ・ソニー・パナソニックの取扱説明書とヘルプ)、smartphone-read-aloud(/smartphone-read-aloud/、聴く読書。下書き iphone-speak-screen に記事案の Android「選択して読み上げ」・Play ブックスを足してURLを変更)。今日の公開は計4本。
+- 記事案との違いを直した点: AN-SS3 の充電温度は説明書では「室温5℃以上」(記事案の5〜40℃は AN-SX8 の値)。SC-GNW10 の充電時間は取扱説明書(SC-GNW10S)で約4時間。
+- 内部リンク: /neck-speaker-noise/ → charging、/audiobook-library/ → smartphone-read-aloud。
+- 下書き(新規): neck-speaker-care(シャープ・パナソニックの説明書)、neck-speaker-wla-ns7(ソニー公式。ネックスピーカーの機種名はWLA-NS7のページになし、HT-AN7のページの記載を引用)、audiobook-apps(App Storeの説明。説明にない機能は「記載なし」)、audiobook-daisy(横浜市・日本障害者リハビリテーション協会)。
+- 見直し: audiobook-barrier-free に、記事案(12/22 16:23)のサピエ案の内容(みなサーチ、サピエのIDで国立国会図書館のデータを使える、使えない形式)を統合。サピエ案は新記事にしない(重複)。
+- 見送り: 記事案「iPhoneのブックでオーディオブック」(Appleサポートの手順の本文を取得できず、日本語のボタン名も未確認で薄くなる)、記事案「ニトリ SNP-11」(下書き neck-pillow-speaker と重複)。
+- 検索タイトルの変更: なし(Search ConsoleのCSV待ち)。

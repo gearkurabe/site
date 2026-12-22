@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ソニー WLA-NS7とは|光デジタルでつなぐテレビ用送信機。BRAVIA XR以外のテレビで使えるか" description="WLA-NS7 は、ソニーのテレビ用ワイヤレストランスミッターです。音声の入力は光デジタルだけで、BRAVIA XR 以外のテレビでは立体音響は使えません。できることと注意点を、ソニーの公式ページとヘルプガイドで整理します。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ソニー WLA-NS7 とは" lead="テレビ用の送信機でできることと、つなぐ前の注意を公式の情報で整理します。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:WLA-NS7 は、テレビと光デジタルケーブルでつなぎ、対応ヘッドホンとBluetoothでつなぐ送信機です。ソニーストアの価格は税込8,800円。BRAVIA XR と組み合わせると、対応ヘッドホンでDolby Atmosの立体音響を再生できます。BRAVIA XR 以外のテレビでは、立体音響は使えません。</p>
+
+  <h2 class="band" id="basic">WLA-NS7 の基本</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">公式の情報</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">価格</th><td>ソニーストア 8,800円(税込)</td></tr>
+        <tr><th scope="row">音声の入力</th><td>光デジタル(DIGITAL IN)のみ</td></tr>
+        <tr><th scope="row">USB Type-C</th><td>電源用(テレビのUSB端子か、市販のUSB ACアダプター)</td></tr>
+        <tr><th scope="row">付属品</th><td>光デジタル音声ケーブル、USB Type-Cケーブル</td></tr>
+        <tr><th scope="row">通信距離</th><td>見通しでおよそ30m</td></tr>
+        <tr><th scope="row">つなげるヘッドホン</th><td>360立体音響に対応したヘッドホンのみ(機種はソニーのサポートページで案内)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="neck">ネックスピーカーとの関係</h2>
+  <p>ソニーのネックスピーカー HT-AN7 の公式ページでは、ブラビアの一部のシリーズは本体と直接つなぎ、そのほかのXRプロセッサー搭載ブラビアは別売のWLA-NS7が必要と案内されています(<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>)。WLA-NS7 の製品ページとヘルプガイドには、ネックスピーカーの機種名は書かれていません。</p>
+
+  <h2 class="band" id="other-tv">BRAVIA XR 以外のテレビでは</h2>
+  <ul>
+    <li>テレビのデジタル音声出力を「PCM」に設定すると、音を聞けます。</li>
+    <li>立体音響は使えません。</li>
+    <li>映像と音がずれる場合があると、ヘルプガイドに書かれています(ずれの大きさの記載はありません)。音の遅れの考え方は<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>で説明しています。</li>
+    <li>テレビに光デジタルの出力がないと、この送信機ではつなげません。</li>
+  </ul>
+  <p>無線LANや電子レンジの近くで音が途切れるときの確認は<a href="/neck-speaker-noise/">ネックスピーカーの音が途切れる・雑音がするとき</a>にまとめました。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>対応するヘッドホン・ネックスピーカーの機種名の一覧(ソニーの別ページで案内)。</li>
+    <li>発売日。</li>
+    <li>同時につなげる台数。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/active-speaker/products/WLA-NS7/" target="_blank" rel="noopener nofollow">ソニー:WLA-NS7 製品ページ</a></li>
+    <li><a href="https://helpguide.sony.net/speaker/wla-ns7/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:WLA-NS7 ヘルプガイド(PDF)</a></li>
+  </ul>
+</Base>

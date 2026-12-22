@@ -559,8 +559,8 @@
   "mentioned": false
  },
  {
-  "path": "/iphone-speak-screen/",
-  "title": "iPhoneの「画面の読み上げ」で文章を耳で聴く方法",
+  "path": "/smartphone-read-aloud/",
+  "title": "スマホで本や記事を読み上げて耳で聴く方法(iPhone・Android)",
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
@@ -568,6 +568,41 @@
  {
   "path": "/audiobook-data/",
   "title": "数字で見る「聴く読書」(文化庁の調査と海外の市場)",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-charging/",
+  "title": "ネックスピーカーの充電と電池(充電しながら使える?寿命・捨て方)",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-care/",
+  "title": "ネックスピーカーのお手入れ方法",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-wla-ns7/",
+  "title": "ソニー WLA-NS7とは",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-apps/",
+  "title": "Audibleとaudiobook.jpのアプリでできること",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-daisy/",
+  "title": "デイジー(DAISY)図書とは",
   "theme": "聴く読書",
   "products": [],
   "mentioned": false

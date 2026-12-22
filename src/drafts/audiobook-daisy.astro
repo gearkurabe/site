@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="デイジー(DAISY)図書とは?図書館の録音図書の借り方と聴き方(横浜市の例)" description="デイジー図書は、読むことが難しい人のための録音図書などの形式です。横浜市立図書館の郵送貸出の例と、聴くための機器やソフトを、公的な案内からまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="デイジー(DAISY)図書とは" lead="図書館で借りられる録音図書の形式と、借り方・聴き方を公的な案内で整理します。" />
+
+  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="note">この記事の要点:デイジー図書には、音声デイジー、マルチメディアデイジー(文字・音声・画像を同時に表示し、読んでいる所をハイライトする)、テキストデイジーがあります。横浜市立図書館では、活字の読書が難しい人が登録すると、10冊まで4週間(郵送の往復を含む)借りられ、SDカードかCDで届きます。</p>
+
+  <h2 class="band" id="what">デイジー図書とは</h2>
+  <p>横浜市立図書館の案内では、デイジー図書は音声デイジー、マルチメディアデイジー、テキストデイジーを指します。日本障害者リハビリテーション協会の資料では、マルチメディアデイジーは、ハイライトされた文字と音声、画像が同時に再生され、どこを読んでいるかを確かめられる形式と説明されています。文字の大きさや読み上げの速さも変えられます。</p>
+
+  <h2 class="band" id="borrow">図書館で借りる(横浜市の例)</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">横浜市立図書館の案内</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">使える人</th><td>活字資料の読書が難しい人(視覚障害、読み書きの障害、腕や手の障害でページがめくれない人など)で、横浜市内に住む・通勤・通学する人</td></tr>
+        <tr><th scope="row">登録</th><td>中央図書館の担当への電話・FAX、電子申請、メール、各図書館の窓口。本人確認と住所の確認書類が必要</td></tr>
+        <tr><th scope="row">借りられる数と期間</th><td>録音・点字資料は10冊まで、郵送の往復を含めて4週間</td></tr>
+        <tr><th scope="row">届く形</th><td>SDカードかCD</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>条件は図書館ごとに違います。住んでいる地域の図書館で確かめてください。</p>
+
+  <h2 class="band" id="play">聴くための機器とソフト</h2>
+  <p>横浜市の案内では、デイジー図書を聴くにはパソコンか、PLEXTALKなどの専用機器が必要です。パソコンでは専用のアプリ(MyBook、チャティ・ブックスなど。一部は有償)を使います。</p>
+  <p>日本障害者リハビリテーション協会の資料(2016年11月)では、無償のWindows用ソフト「AMIS」や、Windows・iPad・iPhone用の無償ソフト「デイジーポッド」などが紹介されています。</p>
+
+  <h2 class="band" id="sapie">サピエ図書館も使える</h2>
+  <p>横浜市の案内では、図書館で登録したあと、サピエ図書館で会員登録して利用施設を「横浜市中央図書館」にすると、ネットでダウンロードもできます。パソコン、iPhone、iPadでは専用のアプリが必要で、Android用は「2023年3月現在ありません」とされています。市販のオーディオブックや図書館の電子書籍サービスは<a href="/audiobook-library/">図書館でオーディオブックを借りるには</a>、スマホ以外での聴き方は<a href="/audiobook-mp3-cd/">オーディオブックをスマホ以外で聴く方法</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>AMIS・デイジーポッドが今も配布されているか(資料は2016年)。</li>
+    <li>横浜市以外の図書館の条件。</li>
+    <li>サピエのAndroid用アプリの今の状況(横浜市の案内は2023年3月時点)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <ul class="sources">
+    <li><a href="https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/library/riyo-handicap.html" target="_blank" rel="noopener nofollow">横浜市立図書館:障害のある方へのサービス(最終更新日 2024-10-24)</a></li>
+    <li><a href="https://www.dinf.ne.jp/doc/daisy/book/download/usemanual.pdf" target="_blank" rel="noopener nofollow">日本障害者リハビリテーション協会:活用マニュアル〜デイジー教科書を使ってみよう!Ver.3.1(2016年11月、PDF)</a></li>
+  </ul>
+</Base>
