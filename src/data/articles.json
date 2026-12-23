@@ -683,5 +683,33 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/rekion/",
+  "title": "れきおん(歴史的音源)とは?",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/reading-barrier-free-law/",
+  "title": "読書バリアフリー法とは?",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-hearing-aid/",
+  "title": "ネックスピーカーは補聴器の代わりになる?",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/le-audio/",
+  "title": "LE Audio・Auracastとは?",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
  }
 ]

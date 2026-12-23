@@ -34,6 +34,7 @@ import Hero from '../components/Hero.astro';
     <li>送信機の信号は暗号化されていません。届く範囲なら誰でも受信できるため、取扱説明書は傍受に注意するよう書いています。</li>
     <li>近くにブロードキャストモードの送信機が複数あると、つながらないことがあります。送信機どうしを離すか、つなぎたい送信機だけをブロードキャストモードにします。</li>
     <li>送信機の端子は、HDMI、光デジタル音声入力、アナログ音声入力(φ3.5mm)、USB Type-C です。</li>
+    <li>仕様ページによると、ブロードキャストモードでは、コーデックの LC3 とプロファイルの TMAP を使います(LC3 は LE Audio のコーデックです。<a href="/le-audio/">LE Audio・Auracastとは</a>)。</li>
   </ul>
   <p>テレビでの使い方全体は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、音の遅れは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>、使ってはいけない場所は<a href="/neck-speaker-where/">ネックスピーカーを使ってはいけない場所</a>を見てください。</p>
 
@@ -47,5 +48,6 @@ import Hero from '../components/Hero.astro';
   <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
   <ul class="sources">
     <li><a href="https://jp.sharp/support/soundpartner/doc/ansx8_mn.pdf?productId=AN-SX8" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 取扱説明書(PDF)</a></li>
+    <li><a href="https://jp.sharp/soundpartner/products/ansx8/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 仕様</a></li>
   </ul>
 </Base>

@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="れきおん(歴史的音源)とは?国立国会図書館のSPレコード音源を無料で聴く方法" description="国立国会図書館の「歴史的音源(れきおん)」は、20世紀前半に国内で作られたSPレコードなどの音源を配信するサービスです。収録数、インターネットで聴ける音源と図書館でしか聴けない音源の違いを、国立国会図書館の案内からまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="れきおんで昔の音源を聴く" lead="国立国会図書館の歴史的音源。どこで、どんな音源が聴けるかを整理します。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:「歴史的音源(れきおん)」は、20世紀前半に国内で製造されたSPレコードなどの音源を、国立国会図書館が配信するサービスです。総数は約5万件。一部はログインなしでインターネットで聴けますが、多くは参加している図書館か国立国会図書館の館内でだけ聴けます。</p>
+
+  <h2 class="band" id="what">れきおんとは</h2>
+  <p>国立国会図書館の案内によると、れきおんで聴けるのは、20世紀前半に国内で製造されたSPレコードや、その金属原盤に収録された音源です。歌謡曲・流行歌、浪曲、民謡などが特に多く、ラジオ放送の音源を収録した「AK盤」も含まれます。総数は約5万件で、これはレコードの枚数ではなく、盤面ごとの件数です(案内ページ 2026年11月11日更新)。</p>
+
+  <h2 class="band" id="where">どこで聴けるか</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">公開の範囲</th><th scope="col">聴ける場所</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">インターネット公開</th><td>ログインなしで、インターネットで聴ける</td></tr>
+        <tr><th scope="row">れきおん参加館/国立国会図書館内公開</th><td>配信に参加している図書館や調査機関などか、国立国会図書館の施設内でだけ聴ける</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>参考として、国立国会図書館の2013年9月27日の発表では、提供する音源は約4万8,700点で、そのうちインターネット公開は1,090点でした(いまの内訳は案内ページに書かれていません)。聴きたい音源がどちらの範囲かは、作品ごとに確かめてください。</p>
+
+  <h2 class="band" id="tips">聴く前に知っておきたいこと</h2>
+  <ul>
+    <li>音楽や朗読をスマホやパソコンで聴くときは、周りの音が聞こえる音量で。耳への負担の目安は<a href="/ear-volume/">音量と耳への負担の目安</a>にまとめています。</li>
+    <li>新しい本を音声で聴きたいときは、図書館の電子書籍サービス(<a href="/audiobook-library/">図書館でオーディオブックを借りるには</a>)や、名作の朗読を公開しているサイトも選べます。</li>
+  </ul>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>いまのインターネット公開の件数。</li>
+    <li>国立国会図書館の「個人向けデジタル化資料送信サービス」で、れきおんの音源を自宅で聴けるか(個人向けの案内は資料の画像を見る形式で、音声についての記載はありません)。</li>
+    <li>参加している図書館の一覧(今回は開いていません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://ndlsearch.ndl.go.jp/rnavi/avmaterials/rekion" target="_blank" rel="noopener nofollow">国立国会図書館サーチ:歴史的音源・れきおんの案内</a></li>
+    <li><a href="https://current.ndl.go.jp/car/24464" target="_blank" rel="noopener nofollow">カレントアウェアネス・ポータル(国立国会図書館):歴史的音源約1万点を「れきおん」に追加(2013-09-27)</a></li>
+    <li><a href="https://www.ndl.go.jp/use/digital_transmission_individuals" target="_blank" rel="noopener nofollow">国立国会図書館:個人向けデジタル化資料送信サービス</a></li>
+  </ul>
+</Base>

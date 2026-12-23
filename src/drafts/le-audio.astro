@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="LE Audio・Auracastとは?ネックスピーカーの仕様表の「LC3」「TMAP」をBluetoothの公式情報で読む" description="Bluetoothの新しい音声の仕組み「LE Audio」と、1つの機器から多くの機器へ音を送る「Auracast」について、Bluetooth SIGの公式ページの説明をまとめます。シャープ AN-SX8 の仕様表にある LC3・TMAP の意味もあわせて見ます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="LE Audio・Auracastとは" lead="仕様表に出てくる「LC3」「TMAP」を、Bluetoothの公式情報で読み解きます。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:LE Audio は、Bluetooth Low Energy の無線で動く新しい音声の仕組みです。コーデック(音を送る方式)の LC3、複数の音声を同期して送るマルチストリーム、1つの機器から台数の制限なく音を送る Auracast、補聴器への対応などが含まれます。シャープ AN-SX8 の仕様表には、LC3 と TMAP がブロードキャストモードで使われると書かれています。</p>
+
+  <h2 class="band" id="le-audio">LE Audio とは</h2>
+  <p>Bluetoothの規格を管理する Bluetooth SIG の公式ページによると、これまでの Bluetooth の音声(Classic Audio)は Bluetooth Classic の無線で動き、LE Audio は Bluetooth Low Energy の無線で動きます。LE Audio の主な特長として、次のものが挙げられています。</p>
+  <ul>
+    <li><strong>LC3:</strong>新しいコーデック(Low Complexity Communications Codec)。広く行われた聴き比べの試験で、SBC より音質が良く、ビットレートを50%下げてもそうだった、とされています。</li>
+    <li><strong>マルチストリーム:</strong>スマホなどから、1台以上の受ける側の機器へ、複数の独立した音声を同期して送れます。</li>
+    <li><strong>Auracast:</strong>1台の送る側の機器から、台数の制限なく多くの受ける側の機器へ音声を送れます。公共の場所のテレビを楽しむ、といった例が挙げられています。</li>
+    <li><strong>補聴器への対応:</strong>Bluetooth対応の補聴器を可能にする、と書かれています。</li>
+  </ul>
+  <p>SBC や AAC など、いまのコーデックの意味は<a href="/neck-speaker-codec/">ネックスピーカーのコーデックとは</a>で説明しています。</p>
+
+  <h2 class="band" id="sx8">ネックスピーカーの仕様表では</h2>
+  <p>シャープ AN-SX8 の仕様ページには、Bluetooth 5.3 で、プロファイルに TMAP、本体の対応コーデックに SBC・AAC・LC3 が書かれ、LC3 と TMAP はブロードキャストモード(1台の送信機に複数の本体をつなぐ機能)で使うとされています。テレビ用の選び方は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>を見てください。</p>
+
+  <h2 class="band" id="check">買う前に確かめたいこと</h2>
+  <ul>
+    <li>ネックスピーカーだけでなく、送る側(スマホ・テレビ)の仕様にも LC3 や Auracast の記載があるかを確かめてください。</li>
+    <li>AN-SX8 の仕様ページには「Auracast」という言葉は書かれていません。Auracast に対応するかは確認できていません。</li>
+  </ul>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>LE Audio・Auracast に対応した日本のスマホやテレビの機種。</li>
+    <li>AN-SX8 が Auracast に対応するか、ほかのスマホからブロードキャストの音を受けられるか。</li>
+    <li>TMAP の正式な名前と詳しい内容(今回開いたページに説明がありません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://www.bluetooth.com/learn-about-bluetooth/feature-enhancements/le-audio/" target="_blank" rel="noopener nofollow">Bluetooth SIG:LE Audio(英語)</a></li>
+    <li><a href="https://www.bluetooth.com/ja-jp/blog/how-auracast-broadcast-audio-opens-up-new-possibilities-for-audio-developers/" target="_blank" rel="noopener nofollow">Bluetooth SIG ブログ:Auracast ブロードキャストオーディオ(2022-07-14)</a></li>
+    <li><a href="https://jp.sharp/soundpartner/products/ansx8/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 仕様</a></li>
+  </ul>
+</Base>

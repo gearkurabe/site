@@ -5,7 +5,7 @@ import Hero from '../components/Hero.astro';
 <Base noFooterBanner title="飛行機の中で骨伝導・オープンイヤーのイヤホンは使える?|国交省・JALの案内とモバイルバッテリーの新ルール" description="飛行機の機内でワイヤレスイヤホン(骨伝導・オープンイヤーを含む)が使えるかを、国土交通省の告示の概要とJALの案内から整理します。2026年4月24日から変わったモバイルバッテリーのルールもまとめます。">
   <Hero slot="hero" compact eyebrow="TRAVEL" title="飛行機の中でイヤホンは使える?" lead="機内でのBluetoothイヤホンの扱いと、持ち込みで気をつけることを、公式の案内から整理します。" />
 
-  <p class="meta">更新日 2026-12-14 / 約5分で読めます</p>
+  <p class="meta">更新日 2026-12-23 / 約5分で読めます</p>
   <p class="note">この記事の要点:JALの国内線の案内では、Bluetoothなどの無線式ヘッドホン・イヤホンは「常にご使用いただけます」とされています。骨伝導やオープンイヤーでも、無線式であれば同じ扱いと考えられます(この点を直接書いた公式ページは確認できていません)。ただし、運航状況で機長の判断により制限されることがあり、航空会社ごとに案内が違う可能性があるので、搭乗する会社の案内と乗務員の指示を優先してください。また、2026年4月24日から、機内に持ち込めるモバイルバッテリーは2個まで、機内での充電は禁止になりました。</p>
 
   <nav class="toc" aria-label="目次">
@@ -39,12 +39,12 @@ import Hero from '../components/Hero.astro';
   <h2 class="band" id="battery">モバイルバッテリーの新ルール</h2>
   <p>国土交通省は2026年4月14日に、モバイルバッテリーの機内持ち込みの新しいルールを発表しました。2026年4月24日から適用されています。JALの案内では、次の点が変わりました。</p>
   <ul>
-    <li>機内に持ち込めるモバイルバッテリーは、1人2個まで(160Wh以下のもの)。</li>
+    <li>機内に持ち込めるモバイルバッテリーは、1人2個まで(160Wh以下のもの。JALは2027年1月1日の搭乗分から100Wh以下。下で説明します)。</li>
     <li>機内で、モバイルバッテリーに充電しない。</li>
     <li>機内で、モバイルバッテリーから他の電子機器に充電しない。</li>
   </ul>
   <p>預け入れ手荷物にモバイルバッテリーを入れることは禁止されています。羽田空港の案内では、端子部分をテープで保護するか、個別のビニール袋に入れるよう求めています。</p>
-  <p>JALは、国際航空運送協会(IATA)の規定変更により、2027年1月以降は、持ち込めるものが100Whまでに制限される可能性があるとも案内しています。</p>
+  <p><strong>2027年1月1日から:</strong>JALは、2027年1月1日(日本時間)の搭乗分から、機内に持ち込めるモバイルバッテリーの容量の上限を、160Wh以下から<strong>100Wh以下</strong>(1人2個まで)に変えると案内しています。報道によると、国際航空運送協会(IATA)の規則の改訂に合わせた変更で、JALは日本時間の搭乗日で判断します。ほかの航空会社の対応は、それぞれの案内で確かめてください。</p>
   <p>(Wh=ワットアワーは、電池の大きさを表す単位です。ラベルに書かれていない場合は、容量(mAh)×電圧(V)÷1000で計算できます。5,000〜20,000mAhのモバイルバッテリーの多くは100Wh以下、と羽田空港の案内にあります。)</p>
 
   <h2 class="band" id="case">イヤホンの充電ケースは?</h2>
@@ -69,8 +69,10 @@ import Hero from '../components/Hero.astro';
     <li>海外の航空会社や、外国の空港でのルールは調べていません。国際線に乗るときは、利用する会社と出発・到着国の案内を確かめてください。</li>
   </ul>
 
-  <h2 class="band" id="sources">出典(確認日 2026-12-14)</h2>
+  <h2 class="band" id="sources">出典(確認日 2026-12-14、モバイルバッテリーの上限は2026-12-23)</h2>
   <ul class="sources">
+    <li><a href="https://www.jal.co.jp/jp/ja/dom/baggage/limit/" target="_blank" rel="noopener nofollow">JAL:機内持ち込み・お預かりに制限があるもの(国内線)</a></li>
+    <li><a href="https://www.itmedia.co.jp/news/article/2612/11/2000003968/" target="_blank" rel="noopener nofollow">ITmedia NEWS:JAL、モバイルバッテリーの持ち込み制限強化へ(2026-12-11)</a></li>
     <li><a href="https://www.jal.co.jp/jp/ja/dom/baggage/electronics/index.html" target="_blank" rel="noopener nofollow">JAL:電子機器類のご使用について(国内線)</a></li>
     <li><a href="https://www.mlit.go.jp/koku/content/001385798.pdf" target="_blank" rel="noopener nofollow">国土交通省:「航空機の運航の安全に支障を及ぼすおそれのある電子機器等を定める告示」の改正概要</a>(令和3年3月1日から。表の文字を検索結果で確認)</li>
     <li><a href="https://www.mlit.go.jp/report/press/kouku10_hh_000310.html" target="_blank" rel="noopener nofollow">国土交通省:モバイルバッテリーの機内持込みに関する新ルール(報道発表、2026年4月14日)</a></li>

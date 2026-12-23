@@ -5,7 +5,7 @@ import Hero from '../components/Hero.astro';
 <Base noFooterBanner title="ネックスピーカーのコーデックとは|SBC・AAC・LDACの対応を、ソニー・パナソニックの仕様で確かめる" description="Bluetoothで音を送る方式「コーデック」について、ネックスピーカーの仕様表の読み方と、ソニー・パナソニックの機種ごとの対応を、メーカー公式の仕様ページとヘルプガイドからまとめます。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーのコーデック" lead="仕様表の「SBC・AAC・LDAC」の意味と、機種ごとの対応を整理します。" />
 
-  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
   <p class="note">この記事の要点:コーデックは、Bluetoothで音を送るときの音声の符号化の方式です。SBCはすべてのBluetooth機器が対応している方式です。LDACのような方式を使うには、送る側(スマホなど)と受ける側(ネックスピーカー)の両方が対応している必要があります。</p>
 
   <h2 class="band" id="what">コーデックは「音を送るときの方式」</h2>
@@ -20,6 +20,7 @@ import Hero from '../components/Hero.astro';
         <tr><th scope="row">ソニー BRAVIA Theatre U(HT-AN7)</th><td>SBC、AAC、LDAC</td><td>ver5.2</td></tr>
         <tr><th scope="row">ソニー SRS-NB10</th><td>SBC、AAC</td><td>ver5.1</td></tr>
         <tr><th scope="row">パナソニック SC-WN10</th><td>SBC、AAC</td><td>Ver.5.0</td></tr>
+        <tr><th scope="row">シャープ AN-SX8</th><td>SBC、AAC、LC3(LC3はブロードキャストモードで使う)</td><td>5.3</td></tr>
       </tbody>
     </table>
   </div>
@@ -33,17 +34,18 @@ import Hero from '../components/Hero.astro';
 
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>
-    <li>シャープ AN-SS3・AN-SX8 の対応コーデック(今回は仕様を開いていません)。</li>
+    <li>シャープ AN-SS3 の対応コーデック(カタログの仕様表は文字の並びが崩れていて、確かめきれませんでした)。</li>
     <li>コーデックの説明は、ソニーのヘッドホン(WH-1000XM5)のヘルプガイドのものです。ネックスピーカーのヘルプガイドで同じ説明があるかは確認していません。</li>
     <li>コーデックごとの音質の良し悪しは、この記事では比べていません。</li>
   </ul>
 
-  <h2 class="band" id="sources">出典(確認日 2026-12-22)</h2>
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
   <ul class="sources">
     <li><a href="https://helpguide.sony.net/mdr/wh1000xm5/v1/en/contents/TP1000534600.html" target="_blank" rel="noopener nofollow">ソニー:WH-1000XM5 ヘルプガイド「Supported codecs」(英語)</a></li>
     <li><a href="https://www.sony.jp/active-speaker/wireless-audio/ldac.html" target="_blank" rel="noopener nofollow">ソニー:LDAC の解説</a></li>
     <li><a href="https://www.sony.jp/active-speaker/products/archive/HT-AN7/spec.html" target="_blank" rel="noopener nofollow">ソニー:HT-AN7 主な仕様</a></li>
     <li><a href="https://www.sony.jp/active-speaker/products/SRS-NB10/spec.html" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 主な仕様</a></li>
+    <li><a href="https://jp.sharp/soundpartner/products/ansx8/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 仕様</a></li>
     <li><a href="https://panasonic.jp/compo/c-db/products/SC-WN10/spec.html" target="_blank" rel="noopener nofollow">パナソニック:SC-WN10 仕様</a></li>
   </ul>
 </Base>
