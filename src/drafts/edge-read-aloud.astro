@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="パソコンでWebの記事やPDFを耳で聴く|Edgeの「音声で読み上げる」の使い方" description="Windowsのパソコンに入っているMicrosoft Edgeには、Webページを読み上げる機能があります。起動の仕方、声と速さの変え方、PDFを読み上げるときのこつを、報道の解説記事をもとにまとめます。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="Edgeの「音声で読み上げる」の使い方" lead="長い記事やPDFを、パソコンに読み上げてもらう方法です。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Edgeで <strong>Ctrl + Shift + U</strong> を押すと、開いているページの読み上げが始まります。もう一度押すと一時停止です。PDFは、ページを一度クリックしてから押します。声は6種類から選べ、速さも変えられます。</p>
+
+  <h2 class="band" id="start">読み上げの始め方</h2>
+  <ul>
+    <li>アドレスバーの右にある「その他のアクション」のアイコンから「音声で読み上げる」を選ぶ。</li>
+    <li>右上の「…(設定など)」から「その他のツール」→「音声で読み上げる」を選ぶ。</li>
+    <li>キーボードで Ctrl + Shift + U を押す。</li>
+    <li>読み始めたいところで右クリックして「音声で読み上げる」を選ぶ。</li>
+  </ul>
+  <p>一時停止と再開も Ctrl + Shift + U でできます。</p>
+
+  <h2 class="band" id="voice">声と速さ</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">日本語の声</th><th scope="col">解説記事での説明</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Ayumi・Haruka・Ichiro・Sayaka</th><td>機械的で、少し不自然な発音</td></tr>
+        <tr><th scope="row">Keita・Nanami</th><td>かなり自然な発音。インターネット接続が必要</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>速さは、初めは「標準」で、遅いほうに2段階、速いほうに4段階変えられます。</p>
+
+  <h2 class="band" id="pdf">PDFを読み上げる</h2>
+  <p>PDFでは、アドレスバーに「その他のアクション」のアイコンが出ません。表示しているPDFを一度クリックして選んでから、Ctrl + Shift + U を押します。選んでいないと、読み上げが始まりません。</p>
+
+  <h2 class="band" id="menu">メニューまで読んでしまうとき</h2>
+  <p>ページの作りによっては、本文以外のメニューなども読み上げます。そのときは F9 キーで「イマーシブリーダー(没入型の閲覧者)」に切り替えてから読み上げると、本文に絞りやすくなります。「その他のアクション」のメニューからも切り替えられます。</p>
+
+  <h2 class="band" id="android">Androidのスマホなら Chrome で</h2>
+  <p>Android の Chrome には「このページを読み上げ」があります。右上のメニューから選びます。Googleのヘルプによると、使うには「検索とブラウジングを改善する」をオンにする必要があります。スマホ全体の読み上げ機能は<a href="/smartphone-read-aloud/">スマホの読み上げ機能で耳で聴く</a>にまとめました。</p>
+
+  <h2 class="band" id="next">本を聴きたいときは</h2>
+  <p>読み上げ機能は、Webの記事や手元の資料に向いています。小説やビジネス書をプロの朗読で聴きたいときは、オーディオブックという方法があります。<a href="/audible/">Audibleを試す前に知っておきたいこと</a>や、<a href="/audible-vs-audiobook-jp/">Audibleとaudiobook.jpの違い</a>で、料金と聴ける本を比べられます。パソコンにつないで聴く機器は<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>も参考になります。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Microsoftの日本語の公式ヘルプ(今回は見つけていません)。手順は2025年4月の解説記事のもので、今のEdgeの版で同じかは確かめていません。</li>
+    <li>Mac版のEdgeでも同じ操作か。</li>
+    <li>電子書籍ストアのブラウザ用ビューアで読み上げられるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2504/28/news034.html" target="_blank" rel="noopener nofollow">@IT:Edgeの「音声で読み上げる」機能の使い方(2025-04-28)</a></li>
+    <li><a href="https://support.google.com/chrome/answer/14768725?hl=ja" target="_blank" rel="noopener nofollow">Google Chrome ヘルプ:このページを読み上げ</a></li>
+  </ul>
+</Base>

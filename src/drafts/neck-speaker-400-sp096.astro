@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["サンワサプライ 400-SP096", "サンワサプライ 400-SP096"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base noFooterBanner title="サンワサプライ 400-SP096の仕様|テレビ用で2台同時に使えるネックスピーカー" description="サンワサプライのテレビ用ネックスピーカー 400-SP096 は、2セットを同時に使えます。重さ、連続使用時間、テレビとのつなぎ方、2台目のペアリング手順を取扱説明書からまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="サンワサプライ 400-SP096 の仕様" lead="充電台が送信機を兼ねる、テレビ用のネックスピーカーです。取扱説明書の値を整理します。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:400-SP096 は、本体約275g、連続使用約10時間(中間音量)、充電約3時間です。充電台が送信機を兼ね、テレビとは3.5mmステレオミニか光デジタルでつなぎます。本製品を2セット用意し、2台目の本体を1台目の充電台とペアリングし直すと、2人で同時に聴けます。</p>
+
+  <h2 class="band" id="spec">主な仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">取扱説明書の値</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">重さ</th><td>ネックスピーカー約275g、充電台(送信機)約245g</td></tr>
+        <tr><th scope="row">連続使用時間</th><td>約10時間(中間音量で使用した場合の目安)</td></tr>
+        <tr><th scope="row">充電時間</th><td>約3時間</td></tr>
+        <tr><th scope="row">通信</th><td>2.4GHz帯、約25m(障害物のない場合。環境により異なる)</td></tr>
+        <tr><th scope="row">最大出力</th><td>5W(2.5W+2.5W)</td></tr>
+        <tr><th scope="row">充電台の入力</th><td>3.5mmステレオミニ×1、光デジタル(角型)×1</td></tr>
+        <tr><th scope="row">同時に使える数</th><td>本製品2セットまで</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>重さは、<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>で比べた機種のうち、ソニー HT-AN7(約268g)やシャープ AN-SX8(仕様表で約260g)と同じくらいです。軽さを重視する人は、<a href="/neck-speaker-tv/">比較表</a>も見てください。</p>
+
+  <h2 class="band" id="connect">テレビとのつなぎ方</h2>
+  <p>充電台とテレビを、3.5mmのステレオミニケーブルか、光デジタルケーブルのどちらかでつなぎます(取扱説明書 p.7〜8)。テレビのBluetoothは使わないので、テレビがBluetoothに対応していなくても、端子が合えば使えます。</p>
+
+  <h2 class="band" id="two">2人で同時に聴く</h2>
+  <p>取扱説明書では、本製品2セットを同時に使えるとしています。2台目のネックスピーカーを、1台目の充電台(送信機)とペアリングし直します(p.15〜16)。</p>
+  <ol>
+    <li>両方の電源を入れ、約1m以内に置く。</li>
+    <li>1台目の充電台の背面にあるペアリングボタンを約3秒長押しする。</li>
+    <li>2台目のネックスピーカーの側面にあるペアリングボタンを約3秒長押しする。</li>
+    <li>LEDの点滅が止まれば完了。</li>
+  </ol>
+
+  <h2 class="band" id="caution">使う前の注意</h2>
+  <ul>
+    <li>ペースメーカーなどの医療機器を使っている人は、医師に相談するよう書かれています(p.3)。詳しくは<a href="/neck-speaker-where/">ネックスピーカーを使ってはいけない場所</a>にまとめました。</li>
+    <li>濡れた状態での充電や、濡れた手での抜き差しをしないよう書かれています。防水についての記載は見つけられませんでした。</li>
+    <li>音の遅れが気になるときは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>、充電の注意は<a href="/neck-speaker-charging/">ネックスピーカーの充電</a>を見てください。</li>
+  </ul>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>今も販売中か、今の価格(2022年6月の報道では直販価格17,980円)。</li>
+    <li>音の遅れ(遅延)の公式の値。</li>
+    <li>防水・防滴の等級(取扱説明書に記載なし)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://cdn.sanwa.co.jp/support/setsumeisyo/pdf/direct/400-SP096_ver1-0.pdf" target="_blank" rel="noopener nofollow">サンワサプライ:400-SP096 取扱説明書(PDF)</a>(仕様 p.18、接続 p.7〜8、2セット p.5・p.15〜16、注意 p.3)</li>
+    <li><a href="https://av.watch.impress.co.jp/docs/news/1416568.html" target="_blank" rel="noopener nofollow">AV Watch(2022-06-13)</a>:発売時の直販価格</li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
