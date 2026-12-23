@@ -3,6 +3,9 @@ import Base from '../../../layouts/Base.astro';
 import Hero from '../../../components/Hero.astro';
 import genres from '../../../data/genres.json';
 import details from '../../../data/details.json';
+import { amazonLink } from '../../../lib/amazon.js';
+import { rakutenLink } from '../../../lib/rakuten.js';
+const shopsOf = (p) => [p.link && !p.link.disabled ? { ...p.link, label: 'Yahoo!' } : null, amazonLink(null, p.amazonSearch), rakutenLink(p.id)].filter(Boolean).map((l, i) => ({ ...l, label: l.label === 'Yahoo!' ? 'Yahoo!' : l.label.startsWith('Amazon') ? 'Amazon' : l.label.startsWith('楽天') ? '楽天' : l.label }));
 
 export function getStaticPaths() {
   return Object.entries(genres).map(([slug, g]) => ({ params: { genre: slug }, props: { g } }));
@@ -41,12 +44,14 @@ const specCell = (p, s) => {
     <a href={`/${genre}/compare/`} aria-current="page">比較表</a>
   </nav>
   <p class="note">スペックは、メーカー公式または販売元の情報で確認できた値だけを掲載しています。確認できていない項目は「確認中」と表示します。「◎」は、掲載している商品の中でいちばん良い値です。価格は参考価格で、変動します。並び順は、メーカーの定価や発売時の価格が安い順です。「内蔵メモリ」の「なし」は、公式の仕様に記載がないものです。</p>
+  <p class="meta">「買う」の列は広告(アフィリエイトリンク)です。価格と在庫は、販売ページで確認してください。</p>
   <div class="table-wrap">
     <table>
       <thead>
         <tr>
           <th scope="col">商品</th>
           <th scope="col">参考価格</th>
+          <th scope="col">買う(広告)</th>
           {g.specs.map((s) => <th scope="col">{s.label}</th>)}
         </tr>
       </thead>
@@ -59,6 +64,7 @@ const specCell = (p, s) => {
                 ? <span>{p.referencePrice.amount.toLocaleString('ja-JP')}円<br /><span class="meta">{p.referencePrice.checkedAt}時点・{p.referencePrice.source}</span></span>
                 : <span class="pending">-</span>}
             </td>
+            <td class="cmp-shop">{shopsOf(p).map((l) => <><a href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a>{l.pixel && <img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />}</>)}</td>
             {g.specs.map((s) => {
               const c = specCell(p, s);
               return <td class:list={[!c.ok && 'pending', c.best && 'best']}>{c.text}{c.best && ' ◎'}</td>;
@@ -74,3 +80,8 @@ const specCell = (p, s) => {
     ))}
   </ul>
 </Base>
+<style>
+  .cmp-shop { white-space: nowrap; }
+  .cmp-shop a { display: inline-block; font-weight: 700; margin: 0 8px 0 0; }
+  .cmp-shop img { display: inline; margin: 0; vertical-align: middle; }
+</style>

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import InlineBuy from '../components/InlineBuy.astro';
 import data from '../data/open-ear.json';
 
 const byId = (id) => data.products.find((p) => p.id === id);
@@ -63,6 +64,7 @@ const same = [
       </tbody>
     </table>
   </div>
+  <InlineBuy ids={["soundcore-aerofit-2", "soundcore-aerofit-2-pro"]} />
   <p class="meta">再生時間は、音量や使用環境で変わります。</p>
 
   <h2 class="band" id="same">同じ点</h2>

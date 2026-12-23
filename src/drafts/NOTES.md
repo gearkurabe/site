@@ -315,3 +315,11 @@
 - 広告リンクの案(本人に確認中。まだ入れていない): ①ネックスピーカーの記事には広告リンクが1本もない → /neck-speaker-tv/・/neck-speaker-game/・/neck-speaker-meeting/ の機種(SRS-NB10・HT-AN7・AN-SS3・AN-SX8・SC-WN10・SC-GNW10)に、ほかのページと同じAmazon検索リンク(MyLink)と、Yahoo!ショッピング・楽天の文字ボタンを足す ②聴く読書の記事(/audiobook-library/・/smartphone-read-aloud/・/google-play-audiobook/・/audiobook-mp3-cd/)は noFooterBanner でAudibleのバナーが出ていない → バナーを出す。/audiobook-barrier-free/ は対象の読者を考えて出さない案。
 - 12/16にタイトルを変えた3ページは触っていない。
 - 12/23 本人が「両方入れる」を選択 → 反映: /neck-speaker-tv/・/neck-speaker-meeting/・/neck-speaker-game/ に「機種を探す」の節(Amazon検索リンク、MyLink pid 892770035、広告の表示つき)。Yahoo!・楽天は商品ページのURLが要る(rakuten.json と同じく公式店か大手量販店の新品だけ)ので、この環境では確かめられず未追加。聴く読書の4本(/audiobook-library/・/smartphone-read-aloud/・/google-play-audiobook/・/audiobook-mp3-cd/)は noFooterBanner を外してAudibleのバナー(PR表示つき)を出した。
+- 12/23 本人が広告を増やす案「AとB全部」を選択 → 反映:
+  - A1 ネックスピーカーの記事10本(charging・noise・latency・multipoint・ipx4・pairing・where・discontinued・vs-open-ear・srs-nb10-exchange)に「機種を探す」(Amazon検索、記事に出てくる機種だけ)。
+  - A2 /bicycle-earphone/・/airplane-earphone/・/ear-volume/・/giteki-earphone/・/earphone-battery-safety/ に articles.json の products(「機種の例」、mentioned:false)を設定 → 記事の下にYahoo!・Amazon・楽天のボタンと広告の表示。
+  - A3 /audible-cancel-after/・/audiobook-jp-plan/・/audiobook-jp-cancel/ で noFooterBanner を外し、Audibleのバナー(PR表示)。
+  - B1 /bone-conduction/compare/ に「買う(広告)」の列(Yahoo!・Amazon・楽天の文字リンク、表の上に広告の表示)。
+  - B2 新しい部品 src/components/InlineBuy.astro(記事の途中に置く購入ボタン、広告の表示つき)を作り、compare-aeroclip・compare-aerofit・compare-shokz-hook-clip の最初の比較表のすぐ下に置いた。
+  - B3 ネックスピーカーの記事13本の「機種を探す」の下に RentalNote(confirmed=false、「家電レンタルサービスで先に試す方法」。題名・見出しにはサービス名を入れない)。
+  - /audiobook-barrier-free/ は読者を考えて広告なしのまま。

@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-NB10", "ソニー SRS-NB10"], ["ソニー HT-AN7", "ソニー HT-AN7"], ["パナソニック SC-GNW10", "パナソニック SC-GNW10"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="ネックスピーカーの防水「IPX4」とは|キッチンはOK、お風呂で使う前に知りたい注意" description="ネックスピーカーに書かれた「IPX4」は、水しぶき(飛まつ)への保護の等級です。水に沈めたり、蛇口の水を当てたりしてよい意味ではありません。ソニー SRS-NB10 の公式ヘルプガイドをもとに、守られる範囲と注意点をまとめます。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの「IPX4」とは" lead="水しぶきは大丈夫でも、湯船やシャワーは別の話。メーカーの公式の説明で、守られる範囲を確かめます。" />
@@ -73,6 +76,15 @@ import Hero from '../components/Hero.astro';
     <li>お風呂で使いたい場合は、IPX4で足りるかを、メーカーに確かめる。</li>
   </ol>
 
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>
     <li>シャープ・パナソニックなど、ソニー以外のメーカーの防水の注意の細かい内容(この記事はソニー SRS-NB10 のヘルプガイドで確認)。</li>
@@ -86,3 +98,9 @@ import Hero from '../components/Hero.astro';
     <li>HT-AN7・AN-SS3 の表記は、<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>の出典(各社公式)によります。</li>
   </ul>
 </Base>
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

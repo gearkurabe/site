@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
 const shops = [["パナソニック SC-GNW10", "パナソニック SC-GNW10"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="ゲーム用ネックスピーカーの選び方|パナソニック SC-GNW10の仕様と接続" description="ゲームで使うネックスピーカーを探す人向けに、パナソニックのウェアラブルゲーミングスピーカー SC-GNW10 の公式仕様(質量・連続使用時間・マイク・接続)と、買う前に確認したい点を整理します。">
@@ -31,6 +32,7 @@ const shops = [["パナソニック SC-GNW10", "パナソニック SC-GNW10"]].m
     <li>パソコン用のアプリ「SOUNDSLAYER Engine」で、サウンドモードなどの設定を変えられると取扱説明書にあります。サウンドモードは RPG、FPS、Voice、Cinema、Music、Stereo などが案内されています。</li>
     <li>別売のアクティブサブウーハーをつなげる端子があります。</li>
   </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
 
   <h2 class="band" id="spec">公式の仕様</h2>
   <div class="table-wrap">

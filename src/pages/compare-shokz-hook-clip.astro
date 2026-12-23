@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import InlineBuy from '../components/InlineBuy.astro';
 import data from '../data/open-ear.json';
 
 const shokz = data.products.filter((p) => p.maker === 'Shokz').sort((a, b) => a.listPrice.amount - b.listPrice.amount);
@@ -47,6 +48,7 @@ const dotsAir = find('shokz-opendots-air');
       </tbody>
     </table>
   </div>
+  <InlineBuy ids={["shokz-openfit-air-2", "shokz-opendots-2"]} />
   <p>これはメーカーの説明で、当サイトが着けて確かめたものではありません。メガネと一緒に使う場合は、手持ちのメガネを掛けた状態で試すと確実です(運営者の見立て)。</p>
   <p>他社の機種も含めた形の傾向は、<a href="/open-ear-shapes/">耳かけ型とイヤーカフ型の違い</a>にまとめています。</p>
 

@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-NB10", "ソニー SRS-NB10"], ["シャープ AN-SX8", "シャープ AN-SX8"], ["ソニー HT-AN7", "ソニー HT-AN7"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="ネックスピーカーの生産完了品と現行機種の見分け方|買う前の確認" description="ソニー SRS-NS7、JVC SP-A7WT、JBL SOUNDGEARなど、メーカー公式で生産完了や売り切れと表示されたネックスピーカーと、買う前に現行かどうかを確かめる方法を、公式ページの表示をもとに整理します。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの生産完了品と、現行機種の見分け方" lead="販売店に並んでいても、メーカーでは終売の機種があります。買う前の確認点をまとめます。" />
@@ -47,6 +50,15 @@ import Hero from '../components/Hero.astro';
   </ul>
   <p>テレビにつなぐときの遅れは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>、イヤホンとの違いは<a href="/neck-speaker-vs-open-ear/">ネックスピーカーとオープンイヤーの違い</a>で整理しています。</p>
 
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
   <h2 class="band" id="unconfirmed">この記事で確認していないこと</h2>
   <ul>
     <li>JVC・JBLに、国内で新品として買える現行のネックスピーカーがあるか。今回の確認では見つかりませんでしたが、「ない」と言い切れるものではありません。</li>
@@ -60,3 +72,9 @@ import Hero from '../components/Hero.astro';
     <li>JVC:SP-A7WT 製品ページ(保存コピー、2026年12月16日取得)、JBL日本公式:SOUNDGEAR(2026年12月16日確認)</li>
   </ul>
 </Base>
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

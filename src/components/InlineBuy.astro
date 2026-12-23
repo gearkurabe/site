@@ -1,0 +1,39 @@
+---
+// 記事の途中(比較表のすぐ下など)に出す、機種の購入ボタン。ids は genres.json / open-ear.json の機種ID。
+// 広告の表示をつける。楽天は文字ボタンのみ(画像の使用不可)。
+import { byId } from '../lib/products.js';
+import { amazonLink } from '../lib/amazon.js';
+import { rakutenLink } from '../lib/rakuten.js';
+const { ids = [] } = Astro.props;
+const items = ids.map(byId).filter(Boolean).map((p) => ({
+  p,
+  yahoo: p.link && !p.link.disabled ? p.link : null,
+  amz: amazonLink(null, p.amazonSearch),
+  rak: rakutenLink(p.id),
+}));
+---
+{items.length > 0 && (
+  <aside class="ib" aria-label="広告">
+    <p class="meta">広告(アフィリエイトリンク)です。価格と在庫は、販売ページで確認してください。</p>
+    <ul class="ib-items">
+      {items.map(({ p, yahoo, amz, rak }) => (
+        <li>
+          <span class="ib-name">{p.name}</span>
+          <span class="btns">
+            {yahoo && <a class="btn btn-yahoo" href={yahoo.url} target="_blank" rel="sponsored nofollow noopener">Yahoo!</a>}
+            {amz && <a class="btn btn-amz" href={amz.url} target="_blank" rel="sponsored nofollow noopener">Amazon</a>}
+            {rak && <a class="btn btn-rak" href={rak.url} target="_blank" rel="sponsored nofollow noopener">楽天</a>}
+          </span>
+          {[yahoo, amz, rak].map((l) => l && l.pixel && <img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" />)}
+        </li>
+      ))}
+    </ul>
+  </aside>
+)}
+<style>
+  .ib { margin: 16px 0 8px; }
+  .ib-items { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 10px; }
+  .ib-items li { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .ib-name { font-weight: 700; }
+  .ib-items .btns .btn { flex: 0 0 auto; }
+</style>

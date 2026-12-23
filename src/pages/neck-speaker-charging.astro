@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-NB10", "ソニー SRS-NB10"], ["シャープ AN-SX8", "シャープ AN-SX8"], ["ソニー HT-AN7", "ソニー HT-AN7"], ["パナソニック SC-WN10", "パナソニック SC-WN10"], ["パナソニック SC-GNW10", "パナソニック SC-GNW10"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="ネックスピーカーは充電しながら使える?|充電の条件と電池の寿命・交換・捨て方をメーカーの説明書で確認" description="シャープ AN-SS3・AN-SX8 とソニー SRS-NB10 は、充電中は使えません。充電できる温度や充電器の条件、電池が持たなくなったときの相談先と捨て方を、シャープ・ソニー・パナソニックの取扱説明書とヘルプから整理します。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの充電と電池" lead="充電しながら使えるか、充電の条件、電池の寿命と捨て方を、メーカーの説明書で確かめます。" />
@@ -67,6 +70,15 @@ import Hero from '../components/Hero.astro';
   <h2 class="band" id="dispose">捨てるとき</h2>
   <p>シャープは、電池を使い切ってから捨てること、可燃ゴミとして捨てないこと(火災の原因になる)を案内しています。捨て方は住んでいる自治体の決まりに従います。リチウムイオン電池の捨て方と発火の注意は、<a href="/earphone-battery-safety/">ワイヤレスイヤホンの発火を防ぐ使い方と捨て方</a>にまとめています。</p>
 
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>
     <li>電池交換の料金と日数(どのメーカーも)。</li>
@@ -83,3 +95,9 @@ import Hero from '../components/Hero.astro';
     <li><a href="https://panasonic.jp/pim-assets/support/manual/000000003473289/sc_gnw10s.pdf" target="_blank" rel="noopener nofollow">パナソニック:SC-GNW10S 取扱説明書(PDF)</a></li>
   </ul>
 </Base>
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

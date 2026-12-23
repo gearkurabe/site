@@ -107,21 +107,33 @@
   "path": "/ear-volume/",
   "title": "音量と耳への負担の目安",
   "theme": "使い方・困ったとき",
-  "products": [],
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-opendots-2"
+  ],
   "mentioned": false
  },
  {
   "path": "/earphone-battery-safety/",
   "title": "ワイヤレスイヤホンの発火を防ぐ使い方と捨て方",
   "theme": "使い方・困ったとき",
-  "products": [],
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-opendots-2"
+  ],
   "mentioned": false
  },
  {
   "path": "/airplane-earphone/",
   "title": "飛行機の中でイヤホンは使える?",
   "theme": "使い方・困ったとき",
-  "products": [],
+  "products": [
+   "shokz-openfit-2-plus",
+   "shokz-opendots-2",
+   "soundcore-c50i"
+  ],
   "mentioned": false
  },
  {
@@ -198,7 +210,11 @@
   "path": "/bicycle-earphone/",
   "title": "自転車とイヤホンのルール",
   "theme": "場面別",
-  "products": [],
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openrun-pro-2"
+  ],
   "mentioned": false
  },
  {
@@ -372,7 +388,11 @@
   "path": "/giteki-earphone/",
   "title": "イヤホンの技適マークの確認",
   "theme": "使い方・困ったとき",
-  "products": [],
+  "products": [
+   "shokz-openmove",
+   "shokz-openrun",
+   "shokz-openfit-2-plus"
+  ],
   "mentioned": false
  },
  {

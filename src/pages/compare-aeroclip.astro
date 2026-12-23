@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import InlineBuy from '../components/InlineBuy.astro';
 import data from '../data/open-ear.json';
 
 const byId = (id) => data.products.find((p) => p.id === id);
@@ -63,6 +64,7 @@ const same = [
       </tbody>
     </table>
   </div>
+  <InlineBuy ids={["soundcore-aeroclip", "anker-aeroclip-2"]} />
 
   <h2 class="band" id="same">同じ点</h2>
   <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label="AeroClipとAeroClip 2で変わらない点の表">

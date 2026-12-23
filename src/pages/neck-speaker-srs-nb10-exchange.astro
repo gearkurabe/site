@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ソニー SRS-NB10", "ソニー SRS-NB10"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="ソニー SRS-NB10の初期出荷分は無償交換の対象|製造番号の範囲と経緯" description="ソニーのネックスピーカー SRS-NB10 は、2021年の初期出荷分がBluetoothの無線出力の問題で無償交換になりました。対象の製造番号と経緯を、ソニーの公式のお知らせから整理します。中古で買う前の確認点も。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ソニー SRS-NB10 を中古で買う前に" lead="初期出荷分の無償交換と、対象の製造番号を、ソニーの公式のお知らせから整理します。" />
@@ -56,6 +59,15 @@ import Hero from '../components/Hero.astro';
   </ul>
   <p>現行品かどうかの見分け方は<a href="/neck-speaker-discontinued/">ネックスピーカーの生産完了品と現行機種</a>、SRS-NB10 の会議での使い方は<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカー</a>、2台同時接続は<a href="/neck-speaker-multipoint/">マルチポイント</a>、偽物・保証は<a href="/warranty-fake/">偽物の見分け方と保証</a>も参考になります。</p>
 
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>
     <li>無償交換の受付が今も続いているか(お知らせの最後の更新は2022年1月20日)。</li>
@@ -68,3 +80,9 @@ import Hero from '../components/Hero.astro';
     <li><a href="https://www.sony.jp/active-speaker/info/20210805.html" target="_blank" rel="noopener nofollow">ソニー:製品に関する重要なお知らせ(SRS-NB10)</a></li>
   </ul>
 </Base>
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

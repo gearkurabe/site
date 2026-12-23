@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
 const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-NB10", "ソニー SRS-NB10"], ["シャープ AN-SX8", "シャープ AN-SX8"], ["ソニー HT-AN7", "ソニー HT-AN7"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="テレビ用ネックスピーカーの選び方|つなぎ方と4機種の比較" description="テレビの音を手元で聞くネックスピーカー(首にかけるスピーカー)を、つなぎ方で整理します。ソニーSRS-NB10・HT-AN7、シャープAN-SS3・AN-SX8の重さと再生時間を公式情報で比較します。">
@@ -28,6 +29,7 @@ const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-N
     <li><strong>テレビのBluetoothに直接つなぐ(ソニー SRS-NB10・HT-AN7):</strong>テレビが、音楽などを送るBluetoothの規格「A2DP」に対応している必要があります。テレビの説明書で確認してください。</li>
     <li><strong>別売の送信機を足す(ソニー HT-AN7):</strong>ワイヤレストランスミッター「WLA-NS7」を使う方法があります。</li>
   </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
 
   <h2 class="band" id="table">4機種の比較</h2>
   <div class="table-wrap">
