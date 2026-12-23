@@ -731,5 +731,40 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/onsei-kyozai/",
+  "title": "音声教材とは?",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-at-nsp300bt/",
+  "title": "オーディオテクニカ AT-NSP300BT の仕様",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/kikoyell-tv/",
+  "title": "きこエール for TV の仕様",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-callsign/",
+  "title": "ネックスピーカーを業務用のインカムに使う",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audible-app-store-price/",
+  "title": "Audibleはアプリから登録すると料金が違う?",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

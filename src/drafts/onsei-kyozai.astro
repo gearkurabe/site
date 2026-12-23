@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="音声教材とは?教科書を耳で聴ける無料の教材と、使える子ども|文部科学省の案内" description="音声教材は、紙の教科書を読むのが難しい子どもが、パソコンやタブレットで教科書を音声などで学べる教材です。対象、費用、提供している団体と教材の名前を、文部科学省の案内からまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="音声教材とは" lead="教科書を耳で聴ける教材。対象と費用、提供している団体を文部科学省の案内で整理します。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:音声教材は、発達障害などで紙の教科書を読むのが難しい児童生徒のための教材で、パソコンやタブレットで学びます。令和6年7月19日からは、日本語指導が必要な児童生徒も対象です。必要な児童生徒には、原則として無償で提供されます。</p>
+
+  <h2 class="band" id="what">音声教材とは</h2>
+  <p>文部科学省は、音声教材を「発達障害等により、通常の検定教科書では一般的に使用される文字や図形等を認識することが困難な児童生徒に向けた教材」と説明しています。端末(パソコンやタブレットなど)を使って学習します。</p>
+
+  <h2 class="band" id="who">使える子どもと費用</h2>
+  <ul>
+    <li>発達障害など、障害により紙の教科書を読むのが難しい児童生徒は、音声教材の提供を受けられます。</li>
+    <li>令和6年7月19日からは、日本語指導が必要な児童生徒も提供を受けられるようになりました。</li>
+    <li>令和8年度は4つの団体が製作し、必要な児童生徒に原則として無償で提供しています。</li>
+  </ul>
+
+  <h2 class="band" id="list">提供している団体と教材</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">団体</th><th scope="col">教材の名前</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">日本障害者リハビリテーション協会</th><td>マルチメディアデイジー教科書</td></tr>
+        <tr><th scope="row">東京大学先端科学技術研究センター</th><td>Access Reading</td></tr>
+        <tr><th scope="row">茨城大学</th><td>ペンでタッチすると読める音声付教科書</td></tr>
+        <tr><th scope="row">広島大学</th><td>UD-Book教科書、UD-Pdf教科書</td></tr>
+        <tr><th scope="row">NPO法人エッジ(参考)</th><td>音声教材BEAM</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>NPO法人エッジは、文部科学省の調査研究を受けている団体とは別に、参考として載っています。まだ作られていない教科書でも、各団体が随時製作を受け付けているので、教科書ごとに各団体に問い合わせます。</p>
+
+  <h2 class="band" id="diff">ほかの「聴く読書」との違い</h2>
+  <p>音声教材は、学校の教科書のための教材です。目が見えにくいなどで活字の本を読むのが難しい人が、小説や実用書を音声で読むには、<a href="/audiobook-barrier-free/">サピエ図書館と国立国会図書館の音声の本</a>があります。スマホの読み上げ機能で文字を音にする方法は<a href="/smartphone-read-aloud/">スマホで本や記事を読み上げて耳で聴く方法</a>にまとめています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>提供を申し込む具体的な手順(文部科学省のページの「音声教材の提供申請について」は今回開いていません)。</li>
+    <li>各教材が使える端末と使い方(各団体のページは開いていません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://www.mext.go.jp/a_menu/shotou/kyoukasho/1374019.htm" target="_blank" rel="noopener nofollow">文部科学省:音声教材</a></li>
+  </ul>
+</Base>

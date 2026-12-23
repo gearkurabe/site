@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ソニーのネックスピーカーを業務用のインカムに使う|スマホアプリ「Callsign」の料金と動作環境" description="ソニーは法人向けのページで、ネックスピーカーの SRS-NB10 と HT-AN7 を、スマホ用のインカムアプリ「Callsign」と組み合わせる使い方を紹介しています。Callsign の料金、動く環境、推奨ヘッドセットと、使う前に確かめることをまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーをインカムに使う" lead="ソニーのインカムアプリ「Callsign」との組み合わせを、公式の情報で整理します。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:ソニーは、SRS-NB10 と HT-AN7 を、スマホを業務用インカムにするアプリ「Callsign」と組み合わせて使う例を紹介しています。Callsign は法人向けで、料金は同時に接続する端末1台につき月額1,200円(税込1,320円)です。推奨ヘッドセットの一覧にネックスピーカーは入っていません。</p>
+
+  <h2 class="band" id="sony">ソニーが紹介している使い方</h2>
+  <p>ソニーの法人向けページでは、SRS-NB10 と HT-AN7 を紹介し、Callsign と組み合わせて業務用インカムとして使えるとしています。例として、介護施設のスタッフ間の連絡、イベント会場、物流倉庫、空港、ホテルが挙げられています。首にかけるので両手が空き、ワイヤレスなのでケーブルが引っかからない、という点も書かれています。</p>
+
+  <h2 class="band" id="callsign">Callsign とは</h2>
+  <p>Callsign は、ソニーが開発した、スマートフォンを業務用のインカムやトランシーバーとして使えるアプリです。公式ページには、免許や申請はいらないこと、1台のスマホで6つのグループに同時に接続できることが書かれています。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">公式ページの記載</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">料金</th><td>月額1,200円(税込1,320円)/接続端末1台</td></tr>
+        <tr><th scope="row">契約の数え方</th><td>同時に接続する台数分を契約(インストールする台数は問わない)</td></tr>
+        <tr><th scope="row">無料トライアル</th><td>1か月。期間中は推奨ヘッドセットを借りられる</td></tr>
+        <tr><th scope="row">動作環境</th><td>Android 9.0以降、iOS 13以降、iPadOS 13以降。Wi-Fi か モバイルデータ通信(4G/5G)</td></tr>
+        <tr><th scope="row">同時に話せる台数</th><td>1グループの同時PTT ONは5台まで(1端末で受けられる音声は7台まで)</td></tr>
+        <tr><th scope="row">申し込み</th><td>問い合わせ → 見積もり → 申込書の提出</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="check">使う前に確かめること</h2>
+  <ul>
+    <li>仕様ページの推奨ヘッドセットは、CSEM-100、CSEM-200BT、AM-TW02COM、Jabra Perform 45 で、ネックスピーカーは入っていません。推奨品以外も使えますが、すべての端末・ヘッドセットの動作は保証されないと書かれています。無料トライアルで試してください。</li>
+    <li>ネックスピーカーのマイクやミュートの使い方は<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>、2台の機器への接続は<a href="/neck-speaker-multipoint/">ネックスピーカーをパソコンとスマホに同時につなぐには?</a>で説明しています。</li>
+  </ul>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>SRS-NB10・HT-AN7 のボタンで、話すときの操作(PTT)ができるか。</li>
+    <li>個人でも Callsign を契約できるか(公式ページは法人向けの申し込みの流れだけを案内しています)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/personal-audio-biz/use/neck-speaker/" target="_blank" rel="noopener nofollow">ソニー:法人向け ネックスピーカー</a></li>
+    <li><a href="https://www.sony.jp/professional/solution/callsign/" target="_blank" rel="noopener nofollow">ソニー:Callsign</a></li>
+    <li><a href="https://www.sony.jp/professional/solution/callsign/spec/" target="_blank" rel="noopener nofollow">ソニー:Callsign 仕様</a></li>
+  </ul>
+</Base>

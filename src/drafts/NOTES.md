@@ -323,3 +323,10 @@
   - B2 新しい部品 src/components/InlineBuy.astro(記事の途中に置く購入ボタン、広告の表示つき)を作り、compare-aeroclip・compare-aerofit・compare-shokz-hook-clip の最初の比較表のすぐ下に置いた。
   - B3 ネックスピーカーの記事13本の「機種を探す」の下に RentalNote(confirmed=false、「家電レンタルサービスで先に試す方法」。題名・見出しにはサービス名を入れない)。
   - /audiobook-barrier-free/ は読者を考えて広告なしのまま。
+
+## 12/23 2回目(19:17)
+- 公開(2本。今日の合計4本): /neck-speaker-repair/(12/23の下書き。ソニー・シャープ・パナソニックの修理案内は12/23に照合済み)、/audiobook-car/(警察庁。12/22に照合済み)。広告の方針(12/23本人承認)に合わせ、repair に「買い替えを考えるときは」(Amazon検索)+レンタル案内、car はAudibleのバナーを表示。
+- 内部リンク: /neck-speaker-charging/ → repair、/nagara-listening/ → audiobook-car。
+- 下書き(新規5本、記事案 12/23 2回目・3回目): onsei-kyozai(文科省)、neck-speaker-at-nsp300bt(取扱説明書。表記は BT300NSP-AT。codec の下書きにリンク)、kikoyell-tv(公式+PHILE WEB。つなぎ方は報道)、neck-speaker-callsign(ソニー公式3ページ)、audible-app-store-price(Audible公式は12/23、App Storeは11/17取得のページしか読めず → **公開前に App Store の表示を開き直す**)。
+- 使わなかった記事案: れきおん(下書き rekion と同じ)、Spotify(下書き spotify-audiobook-japan と同じ。確認日だけ12/23に更新)、Audibleのポッドキャスト(今の条件を公式で確かめられず、薄くなる)、テレビの端子で選ぶ(公開中の /neck-speaker-tv/ の「テレビとのつなぎ方」と重なる)、ペースメーカー(公開中の /neck-speaker-where/ に統合 → パナソニック SC-GNW10S の15cm・総務省の指針15cmを追記、更新日とsitemapを12/23に)。
+- 検索の改善: なし(次のCSV 1/5ごろ)。

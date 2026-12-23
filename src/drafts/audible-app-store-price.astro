@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="Audibleは iPhone のアプリから登録すると料金が違う?公式サイトと App Store の表示を比べる" description="Audible のスタンダードプランは、公式サイトでは月額880円ですが、App Store のアプリ内課金には「iOSスタンダードプラン ¥980」と表示されています。登録する場所による料金の表示と、解約やプラン変更の場所の違いをまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="Audible、アプリから登録すると料金が違う?" lead="公式サイトと App Store の表示を比べ、登録する前に確かめたいことを整理します。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Audible の公式サイトでは、スタンダードプランが月額880円、プレミアムプランが月額1,500円です。App Store の Audible アプリのページには、アプリ内課金として「Audible iOSスタンダードプラン(月次更新)¥980」が載っています。登録の画面に出ている月額と、解約する場所を確かめてから登録しましょう。</p>
+
+  <h2 class="band" id="price">登録する場所ごとの表示</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">登録する場所</th><th scope="col">スタンダード</th><th scope="col">プレミアム</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">公式サイト(Web)</th><td>月額880円</td><td>月額1,500円</td></tr>
+        <tr><th scope="row">App Store(アプリ内課金の表示)</th><td>¥980(iOSスタンダードプラン)</td><td>¥1,500</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>公式サイトには、どちらのプランも新しく登録する人は30日間の無料体験があると書かれています。プランの中身の違いは<a href="/audible-plan/">Audibleのプレミアムとスタンダードの違い</a>にまとめています。</p>
+
+  <h2 class="band" id="billing">アプリから登録したときの支払いと解約</h2>
+  <ul>
+    <li>App Store の説明では、iTunes から登録すると、支払いは Apple のアカウントに請求されます。次の更新日の少なくとも24時間前までに止めないと、毎月自動で更新されます。</li>
+    <li>Audible の公式サイトには、Audible アプリから登録した場合は、アカウントのサブスクリプション・定期購入の設定から、ほかのプランを使えるかを確かめる必要があると書かれています。</li>
+  </ul>
+  <p>退会したあとの扱いは<a href="/audible-cancel-after/">Audibleを退会したら買った本は聴ける?</a>を見てください。</p>
+
+  <h2 class="band" id="before">登録する前に確かめること</h2>
+  <ul>
+    <li>登録の画面に出ている月額。</li>
+    <li>解約やプラン変更をする場所(Audible のサイトか、Apple のサブスクリプションの設定か)。</li>
+  </ul>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>今日の App Store の表示が ¥980 のままか(確認できたのは2026年11月17日に取得されたページの内容です)。</li>
+    <li>App Store の一覧には「Audible iOS Standard Plan ¥1,500」という別の表記もあり、どのプランを指すかは確認できていません。</li>
+    <li>Google Play から登録した場合の料金。</li>
+    <li>料金が違う理由についての Audible の説明。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://www.audible.co.jp/ep/audible" target="_blank" rel="noopener nofollow">Audible 公式</a></li>
+    <li><a href="https://apps.apple.com/jp/app/id379693831" target="_blank" rel="noopener nofollow">App Store:Audible:オーディオブック&amp;ポッドキャスト</a></li>
+  </ul>
+</Base>

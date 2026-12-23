@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="オーディオテクニカのネックスピーカー AT-NSP300BT の仕様|約75g・約13時間・aptX・IPX2相当" description="オーディオテクニカのネックスピーカー AT-NSP300BT(取扱説明書の表記は BT300NSP-AT)は、約75gと軽く、aptX とマイクに対応しています。取扱説明書の仕様と、防滴・つなぎ方・医療機器についての注意をまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="AT-NSP300BT の仕様" lead="約75gの軽いネックスピーカー。取扱説明書の値で確かめます。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:取扱説明書によると、本体は約75g、Bluetoothでの連続再生は最大約13時間、充電は約3時間です。コーデックは aptX と SBC、防滴は IPX2相当で、防水ではありません。microSDカードのMP3を本体だけで再生するモードもあります。</p>
+
+  <h2 class="band" id="spec">主な仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">取扱説明書の値</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">質量</th><td>約75g</td></tr>
+        <tr><th scope="row">連続再生</th><td>Bluetoothモード 最大約13時間、MP3モード(128kbps)最大約7時間(使用条件で変わる)</td></tr>
+        <tr><th scope="row">充電時間</th><td>約3時間</td></tr>
+        <tr><th scope="row">通信距離</th><td>見通しの良い状態で最大10m</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>Ver.5.0準拠</td></tr>
+        <tr><th scope="row">コーデック</th><td>aptX、SBC</td></tr>
+        <tr><th scope="row">防滴</th><td>IPX2相当(防水仕様ではない)</td></tr>
+        <tr><th scope="row">マイク</th><td>MEMS型、全指向性</td></tr>
+        <tr><th scope="row">MP3モード</th><td>microSDカード(別売、FAT16/FAT32、最大32GB)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>コーデックの意味は<a href="/neck-speaker-codec/">ネックスピーカーのコーデックとは</a>で説明しています。</p>
+
+  <h2 class="band" id="water">水についての注意</h2>
+  <p>IPX2相当は、雨などの水滴から守ることを目的とした等級で、防水仕様ではありません。取扱説明書は、お風呂など高温多湿な場所では使えないこと、音が出る部分は防滴仕様ではないことを書いています。等級の考え方は<a href="/neck-speaker-ipx4/">ネックスピーカーの防水「IPX4」とは</a>も参考になります。</p>
+
+  <h2 class="band" id="pair">つなぎ方</h2>
+  <ol>
+    <li>電源を入れると、インジケーターが青く点滅し、音声ガイダンスが流れます。</li>
+    <li>スマホなどのBluetoothの設定で「BT300NSP-AT」を選びます。</li>
+    <li>パスキーを求められたら「0000」を入れます。</li>
+  </ol>
+  <p>つながらないときは、音量の+と−のボタンを約6秒同時に長押しすると、強制ペアリングモードになります。ほかの機種の手順は<a href="/neck-speaker-pairing/">ネックスピーカーのペアリングと初期化の方法</a>にまとめています。</p>
+
+  <h2 class="band" id="medical">医療機器の近くでは使わない</h2>
+  <p>取扱説明書は、心臓ペースメーカーや医療用電気機器の近くでは使わないこと、医療機関の屋内では使えないことを書いています。ほかの機種の注意は<a href="/neck-speaker-where/">ネックスピーカーを使ってはいけない場所</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>いまも販売中か、価格、発売日(オーディオテクニカの製品ページは開いていません)。</li>
+    <li>型番の表記:製品名は AT-NSP300BT として知られていますが、取扱説明書の中の表記は BT300NSP-AT です。製品ページで確かめていません。</li>
+    <li>2台を同時につなぐマルチポイントへの対応(取扱説明書には複数の機器を登録できる「マルチペアリング」の記載だけがあります)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://www.audio-technica.co.jp/pdf/support/AT-NSP300BT_UM.pdf" target="_blank" rel="noopener nofollow">オーディオテクニカ:AT-NSP300BT 取扱説明書(PDF)</a></li>
+  </ul>
+</Base>

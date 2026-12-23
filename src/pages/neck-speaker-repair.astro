@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["パナソニック SC-GNW10", "パナソニック SC-GNW10"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="ネックスピーカーの修理と電池交換はどこに頼む?ソニー・シャープ・パナソニックの窓口と送料" description="ネックスピーカーの電池が持たなくなったり、壊れたりしたときの頼み方を、ソニー・シャープ・パナソニックの公式の修理案内からまとめます。送料や日数の目安、延長保証に入っているときの注意もメーカーの記載どおりに載せます。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの修理と電池交換" lead="電池は自分で交換しない。3社の修理の頼み方を公式の案内で整理します。" />
@@ -35,6 +38,15 @@ import Hero from '../components/Hero.astro';
   <h2 class="band" id="cannot">修理できない場合</h2>
   <p>シャープとパナソニックは、修理に必要な部品(補修用性能部品)の保有期間を過ぎると、修理できないことがあると案内しています。シャープは、引き取り修理で修理できない場合も見積診断料がかかるとしています。生産を終えた機種かどうかは<a href="/neck-speaker-discontinued/">ネックスピーカーの生産完了品と現行機種の見分け方</a>で確かめられます。</p>
 
+  <h2 class="band" id="shop">買い替えを考えるときは</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>
     <li>各社の電池交換の実際の料金(ソニーの目安料金は型名の入力が必要で、今回は見ていません)。</li>
@@ -52,3 +64,9 @@ import Hero from '../components/Hero.astro';
     <li><a href="https://panasonic.jp/pim-assets/support/manual/000000003473289/sc_gnw10s.pdf" target="_blank" rel="noopener nofollow">パナソニック:SC-GNW10S 取扱説明書(PDF)</a></li>
   </ul>
 </Base>
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
