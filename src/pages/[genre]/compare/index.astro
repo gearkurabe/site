@@ -37,7 +37,7 @@ const specCell = (p, s) => {
   return { text: `${v.value}${s.unit}`, ok: true, best: best[s.key] !== undefined && num(v.value) === best[s.key] };
 };
 ---
-<Base title={`${g.name}の比較表`} description={g.description}>
+<Base title={`${g.name}の比較表`} description={`${g.name}${g.products.length}機種の参考価格と、${g.specs.map((s) => s.label).join('・')}を、1つの表で並べて比べます。確認できた値だけを載せ、ほかは「確認中」と表示しています。`}>
   <Hero slot="hero" eyebrow="COMPARE" compact title={`${g.name}の比較表`} lead="確認済みのスペックを、横に並べて比べられます。" />
   <nav class="tabs" aria-label="表示の切り替え">
     <a href={`/${genre}/`}>おすすめ</a>
