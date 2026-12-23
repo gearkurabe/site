@@ -53,7 +53,7 @@ const specCell = (p, s) => {
       <tbody>
         {g.products.map((p) => (
           <tr>
-            <th scope="row">{p.name}</th>
+            <th scope="row"><a href={`/${genre}/${p.id}/`}>{p.name}</a></th>
             <td>
               {p.referencePrice
                 ? <span>{p.referencePrice.amount.toLocaleString('ja-JP')}円<br /><span class="meta">{p.referencePrice.checkedAt}時点・{p.referencePrice.source}</span></span>

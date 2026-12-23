@@ -307,3 +307,10 @@
 - 下書きの見直し: neck-speaker-codec に AN-SX8(SBC・AAC・LC3、Bluetooth 5.3)を追加。AN-SS3 はカタログの表が崩れて確かめきれず未確認のまま。neck-speaker-broadcast に「ブロードキャストモードは LC3・TMAP を使う」を追加(仕様ページ)。**le-audio は codec にリンク、broadcast は le-audio にリンク → codec → le-audio → broadcast の順か同時に公開**。
 - 公開済みページの見直し: /airplane-earphone/ — JALが2027年1月1日(日本時間)搭乗分からモバイルバッテリーの上限を160Wh→100Wh以下に変更(JAL国内線の「制限があるもの」ページで確認。お知らせページはrobotsで開けず、ITmedia 2026-12-11で発表日12/9とIATA規則改訂を確認)。「可能性がある」の文を確定の内容に直し、更新日とsitemapを12/23に。/neck-speaker-tv/ の AN-SX8 の数値(約260g・約16時間・約3時間30分・送信機約85g)は仕様ページと一致、変更なし。
 - 見送った題材: Kindle のアシストリーダー(日本の公式ヘルプが見つからず)、AN-SX8 単独の仕様記事(/neck-speaker-tv/ と重なる)。
+
+## 12/23 内部リンクの点検(18時台)
+- 公開中98ページ(ビルド結果)の本文のリンクを集計。サイト内リンクが1本もない孤立ページはなし。すべての記事が、広告リンクのあるページ(一覧・機種ページなど)へ1クリックで行ける。
+- 行き止まり: /bone-conduction/compare/(比較表)から機種ページへのリンクがなかった → 表の機種名を各機種ページへのリンクにした(src/pages/[genre]/compare/index.astro。ページのテンプレートで、共通部品ではない)。
+- 入ってくるリンクが1本だけ(/guide/ を除く)だった9ページに、関連ページからリンクを追加: pairing・charging・srs-nb10-exchange(← /neck-speaker-tv/)、pairing(← /neck-speaker-noise/)、where(← /neck-speaker-vs-open-ear/)、google-play-audiobook・audiobook-mp3-cd・audible-cancel-after(← /audible-vs-audiobook-jp/)、earphone-lost-one(← /warranty-fake/)、audiobook-barrier-free(← /smartphone-read-aloud/)。
+- 広告リンクの案(本人に確認中。まだ入れていない): ①ネックスピーカーの記事には広告リンクが1本もない → /neck-speaker-tv/・/neck-speaker-game/・/neck-speaker-meeting/ の機種(SRS-NB10・HT-AN7・AN-SS3・AN-SX8・SC-WN10・SC-GNW10)に、ほかのページと同じAmazon検索リンク(MyLink)と、Yahoo!ショッピング・楽天の文字ボタンを足す ②聴く読書の記事(/audiobook-library/・/smartphone-read-aloud/・/google-play-audiobook/・/audiobook-mp3-cd/)は noFooterBanner でAudibleのバナーが出ていない → バナーを出す。/audiobook-barrier-free/ は対象の読者を考えて出さない案。
+- 12/16にタイトルを変えた3ページは触っていない。
