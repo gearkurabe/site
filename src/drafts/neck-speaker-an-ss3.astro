@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["シャープ AN-SS3", "シャープ AN-SS3"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base noFooterBanner title="シャープ AN-SS3の仕様|重さ約88g・再生約16時間・送信機の端子と対応コーデック" description="シャープのネックスピーカー AN-SS3 は、本体約88gで、テレビ用の小さな送信機が付きます。公式の仕様表とカタログから、重さ、再生時間、防滴、送信機の端子、Bluetoothの対応をまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="シャープ AN-SS3 の仕様" lead="軽さが特長の、送信機付きネックスピーカー。公式の値を整理します。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:AN-SS3 は、本体約88g、連続再生約16時間、充電約2時間30分です。送信機(約12g)は、テレビのUSB端子(Type-A)とΦ3.5mmの音声出力につなぎます。カタログでは、生活防水(IPX4相当)、マイクのミュートボタン、Bluetooth LE Audio のブロードキャストに対応と案内されています。</p>
+
+  <h2 class="band" id="spec">主な仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">公式の値</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">本体の質量</th><td>約88g</td></tr>
+        <tr><th scope="row">送信機の質量</th><td>約12g</td></tr>
+        <tr><th scope="row">連続再生時間</th><td>約16時間(音楽再生。使用環境により変わる)</td></tr>
+        <tr><th scope="row">充電時間</th><td>約2時間30分</td></tr>
+        <tr><th scope="row">防滴</th><td>生活防水(IPX4相当)(カタログ)</td></tr>
+        <tr><th scope="row">マイク</th><td>内蔵2基(ミュートボタン付き)</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>Ver.5.3、プロファイル HSP・HFP・A2DP・AVRCP・TMAP</td></tr>
+        <tr><th scope="row">コーデック</th><td>SBC・AAC・LC3(LC3とTMAPはブロードキャストモードで使用)</td></tr>
+        <tr><th scope="row">通信距離</th><td>直線見通しで約10m</td></tr>
+        <tr><th scope="row">本体の端子</th><td>USB Type-C(充電用)</td></tr>
+        <tr><th scope="row">送信機の端子</th><td>USB Type-A、Φ3.5mm(3極)アナログ音声入力</td></tr>
+        <tr><th scope="row">付属品</th><td>送信機、USB Type-Cケーブル、USB延長ケーブル、Φ3.5mmオーディオケーブル</td></tr>
+        <tr><th scope="row">使用温度</th><td>0〜40℃</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="feature">カタログで案内されている機能</h2>
+  <ul>
+    <li><strong>クリアボイスプラス:</strong>テレビモードとテレワークモードがあります。</li>
+    <li><strong>マルチポイント接続と接続先の切り換え。</strong>仕組みは<a href="/neck-speaker-multipoint/">ネックスピーカーのマルチポイント</a>にまとめました。</li>
+    <li><strong>ブロードキャスト機能(Bluetooth LE Audio)。</strong></li>
+    <li>上位機種の AN-SX8 にある立体音響(3Dサラウンド)には対応していません。</li>
+  </ul>
+
+  <h2 class="band" id="check">買う前に確かめること</h2>
+  <ul>
+    <li>テレビにΦ3.5mmの音声出力(ヘッドホン端子など)と、送信機に電源を送るUSB端子があるか。光デジタルやHDMIでつなぎたい場合は、送信機にそれらの端子がある AN-SX8 が候補になります。</li>
+    <li>ほかの機種との重さ・再生時間の比較は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、防水の範囲は<a href="/neck-speaker-ipx4/">ネックスピーカーの「IPX4」とは</a>を見てください。</li>
+  </ul>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>今の販売価格(オープン価格)と、今も販売中か。</li>
+    <li>防滴の等級は2023年のカタログの記載で、仕様ページには見当たりませんでした。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.sharp/soundpartner/products/anss3/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 仕様</a></li>
+    <li><a href="https://jp.sharp/catalog/pdf/av/SHARP-soundpartner-AN-SX8_AN-SS3.pdf" target="_blank" rel="noopener nofollow">シャープ:AQUOS サウンドパートナー カタログ(PDF、2023年)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

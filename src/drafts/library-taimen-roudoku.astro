@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="図書館の「対面朗読」とは?本を読み上げてもらえる人と申し込み方(東京都立・神戸市の例)" description="目が見えにくいなどで活字の本を読むのが難しい人のために、図書館で職員やボランティアが本を読み上げる「対面朗読」があります。東京都立中央図書館と神戸市立図書館の案内から、使える人と申し込み方をまとめます。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="図書館の「対面朗読」" lead="図書館で、本を目の前で読み上げてもらえるサービスです。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:対面朗読は、活字の本を読むのが難しい人のために、図書館の部屋で本を読み上げるサービスです。どちらの例も事前の申し込みが必要で、使える人は自治体の住民などに限られます。条件は図書館ごとに違うので、住んでいる地域の図書館に確かめてください。</p>
+
+  <h2 class="band" id="examples">2つの図書館の例</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">東京都立中央図書館</th><th scope="col">神戸市立図書館</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">名前</th><td>対面音訳</td><td>対面朗読</td></tr>
+        <tr><th scope="row">使える人</th><td>都内在住・在勤・在学の視覚障害者、または通常の方法での読書が難しい人で、利用要件に当てはまる人(事前の利用登録が必要)</td><td>視覚などに障がいがあり、活字の本を読むのが難しい、神戸市に住む人</td></tr>
+        <tr><th scope="row">申し込み</th><td>事前の予約が必要</td><td>利用したい日の5日前までに、窓口か電話で</td></tr>
+        <tr><th scope="row">読む人</th><td>案内に記載なし</td><td>ボランティア</td></tr>
+        <tr><th scope="row">場所</th><td>都立中央図書館(港区南麻布)</td><td>中央・東灘・新長田・垂水・西の5館</td></tr>
+        <tr><th scope="row">ほかのサービス</th><td>録音資料・点字資料の貸し出し、音声拡大読書器などの機器の利用</td><td>このページには記載なし</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>神戸市の案内では、ボランティアの都合で希望の日が取れない場合があるとしています。都立図書館は、資料を借りるときに配送料がかかる場合があると案内しています(港区の案内)。</p>
+
+  <h2 class="band" id="other">家で聴きたいときは</h2>
+  <p>録音図書を家で聴く方法には、サピエ図書館や国立国会図書館のサービスがあります。<a href="/audiobook-barrier-free/">目が見えにくい人の「聴く読書」</a>にまとめました。電子図書館でオーディオブックを借りる方法は<a href="/audiobook-library/">図書館でオーディオブックを借りるには</a>、スマホに読み上げてもらう方法は<a href="/smartphone-read-aloud/">スマホの読み上げ機能で耳で聴く</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>全国の図書館で、どのくらい対面朗読を行っているか。</li>
+    <li>都立中央図書館の利用登録の具体的な手続き(港区の案内には記載なし)。</li>
+    <li>費用(神戸市の案内には記載なし)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/nichijosekatsu/chu-toshokan.html" target="_blank" rel="noopener nofollow">港区:都立中央図書館の視覚障害者サービス(2026-01-19更新)</a></li>
+    <li><a href="https://www.city.kobe.lg.jp/a09222/kosodate/lifelong/toshokan/uni/uni_shikaku.html" target="_blank" rel="noopener nofollow">神戸市:目が不自由な方へのサービス(対面朗読)(2026-06-03更新)</a></li>
+  </ul>
+</Base>

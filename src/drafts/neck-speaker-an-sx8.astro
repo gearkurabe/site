@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["シャープ AN-SX8", "シャープ AN-SX8"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base noFooterBanner title="シャープ AN-SX8の仕様|立体音響対応・送信機はHDMIと光デジタルにも対応" description="シャープのネックスピーカー AN-SX8 は、立体音響(OPSODIS・Dolby Atmos)と振動ユニットを備え、送信機はHDMI・光デジタル・アナログでテレビにつなげます。公式の仕様表とカタログから、重さ、再生時間、端子、機能をまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="シャープ AN-SX8 の仕様" lead="テレビの音を立体的に聴くための、送信機付きネックスピーカー。公式の値を整理します。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:AN-SX8 は、連続再生約16時間、充電約3時間30分です。送信機(約85g)は、HDMI・光デジタル・Φ3.5mmアナログの音声入力を持ちます。カタログでは、立体音響(OPSODIS・Dolby Atmos)、振動で低音を伝える仕組み、Bluetooth LE Audio のブロードキャストに対応と案内されています。本体の重さは、公式の中で約260gと約92gの2つの記載があります。</p>
+
+  <h2 class="band" id="spec">主な仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">公式の値</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">本体の質量</th><td>約260g(仕様表・カタログ)。公式の別のページに約92gの記載あり</td></tr>
+        <tr><th scope="row">送信機の質量</th><td>約85g</td></tr>
+        <tr><th scope="row">連続再生時間</th><td>約16時間</td></tr>
+        <tr><th scope="row">充電時間</th><td>約3時間30分</td></tr>
+        <tr><th scope="row">送信機の端子</th><td>HDMI、光デジタル音声入力、Φ3.5mm(3極)アナログ音声入力、USB Type-C</td></tr>
+        <tr><th scope="row">防滴</th><td>カタログに記載なし</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="feature">カタログで案内されている機能</h2>
+  <ul>
+    <li><strong>立体音響:</strong>OPSODIS と Dolby Atmos。</li>
+    <li><strong>ACOUSTIC VIBRATION SYSTEM:</strong>振動ユニットで重低音を伝える仕組み。</li>
+    <li><strong>クリアボイスプラス</strong>、2つのマイクによるノイズリダクションとビームフォーミング。</li>
+    <li><strong>マルチポイント接続</strong>と接続先の切り換え(<a href="/neck-speaker-multipoint/">マルチポイントの仕組み</a>)。</li>
+    <li><strong>ブロードキャスト機能(Bluetooth LE Audio)。</strong></li>
+  </ul>
+
+  <h2 class="band" id="check">買う前に確かめること</h2>
+  <ul>
+    <li>本体の重さ。公式の中で記載が食い違っているので、重さを重視する人は店頭やメーカーで確かめてください。軽さを重視するなら、同じシャープの AN-SS3(約88g)も比べてみてください。</li>
+    <li>テレビの音声出力の端子。HDMI・光デジタル・ヘッドホン端子のどれでつなぐかを決めておくと迷いません。ほかの機種との比較は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>にまとめました。</li>
+  </ul>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>本体の重さの正しい値(約260gと約92gのどちらか)。</li>
+    <li>防水・防滴の等級。</li>
+    <li>今の販売価格(オープン価格)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.sharp/soundpartner/products/ansx8/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 仕様</a></li>
+    <li><a href="https://jp.sharp/catalog/pdf/av/SHARP-soundpartner-AN-SX8_AN-SS3.pdf" target="_blank" rel="noopener nofollow">シャープ:AQUOS サウンドパートナー カタログ(PDF、2023年)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

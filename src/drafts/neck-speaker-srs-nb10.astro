@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ソニー SRS-NB10", "ソニー SRS-NB10"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base noFooterBanner title="ソニー SRS-NB10の仕様|重さ約113g・再生約20時間・10分充電で60分" description="ソニーのネックスピーカー SRS-NB10 は、本体約113g、連続再生約20時間で、テレビやパソコンとBluetoothでつなぎます。公式カタログから、重さ、再生時間、急速充電、防滴、マイク、対応コーデックをまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ソニー SRS-NB10 の仕様" lead="在宅ワーク向けに作られた、送信機なしのネックスピーカー。公式の値を整理します。" />
+
+  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="note">この記事の要点:SRS-NB10 は、本体約113g、連続再生約20時間、充電約4時間で、10分の充電で約60分使えます。防滴はIPX4です。送信機は付かないので、テレビやパソコンとはBluetoothで直接つなぎます。</p>
+
+  <h2 class="band" id="spec">主な仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">公式カタログの値</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">質量</th><td>約113g</td></tr>
+        <tr><th scope="row">連続再生時間</th><td>約20時間(音量・楽曲などの条件による)</td></tr>
+        <tr><th scope="row">充電時間</th><td>約4時間</td></tr>
+        <tr><th scope="row">急速充電</th><td>10分の充電で約60分使用</td></tr>
+        <tr><th scope="row">防滴</th><td>IPX4</td></tr>
+        <tr><th scope="row">マイク</th><td>MEMS形式、2つ搭載(全指向性)</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>Ver.5.1、コーデック SBC・AAC、プロファイル A2DP・AVRCP・HFP・HSP</td></tr>
+        <tr><th scope="row">付属品</th><td>USB Type-Cケーブル</td></tr>
+        <tr><th scope="row">色</th><td>ホワイト、チャコールグレー</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="connect">テレビやパソコンとのつなぎ方</h2>
+  <p>送信機は付かないので、テレビやパソコンのBluetoothに直接つなぎます。テレビの場合は、テレビが音を送る規格(A2DP)に対応している必要があります。手順は<a href="/neck-speaker-pairing/">ネックスピーカーのペアリング</a>、テレビでの使い方は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、会議での使い方は<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>にまとめました。パソコンとスマホの2台に同時につなぐ使い方(マルチポイント)と、Mac と iPhone の組み合わせの注意は、<a href="/neck-speaker-multipoint/">ネックスピーカーのマルチポイント</a>で、ソニーの案内をもとに説明しています。</p>
+  <p>初期出荷分の一部は、ソニーの無償交換の対象です。製造番号の範囲は<a href="/neck-speaker-srs-nb10-exchange/">SRS-NB10の初期出荷分の無償交換</a>を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>通信距離(カタログに記載が見当たりませんでした)。</li>
+    <li>今の販売価格と、今も販売中か。カタログは2021年6月のものです。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/products/catalog/SRS-NB10.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 カタログ(PDF、2021年6月)</a></li>
+    <li><a href="https://www.sony.jp/active-speaker/products/SRS-NB10/" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 製品ページ</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
