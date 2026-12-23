@@ -655,5 +655,33 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/aozora-roudoku/",
+  "title": "青空朗読とは?青空文庫の名作を無料の朗読で聴く方法",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/librivox/",
+  "title": "LibriVoxとは?英語の無料オーディオブックを聴く方法",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-repair/",
+  "title": "ネックスピーカーの修理と電池交換はどこに頼む?",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-broadcast/",
+  "title": "ネックスピーカーを家族で同時に聴くには?",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
  }
 ]
