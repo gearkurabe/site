@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+const shops = [["パナソニック SC-GNW10", "パナソニック SC-GNW10"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="ゲーム用ネックスピーカーの選び方|パナソニック SC-GNW10の仕様と接続" description="ゲームで使うネックスピーカーを探す人向けに、パナソニックのウェアラブルゲーミングスピーカー SC-GNW10 の公式仕様(質量・連続使用時間・マイク・接続)と、買う前に確認したい点を整理します。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ゲーム用ネックスピーカーの選び方" lead="パナソニックの公式仕様をもとに、送信機つきの専用タイプの特徴と注意点を確認します。" />
@@ -48,6 +50,14 @@ import Hero from '../components/Hero.astro';
   </div>
   <p>質量は、ほかのネックスピーカーより重めです。たとえば首にかけるタイプのソニー、シャープの機種は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>で比べています。長い時間のゲームで負担にならないかは、体型や姿勢でも変わるので、返品の条件を確認してから買うと安心です。</p>
 
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+
   <h2 class="band" id="connect">つなげる機器と接続のしかた</h2>
   <ul>
     <li><strong>対応機器:</strong>公式の仕様と取扱説明書では、パソコン、PS4・PS5、Nintendo Switch(テレビモード時)です。Xboxやスマートフォンの記載は確認できませんでした。</li>
@@ -92,3 +102,9 @@ import Hero from '../components/Hero.astro';
     <li><a href="https://www.sony.jp/active-speaker/products/HT-AN7/" target="_blank" rel="noopener nofollow">ソニー:HT-AN7 製品ページ</a>:有線接続の低遅延とマイクの制限(2026年12月16日確認)</li>
   </ul>
 </Base>
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

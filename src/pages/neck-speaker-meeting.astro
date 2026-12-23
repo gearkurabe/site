@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-NB10", "ソニー SRS-NB10"], ["ソニー HT-AN7", "ソニー HT-AN7"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
 ---
 <Base noFooterBanner title="在宅会議用ネックスピーカーの選び方|マイク・ミュート・2台接続を比較" description="在宅会議で使うネックスピーカー(首にかけるスピーカー)を、マイク、ミュートボタン、2台同時接続、パソコンとのつなぎ方で整理します。シャープAN-SS3、ソニーSRS-NB10・HT-AN7を公式情報で比較します。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="在宅会議用ネックスピーカーの選び方" lead="耳をふさがずに会議に参加したい人向けに、確認する点を整理します。" />
@@ -45,6 +47,14 @@ import Hero from '../components/Hero.astro';
     </table>
   </div>
   <p class="meta">重さの軽い順です。時間は各社の条件で測った値です。3機種とも、通話だけを続けた場合の時間は確認できていません。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
 
   <h2 class="band" id="each">機種ごとの注意点</h2>
   <h3>シャープ AN-SS3</h3>
@@ -92,3 +102,9 @@ import Hero from '../components/Hero.astro';
     <li><a href="https://www.sony.jp/active-speaker/products/HT-AN7/spec/" target="_blank" rel="noopener nofollow">ソニー:HT-AN7 主な仕様</a>、<a href="https://www.sony.jp/active-speaker/products/HT-AN7/feature_3/" target="_blank" rel="noopener nofollow">特長(多様なシーンに)</a></li>
   </ul>
 </Base>
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
