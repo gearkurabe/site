@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="Windowsのナレーターで文章を読み上げる方法|起動とよく使うキー" description="Windows 11・10に入っている読み上げ機能「ナレーター」の起動と終了、読み上げを止めるキー、声の速さの変え方を、マイクロソフトの公式サポートで確認した範囲でまとめます。">
+  <Hero slot="hero" compact eyebrow="聴く読書" title="Windowsのナレーターで読み上げる" lead="追加のソフトなしで、画面の文章を声で聞く方法です。" />
+
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="note">この記事の要点:ナレーターは「Windowsロゴキー+Ctrl+Enter」で起動と終了ができます。読み上げを止めるのは「Ctrl」です。声の種類や速さは、ナレーターの設定で変えられます。</p>
+
+  <h2 class="band" id="what">ナレーターとは</h2>
+  <p>ナレーターは、Windows 11とWindows 10に入っているスクリーンリーダー(画面の内容を声で読み上げるソフト)です。マイクロソフトの「ナレーターの詳細なガイド」で、使い方が章ごとに説明されています。もともとは目の見えにくい人のための機能ですが、長い文章を耳で聞きたいときにも使えます。</p>
+  <p>ブラウザーで記事を聞くだけなら、<a href="/chrome-reading-mode/">Chromeのリーディングモード</a>の読み上げのほうが手軽な場合もあります。ナレーターは、ブラウザー以外のアプリの文字も読めるのが違いです。</p>
+
+  <h2 class="band" id="keys">よく使うキー</h2>
+  <p>ナレーターの操作では、「ナレーターキー」を組み合わせて使います。既定では、CapsLockキーとInsertキーの両方がナレーターキーとして働きます。以下は、マイクロソフトの「付録B:ナレーターのキーボードコマンドとタッチジェスチャ」(英語版)で確認した操作です。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">やりたいこと</th><th scope="col">キー</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">ナレーターを起動・終了</th><td>Windowsロゴキー+Ctrl+Enter</td></tr>
+        <tr><th scope="row">読み上げを止める</th><td>Ctrl</td></tr>
+        <tr><th scope="row">カーソルの位置から読む</th><td>ナレーターキー+R</td></tr>
+        <tr><th scope="row">今の行を読む</th><td>ナレーターキー+I(または上方向キー)</td></tr>
+        <tr><th scope="row">声を速くする</th><td>ナレーターキー+プラス(+)</td></tr>
+        <tr><th scope="row">声を遅くする</th><td>ナレーターキー+マイナス(-)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>最後に読み上げた内容を聞き直すには、ナレーターキー+Xを使うと、日本語のガイドで案内されています。</p>
+
+  <h2 class="band" id="voice">声と速さを変える</h2>
+  <ul>
+    <li>ナレーターの設定は「Windowsロゴキー+Ctrl+N」で開けます。</li>
+    <li>「音声を選択します」で、言語に合ったナレーターの声を選べます。</li>
+    <li>選んだ声の「すべての設定を表示」を開くと、速度・ピッチ(声の高さ)・ボリュームを調整できます。</li>
+    <li>2023年9月のWindowsの更新で、日本語を含む10のロケールに「自然な音声」が追加されたと、マイクロソフトは案内しています。自然な音声はダウンロードしておくと、インターネットにつながっていなくても使えます。</li>
+  </ul>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本語の「自然な音声」の名前と、追加する画面の日本語の表記。</li>
+    <li>付録Bの日本語版のキー表記(今回は英語版で確認しました)。</li>
+    <li>ナレーターで読める・読めないアプリの一覧。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <ul class="sources">
+    <li><a href="https://support.microsoft.com/ja-jp/help/22798" target="_blank" rel="noopener nofollow">マイクロソフト:ナレーターの詳細なガイド</a></li>
+    <li><a href="https://support.microsoft.com/help/22806" target="_blank" rel="noopener nofollow">Microsoft Support:Appendix B: Narrator keyboard commands and touch gestures(英語)</a></li>
+    <li><a href="https://support.microsoft.com/ja-jp/Accessibility/windows/narrator/chapter-7-customizing-narrator" target="_blank" rel="noopener nofollow">マイクロソフト:第7章 ナレーターをカスタマイズする</a></li>
+  </ul>
+</Base>

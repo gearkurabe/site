@@ -361,3 +361,11 @@
 - 公開2本: neck-speaker-sc-gnw30(パナソニック仕様ページとAV Watchで確認。記事案の「Bluetoothは遅れが出るとパナソニックの発表」は発表文を開けず削除。neck-speaker-game からリンク)、chrome-reading-mode(Google の日本語ヘルプで確認。smartphone-read-aloud からリンク)。
 - 新しい下書き7本(記事案 12/24 2回目・3回目): word-read-aloud(英語ヘルプ。公開前に日本語のボタン名を確認)、mac-speak-selection(英語ガイド。同)、neck-speaker-kikoe-zqs30(プレスリリース・報道。販売中か未確認)、neck-speaker-vs-temoto(記事案の「選ぶときの目安」は推測なので、確かめる点の一覧に置き換え)、neck-speaker-recall(消費者庁・NITE。広告なし)、radiko-timefree(報道のみ。公開前にradiko公式で条件を確認)、ai-audiobook(Google Play ヘルプ・TechCrunch)。
 - 下書きの出典は記事案の確認に頼っている分がある。公開前に出典を開き直す。
+
+## 12/24 3回目(23:17)
+- 点検文書(Duet)のギアクラブの指摘を公式で確認して修正: HT-AN7はマルチポイント対応(ソニー特長ページ)→ neck-speaker-multipoint の表に追加。SUUNTO SONIC(コーデックSBC、5分で約3時間、通常価格22,880円)、WING 2(デュアルデバイス接続あり)、AQUA Light(5分で3時間)を details.json で修正。AeroClip 2(ケース込み52.7g、ケースは防水でない、保証18か月+6か月)を compare-aeroclip と open-ear.json で修正。
+- 点検の残り(未確認): Nothing Ear (open)・RB-C10・LinkBuds Clip・EarFun Clip 2 の価格、OpenDots ONE のコーデックと防水、Anker 各機種の保証とワイヤレス充電、Shokz 2機種の保証、AVIOT WB-P1 の価格。次回以降に公式で確認。
+- 公開2本: neck-speaker-recall(NITEの件数を資料どおり558件・バッテリー113件2位に直して公開。広告なし。repair からリンク)、ai-audiobook(Google Play ヘルプで確認。google-play-audiobook からリンク)。12/24の公開は6本で上限。
+- 新しい下書き3本(記事案 12/24 4回目): windows-narrator(マイクロソフト公式。付録Bは英語版で確認)、acrobat-read-aloud(アドビ英語ページ。日本語のメニュー名は公開前に確認)、neck-speaker-fire-tv-google-tv(Fire TV と Google TV は1本にまとめた。Amazon純正機器の日本語メニューは未確認)。
+- 記事案「ネックスピーカーの捨て方」は earphone-battery-safety の「捨てるときの注意」と重なるため使わない。
+- 下書きのテストビルドは src/pages/zt-*.astro に写して行う(__t_ は Astro が無視するのでビルドされない)。

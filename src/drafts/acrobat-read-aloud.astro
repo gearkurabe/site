@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="Acrobat ReaderでPDFを読み上げる方法|メニューとショートカット" description="無料のAcrobat Readerに入っている読み上げ機能(Read Out Loud)の使い方を、アドビの公式ページで確認した範囲でまとめます。ショートカットキーと、スキャンしたPDFの注意点も載せます。">
+  <Hero slot="hero" compact eyebrow="聴く読書" title="Acrobat ReaderでPDFを読み上げる" lead="PDFの資料や本を、耳で聞くための手順です。" />
+
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="note">この記事の要点:無料のAcrobat Readerで、PDFを読み上げられます。ショートカットは、Windowsなら「Shift+Ctrl+Y」で機能をオンにし、「Shift+Ctrl+V」でそのページを読みます。スキャンした画像だけのPDFは、文字として認識されていないと読めません。</p>
+
+  <h2 class="band" id="steps">読み上げの手順</h2>
+  <p>アドビの公式ページ(英語)では、無料のAcrobat Readerを使う前提で、次の手順が案内されています。メニュー名は英語版のものです。</p>
+  <ul>
+    <li>PDFを開き、読み上げたいページに移動する。</li>
+    <li>メニューの「View」から「Read Out Loud」を選ぶ。</li>
+    <li>「Read This Page Only」(このページだけ)か、「Read to End of Document」(最後まで)を選ぶ。</li>
+  </ul>
+  <p>読み上げは、最初のページではなく、今開いているページから始まります。一時停止や停止も、同じ「Read Out Loud」のメニューから行えます。</p>
+
+  <h2 class="band" id="keys">ショートカットキー</h2>
+  <p>アドビのキーボードショートカットのページ(英語)で確認した値です。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">操作</th><th scope="col">Windows</th><th scope="col">Mac</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">読み上げ機能のオン・オフ</th><td>Shift+Ctrl+Y</td><td>Shift+Command+Y</td></tr>
+        <tr><th scope="row">今のページだけ読む</th><td>Shift+Ctrl+V</td><td>Shift+Command+V</td></tr>
+        <tr><th scope="row">今のページから最後まで読む</th><td>Shift+Ctrl+B</td><td>Shift+Command+B</td></tr>
+        <tr><th scope="row">一時停止</th><td>Shift+Ctrl+C</td><td>Shift+Command+C</td></tr>
+        <tr><th scope="row">停止</th><td>Shift+Ctrl+E</td><td>Shift+Command+E</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="voice">声と速さ</h2>
+  <p>声と速さは、「Edit」→「Preferences」→「Reading」で変えられます。「Use Default Voice」のチェックを外すと声を選べ、速さは「Words Per Minute」(1分あたりの語数)で調整します。</p>
+
+  <h2 class="band" id="scan">スキャンしたPDFは読めないことがある</h2>
+  <p>アドビのページでは、読み上げには、文字が画像ではなくテキストとして認識されている必要があるとしています。紙をスキャンしただけのPDFは、文字を認識させる処理(OCR)をしないと読み上げられない場合があります。</p>
+  <p>Webページの文章なら、<a href="/chrome-reading-mode/">Chromeのリーディングモード</a>の読み上げも使えます。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本語版Acrobat Readerでのメニュー名(英語版の公式ページで確認しました)。</li>
+    <li>日本語の声の種類と、読み上げの自然さ。</li>
+    <li>スマートフォン版のAcrobat Readerで同じ機能が使えるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <ul class="sources">
+    <li><a href="https://adobe.com/acrobat/hub/how-to-read-pdf-aloud.html" target="_blank" rel="noopener nofollow">Adobe:How to read PDFs aloud(英語)</a></li>
+    <li><a href="https://helpx.adobe.com/ca/acrobat/current/keyboard-shortcuts.html" target="_blank" rel="noopener nofollow">Adobe:Keyboard shortcuts(英語)</a></li>
+  </ul>
+</Base>
