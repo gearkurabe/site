@@ -356,3 +356,8 @@
 - 新しい下書き2本(記事案 12/24 1回目): iphone-books-audiobook(Appleの英語版ガイド。公開前に日本語版でボタン名を直す)、neck-speaker-sanwa-3models(サンワダイレクトの比較表)。
 - 下書きの見直し: alexa-kindle-read-aloud に記事案の内容(対象の本、同期、ルビ、英国ヘルプの Kindle Assistive Reader・Alexa+ では不可)を PC Watch と英国ヘルプで確かめて追加。
 - 記事案の 400-BTSH017BK は、出典が2020年の報道だけで販売中か確かめられないため使わない。
+
+## 12/24 2回目(19:17)
+- 公開2本: neck-speaker-sc-gnw30(パナソニック仕様ページとAV Watchで確認。記事案の「Bluetoothは遅れが出るとパナソニックの発表」は発表文を開けず削除。neck-speaker-game からリンク)、chrome-reading-mode(Google の日本語ヘルプで確認。smartphone-read-aloud からリンク)。
+- 新しい下書き7本(記事案 12/24 2回目・3回目): word-read-aloud(英語ヘルプ。公開前に日本語のボタン名を確認)、mac-speak-selection(英語ガイド。同)、neck-speaker-kikoe-zqs30(プレスリリース・報道。販売中か未確認)、neck-speaker-vs-temoto(記事案の「選ぶときの目安」は推測なので、確かめる点の一覧に置き換え)、neck-speaker-recall(消費者庁・NITE。広告なし)、radiko-timefree(報道のみ。公開前にradiko公式で条件を確認)、ai-audiobook(Google Play ヘルプ・TechCrunch)。
+- 下書きの出典は記事案の確認に頼っている分がある。公開前に出典を開き直す。

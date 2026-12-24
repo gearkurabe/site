@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["パナソニック SC-GNW30", "パナソニック SC-GNW30"], ["パナソニック SC-GNW10S", "パナソニック SC-GNW10S"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base noFooterBanner title="パナソニック SC-GNW30とSC-GNW10の違い|HDMIとBluetoothに対応したゲーミングネックスピーカー" description="パナソニックのゲーミングネックスピーカー SC-GNW30 は、前の SC-GNW10 にない HDMI 入力と Bluetooth に対応しました。つなぎ方、重さ、使える時間の違いを、公式の仕様と報道で比べます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="SC-GNW30 と SC-GNW10 の違い" lead="ゲーム機とのつなぎ方が増えた後継機を、公式の仕様で比べます。" />
+
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="note">この記事の要点:SC-GNW30 の送信機は、USBに加えて HDMI 入力・ARC対応の HDMI 出力・Bluetooth に対応しました。前の SC-GNW10 は USB の送信機だけで、Bluetooth には対応していませんでした。本体の重さ(約403g)、連続使用時間(約9時間)、充電時間(約4時間)は同じです。</p>
+
+  <h2 class="band" id="table">主な仕様の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">SC-GNW30</th><th scope="col">SC-GNW10</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">本体の質量</th><td>約403g</td><td>約403g</td></tr>
+        <tr><th scope="row">送信機の質量</th><td>約100g</td><td>約69g</td></tr>
+        <tr><th scope="row">連続使用時間</th><td>約9時間(当社規定音源・Vol 8)</td><td>約9時間(当社規定音源・音量8)</td></tr>
+        <tr><th scope="row">充電時間</th><td>約4時間</td><td>約4時間</td></tr>
+        <tr><th scope="row">送信機の接続</th><td>HDMI入力、HDMI出力(ARC対応)、USB Type-C、Bluetooth 5.3</td><td>USB</td></tr>
+        <tr><th scope="row">Bluetoothのコーデック</th><td>SBC・AAC・LC3</td><td>非対応</td></tr>
+        <tr><th scope="row">マイク</th><td>MEMS型2個(ノイズ&amp;エコーキャンセリング)</td><td>あり</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>SC-GNW30 の値はパナソニックの仕様ページ、SC-GNW10 の値は<a href="/neck-speaker-game/">ゲーム用ネックスピーカーの選び方</a>で確かめた仕様です。</p>
+
+  <h2 class="band" id="hdmi">HDMIでつなぐと何が変わるか</h2>
+  <p>AV Watchの報道によると、SC-GNW30 はゲーム機を HDMI でつなぐと、5.1chのサラウンドの信号を4chに変えて、首元の4つのスピーカーで鳴らす「リアルサラウンド」に対応します。USBでつないだ PS や Switch では、疑似的なサラウンドでした。</p>
+  <p>仕様ページに載っている対応機器は、パソコン、PS4・PS5、Nintendo Switch・Switch 2(テレビモードのとき)、Xbox One・Series S/X、スマートフォンです。音の遅れについては<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>にまとめました。</p>
+
+  <h2 class="band" id="gnw10s">SC-GNW10S との違い</h2>
+  <p>SC-GNW30 と同じ時期(2025年6月中旬)に発売した SC-GNW10S は、HDMI 入力と Bluetooth に対応していません。発表時の市場想定価格は、SC-GNW30 が4万円前後、SC-GNW10S が3万円前後でした(AV Watch、2025年5月)。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>今の価格(発表時の市場想定価格だけ確認)。</li>
+    <li>防水の等級(仕様ページに記載なし)。</li>
+    <li>SC-GNW10 が今も販売中か。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <ul class="sources">
+    <li><a href="https://panasonic.jp/soundslayer/products/SC-GNW30/spec.html" target="_blank" rel="noopener nofollow">パナソニック:SC-GNW30 仕様</a></li>
+    <li><a href="https://av.watch.impress.co.jp/docs/news/2012976.html" target="_blank" rel="noopener nofollow">AV Watch(2025-05-12)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

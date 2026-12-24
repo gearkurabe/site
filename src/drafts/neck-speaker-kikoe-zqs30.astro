@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ZEPEAL 木聲 ZQS-30B-W", "ZEPEAL 木聲 ZQS-30B-W"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ZEPEAL「木聲(きこえ)」ZQS-30B-Wの仕様|首掛けとスタンド置きの2通りで使えるスピーカー" description="電響社の ZEPEAL「木聲」は、首にかけても、スタンドに置いて手元でも使えるスピーカーです。重さ、使える時間、送信機の低遅延モード、防水を、発表資料と報道で確かめました。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ZEPEAL「木聲」ZQS-30B-W の仕様" lead="首にかけても、手元に置いても使える、木目調のスピーカーです。" />
+
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="note">この記事の要点:本体は約195g、首掛けで約3.5時間使えます。付属の送信機をテレビにつなぎ、低遅延モード(約35ms)で映像と音のずれを抑えます。防水はIPX4相当です。</p>
+
+  <h2 class="band" id="what">どんな製品か</h2>
+  <p>電響社のプレスリリースによると、木聲 ZQS-30B-W は ZEPEAL ブランドの首掛けスピーカーで、2025年9月上旬に発売しました。首にかける使い方と、スタンドに置いて手元で聴く使い方の2通りができます。</p>
+
+  <h2 class="band" id="spec">主な仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">本体の重さ</th><td>約195g</td></tr>
+        <tr><th scope="row">使える時間</th><td>首掛けで約3.5時間(フル充電時)</td></tr>
+        <tr><th scope="row">接続</th><td>Bluetooth 5.3、付属の送信機</td></tr>
+        <tr><th scope="row">送信機の低遅延モード</th><td>約35ms</td></tr>
+        <tr><th scope="row">防水</th><td>IPX4相当(生活防水)</td></tr>
+        <tr><th scope="row">マイク</th><td>内蔵</td></tr>
+        <tr><th scope="row">価格</th><td>オープン価格(発売時の直販11,880円。AV Watch 2025-08-29)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="mode">音のモード</h2>
+  <p>人の声を聞き取りやすくする「はっきり音モード」と、音楽向けの「鑑賞モード」を切り替えられます。</p>
+
+  <h2 class="band" id="check">選ぶ前に</h2>
+  <p>使える時間は首掛けで約3.5時間です。<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>で比べた機種と比べると短いので、長く見るときは途中の充電を考えておきます。防水の範囲は<a href="/neck-speaker-ipx4/">ネックスピーカーの「IPX4」とは</a>、音のずれは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>メーカーの製品ページ(見つけられていない)。今も販売中か、今の価格。</li>
+    <li>送信機の接続端子(光デジタルか、イヤホン端子か)。</li>
+    <li>スタンドに置いたときの使える時間。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <ul class="sources">
+    <li><a href="https://digitalpr.jp/r/116768" target="_blank" rel="noopener nofollow">電響社 プレスリリース(2025-08-28)</a></li>
+    <li><a href="https://av.watch.impress.co.jp/docs/news/2042972.html" target="_blank" rel="noopener nofollow">AV Watch(2025-08-29)</a></li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202508/28/63338.html" target="_blank" rel="noopener nofollow">PHILE WEB(2025-08-28)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

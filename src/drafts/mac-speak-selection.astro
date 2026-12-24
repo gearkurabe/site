@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="Macに文章を読み上げてもらう方法|「選択項目の読み上げ」とショートカット" description="Macは、選んだ文章を声で読み上げられます。設定の場所、ショートカット(初期は Option+Esc)、画面のコントローラーでできることを、AppleのMacユーザガイドでまとめます。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="Macに文章を読み上げてもらう" lead="選んだ文章を、Macの声で聴く方法です。" />
+
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="note">この記事の要点:システム設定の「アクセシビリティ」で読み上げの機能をオンにすると、文章を選んで Option+Esc を押すだけで読み上げます。もう一度押すと止まります。</p>
+
+  <h2 class="band" id="setting">設定をオンにする</h2>
+  <p>AppleのMacユーザガイド(macOS 27の版)によると、システム設定の「アクセシビリティ」にある読み上げの項目(英語版では Read &amp; Speak)で、「選択項目の読み上げ」(Speak selection)をオンにします。</p>
+
+  <h2 class="band" id="start">読み上げを始める・止める</h2>
+  <p>文章を選んで、決めたキーを押すと読み上げが始まります。初期のキーは Option+Esc で、もう一度押すと止まります。何も選んでいないときは、いま開いているウインドウの文字を読みます。多くのアプリでは、メニューの「編集」→「スピーチ」からも読み上げを始められます。</p>
+
+  <h2 class="band" id="controller">画面のコントローラー</h2>
+  <p>読み上げ中は、画面に小さな操作パネルが出ます。速さの変更、前に戻る、再生・一時停止、停止、先に進む、アクセシビリティリーダーを開く、の6つのボタンがあります。パネルをいつ出すかも設定で選べます。</p>
+  <p>設定の情報ボタンから、読んでいる場所の強調の仕方(単語、文、両方、なし)や色、キーの組み合わせを変えられます。</p>
+
+  <h2 class="band" id="other">ほかの方法</h2>
+  <p>iPhoneの読み上げは<a href="/smartphone-read-aloud/">スマホの読み上げ機能で耳で聴く</a>、Webの記事は<a href="/chrome-reading-mode/">Chromeのリーディングモード</a>で聴けます。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本語版の設定項目の正しい名前(英語版の Read &amp; Speak、Speak selection にあたる表記)。公開前に日本語版のガイドで直す。</li>
+    <li>macOS 26 以前での設定の場所。</li>
+    <li>読み上げの声の選び方。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <ul class="sources">
+    <li><a href="https://support.apple.com/guide/mac-help/have-your-mac-speak-text-thats-on-the-screen-mh27448/mac" target="_blank" rel="noopener nofollow">Apple:Mac ユーザガイド「Have your Mac speak text that’s on the screen」(英語)</a></li>
+  </ul>
+</Base>

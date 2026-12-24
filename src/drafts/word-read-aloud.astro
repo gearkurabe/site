@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="Wordの文書を耳で聴く方法|「音声読み上げ」の使い方とショートカット" description="Wordには、文書を声に出して読む機能があります。始め方、速さと声の変え方、キーボードのショートカット、使える版を、Microsoftの公式ヘルプでまとめます。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="Wordの文書を耳で聴く" lead="書いた文書や資料を、Wordに読み上げてもらう方法です。" />
+
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Windows版のWordでは「校閲」タブの「音声読み上げ」で読み上げが始まります。ショートカットは Ctrl+Alt+Space です。使えるのは Office 2019・2021 と Microsoft 365 で、サインインが必要です。</p>
+
+  <h2 class="band" id="start">読み上げの始め方</h2>
+  <p>Microsoftのヘルプによると、Windows版のWordでは「校閲」タブの「音声読み上げ」(英語版では Read Aloud)を選ぶと、読み上げが始まります。一部だけ聴きたいときは、先に文字を選んでから始めます。</p>
+  <p>読み上げ中に出る操作パネルで、再生と一時停止、前後の段落への移動ができます。歯車のアイコンから、読む速さと声を変えられます。</p>
+
+  <h2 class="band" id="keys">キーボードのショートカット(Windows)</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">操作</th><th scope="col">キー</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">読み上げの開始</th><td>Ctrl + Alt + Space</td></tr>
+        <tr><th scope="row">再生・一時停止</th><td>Ctrl + Space</td></tr>
+        <tr><th scope="row">前の段落へ</th><td>Ctrl + ←(2回)</td></tr>
+        <tr><th scope="row">次の段落へ</th><td>Ctrl + →</td></tr>
+        <tr><th scope="row">速く・遅く</th><td>Alt + → / Alt + ←</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="immersive">イマーシブ リーダーでも聴ける</h2>
+  <p>「表示」タブの「イマーシブ リーダー」を選ぶと、文書が全画面で開き、再生ボタンで読み上げられます。Microsoftのヘルプでは、Windows・Mac・Web・iPad・iPhone のWordで使えるとしています。Web版では、保護された文書では使えません。</p>
+
+  <h2 class="band" id="version">使える版と注意</h2>
+  <ul>
+    <li>「音声読み上げ」は Office 2019、Office 2021、Microsoft 365 で使えます。Microsoft 365 のアカウントにサインインしている必要があります。</li>
+    <li>ボタンが出ないときは、Wordを開き直すか、サインインし直すよう案内されています。</li>
+    <li>自然な声(ニューラル音声)を使うには、インターネット接続が必要です。</li>
+    <li>読む言語は、文書の校正の言語に従います。</li>
+  </ul>
+
+  <h2 class="band" id="other">ほかの方法</h2>
+  <p>Webの記事なら<a href="/chrome-reading-mode/">Chromeのリーディングモード</a>、スマホなら<a href="/smartphone-read-aloud/">スマホの読み上げ機能</a>で聴けます。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本語版Wordでのボタン名が「音声読み上げ」か(英語のヘルプで確認したため)。公開前に日本語版のヘルプで確かめる。</li>
+    <li>Mac版・Web版・スマホ版での「音声読み上げ」の手順。</li>
+    <li>Office 2016 以前で使えるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <ul class="sources">
+    <li><a href="https://support.microsoft.com/en-us/office/listen-to-your-word-documents-with-read-aloud-5a2de7f3-1ef4-4795-b24e-64fc2731b001" target="_blank" rel="noopener nofollow">Microsoft サポート:Listen to your Word documents with Read Aloud(英語)</a></li>
+    <li><a href="https://support.microsoft.com/ja-jp/Accessibility/word/use-immersive-reader-in-word" target="_blank" rel="noopener nofollow">Microsoft サポート:Word でイマーシブ リーダーを使用する</a></li>
+  </ul>
+</Base>

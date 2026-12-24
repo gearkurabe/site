@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="AIが読み上げるオーディオブックとは|人の朗読との違いと、買う前に確かめること" description="オーディオブックには、人ではなくAIの音声が読む作品があります。Google Playの「AI読み上げ版」の説明と、AudibleのAIナレーションの広がりを、公式のヘルプと報道でまとめます。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="AIが読み上げるオーディオブック" lead="人の朗読とAIの読み上げの違いを、公式の説明で確かめます。" />
+
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Google Playのヘルプでは、オーディオブックを「簡約版」「完全版」「AI読み上げ版」に分けています。AI読み上げ版は、電子書籍からテキスト読み上げの技術で作った音声で、発音や区切りがおかしいことがあると書かれています。</p>
+
+  <h2 class="band" id="kinds">オーディオブックの3つの種類</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">種類</th><th scope="col">Google Playヘルプでの説明</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">簡約版</th><td>一定の長さに編集した短い版。完全版とは別の商品として売られる</td></tr>
+        <tr><th scope="row">完全版</th><td>作品の全体を収めた版</td></tr>
+        <tr><th scope="row">AI読み上げ版</th><td>テキスト読み上げの技術で、電子書籍から作った音声</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="issues">AIの読み上げで起きやすいこと</h2>
+  <p>Google Playのヘルプは、AI読み上げ版で次のようなことが起きうると書いています。気になったときは、ヘルプのページから意見を送れます。</p>
+  <ul>
+    <li>語句の発音が正しくない。</li>
+    <li>区切りの位置がおかしい。</li>
+    <li>声の調子や感情が内容と合っていない。</li>
+  </ul>
+
+  <h2 class="band" id="audible">AudibleでもAIの音声が広がる</h2>
+  <p>TechCrunchの2025年5月の報道では、Audibleは選ばれた出版社と組み、英語・フランス語・スペイン語・イタリア語で100以上のAIの声を用意しました。英語からほかの言語へのAI翻訳も、ベータ版として予定されていました。日本のAudibleでの扱いは確認できていません。</p>
+
+  <h2 class="band" id="more">人の朗読で聴くなら</h2>
+  <p>ナレーターや声優の朗読で聴くサービスは、<a href="/audible-plan/">Audibleのプレミアムとスタンダードの違い</a>や<a href="/google-play-audiobook/">Google Play ブックスのオーディオブック</a>にまとめました。文字の本を機械の声で読み上げる方法は<a href="/smartphone-read-aloud/">スマホの読み上げ機能</a>です。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本のAudibleにAIナレーションの日本語作品があるか、どう表示されるか。</li>
+    <li>Google PlayでAI読み上げ版を見分ける表示(ヘルプに書かれていない)。</li>
+    <li>各ストアの商品ページで、ナレーターの欄にAIかどうかが書かれているか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <ul class="sources">
+    <li><a href="https://support.google.com/googleplay/answer/7572879?hl=ja" target="_blank" rel="noopener nofollow">Google Play ヘルプ:オーディオブックの種類</a></li>
+    <li><a href="https://techcrunch.com/2025/05/13/audible-is-expanding-its-ai-narrated-audiobook-library/" target="_blank" rel="noopener nofollow">TechCrunch(2025-05-13、英語)</a></li>
+  </ul>
+</Base>
