@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["サンワサプライ 400-SP085", "サンワサプライ 400-SP085"], ["サンワサプライ 400-SP090", "サンワサプライ 400-SP090"], ["サンワサプライ 400-SP102", "サンワサプライ 400-SP102"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base noFooterBanner title="サンワサプライのネックスピーカー3機種の違い|400-SP085・400-SP090・400-SP102" description="サンワサプライのネックスピーカー 400-SP085・400-SP090・400-SP102 を、メーカー直販サイトの仕様で比べます。重さ、再生時間、防滴の等級、低遅延のコーデック、有線でつなげるかの違いがわかります。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="サンワサプライのネックスピーカー3機種の違い" lead="防滴の等級、遅れにくさ、有線で使えるかで選び分けます。" />
+
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="note">この記事の要点:水回りで使うなら IPX7 の 400-SP102、動画の音のずれが気になるなら低遅延の aptX LL に対応した 400-SP090、手頃さとmicroSDでの音楽再生なら 400-SP085 です。3機種ともイヤホンの機能はありません。</p>
+
+  <h2 class="band" id="spec">3機種の仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">400-SP085</th><th scope="col">400-SP090</th><th scope="col">400-SP102</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">重さ</th><td>175g</td><td>175g</td><td>216g</td></tr>
+        <tr><th scope="row">出力</th><td>3W</td><td>5W</td><td>6W</td></tr>
+        <tr><th scope="row">再生時間(音量50%)</th><td>10時間</td><td>11時間</td><td>9時間</td></tr>
+        <tr><th scope="row">充電時間(最大)</th><td>3時間</td><td>2〜2.5時間</td><td>2〜2.5時間</td></tr>
+        <tr><th scope="row">防滴</th><td>IPX5</td><td>IPX5</td><td>IPX7</td></tr>
+        <tr><th scope="row">コーデック</th><td>SBC</td><td>SBC・aptX・aptX LL・aptX HD</td><td>SBC</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>5.0</td><td>5.0</td><td>5.0</td></tr>
+        <tr><th scope="row">通話</th><td>できる</td><td>記載なし</td><td>できる</td></tr>
+        <tr><th scope="row">そのほか</th><td>microSDの音楽を再生できる</td><td>記載なし</td><td>有線でもつなげる</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>値は、サンワダイレクト(サンワサプライの直販サイト)の解説ページに載っている比較表のものです。</p>
+
+  <h2 class="band" id="each">機種ごとの特長</h2>
+  <ul>
+    <li><strong>400-SP085:</strong>価格が手頃で、小さい音量でも音楽を楽しめると案内されています。microSDカードの音楽も再生できます。</li>
+    <li><strong>400-SP090:</strong>低遅延の aptX LL に対応し、テレビや映画向けとされています。遅延とコーデックの関係は<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>にまとめました。</li>
+    <li><strong>400-SP102:</strong>有線と無線の両方でつなげ、電池切れや遅延を気にせず使えると案内されています。防滴は IPX7 で、3機種の中で最も水に強い等級です。等級の読み方は<a href="/neck-speaker-ipx4/">ネックスピーカーの「IPX4」とは</a>を見てください。</li>
+  </ul>
+
+  <h2 class="band" id="caution">使う前に知っておきたいこと</h2>
+  <p>サンワダイレクトの解説は、ネックスピーカーは耳をふさがないので周りに音が漏れ、公共の場では使いにくいとしています。長い時間使うなら、首や肩の負担を考えて軽いものを選ぶよう勧めています。防滴の機種でも、耐えられるのは多少の水滴までとしています。使ってよい場所は<a href="/neck-speaker-where/">ネックスピーカーを使ってはいけない場所</a>、テレビ用に2人で使える同じメーカーの機種は<a href="/neck-speaker-400-sp096/">400-SP096 の仕様</a>にまとめました。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>3機種の今の価格と、今も販売中か(各商品ページは見ていません)。</li>
+    <li>400-SP102 の有線接続の端子の種類。</li>
+    <li>音の遅れの数値。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <ul class="sources">
+    <li><a href="https://direct.sanwa.co.jp/contents/sp/howtouse/how-neck-speaker.html" target="_blank" rel="noopener nofollow">サンワダイレクト:ネックスピーカー・ウェアラブルスピーカーとは?(2026-01-21)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

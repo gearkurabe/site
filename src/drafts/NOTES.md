@@ -348,3 +348,11 @@
 - 新しい下書き5本: neck-speaker-an-ss3(公式の仕様表+2023年カタログ)、neck-speaker-an-sx8(同。重さ260g/92gの食い違いを明記)、neck-speaker-srs-nb10(2021年カタログ。マルチポイントは multipoint 記事のソニー案内)、alexa-kindle-read-aloud(2018年の報道が出典。公開前にAmazon公式で今の手順を確認)、library-taimen-roudoku(港区の都立中央図書館の案内・神戸市。広告なし)。
 - 調べたが使わなかったもの: Audibleのギフト(ヘルプが米国向けの内容で、日本の手順を確かめられない)。
 - 記事案の新しい案はなし(12/23 4回目の案は夜の追加作業で処理済み)。タイトル変更なし。
+
+## 12/24 1回目(13:17)
+- 点検文書(Duet)のギアクラブの分はまだ未記入。
+- /audible-plan/ の「最初の3か月99円」の節(12/23で終了)を、目次・出典とともに削除。更新日とsitemapを12-24に。
+- 公開2本: neck-speaker-an-ss3(テレビ用の選び方から「軽さ」でリンク)、library-taimen-roudoku(広告なし。audiobook-barrier-free からリンク)。
+- 新しい下書き2本(記事案 12/24 1回目): iphone-books-audiobook(Appleの英語版ガイド。公開前に日本語版でボタン名を直す)、neck-speaker-sanwa-3models(サンワダイレクトの比較表)。
+- 下書きの見直し: alexa-kindle-read-aloud に記事案の内容(対象の本、同期、ルビ、英国ヘルプの Kindle Assistive Reader・Alexa+ では不可)を PC Watch と英国ヘルプで確かめて追加。
+- 記事案の 400-BTSH017BK は、出典が2020年の報道だけで販売中か確かめられないため使わない。
