@@ -369,3 +369,10 @@
 - 新しい下書き3本(記事案 12/24 4回目): windows-narrator(マイクロソフト公式。付録Bは英語版で確認)、acrobat-read-aloud(アドビ英語ページ。日本語のメニュー名は公開前に確認)、neck-speaker-fire-tv-google-tv(Fire TV と Google TV は1本にまとめた。Amazon純正機器の日本語メニューは未確認)。
 - 記事案「ネックスピーカーの捨て方」は earphone-battery-safety の「捨てるときの注意」と重なるため使わない。
 - 下書きのテストビルドは src/pages/zt-*.astro に写して行う(__t_ は Astro が無視するのでビルドされない)。
+
+## 12/25 1回目(13:17)
+- 点検文書(Duet)を確認。新しく「5. ギアクラブの素材」(17機種・記事案10本)があった。OpenSwim と OpenSwim Pro は swim-earphone の下書き、骨伝導+空気伝導の型と OpenComm 2 UC は bone-conduction-headset の下書きと重なるので、新しくは作らない(下書きを公開するときに Duet の値で見直す)。
+- 公開2本: windows-narrator(smartphone-read-aloud からリンク)、neck-speaker-fire-tv-google-tv(neck-speaker-tv からリンク)。
+- 新しい下書き5本: radiru-kikinogashi(記事案。App Store の NHK の説明。アプリ名は今「NHK ONE らじるらじる」)、apple-watch-audiobook(記事案。Apple 英語ガイド、日本の App Store の Audible は Apple Watch 対応・watchOS 26.0 以降)、neck-speaker-pc-no-sound(記事案。マイクロソフトの日本語ページと Apple の英語ガイド。記事案の「会議アプリの設定」は推測のため削除)、wired-neck-speaker-headset(Duet。SC-GN01 と HS-BC05CBK、公式仕様)、sony-float-run(Duet。ソニー公式。IPX4は製品ページ、急速充電とマルチポイントは記載なし)。
+- 見直し: le-audio の下書きに「Windows 11 のパソコンで使うとき」の節を追加(記事案「会議で音が悪くなる」をこちらに統合。マイクロソフト公式2ページ)。下書き全部の eyebrow を英語の表記(AUDIOBOOK・NECK SPEAKER・OPEN-EAR)にそろえた。
+- 点検の残り: Nothing Ear (open)・EarFun Clip 2 の価格は公式の販売ページが見つからず、今の注記(報道と販売店)のまま。Anker 各機種の保証、Shokz 2機種の保証、AVIOT WB-P1 は次回。
