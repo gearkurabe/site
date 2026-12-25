@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー 軽量", "ネックスピーカー 軽量"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="iPadにネックスピーカーをつなぐ方法|ペアリング・切断・登録の解除" description="ネックスピーカーをiPadで使うときの、ペアリングの手順、いったん切る方法、登録の解除のしかたを、AppleのiPadユーザガイドからまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="iPadにつなぐ" lead="動画や電子書籍をiPadで楽しむときの準備です。" />
+
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
+  <p class="note">この記事の要点:iPadでは「設定」→「Bluetooth」をオンにし、一覧に出たネックスピーカーをタップします。ペアリングのときは、iPadと機器を約10m以内に置きます。登録を消すときは「このデバイスの登録を解除」を選びます。</p>
+
+  <h2 class="band" id="pair">ペアリングする</h2>
+  <ol>
+    <li>ネックスピーカーをペアリングの状態にします(方法は機種の説明書で確かめます)。</li>
+    <li>iPadで「設定」→「Bluetooth」を開き、Bluetoothをオンにします。</li>
+    <li>一覧に出たネックスピーカーの名前をタップします。PINやパスコードを求められたら、機器の説明書にあるものを入れます。</li>
+  </ol>
+  <p>AppleのiPadユーザガイド(英語版)では、iPadと機器を約10m(33フィート)以内に置くよう案内されています。</p>
+
+  <h2 class="band" id="off">いったん切る</h2>
+  <p>コントロールセンターのBluetoothのボタンを押すと、Bluetoothはオンのまま、すべての機器との接続が切れます。ユーザガイドでは、翌日まで切れたままになるとしています。</p>
+
+  <h2 class="band" id="forget">登録を解除する</h2>
+  <p>「設定」→「Bluetooth」で機器の横のボタンを押し、「このデバイスの登録を解除」を選んで、確かめの画面で解除します。</p>
+
+  <h2 class="band" id="tips">つながりにくいとき</h2>
+  <ul>
+    <li>iPadや機器の位置を変えると、無線の状態がよくなることがあります。</li>
+    <li>機内モードをオンにすると、音への干渉が減ることがあると書かれています(Bluetoothは別にオンにします)。</li>
+    <li>すべての機器がiPadと完全に互換性があるわけではない、とも書かれています。</li>
+  </ul>
+  <p>パソコンやスマホにも同時につなぎたいときは、<a href="/neck-speaker-multipoint/">マルチポイント</a>の記事を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本語版のユーザガイドでのボタンや項目の呼び名(英語版で確認しました)。</li>
+    <li>再生中に、音を出す先を選び直す操作の最新の手順。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
+  <ul class="sources">
+    <li><a href="https://support.apple.com/en-ke/guide/ipad/ipad997da4cf/ipados" target="_blank" rel="noopener nofollow">Apple:Connect iPad to Bluetooth accessories(英語)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

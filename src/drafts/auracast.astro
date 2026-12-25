@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="Auracast(オーラキャスト)とは|1つの音を何人でも聴けるBluetoothの仕組み" description="Auracastは、1つの送信機の音を、範囲内の何台でも受け取れるBluetoothの放送の仕組みです。LE Audioとの関係、Androidの音声共有、ネックスピーカーで使えるかを、Bluetooth SIGとGoogleの公式情報で確かめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="Auracastとは" lead="1つの音を、近くにいる何人でも聴ける仕組みです。" />
+
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Auracastは、LE Audioの仕様の一部で、Bluetoothで音を「放送」する仕組みです。範囲内の受信機は、台数の制限なく同じ音を聴けます。使うには、送る側と受ける側の両方が対応している必要があります。</p>
+
+  <h2 class="band" id="what">AuracastはBluetoothの「放送」</h2>
+  <p>Bluetoothの規格を管理するBluetooth SIGのよくある質問によると、Auracastは、LE Audioの仕様にある「Public Broadcast Profile(PBP)」で決められた放送の設定です。Bluetooth Core Specification 5.2で加わった機能が必要です。</p>
+
+  <h2 class="band" id="many">何台でも同じ音を聴ける</h2>
+  <p>送信機は1つの電波を出すだけで、範囲内の受信機は何台でも同じ放送に参加できます。送信機は聴いている人を数えていないため、人が増えても帯域や音質は下がらないと説明されています。</p>
+
+  <h2 class="band" id="join">参加のしかた</h2>
+  <p>スマホや腕時計、補聴器のリモコンなどが近くの放送を探して一覧に出し、そこから選んで参加します。Bluetooth SIGは、公共の場所でWi-Fiのネットワークを選ぶのに近い操作だと説明しています。</p>
+
+  <h2 class="band" id="where">どこで使う想定か</h2>
+  <p>送る側の例は、スマホ、ノートパソコン、テレビ、館内放送の設備です。受ける側の例は、スピーカー、イヤホン、補聴器です。Bluetooth SIGは、劇場、大学、教会、美術館、スタジアムで、すでに放送が使われているとしています(日本国内の例は確認できていません)。</p>
+
+  <h2 class="band" id="android">Androidの音声共有</h2>
+  <p>Googleは2025年9月3日のブログで、LE Audioに対応したBluetoothヘッドホン2台に、1台のスマホから同じ音を同時に送る機能や、QRコードを読み取って放送に参加する機能を紹介しました。対応するスマホの例として、Google Pixel 8シリーズ以降、Galaxy S23/S24/S25、Z Fold5/6/7などが挙げられています。スマホとヘッドホンの両方がLE Audioに対応している必要があり、対応は一部の機種に限られるとしています。</p>
+
+  <h2 class="band" id="neck">ネックスピーカーで使えるか</h2>
+  <p>Auracastを使うには、受ける側の機器が対応している必要があります。Bluetooth SIGは、今ある製品がアップデートで対応できるかは、その製品のBluetoothの性能とメーカーの方針によると説明しています。Auracastに対応したネックスピーカーがあるかは、今回確認できていません。買う前に、メーカーの仕様ページに「LE Audio」「Auracast」の記載があるかを確かめてください。テレビの音を聴く方法は、<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>にまとめています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Auracastに対応したネックスピーカーがあるか。</li>
+    <li>日本国内でAuracastを使える会場や施設。</li>
+    <li>Androidのどのバージョンから音声共有が使えるか(Googleのブログに記載がありません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
+  <ul class="sources">
+    <li><a href="https://www.bluetooth.com/auracast/faq/" target="_blank" rel="noopener nofollow">Bluetooth SIG:Auracast FAQ(英語)</a></li>
+    <li><a href="https://blog.google/products-and-platforms/platforms/android/le-audio-auracast-support/" target="_blank" rel="noopener nofollow">Google ブログ:Share your world of sound with LE Audio on Android(2025年9月3日、英語)</a></li>
+  </ul>
+</Base>
