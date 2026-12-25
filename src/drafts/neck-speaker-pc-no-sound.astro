@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー パソコン", "ネックスピーカー パソコン"], ["ネックスピーカー マイク付き", "ネックスピーカー マイク付き"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="パソコンでネックスピーカーから音が出ないとき|Windows 11とMacの確かめ方" description="ネックスピーカーがパソコンとBluetoothでつながっているのに音が出ないときに、確かめる設定を、マイクロソフトとAppleの公式の案内からまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="パソコンで音が出ないとき" lead="つながっているのに鳴らないときは、まず音の出力先を見ます。" />
+
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Bluetoothでつながっていても、パソコンの音の出力先が別の機器のままだと、ネックスピーカーからは音が出ません。Windows 11は「設定」→「システム」→「サウンド」、Macは「システム設定」→「サウンド」の「出力」で確かめます。</p>
+
+  <h2 class="band" id="output">まず出力先を確かめる</h2>
+  <p>パソコンは、つながっている機器の中から、音を出す先を1つ選んでいます。出力先がパソコンのスピーカーやモニターのままだと、ネックスピーカーがつながっていても音は出ません。</p>
+
+  <h2 class="band" id="win">Windows 11の場合</h2>
+  <p>マイクロソフトの「Windows で Bluetooth 接続時に音が出ない問題を修正する」では、タスクバーのサウンドのアイコンを選んで、正しいBluetoothの機器が選ばれているか確かめるよう案内されています。設定から行うときは、「スタート」→「設定」→「システム」→「サウンド」を開き、「出力」でBluetoothの機器が選ばれているかを見ます。</p>
+  <p>直らないときは、同じページで次の順に試すよう案内されています。</p>
+  <ol>
+    <li>Bluetoothのトラブルシューティングツールを実行する(Windows 11だけ。「問い合わせ」アプリを使います)。</li>
+    <li>音量と出力の設定を確かめる。</li>
+    <li>オーディオの形式を、最高音質(2チャンネル、16ビット、48000Hz)に変える。</li>
+    <li>機器のペアリングを解除して、もう一度ペアリングする。</li>
+    <li>Bluetoothをオフにしてから、オンにする。</li>
+    <li>最新のBluetoothドライバーを入れる。</li>
+    <li>機器が、音楽を送る方式のA2DPに対応しているかを、説明書やメーカーのサイトで確かめる。</li>
+    <li>Windows Updateを確かめる。</li>
+    <li>パソコンを再起動する。</li>
+  </ol>
+
+  <h2 class="band" id="mac">Macの場合</h2>
+  <p>AppleのmacOSユーザガイド(英語版、macOS Ventura)では、「システム設定」→「サウンド」を開き、ヘッドホンなど音を出す機器は「出力」を選んで、一覧から使う機器を選ぶよう案内されています。マイクも使うときは、「入力」でも選びます。メニューバーのBluetoothのアイコンからも、機器を選んでつなげます。</p>
+
+  <h2 class="band" id="more">あわせて読みたい</h2>
+  <p>ペアリングそのものができないときは<a href="/neck-speaker-pairing/">ネックスピーカーのペアリングと初期化の方法</a>、会議で使うときの選び方は<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>、パソコンとスマホの両方につなぐときは<a href="/neck-speaker-multipoint/">マルチポイント</a>の記事を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本語版のmacOSユーザガイドでの項目名と、最新のmacOSでの画面(英語版のVenturaで確認しました)。</li>
+    <li>会議アプリ(Zoom・Teamsなど)ごとの、スピーカーとマイクの設定の場所。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
+  <ul class="sources">
+    <li><a href="https://support.microsoft.com/ja-JP/Windows/Hardware/bluetooth/fix-bluetooth-connected-but-no-sound-issue-on-windows" target="_blank" rel="noopener nofollow">マイクロソフト:Windows で Bluetooth 接続時に音が出ない問題を修正する</a></li>
+    <li><a href="https://support.apple.com/en-gw/guide/mac-help/set-up-a-bluetooth-audio-device-mh26833/13.0/mac/13.0" target="_blank" rel="noopener nofollow">Apple:Set up a Bluetooth audio device to work with Mac(英語)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

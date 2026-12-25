@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ソニー Float Run", "ソニー Float Run"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ソニー Float Runはランニングに向く?|防滴・重さ・電池を公式で確認" description="ソニーのネックバンド型オープンイヤーイヤホン「Float Run」の、防滴・重さ・連続再生時間・コーデックを、ソニーの公式ページで確認した範囲でまとめます。">
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="ソニー Float Runの仕様" lead="耳の前にスピーカーが浮く、ランニング向けのモデルです。" />
+
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Float Runは、重さ33g、IPX4相当の防滴で、連続再生は最大10時間です。BluetoothはVersion5.0、コーデックはSBCとAACです。ソニーストアの価格は18,700円(税込)です。</p>
+
+  <h2 class="band" id="what">どんなイヤホンか</h2>
+  <p>ソニーの製品ページでは、Float Runは耳の前にスピーカーが浮く形で、耳をふさがないため圧迫感がなく、イヤホンをしていても周囲の音を自然に聞けると案内されています。左右がつながったネックバンドの形です。</p>
+
+  <h2 class="band" id="spec">主な仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">型式</th><td>オープンエアダイナミック</td></tr>
+        <tr><th scope="row">ドライバー</th><td>16mm</td></tr>
+        <tr><th scope="row">重さ</th><td>33g(コードを含まない)</td></tr>
+        <tr><th scope="row">防滴</th><td>IPX4相当(USB Type-C端子のフタが完全に閉まっている状態)</td></tr>
+        <tr><th scope="row">連続音声再生</th><td>最大10時間</td></tr>
+        <tr><th scope="row">連続通話</th><td>最大10時間</td></tr>
+        <tr><th scope="row">充電</th><td>約3時間(フル充電)、USB Type-C</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>Version5.0、SBC・AAC</td></tr>
+        <tr><th scope="row">マイク</th><td>搭載(「テレワークにも使えるマイク搭載」)</td></tr>
+        <tr><th scope="row">価格</th><td>ソニーストア 18,700円(税込)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="run">ランニングで気をつけたいこと</h2>
+  <ul>
+    <li>IPX4は、あらゆる方向からの飛沫に対して本体を守る等級です。ソニーは、汗や突然の雨でも安心して楽しめると案内していますが、水に浸けたり、水で洗ったりできる等級ではありません。</li>
+    <li>防滴の条件は、USB Type-C端子のフタが完全に閉まっていることです。</li>
+    <li>仕様ページには、急速充電とマルチポイントの記載がありませんでした。</li>
+  </ul>
+  <p>耳をふさがない形のほかの選び方は、<a href="/open-ear-how-to-choose/">オープンイヤーイヤホンの選び方</a>と<a href="/open-ear-vs-bone-conduction/">骨伝導・空気伝導・軟骨伝導の違い</a>にまとめています。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>発売日(製品ページに記載がありません)。</li>
+    <li>急速充電とマルチポイントに対応するか(仕様ページに記載がありません)。</li>
+    <li>ほかの販売店での価格(オープン価格です)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/headphone/products/FloatRun/" target="_blank" rel="noopener nofollow">ソニー:Float Run 製品ページ</a></li>
+    <li><a href="https://www.sony.jp/headphone/products/FloatRun/spec.html" target="_blank" rel="noopener nofollow">ソニー:Float Run 主な仕様</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

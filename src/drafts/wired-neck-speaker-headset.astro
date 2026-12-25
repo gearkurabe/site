@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["パナソニック SC-GN01", "パナソニック SC-GN01"], ["エレコム HS-BC05CBK", "エレコム HS-BC05CBK"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="充電いらずの有線ネックスピーカーと有線骨伝導ヘッドセット|2機種の仕様" description="電池切れを気にせず使える、有線でつなぐネックスピーカー(パナソニック SC-GN01)と骨伝導ヘッドセット(エレコム HS-BC05CBK)の仕様を、メーカー公式のページで確認した範囲で並べます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="充電いらずの有線タイプ" lead="会議やゲームの途中で電池が切れるのが心配な人向けです。" />
+
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
+  <p class="note">この記事の要点:パナソニック SC-GN01は、パソコンやゲーム機のUSBから電気をもらうネックスピーカーです。エレコム HS-BC05CBKは、USB Type-Cでパソコンにつなぐ骨伝導ヘッドセットです。どちらも本体の充電はいりません。</p>
+
+  <h2 class="band" id="why">有線タイプの特徴</h2>
+  <p>Bluetoothの機器は、本体の電池で動くため、長い会議やゲームの途中で電池が切れることがあります。有線でつなぐ機器は、つないだ機器から電気をもらうため、本体の充電がいりません。そのかわり、ケーブルの長さの範囲でしか動けません。</p>
+
+  <h2 class="band" id="table">2機種の仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">パナソニック SC-GN01</th><th scope="col">エレコム HS-BC05CBK</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">種類</th><td>ネックスピーカー</td><td>骨伝導ヘッドセット</td></tr>
+        <tr><th scope="row">重さ</th><td>約244g(ケーブル・USB端子を含まない)</td><td>約31g(ケーブルを含まない)</td></tr>
+        <tr><th scope="row">つなぎ方</th><td>USB(Type-A、ケーブル約3m)、または3.5mmの音声接続コード</td><td>USB Type-C(ケーブル約1.9m)</td></tr>
+        <tr><th scope="row">電源</th><td>つないだ機器のUSBから給電(DC 5V、900mA)</td><td>つないだ機器から(充電なし)</td></tr>
+        <tr><th scope="row">マイク</th><td>MEMS型 2個</td><td>単一指向性、マイクアーム約100mm</td></tr>
+        <tr><th scope="row">手元の操作</th><td>確認できていません</td><td>マイクのミュートと音量(インラインコントローラー)</td></tr>
+        <tr><th scope="row">価格</th><td>公式ページに記載なし</td><td>10,648円(税込)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="gn01">SC-GN01の対応機器</h2>
+  <p>パナソニックの仕様ページでは、USBケーブルでつなぐ場合はパソコン、PS4・PS5、Nintendo Switch(テレビモード時)、音声接続コードでつなぐ場合はパソコン、PS4・PS5、Xbox One・Xbox Series S/X、Nintendo Switch(テーブル/携帯モード時)が挙げられています。ゲーム用の無線モデルとの違いは、<a href="/neck-speaker-game/">ゲーム用ネックスピーカーの選び方</a>で比べています。</p>
+
+  <h2 class="band" id="bc05">HS-BC05CBKの対応機器</h2>
+  <p>エレコムの商品ページでは、USB Type-C端子のあるパソコン(Windows、Chromebook、MacBookなど)が対象とされ、すべての機器での動作を保証するものではないと書かれています。スマートフォンでの対応は書かれていません。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>SC-GN01の発売日と、今の販売価格。</li>
+    <li>SC-GN01に音量などの手元の操作があるか。</li>
+    <li>HS-BC05CBKをスマートフォンで使えるか。</li>
+    <li>どちらも、防水の記載はありません。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
+  <ul class="sources">
+    <li><a href="https://panasonic.jp/compo/p-db/SC-GN01_spec.html" target="_blank" rel="noopener nofollow">パナソニック:SC-GN01 仕様</a></li>
+    <li><a href="https://www.elecom.co.jp/products/HS-BC05CBK.html" target="_blank" rel="noopener nofollow">エレコム:HS-BC05CBK 商品ページ</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
