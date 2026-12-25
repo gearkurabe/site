@@ -376,3 +376,9 @@
 - 新しい下書き5本: radiru-kikinogashi(記事案。App Store の NHK の説明。アプリ名は今「NHK ONE らじるらじる」)、apple-watch-audiobook(記事案。Apple 英語ガイド、日本の App Store の Audible は Apple Watch 対応・watchOS 26.0 以降)、neck-speaker-pc-no-sound(記事案。マイクロソフトの日本語ページと Apple の英語ガイド。記事案の「会議アプリの設定」は推測のため削除)、wired-neck-speaker-headset(Duet。SC-GN01 と HS-BC05CBK、公式仕様)、sony-float-run(Duet。ソニー公式。IPX4は製品ページ、急速充電とマルチポイントは記載なし)。
 - 見直し: le-audio の下書きに「Windows 11 のパソコンで使うとき」の節を追加(記事案「会議で音が悪くなる」をこちらに統合。マイクロソフト公式2ページ)。下書き全部の eyebrow を英語の表記(AUDIOBOOK・NECK SPEAKER・OPEN-EAR)にそろえた。
 - 点検の残り: Nothing Ear (open)・EarFun Clip 2 の価格は公式の販売ページが見つからず、今の注記(報道と販売店)のまま。Anker 各機種の保証、Shokz 2機種の保証、AVIOT WB-P1 は次回。
+
+## 12/25 2回目(19:17)
+- 公開2本: radiru-kikinogashi(nagara-listening からリンク)、neck-speaker-pc-no-sound(neck-speaker-meeting からリンク)。12/25の公開は4本。
+- 新しい下書き6本(記事案 12/25 2回目・3回目): nhk-gogaku(App Store の NHK の説明。週刊アスキー2020の機能紹介は古いので使わない)、apple-podcasts-listen(Apple 日本語サポートと iOS 26 英語ガイド)、neck-speaker-ipad(Apple 英語ガイド)、neck-speaker-chromebook(Google 英語ヘルプ。記事案の「音の機器は選んでつなぐ前提(推測)」は削除)、neck-speaker-android(Android 英語ヘルプ。出力の切り替えは、ヘルプの説明が Wi-Fi のキャスト機器向けだったため本文に入れず未確認に)、auracast(Bluetooth SIG FAQ と Google ブログ)。
+- 使わなかった記事案: 読書バリアフリー法(下書き reading-barrier-free-law と重なる)、KinoDen(公開中の audiobook-library が岐阜県図書館の案内で KinoDen を説明済み)。
+- 下書きの公開順の案: auracast は le-audio と同時か後(le-audio → broadcast の順と合わせる)。
