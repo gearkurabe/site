@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー テレビ", "ネックスピーカー テレビ"], ["ネックスピーカー 低遅延", "ネックスピーカー 低遅延"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Apple TV 4Kにネックスピーカーをつなぐ方法|ペアリングとつながらないとき" description="Apple TV 4KにBluetoothのネックスピーカーをつなぐ手順と、つながらないときに確かめることを、Appleの公式の案内でまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="Apple TV 4Kにつなぐ" lead="テレビに直接つながらないときの、もう一つの方法です。" />
+
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Apple TV 4Kでは「設定」→「リモコンとデバイス」→「Bluetooth」を開き、「その他のデバイス」の一覧からネックスピーカーを選びます。4桁のコードやPINを求められたら入力します。</p>
+
+  <h2 class="band" id="before">つなぐ前に</h2>
+  <p>ネックスピーカーを、ほかの機器から見つけられる状態(ペアリングモード)にします。やり方は機種の説明書で確かめます。ネックスピーカー側の操作は、<a href="/neck-speaker-pairing/">ネックスピーカーのペアリングと初期化の方法</a>にまとめています。</p>
+
+  <h2 class="band" id="steps">Apple TV 4Kの操作</h2>
+  <ol>
+    <li>「設定」を開きます。</li>
+    <li>「リモコンとデバイス」→「Bluetooth」を選びます。</li>
+    <li>「その他のデバイス」の一覧から、ネックスピーカーを選びます。</li>
+    <li>4桁のコードやPINを求められたら入力します。</li>
+  </ol>
+  <p>Appleのサポート(英語版)では、つながると「マイデバイス」(My Devices)に表示されると案内されています。</p>
+
+  <h2 class="band" id="trouble">つながらないとき</h2>
+  <p>Appleのサポートでは、次の順に確かめるよう案内されています。</p>
+  <ol>
+    <li>ネックスピーカーが近くにあり、電波のじゃまになるものがないか。</li>
+    <li>ネックスピーカーが充電され、電源が入っているか。</li>
+    <li>ネックスピーカーとApple TVのソフトウェアが新しいか。</li>
+    <li>Apple TVをテレビに近づける。</li>
+    <li>一覧に出るのにつながらないときは、登録を解除してペアリングし直す。</li>
+    <li>それでも直らないときは、ネックスピーカーのメーカーに問い合わせる。</li>
+  </ol>
+  <p>登録を解除するときは、一覧で機器を選び、解除の項目(英語版では Forget this Device)を選びます。</p>
+
+  <h2 class="band" id="more">ほかの機器や音のずれ</h2>
+  <p>Fire TVやGoogle TVの機器につなぐ場合は<a href="/neck-speaker-fire-tv-google-tv/">Fire TV・Google TVにネックスピーカーをつなぐ方法</a>、音が映像とずれるときは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>登録を解除する項目の日本語の表記(英語版で確認しました)。</li>
+    <li>Bluetoothの音声機器を同時に何台つなげるか。</li>
+    <li>音のずれを調整する設定があるか(今回のページには書かれていません)。</li>
+    <li>Apple TV HDでも同じ手順か。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
+  <ul class="sources">
+    <li><a href="https://support.apple.com/ja-jp/guide/tv/atvbbf148994/tvos" target="_blank" rel="noopener nofollow">Apple:BluetoothデバイスをApple TV 4Kに接続する</a></li>
+    <li><a href="https://support.apple.com/102227" target="_blank" rel="noopener nofollow">Apple サポート:Use Bluetooth accessories with your Apple TV(英語)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["nwm DOTS", "nwm DOTS"], ["nwm GO", "nwm GO"], ["nwm ONE", "nwm ONE"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="nwm DOTS・GO・ONEの違い|イヤホン型・ネックバンド型・頭にかける型を比べる" description="NTTソノリティのnwm(ヌーム)の、DOTS(完全ワイヤレス)、GO(ネックバンド型)、ONE(頭にかける型)の3機種を、公式ページの仕様で比べます。">
+  <Hero slot="hero" compact eyebrow="OPEN-EAR" title="nwm DOTS・GO・ONEの違い" lead="同じブランドの、形の違う3機種です。" />
+
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
+  <p class="note">この記事の要点:軽さならDOTS(片耳約8.0g)、首にかけて落としにくいのはGO(約20g)、電池の長さならONE(最大20時間)です。3機種とも、2台までの同時接続(マルチポイント)に対応しています。</p>
+
+  <h2 class="band" id="table">3機種の仕様</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">nwm DOTS</th><th scope="col">nwm GO</th><th scope="col">nwm ONE</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">形</th><td>完全ワイヤレス</td><td>ネックバンド型</td><td>頭にかける型(オーバーヘッド)</td></tr>
+        <tr><th scope="row">重さ</th><td>約8.0g(片耳、テールチップを除く)</td><td>約20g</td><td>約185g</td></tr>
+        <tr><th scope="row">防塵・防水</th><td>IP54相当</td><td>IP55相当</td><td>記載なし</td></tr>
+        <tr><th scope="row">連続再生</th><td>本体約8時間、ケース込み最大32時間</td><td>最大10時間</td><td>最大20時間</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>Ver.5.3</td><td>Ver.5.3</td><td>Ver.5.3</td></tr>
+        <tr><th scope="row">コーデック</th><td>SBC/AAC/LC3/CVSD/mSBC</td><td>SBC/AAC/LC3(Auracastの配信のみ)/CVSD/mSBC</td><td>SBC/AAC/LC3/CVSD/mSBC</td></tr>
+        <tr><th scope="row">マルチポイント</th><td>最大2台</td><td>最大2台</td><td>最大2台</td></tr>
+        <tr><th scope="row">公式の表示価格</th><td>24,200円(セール価格)</td><td>16,500円(セール価格)</td><td>39,600円(セール価格)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>価格は、公式ストアで「セール価格」と表示されていた値です(確認日 2026-12-25)。通常価格は、公式ページに書かれていませんでした。</p>
+
+  <h2 class="band" id="choose">形で選ぶ</h2>
+  <ul>
+    <li><strong>DOTS:</strong>3機種でいちばん軽く、充電ケースを使えば長く聴けます。ケースを持ち歩く形です。</li>
+    <li><strong>GO:</strong>左右がつながったネックバンド型で、防塵・防水は3機種でいちばん高いIP55相当です。</li>
+    <li><strong>ONE:</strong>頭にかける型で、重さは約185gあります。電池は最大20時間で、3機種でいちばん長く、防水の記載はありません。</li>
+  </ul>
+  <p>形ごとの違いは<a href="/open-ear-shapes/">オープンイヤーイヤホンの形の違い</a>、選び方全体は<a href="/open-ear-how-to-choose/">オープンイヤーイヤホンの選び方5つ</a>にまとめています。</p>
+
+  <h2 class="band" id="lc3">LC3とAuracast</h2>
+  <p>3機種とも、新しいコーデックのLC3が書かれています。GOは、LC3が「BISのみ」(Auracastの配信を受けるときだけ)と書かれています。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>3機種の通常価格と発売日。</li>
+    <li>ONEの防水性能(仕様に記載がありません)。</li>
+    <li>DOTSとONEのLC3が、Auracastの受信に使えるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
+  <ul class="sources">
+    <li><a href="https://nwm.global/products/dots" target="_blank" rel="noopener nofollow">nwm 公式:nwm DOTS</a></li>
+    <li><a href="https://nwm.global/products/go" target="_blank" rel="noopener nofollow">nwm 公式:nwm GO</a></li>
+    <li><a href="https://nwm.global/products/one" target="_blank" rel="noopener nofollow">nwm 公式:nwm ONE</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

@@ -382,3 +382,10 @@
 - 新しい下書き6本(記事案 12/25 2回目・3回目): nhk-gogaku(App Store の NHK の説明。週刊アスキー2020の機能紹介は古いので使わない)、apple-podcasts-listen(Apple 日本語サポートと iOS 26 英語ガイド)、neck-speaker-ipad(Apple 英語ガイド)、neck-speaker-chromebook(Google 英語ヘルプ。記事案の「音の機器は選んでつなぐ前提(推測)」は削除)、neck-speaker-android(Android 英語ヘルプ。出力の切り替えは、ヘルプの説明が Wi-Fi のキャスト機器向けだったため本文に入れず未確認に)、auracast(Bluetooth SIG FAQ と Google ブログ)。
 - 使わなかった記事案: 読書バリアフリー法(下書き reading-barrier-free-law と重なる)、KinoDen(公開中の audiobook-library が岐阜県図書館の案内で KinoDen を説明済み)。
 - 下書きの公開順の案: auracast は le-audio と同時か後(le-audio → broadcast の順と合わせる)。
+
+## 12/25 3回目(23:17)
+- 公開2本: neck-speaker-guide(ネックスピーカーの記事まとめ。点検文書3章「ネックスピーカーの入り口ページがない」から。公開中の20本を4つに分けて並べた。neck-speaker-tv・neck-speaker-vs-open-ear からリンク。**ネックスピーカーの記事を公開したら、このページの一覧にも足す**)、apple-watch-audiobook(audible-plan からリンク)。12/25の公開は6本で上限。
+- 見直し: neck-speaker-fire-tv-google-tv に Fire TV の AV同期の調整(Amazon 英語ヘルプ)を追記し、記事案「Fire TV の音ズレ」をここに統合。genres.json の SUUNTO SONIC の参考価格を公式の通常価格22,880円に直した(12/24に details.json だけ直していた)。
+- 新しい下書き3本: browser-read-aloud-smartphone(記事案の Android Chrome と iPhone Safari の2本を1本に。Google・Apple の日本語ヘルプ)、neck-speaker-apple-tv(記事案。Apple 日本語ガイドと英語サポート)、compare-nwm(Duet 5章。nwm 公式3ページ。価格はセール価格の表示のみ)。
+- 点検文書3章のうち使わなかったもの: メガネとの併用(how-to-choose・open-ear-shapes に記述があり、公式の情報は Shokz の英語ブログ1本だけで薄い)、音漏れの専用ページ(公式の数値がなく demerits と重なる)、聴く読書の全サービス比較(各社の料金を公式で確かめ直す必要があり、次回以降)。
+- 下書きは12/28夜の回までの公開に足りる(残り50本以上)。

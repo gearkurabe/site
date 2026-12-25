@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="スマホのブラウザでWeb記事を読み上げる方法|AndroidのChromeとiPhoneのSafari" description="AndroidのChromeの「このページを読み上げ」と、iPhoneのSafariの「ページの読み上げを聞く」で、Webの記事を耳で聴く方法を、GoogleとAppleの公式ヘルプでまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="スマホのブラウザで記事を聴く" lead="アプリを足さずに、Webの記事を声で聴く方法です。" />
+
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
+  <p class="note">この記事の要点:AndroidのChromeは、右上のその他アイコンから「このページを読み上げ」を選びます。iPhoneのSafariは、ページメニューから「ページの読み上げを聞く」を選びます。どちらも、対応していないページでは使えません。</p>
+
+  <h2 class="band" id="chrome">AndroidのChrome「このページを読み上げ」</h2>
+  <p>Google の Chrome ヘルプ「Chrome で「このページを読み上げ」モードを使用する」では、Android版のChromeで開いたWebページを読み上げる方法が案内されています。標準の再生は25の言語に対応しています。</p>
+  <ol>
+    <li>Chromeで読みたいページを開きます。</li>
+    <li>右上のその他アイコン(縦の3つの点)をタップします。</li>
+    <li>「このページを読み上げ」をタップします。</li>
+  </ol>
+  <ul>
+    <li>速さは、プレーヤーをタップして「1.0x」から変えます。</li>
+    <li>声は、標準の再生のオプションから選べ、選ぶ前に試聴もできます。</li>
+    <li>読み上げ中も、ほかのタブに切り替えたり、サイトを見続けたりできます。画面をロックしても、読み上げは続きます。</li>
+    <li>使うには、Chromeの設定で「検索とブラウジングを改善する」をオンにする必要があります。</li>
+    <li>一部のWebサイトでは使えず、メニューに項目が出ないページでは読み上げられません。</li>
+  </ul>
+
+  <h2 class="band" id="safari">iPhoneのSafari「ページの読み上げを聞く」</h2>
+  <p>Appleの「iPhoneのSafariでウェブページの読み上げを聞く」では、Safariが対応しているWebページを読み上げられると案内されています。</p>
+  <ol>
+    <li>Safariで、聴きたいページを開きます。</li>
+    <li>ページメニューボタンをタップし、「ページの読み上げを聞く」をタップします。</li>
+  </ol>
+  <p>一時停止は、読み上げ中にページメニューボタンをタップして一時停止ボタンを、再開は、ページメニューボタンから再生ボタンをタップします。</p>
+
+  <h2 class="band" id="other">ほかの読み上げの方法</h2>
+  <p>iPhoneの「画面の読み上げ」や、Androidの「選択して読み上げ」は、<a href="/smartphone-read-aloud/">スマホで本や記事を読み上げて耳で聴く方法</a>にまとめています。パソコンのChromeなら<a href="/chrome-reading-mode/">Chromeのリーディングモード</a>も使えます。家事や通勤のあいだに聴くコツは、<a href="/nagara-listening/">ながら聴きで本を楽しむコツ</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Chromeで選べる速さの範囲。</li>
+    <li>Chromeの「AI 再生」が日本語で使えるか(ヘルプでは、Chromeの言語を英語にする必要があるとしています)。</li>
+    <li>Safariで、読み上げの速さを変えられるか。</li>
+    <li>Safariの読み上げが使えるiOSのバージョン。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
+  <ul class="sources">
+    <li><a href="https://support.google.com/chrome/answer/14768725?hl=ja-AR" target="_blank" rel="noopener nofollow">Google Chrome ヘルプ:Chrome で「このページを読み上げ」モードを使用する</a></li>
+    <li><a href="https://support.apple.com/ja-jp/guide/iphone/iph449fc616c/ios" target="_blank" rel="noopener nofollow">Apple:iPhoneのSafariでウェブページの読み上げを聞く</a></li>
+  </ul>
+</Base>

@@ -8,7 +8,7 @@ const shops = [["ネックスピーカー テレビ", "ネックスピーカー 
 <Base title="Fire TV・Google TVにネックスピーカーをつなぐ方法|設定の場所と注意点" description="Fire TV(Fire TV搭載テレビを含む)とGoogle TVの機器に、Bluetoothのネックスピーカーをつなぐ設定の場所を、公式のヘルプとメーカーのサポートで確認した範囲でまとめます。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="Fire TV・Google TVにつなぐ" lead="テレビに直接つながらないときの、もう一つの方法です。" />
 
-  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
+  <p class="meta">更新日 2026-12-25 / 約3分で読めます</p>
   <p class="note">この記事の要点:Fire TVは「コントローラーとBluetoothデバイス」→「その他のBluetoothデバイス」、Google TVは「リモコンとアクセサリ」(英語版では Remote & Accessories)からつなぎます。Google TVでは、音声の機器に同時につなげるのは1台だけです。</p>
 
   <h2 class="band" id="why">ストリーミング機器につなぐ理由</h2>
@@ -34,7 +34,13 @@ const shops = [["ネックスピーカー テレビ", "ネックスピーカー 
   <p>ヘルプによると、機器は複数登録できますが、音声の機器に同時につなげるのは1台だけです。つながらないときは、ネックスピーカーの電源を入れ直す、使っていない機器の接続を切る、本体のコンセントを10秒ほど抜いて挿し直す、といった方法が案内されています。</p>
 
   <h2 class="band" id="delay">音のずれについて</h2>
-  <p>Fire TVとGoogle TVのどちらのページにも、Bluetoothでつないだときの音の遅れの記載はありませんでした。遅れの理由と対策は、<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>を見てください。</p>
+  <p>Fire TVには、音と映像のずれを直す「AV Sync Tuning」(AV同期の調整)があります。Amazonのヘルプ(英語)では、次の手順が案内されています。</p>
+  <ol>
+    <li>設定から「Display &amp; Audio」→「Audio」→「AV Sync Tuning」を選びます。</li>
+    <li>リモコンの左右で調整します。音が光より先に鳴るなら右へ、後に鳴るなら左へ動かします。</li>
+    <li>「選択」(OK)を押して反映し、画面のボール・光・音がそろっているかを確かめます。</li>
+  </ol>
+  <p>ヘルプには、この調整はすべてのFire TV搭載テレビにあるわけではないと書かれています。また、Bluetoothでつないだときに効くかどうかは書かれていません。Google TVのヘルプには、音の遅れの記載はありませんでした。遅れの理由と対策は、<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>を見てください。</p>
 
   <h2 class="band" id="shop">機種を探す</h2>
   <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
@@ -51,13 +57,15 @@ const shops = [["ネックスピーカー テレビ", "ネックスピーカー 
     <li>Google TVの日本語のメニュー名。</li>
     <li>テレビのスピーカーとネックスピーカーから、同時に音を出せるかどうか。</li>
     <li>音の遅れの大きさ。</li>
+    <li>AV同期の調整の日本語の項目名(英語版のヘルプで確認しました)。</li>
   </ul>
 
-  <h2 class="band" id="sources">出典(確認日 2026-12-24)</h2>
+  <h2 class="band" id="sources">出典(確認日 2026-12-25)</h2>
   <ul class="sources">
     <li><a href="https://av.jpn.support.panasonic.com/support/tv/firetv/mv_bt_audio-r30.html" target="_blank" rel="noopener nofollow">パナソニック:Fire TV搭載ビエラ Bluetoothオーディオ機器の接続</a></li>
     <li><a href="https://internet.watch.impress.co.jp/docs/column/homewifi/1488606.html" target="_blank" rel="noopener nofollow">INTERNET Watch:Fire TV CubeにBluetoothイヤホンを接続しよう(2023年3月30日)</a></li>
     <li><a href="https://support.google.com/chromecast/answer/14632555" target="_blank" rel="noopener nofollow">Google ヘルプ:Connect Bluetooth devices to Google streaming devices(英語)</a></li>
+    <li><a href="https://digprjsurvey.amazon.co.uk/csad/help/node/GRZKUFGWX49Z6SWC" target="_blank" rel="noopener nofollow">Amazon ヘルプ:Audio Is Out of Sync on Your Fire TV Device(英語)</a></li>
   </ul>
 </Base>
 
