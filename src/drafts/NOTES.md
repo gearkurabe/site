@@ -403,3 +403,11 @@
 - 新しい下書き5本(記事案 12/26): onsei-code(兵庫県・App Store。広告なし)、neck-speaker-volume(AOSP・ソニー・シャープ。開発者向けオプションの出し方は書かない)、neck-speaker-battery-check(ソニー・シャープの説明書・Apple。記事案の「AN-SS3も声で残量を知らせる」は説明書で確かめられず削除)、audible-clip(Audible カナダ版ヘルプ。日本語のメニュー名は未確認)、bluetooth-range(サンワサプライ・NTT東日本・ソニー)。
 - 記事案の「NotebookLM の音声解説」は 12/26 1回目の gemini-notebook-audio と同じなので新しく作らない。「Bluetooth のコーデック」は今回公開した neck-speaker-codec と重なるので見送り。
 - 記事案の残り(次回): 日常生活用具の給付、Audible のダウンロード削除、車で Audible(audiobook-car と重なるか確認)、Spotify のポッドキャスト、Echo で Audible(alexa-kindle-read-aloud と重なるか確認)、Bluetooth 5.x、プロファイル。
+
+## 12/26 3回目(23:17)
+- 点検文書は変更なし(rev 28)。記事案の文書に「12/26 4回目」(3案)が増えていた。
+- 公開2本: le-audio(neck-speaker-guide・neck-speaker-codec からリンク)、browser-read-aloud-smartphone(smartphone-read-aloud からリンク)。12/26の公開は6本で上限。次は auracast(le-audio の後)を公開できる。
+- 見直し: audiobook-car に「Audibleを車で聴くつなぎ方とカーモード」を追記(記事案「車で Audible」を、新しいページにせずここへ統合。Audible カナダ版ヘルプ)。
+- 新しい下書き4本: podcast-spotify-youtube-music(記事案の Spotify と YouTube Music の2案を1本に)、neck-speaker-share-two(記事案の iPhone「オーディオを共有」と Windows「Shared audio」の2案を1本に。記事案の「他社製は使えないと考えられる(推測)」は書かない)、bluetooth-profile(記事案のプロファイルと Bluetooth 5.x を1本に。5.x の Core 6.0 の機能などは薄いので入れない)、nichijo-seikatsu-yougu(江戸川区・兵庫県。広告なし)。
+- 下書きどうしのリンク: bluetooth-profile → bluetooth-range、nichijo-seikatsu-yougu → onsei-code・audiobook-daisy。リンク先を先か同時に公開する。
+- 見送り: Echo で Audible(2018年の報道だけで、公式ヘルプを開けない)、Audible のダウンロード削除(米国版ヘルプの本文が読めない)。下書きが4本なのは、残りの記事案を2本ずつ1本にまとめたため(重なる薄いページを避けた)。

@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー テレビ 2台", "ネックスピーカー テレビ 2台"], ["ネックスピーカー", "ネックスピーカー"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="1台の音を2台のネックスピーカーで聴ける?|iPhoneの「オーディオを共有」とWindows 11の「Shared audio」" description="スマホやパソコンの音を、2台のBluetooth機器で同時に聴く方法を、Appleのサポート、マイクロソフトの公式ブログで確かめます。ネックスピーカーで使えるかの条件もまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="2台で同時に聴く" lead="iPhoneとWindows 11には、2台に同時に音を送る機能があります。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:iPhoneの「オーディオを共有」で対象として挙げられているのは、AirPodsとBeatsのヘッドフォンです。Windows 11の「Shared audio」は、LE Audioのブロードキャストに対応した機器2台が必要です。どちらも、ふつうのネックスピーカーでそのまま使えるとは書かれていません。</p>
+
+  <h2 class="band" id="iphone">iPhoneの「オーディオを共有」</h2>
+  <p>Appleのサポート「iPhoneまたはiPadからAirPodsおよびBeatsヘッドフォンを使用してオーディオを共有する」では、再生中の音を2組目のAirPodsやBeatsのヘッドフォンにも流す方法が案内されています。</p>
+  <ol>
+    <li>自分のAirPodsを着けて、iPhoneにつながっていることを確かめます。</li>
+    <li>「再生中」の画面、ロック画面、コントロールセンターのどれかで、AirPodsのアイコンをタップします。</li>
+    <li>「オーディオを共有」をタップし、友達のヘッドフォンをiPhoneに近づけます(ペアリングモードにする必要がある場合もあります)。</li>
+    <li>画面の指示に従って、2組目をつなぎます。</li>
+  </ol>
+  <p>コントロールセンターで音量のつまみを長押しすると、2組の音量を別々に変えられます。やめるときは、「オーディオを共有」のボタンをタップし、友達のヘッドフォンの名前をタップします。対象として書かれているのは、AirPodsと互換性のあるBeatsのヘッドフォンだけです。</p>
+
+  <h2 class="band" id="windows">Windows 11の「Shared audio」</h2>
+  <p>マイクロソフトの公式ブログ(2026年5月26日)では、1台のWindows 11パソコンの音を、2台のBluetooth LE Audio対応の機器で同時に聴ける「Shared audio」が紹介されています。LE Audioのブロードキャスト(同じ音を複数の機器に送るしくみ)を使います。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">条件</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Windows</th><td>24H2はビルド26100.8522以降、25H2は26200.8522以降、26H1は28000.2179以降</td></tr>
+        <tr><th scope="row">パソコン</th><td>ハードウェアとドライバーがLE Audioのブロードキャストに対応していること(パソコンのメーカーに確かめる)</td></tr>
+        <tr><th scope="row">聴く機器</th><td>ブロードキャストに対応したLE Audioの機器を2台(ヘッドホン、イヤホン、スピーカー、補聴器など)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ol>
+    <li>対応する機器を2台、パソコンにペアリングしてつなぎます。</li>
+    <li>タスクバーのスピーカーのアイコンからクイック設定を開き、「Shared audio」を選びます。</li>
+    <li>2台を選んで「Share」を選びます。</li>
+  </ol>
+  <ul>
+    <li>共有している間は、ほかのBluetoothの音声の出力と入力は使えません。通話には、内蔵のマイクや有線のマイクを使います。</li>
+    <li>PC Watchの報道(2025年11月4日)では、プレビューの開始時に使えたのは一部のCopilot+ PCでした。日本語の画面での機能の名前は、確認できていません。</li>
+  </ul>
+
+  <h2 class="band" id="neck">ネックスピーカーで2台にしたいとき</h2>
+  <p>Windowsの「Shared audio」を使うには、ネックスピーカーがLE Audioのブロードキャストに対応している必要があります。2026年12月26日の時点で、対応するネックスピーカーは確認できていません。LE Audioのしくみは<a href="/le-audio/">LE Audioとは</a>にまとめています。</p>
+  <p>テレビで2人が使いたいときは、送信機が2台に対応した機種を選ぶ方法があります。例として、<a href="/neck-speaker-400-sp096/">サンワサプライ 400-SP096</a>は2セットを同時に使えます(公式の直販は廃止完売)。1台を2台の機器につなぐ<a href="/neck-speaker-multipoint/">マルチポイント</a>とは、向きが逆の機能です。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>iPhoneの「オーディオを共有」に対応するAirPods・Beatsと、iPhoneの機種の一覧(Appleの別のページ)。</li>
+    <li>Appleのガイドは iOS 27 以降を対象にしていて、それより前のiOSで同じ手順か。</li>
+    <li>Windowsの「Shared audio」が使えるパソコンの今の範囲。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://support.apple.com/ja-jp/guide/airpods/dev3786f35c8/" target="_blank" rel="noopener nofollow">Apple サポート:iPhoneまたはiPadからAirPodsおよびBeatsヘッドフォンを使用してオーディオを共有する</a></li>
+    <li><a href="https://techcommunity.microsoft.com/blog/WindowsOSPlatform/share-the-moment-listen-together-with-shared-audio/4522401" target="_blank" rel="noopener nofollow">Microsoft Windows OS Platform Blog:Share the Moment: Listen Together with Shared Audio(2026-05-26、英語)</a></li>
+    <li><a href="https://pc.watch.impress.co.jp/docs/news/2060261.html" target="_blank" rel="noopener nofollow">PC Watch:Windows 11、Bluetooth音声の2台同時出力に対応(2025-11-04)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

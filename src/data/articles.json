@@ -892,5 +892,19 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/le-audio/",
+  "title": "LE Audio・Auracastとは",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/browser-read-aloud-smartphone/",
+  "title": "スマホのブラウザでWeb記事を読み上げる方法",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]
