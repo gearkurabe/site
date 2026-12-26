@@ -864,5 +864,19 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/nhk-gogaku/",
+  "title": "NHKゴガクのアプリで語学講座を聴く",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/wired-neck-speaker-headset/",
+  "title": "充電いらずの有線ネックスピーカーと有線骨伝導ヘッドセット",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
  }
 ]

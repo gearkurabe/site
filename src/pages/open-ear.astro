@@ -37,7 +37,7 @@ const pickerItems = ordered.map((p) => ({
   shape: val(p, 'shape') === 'イヤーカフ型' ? 'cuff' : val(p, 'shape') === '耳かけ型' ? 'hook' : 'unknown',
   weight: num(p, 'weight'), water: waterDigit(val(p, 'waterproof')), battery: num(p, 'battery'),
   line: `${val(p, 'shape')}・${num(p, 'weight') === null ? '重さ確認中' : cell(p, 'weight')}・${val(p, 'waterproof')}・${cell(p, 'battery')}`,
-  price: `定価 ${amount(p).toLocaleString('ja-JP')}円`,
+  price: `価格の目安 ${amount(p).toLocaleString('ja-JP')}円`,
 }));
 ---
 <Base noFooterBanner title={`オープンイヤーイヤホン おすすめ${g.products.length}選|価格帯別に比べる`} description={`耳をふさがないオープンイヤー(空気伝導)イヤホンを、メーカー公式の価格とスペックで比べます。${g.products.length}機種を、価格帯(ロー・ミドル・ハイ)に分けて紹介します。`}>
@@ -74,7 +74,7 @@ const pickerItems = ordered.map((p) => ({
   <div class="table-wrap table-fix table-fix-s" tabindex="0" role="region" aria-label={`オープンイヤー${g.products.length}機種の比較表(縦横にスクロールできます)`}>
     <table class="diff">
       <thead>
-        <tr><th scope="col">機種</th><th scope="col">定価</th><th scope="col">形</th><th scope="col">連続再生(本体)</th><th scope="col">片耳の重さ</th><th scope="col">防水等級</th></tr>
+        <tr><th scope="col">機種</th><th scope="col">価格の目安</th><th scope="col">形</th><th scope="col">連続再生(本体)</th><th scope="col">片耳の重さ</th><th scope="col">防水等級</th></tr>
       </thead>
       <tbody>
         {ordered.map((p) => (
@@ -90,7 +90,7 @@ const pickerItems = ordered.map((p) => ({
       </tbody>
     </table>
   </div>
-  <p class="meta">「確認中」は、メーカー公式で、比べられる精度の数値を確認できていない項目です。防水等級は、イヤホン本体の値で、充電ケースは含みません。</p>
+  <p class="meta">「価格の目安」は、メーカーが定価を出している機種はその価格、オープン価格の機種はメーカー直販や販売店の価格です。「確認中」は、メーカー公式で、比べられる精度の数値を確認できていない項目です。防水等級は、イヤホン本体の値で、充電ケースは含みません。</p>
 
   <h2 class="band" id="picks">おすすめ{g.products.length}選(価格帯別)</h2>
   <p>価格帯は、メーカーの定価で分けています。販売店の価格は、時期や店で変わります。</p>

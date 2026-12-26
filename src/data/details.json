@@ -494,7 +494,7 @@
       },
       {
         "label": "保証",
-        "value": "確認中"
+        "value": "24ヶ月保証。購入日から30日以内の返品・返金保証(Shokz日本公式)"
       }
     ],
     "forWhom": [
@@ -507,6 +507,12 @@
       "Yahoo!ショッピングでは、セールで価格が変わります。確認日の時点で、公式ストアの通常価格は19,880円でした。"
     ],
     "sources": [
+      {
+        "label": "Shokz日本公式(OpenRun Air 2)",
+        "url": "https://jp.shokz.com/products/openrun-air-2",
+        "note": "価格19,880円、24ヶ月保証、30日の返品・返金保証",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
         "url": "https://www.e-earphone.jp/collections/2/products/776106",
@@ -551,7 +557,7 @@
       },
       {
         "label": "Bluetooth",
-        "value": "5.4。コーデックはSBCとAAC"
+        "value": "5.4。コーデックはSBCとAAC。2台のBluetooth機器と同時にペアリングできる(Shokz日本公式)"
       },
       {
         "label": "充電",
@@ -559,7 +565,7 @@
       },
       {
         "label": "保証",
-        "value": "確認中(海外の公式サイトでは2年保証の案内)"
+        "value": "24か月間の製品保証(Shokz日本公式)"
       }
     ],
     "forWhom": [
@@ -573,6 +579,12 @@
       "IP68でも、防水性能は永久ではありません。使用後は水で洗うなど、公式の案内を確認してください。"
     ],
     "sources": [
+      {
+        "label": "Shokz日本公式(OpenSwim Pro)",
+        "url": "https://jp.shokz.com/products/openswim-pro",
+        "note": "価格32,880円、24か月保証、2台のBluetooth機器と同時にペアリング",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
         "url": "https://www.e-earphone.jp/collections/earphone/products/455328",
@@ -633,7 +645,7 @@
       },
       {
         "label": "保証",
-        "value": "確認中"
+        "value": "2年(スントの保証条件。ヘッドホンは特に記載のない限り2年)"
       }
     ],
     "forWhom": [
@@ -646,6 +658,12 @@
       "防水はIP55で、水泳には向きません。"
     ],
     "sources": [
+      {
+        "label": "スント公式:保証期間",
+        "url": "https://www.suunto.com/ja-jp/Support/Warranty-information/Sports-Watches-Dive-Computers-and-Precision-instruments/",
+        "note": "ヘッドホンは特に記載のない限り2年",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "スント公式(SUUNTO SONIC、APAC日本語)",
         "url": "https://apac.suunto.com/ja-jp/products/suunto-sonic-black",
@@ -712,7 +730,7 @@
       },
       {
         "label": "保証",
-        "value": "確認中(海外の公式サイトでは2年保証の案内)"
+        "value": "24ヶ月保証(Shokz日本公式)"
       },
       {
         "label": "仕様の補足",
@@ -726,10 +744,16 @@
     "cautions": [
       "日本のメーカー公式ページは確認できていません。仕様は、海外の公式ページと、報道(PHILE WEB、AppBank)、国内販売店(eイヤホン)の仕様欄の記載です。",
       "2023年発売の初代と、2025年の「2025 Upgrade」があります。当サイトの情報は、2025 Upgradeのものです。",
-      "確認日の時点で、販売店のページに「残りわずか」の表示がありました。",
+      "Shokz日本公式では、2026年12月26日の時点で、ブラック/USB-Aは購入でき、ブラック/USB-Cは売り切れでした。",
       "音楽を聴く用途より、通話・会議向けに作られた製品です。"
     ],
     "sources": [
+      {
+        "label": "Shokz日本公式(OpenComm 2 UC 2025 Upgrade)",
+        "url": "https://jp.shokz.com/products/opencomm2uc-2025upgrade",
+        "note": "価格27,880円、24ヶ月保証。2026-12-26はブラック/USB-Aが購入可能、ブラック/USB-Cは売り切れ",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "PHILE WEB:OpenComm2 2025 Upgrade",
         "url": "https://www.phileweb.com/sp/news/d-av/202503/19/62298.html",
@@ -787,6 +811,10 @@
       {
         "label": "通話マイク",
         "value": "確認中"
+      },
+      {
+        "label": "保証",
+        "value": "2年(スントの保証条件。ヘッドホンは特に記載のない限り2年)"
       }
     ],
     "forWhom": [
@@ -797,6 +825,12 @@
       "急速充電は、スント公式の商品ページでは「5分間の急速充電で3時間」と案内されています。"
     ],
     "sources": [
+      {
+        "label": "スント公式:保証期間",
+        "url": "https://www.suunto.com/ja-jp/Support/Warranty-information/Sports-Watches-Dive-Computers-and-Precision-instruments/",
+        "note": "ヘッドホンは特に記載のない限り2年",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "Suunto公式(AQUA Light、APAC日本語)",
         "url": "https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black",
@@ -840,6 +874,10 @@
       {
         "label": "マイク",
         "value": "マイクを備える(詳細は確認中)"
+      },
+      {
+        "label": "保証",
+        "value": "2年(スントの保証条件。ヘッドホンは特に記載のない限り2年)"
       }
     ],
     "forWhom": [
@@ -850,6 +888,12 @@
       "水中では、Bluetoothではなく内蔵メモリの音楽を使う前提で考えてください(Bluetoothの電波は水中で届きにくいためで、運営者の見立てです)。"
     ],
     "sources": [
+      {
+        "label": "スント公式:保証期間",
+        "url": "https://www.suunto.com/ja-jp/Support/Warranty-information/Sports-Watches-Dive-Computers-and-Precision-instruments/",
+        "note": "ヘッドホンは特に記載のない限り2年",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "価格.com(SUUNTO AQUA スペック)",
         "url": "https://kakaku.com/item/K0001682152/spec/",
@@ -883,6 +927,10 @@
       {
         "label": "接続",
         "value": "デュアルデバイス接続(2台との接続)に対応。コーデックはSBCで、aptX Adaptiveには非対応(スント公式の仕様)"
+      },
+      {
+        "label": "保証",
+        "value": "2年(スントの保証条件。ヘッドホンは特に記載のない限り2年)"
       }
     ],
     "forWhom": [
@@ -893,6 +941,12 @@
       "内蔵メモリは、確認できていません。"
     ],
     "sources": [
+      {
+        "label": "スント公式:保証期間",
+        "url": "https://www.suunto.com/ja-jp/Support/Warranty-information/Sports-Watches-Dive-Computers-and-Precision-instruments/",
+        "note": "ヘッドホンは特に記載のない限り2年",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "スント公式(WING 2、APAC日本語)",
         "url": "https://apac.suunto.com/ja-jp/products/suunto-wing-2-black",
