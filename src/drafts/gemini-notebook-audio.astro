@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="Gemini Notebook(旧NotebookLM)の「音声解説」で資料を耳で聴く" description="Googleの「Gemini Notebook」(2026年7月にNotebookLMから名前が変わりました)の「音声解説」で、自分の資料をラジオのような会話にして聴く方法を、Googleの公式ヘルプでまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="資料を「音声解説」で聴く" lead="読む時間がない資料を、会話の音声にして聴く機能です。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Gemini Notebookのノートブックに資料(ソース)を入れ、「Studio」パネルで「音声解説」を選ぶと、資料を元にした会話の音声が作られます。日本語にも対応しています。AIが作るので、内容がまちがうことがあります。</p>
+
+  <h2 class="band" id="name">名前が変わりました</h2>
+  <p>Googleは2026年7月16日に、「NotebookLM」の名前を「Gemini Notebook」に変えたと発表しました。この記事では、新しい名前で書きます。</p>
+
+  <h2 class="band" id="steps">作り方</h2>
+  <p>Googleのヘルプ「Gemini Notebook で音声解説を生成する」では、次の手順が案内されています。</p>
+  <ol>
+    <li>ノートブックを開くか作り、ソース(資料)をアップロードします。</li>
+    <li>Studioパネルで「音声解説」を選びます。</li>
+    <li>形式・言語・長さ・指示(プロンプト)を設定できます。</li>
+    <li>音声は裏で作られます。数分かかることがあります。</li>
+  </ol>
+
+  <h2 class="band" id="format">選べる形式</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">形式</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">詳細(標準)</th><td>2人の話し手が、主な話題を掘り下げて話します。</td></tr>
+        <tr><th scope="row">概要</th><td>1人の話し手が、要点を2分以内にまとめます。</td></tr>
+        <tr><th scope="row">批評</th><td>エッセイや設計の文書などを、建設的に評価します。</td></tr>
+        <tr><th scope="row">議論</th><td>2人の話し手が討論し、いくつかの見方を示します。</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li>長さ(短め・標準・長め)を選べるのは、英語だけです。</li>
+    <li>80以上の言語に対応し、標準はGoogleアカウントの言語です。日本語も含まれます。</li>
+    <li>話し手に割り込んで質問する「インタラクティブモード」は、英語だけです。</li>
+    <li>スマホのアプリでは、使える機能が限られる場合があります。</li>
+  </ul>
+
+  <h2 class="band" id="caution">気をつけたいこと</h2>
+  <ul>
+    <li>AIが作るので、まちがった内容や、音の乱れが入ることがあります。大事な点は元の資料で確かめます。</li>
+    <li>他人の著作物を資料に入れるときは、利用の範囲に気をつけてください。</li>
+  </ul>
+  <p>本を声で読み上げるほかの方法は、<a href="/ai-audiobook/">AIの声のオーディオブック</a>や<a href="/smartphone-read-aloud/">スマホで本や記事を読み上げて耳で聴く方法</a>にまとめています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>無料で作れる回数の上限と、有料プランとの違い(ヘルプに書かれていません)。</li>
+    <li>日本語で長さを選べるようになる時期。</li>
+    <li>作った音声を、スマホに保存して聴けるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://support.google.com/notebooklm/answer/16212820?hl=ja" target="_blank" rel="noopener nofollow">Google ヘルプ:Gemini Notebook で音声解説を生成する</a></li>
+    <li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/" target="_blank" rel="noopener nofollow">Google ブログ:NotebookLM is now Gemini Notebook(2026-07-16、英語)</a></li>
+    <li><a href="https://blog.google/intl/ja-jp/company-news/technology/notebooklm-50/" target="_blank" rel="noopener nofollow">Google ブログ:NotebookLM の音声概要が日本語を含む 50 以上の言語で利用可能に(2025-04-30)</a></li>
+  </ul>
+</Base>

@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー ゲーム", "ネックスピーカー ゲーム"], ["ネックスピーカー 低遅延", "ネックスピーカー 低遅延"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Nintendo Switch・Switch 2にネックスピーカーをBluetoothでつなぐ|できること・できないこと" description="Nintendo SwitchとSwitch 2に、Bluetoothのネックスピーカーをつなぐ手順と、マイクが使えない・コントローラーは2個までといった制限を、任天堂の公式サポートでまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="Switch・Switch 2につなぐ" lead="本体の設定から、Bluetoothの音声機器を登録できます。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:SwitchもSwitch 2も、本体の設定の「Bluetoothオーディオ」からネックスピーカーを登録できます。ただし、Bluetoothのマイクは使えず、同時につなげる音声機器は1台、無線のコントローラーは2個までです。</p>
+
+  <h2 class="band" id="steps">つなぐ手順</h2>
+  <p>任天堂の公式サポート(海外向けの英語版)では、次の手順が案内されています。日本語の画面での項目名は、確認できていません。</p>
+  <ol>
+    <li>本体を最新のシステムバージョンにします。</li>
+    <li>無線でつないでいるコントローラーを2個以下にします(Joy-Conは左右で2個と数えます)。</li>
+    <li>ネックスピーカーを、ペアリングできる状態にします(機種の説明書で確かめます)。</li>
+    <li>HOMEメニューから「設定」を開き、「Bluetoothオーディオ」を選びます。</li>
+    <li>機器を登録する項目を選び、ネックスピーカーの名前を選びます。</li>
+  </ol>
+  <p>ネックスピーカー側の操作は、<a href="/neck-speaker-pairing/">ネックスピーカーのペアリングと初期化の方法</a>にまとめています。</p>
+
+  <h2 class="band" id="limits">できないこと(制限)</h2>
+  <ul>
+    <li><strong>マイクは使えません。</strong>任天堂は「Bluetoothのマイクは使えない」と案内しています。ボイスチャットに使うことはできません。</li>
+    <li><strong>つなげる音声機器は1台です。</strong>登録は10台まで保存できます。10台を超えるときは、どれかを削除します。</li>
+    <li><strong>無線のコントローラーは2個までです。</strong>3個以上つなぐには、Bluetoothの音声機器を外します。</li>
+    <li><strong>ローカル通信をすると切れます。</strong>近くの本体と遊ぶ「ローカル通信」を始めると、Bluetoothの音声はつながらなくなります。</li>
+    <li><strong>音が遅れることがあります。</strong>遅れの大きさは機器によります。</li>
+  </ul>
+  <p>台湾向けの任天堂サポートでは、対応しているのはA2DP(音楽を送る方式)のSBC(標準の音の形式)だけだと書かれています。音の遅れについては<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>を見てください。</p>
+
+  <h2 class="band" id="switch2">Switch 2の場合</h2>
+  <p>Switch 2向けの任天堂サポート(米国、英語)でも、つなげる音声機器は1台、保存は10台まで、Bluetoothのマイクは使えない、コントローラーは2個まで(Joy-Con 2は左右で2個)、ローカル通信で切れる、と同じ内容が書かれています。</p>
+
+  <h2 class="band" id="reconnect">もう一度つなぐ・外す</h2>
+  <ul>
+    <li><strong>もう一度つなぐ:</strong>ネックスピーカーの電源を入れると、自動でつながることがあります。つながらないときは、「Bluetoothオーディオ」で機器を選び、接続を選びます。それでもだめなら、削除してから登録し直します。</li>
+    <li><strong>外す:</strong>ネックスピーカーの電源を切るか、「Bluetoothオーディオ」で機器を選んで切断を選びます。音は本体のスピーカー(テレビモードではテレビ)に戻ります。</li>
+    <li><strong>ほかの機器につながっているとき:</strong>台湾向けのサポートでは、ネックスピーカーがスマホなどにつながっているとSwitchにつながらないと書かれています。先にスマホ側を切ります。</li>
+  </ul>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本語の画面での項目名(英語版と台湾版のサポートで確認しました)。</li>
+    <li>Switch 2がSBC以外のコーデックに対応しているか(GAME Watchの報道ではSBCのみ)。</li>
+    <li>有線でつなぐネックスピーカーの送信機を、Switchのイヤホン端子につないだときの遅れ。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://nintendo.com/au/support/articles/how-to-add-and-manage-bluetooth-audio-devices" target="_blank" rel="noopener nofollow">任天堂(オーストラリア):How to Add and Manage Bluetooth Audio Devices(英語)</a></li>
+    <li><a href="https://en-americas-support.nintendo.com/app/answers/detail/a_id/68350/" target="_blank" rel="noopener nofollow">任天堂(米国):How to Pair and Manage Bluetooth Audio Devices on Nintendo Switch 2(英語)</a></li>
+    <li><a href="https://support.nintendo.com/tw/switch/support/accessories/bluetooth_audio.html" target="_blank" rel="noopener nofollow">任天堂(台湾):關於Bluetooth音訊</a></li>
+    <li><a href="https://game.watch.impress.co.jp/docs/news/2020199.html" target="_blank" rel="noopener nofollow">GAME Watch:Switch2の音声出力(2025-06-05)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

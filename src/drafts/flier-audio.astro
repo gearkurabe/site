@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="flier(フライヤー)の料金プランと、本の要約を音声で聴く機能" description="本の要約サービスflier(フライヤー)の料金プラン(フリー・シルバー・ゴールド)と、要約を音声で聴く機能を、flierの公式ページでまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="flierの料金と音声の要約" lead="1冊の要約を、通勤や家事のあいだに耳で聴けます。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:flierは、ビジネス書などの要約を読める・聴けるサービスです。有料の要約は、シルバープラン(月550円、月5冊まで)か、ゴールドプラン(月2,200円、年払いは19,800円)で読めます。ゴールドは7日間の無料体験があります。</p>
+
+  <h2 class="band" id="plan">料金プラン</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">プラン</th><th scope="col">料金(税込)</th><th scope="col">読める要約</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">フリー</th><td>0円</td><td>オリジナル特集記事と、試し読みの要約だけ</td></tr>
+        <tr><th scope="row">シルバー</th><td>月550円</td><td>有料の要約を月5冊まで</td></tr>
+        <tr><th scope="row">ゴールド(月額)</th><td>月2,200円</td><td>有料の要約(4,000冊超)と動画</td></tr>
+        <tr><th scope="row">ゴールド(年割)</th><td>年19,800円(月あたり1,650円)</td><td>月額のゴールドと同じ</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>ゴールドプランは、月額・年割とも7日間の無料体験があり、8日目から自動で更新されます。過去にほかの無料キャンペーンを使った場合は対象になりません。</p>
+
+  <h2 class="band" id="audio">音声で聴く</h2>
+  <p>flierの解説記事「flierでできること」(2025年6月3日)では、ほとんどの要約に音声版があると書かれています。</p>
+  <ul>
+    <li>再生の速さは、1.25倍・1.5倍・1.75倍・2.0倍から選べます。</li>
+    <li>「公開順」や「ランダム」で、次の要約を続けて再生できます。</li>
+    <li>通勤中や家事のあいだに聴く使い方が紹介されています。</li>
+  </ul>
+
+  <h2 class="band" id="vs">オーディオブックとの違い</h2>
+  <p>flierは、本の内容を短くまとめた「要約」を聴くサービスです。本をまるごと朗読で聴きたいときは、Audibleなどのオーディオブックが向いています。Audibleの料金は<a href="/audible-plan/">Audibleの料金プラン</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>音声で聴ける要約が、どのプランから使えるか(料金の表に音声の項目がありません)。</li>
+    <li>音声が人の声か、機械の合成音声か。</li>
+    <li>音声をダウンロードして、通信なしで聴けるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://www.flierinc.com/welcome" target="_blank" rel="noopener nofollow">flier 公式:料金プラン</a></li>
+    <li><a href="https://www.flierinc.com/column/enjoyflier" target="_blank" rel="noopener nofollow">flier:はじめての人も、ベテランの人も！ flierでできること(2025-06-03)</a></li>
+  </ul>
+</Base>

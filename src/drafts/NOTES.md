@@ -389,3 +389,10 @@
 - 新しい下書き3本: browser-read-aloud-smartphone(記事案の Android Chrome と iPhone Safari の2本を1本に。Google・Apple の日本語ヘルプ)、neck-speaker-apple-tv(記事案。Apple 日本語ガイドと英語サポート)、compare-nwm(Duet 5章。nwm 公式3ページ。価格はセール価格の表示のみ)。
 - 点検文書3章のうち使わなかったもの: メガネとの併用(how-to-choose・open-ear-shapes に記述があり、公式の情報は Shokz の英語ブログ1本だけで薄い)、音漏れの専用ページ(公式の数値がなく demerits と重なる)、聴く読書の全サービス比較(各社の料金を公式で確かめ直す必要があり、次回以降)。
 - 下書きは12/28夜の回までの公開に足りる(残り50本以上)。
+
+## 12/26 1回目(13:17)
+- 点検文書10章・13章の直す所を公式で確かめて修正: OpenRun Air 2・OpenSwim Pro・OpenComm 2 UC・SUUNTO 4機種の保証(details.json)、OpenComm 2 UC の在庫表示(USB-Cは売り切れ)、RB-C10 の防滴IPX4相当とコーデックSBC/AAC、OpenFit Pro の24ヶ月保証、Nothing Ear (open) の価格を19,800円(報道。公式の価格ページは見つからず)、open-ear の表の見出し「定価」→「価格の目安」、compare-aeroclip(10分で3時間はAeroClip 2だけ。保証18ヶ月+6ヶ月を両方に)、radiru-kikinogashi(MYらじるの変更は6.1.0、2024/01/09)、neck-speaker-400-sp096(サンワダイレクトで「廃止完売」)、airplane-earphone(ANAも1/1から100Wh。国交省の案内)。
+- 点検の残り: AVIOT WB-P1 は listPrice に公式15,950円が入っていて、一覧の表示は販売店の参考価格(表示の部品を変える必要があるので保留)。EarFun Clip 2 は listPrice 9,990円と referencePrice 10,990円(販売店)で、表示は販売店の値。earphone-battery-safety には Wh の記載がなく直す所なし。Audible の4か月99円(1/4まで)は未反映。
+- 公開2本: nhk-gogaku(radiru-kikinogashi からリンク)、wired-neck-speaker-headset(neck-speaker-meeting と neck-speaker-guide からリンク)。12/26の公開は2本。
+- 新しい下書き5本(点検文書8章): neck-speaker-switch(任天堂の豪州・米国・台湾のサポート。日本語の項目名は未確認)、neck-speaker-one-side(マイクロソフト日本語。Mac・スマホは未確認のため入れていない)、tv-kaisetsu-housou(総務省の指針と実績、シャープの説明書。広告なし)、gemini-notebook-audio(NotebookLM は2026/7に Gemini Notebook に改名。Google 日本語ヘルプ)、flier-audio(flier 公式。音声がどのプランかは未確認)。
+- 8章で使わなかった案: Read & Listen(日本の作品が対象か確認できず)、Siri で Audible(日本のヘルプが開けない)、iPhone の拡大鏡の読み上げ(予告だけ)、Meta Quest(英語のみで機種の記載なし。次回以降)、Windows 11とMacにつなぐ(pc-no-sound・pairing と重なる)。

@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー パソコン", "ネックスピーカー パソコン"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="パソコンでネックスピーカーの音が片方からしか出ないとき|Windows 11の確かめ方" description="ネックスピーカーやBluetoothイヤホンの音が左右の片方からしか出ないとき、Windows 11で確かめる左右のバランス、モノラルオーディオ、形式の設定を、Microsoftの公式サポートでまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="音が片方からしか出ないとき" lead="故障を疑う前に、パソコンの設定を確かめます。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Windows 11では、「設定」の「システム」→「サウンド」で、Bluetooth機器の左右の音量(バランス)がそろっているか、「モノラル オーディオ」がオフかを確かめます。直らなければ、登録をし直します。</p>
+
+  <h2 class="band" id="order">確かめる順番</h2>
+  <p>Microsoftのサポート「Bluetooth オーディオが 1 つのチャネルでのみ再生される問題を修正する」では、次の順に確かめるよう案内されています。</p>
+  <ol>
+    <li><strong>電池の残り:</strong>「設定」の「Bluetooth とデバイス」で残りを見ます。少ないと片側が止まることがあるので、充電してからつなぎ直します。</li>
+    <li><strong>本体や線の傷み:</strong>壊れたところやゆるみがないか見ます。</li>
+    <li><strong>左右のバランス:</strong>「設定」の「システム」→「サウンド」で、Bluetooth機器の出力の設定を開き、左と右の音量が同じ値かを確かめます。</li>
+    <li><strong>モノラル オーディオ:</strong>同じサウンドの出力の設定で、「モノラル オーディオ」をオフにします。</li>
+    <li><strong>形式:</strong>出力の設定の「形式」で、2チャンネル・16ビット・48000Hzが選ばれているか確かめます。</li>
+    <li><strong>登録のし直し:</strong>デバイスの一覧から削除し、ペアリングできる状態にして、追加し直します。</li>
+    <li><strong>別の機器で試す:</strong>ほかのBluetooth機器で鳴らし、パソコン側か機器側かを分けます。</li>
+    <li><strong>ファームウェアの更新:</strong>メーカーの公式サイトで更新を確かめ、更新後はどちらも再起動してつなぎ直します。</li>
+  </ol>
+
+  <h2 class="band" id="mono">モノラル オーディオとは</h2>
+  <p>モノラル オーディオをオンにすると、左右の音を1つにまとめて両方から出します。片耳が聞こえにくい人のための設定ですが、オンのままだと、音の広がりがなくなります。片方しか鳴らないときは、反対にバランスが片側に寄っていないかを先に見ます。</p>
+
+  <h2 class="band" id="more">ほかの音の困りごと</h2>
+  <p>音がまったく出ないときは<a href="/neck-speaker-pc-no-sound/">パソコンでネックスピーカーから音が出ないとき</a>、途切れるときは<a href="/neck-speaker-noise/">ネックスピーカーの音が途切れる・雑音がするとき</a>を見てください。パソコンとスマホに同時につなぐ方法は<a href="/neck-speaker-multipoint/">マルチポイント</a>の記事にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Macで同じ症状のときの設定の場所(今回は確かめていません)。</li>
+    <li>iPhoneやAndroidでの設定の場所。</li>
+    <li>ネックスピーカーの各メーカーが、片側だけ鳴らないときをどう案内しているか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://support.microsoft.com/ja-jp/windows/hardware/bluetooth/fix-bluetooth-audio-only-playing-in-one-channel" target="_blank" rel="noopener nofollow">Microsoft サポート:Bluetooth オーディオが 1 つのチャネルでのみ再生される問題を修正する</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
