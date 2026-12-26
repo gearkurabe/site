@@ -878,5 +878,19 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-codec/",
+  "title": "ネックスピーカーのコーデックとは",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/apple-podcasts-listen/",
+  "title": "Apple Podcastsで朗読やラジオ番組を聴く",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

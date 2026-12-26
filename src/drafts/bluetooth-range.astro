@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー テレビ", "ネックスピーカー テレビ"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Bluetoothの「通信距離 約10m」とは|Class 1・2・3の違いと届く距離の目安" description="ネックスピーカーの仕様表にある「通信距離 約10m」「約30m」の意味と、BluetoothのClass 1・2・3の違いを、サンワサプライとNTT東日本、ソニーの説明でまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="Bluetoothの通信距離" lead="仕様表の「約10m」は、見通しのよい条件での目安です。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Bluetoothの機器は、電波の強さでClass 1(最大約100m)・Class 2(最大約10m)・Class 3(最大約1m)に分かれます。Classの違う機器をつなぐと、届く距離の短い方に合わせて通信します。</p>
+
+  <h2 class="band" id="class">Classは電波の強さの区分</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">Class</th><th scope="col">届く距離(規格上)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Class 1</th><td>最大 約100m</td></tr>
+        <tr><th scope="row">Class 2</th><td>最大 約10m</td></tr>
+        <tr><th scope="row">Class 3</th><td>最大 約1m</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>サンワサプライのQ&Aでは、距離は規格上の値で、Classの違う機器どうしをつなぐと、届く距離の短いClassに合わせてつながると説明されています。NTT東日本の用語の解説では、Class 1は距離が長いぶん消費電力が大きく、マウスやヘッドホンなどの一般的な機器にはClass 2がすすめられると書かれています。</p>
+
+  <h2 class="band" id="version">バージョンの新旧も、古い方に合わせる</h2>
+  <p>NTT東日本の解説では、新しいバージョンと古いバージョンの機器も基本的にはつながりますが、古い方のバージョンの規格で動くと書かれています。</p>
+
+  <h2 class="band" id="spec">仕様表の数字の読み方</h2>
+  <p>ソニーのSRS-NB10のヘルプガイドでは、見通しで約30m以内で使うようすすめています。人の体・金属・壁などのじゃまなものや、無線LAN、電子レンジなどがあると、届く範囲が短くなることがあると書かれています。</p>
+  <p>つながりにくいときは<a href="/neck-speaker-noise/">ネックスピーカーの音が途切れる・雑音がするとき</a>、テレビで使うときは<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>壁や人がいるとき、届く距離がどれくらい変わるか(数値の説明は見つかりませんでした)。</li>
+    <li>「約30m」の機種が、どのClassにあたるか(メーカーの記載がありません)。</li>
+    <li>Bluetooth SIG(規格を決める団体)の公式ページでのClassの定義。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sanwa.co.jp/support/faq/kaito?qa_id=3469" target="_blank" rel="noopener nofollow">サンワサプライ Q&A:送信出力のClass1やClass2の違いは?(2016-08-12更新)</a></li>
+    <li><a href="https://business.ntt-east.co.jp/content/bizdrive/word/bluetooth.html" target="_blank" rel="noopener nofollow">NTT東日本:Bluetooth(用語の解説)</a></li>
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(PDF)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

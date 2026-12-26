@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="印刷物の「音声コード」とは|Uni-Voiceをスマホのアプリで読み上げる" description="ねんきん定期便や公共料金の請求書の隅にある四角いコードは「音声コード」です。約800文字を記録でき、無料のアプリ「Uni-Voice Blind」で読むと声で聴けます。しくみと読み方を、兵庫県の案内とApp Storeの説明でまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="印刷物の「音声コード」" lead="紙の文字を、スマホや読み上げ装置で声にする二次元コードです。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:音声コードは、約800文字の文章を記録できる二次元コードです。「SPコード」と「Uni-Voice」の2種類があり、Uni-Voiceは無料のアプリ「Uni-Voice Blind」で、SPコードは専用の読み上げ装置で読みます。</p>
+
+  <h2 class="band" id="what">音声コードとは</h2>
+  <p>兵庫県の案内「「音声コード」の活用について」(2026年3月10日更新)では、音声コードは、紙に印刷された文字の情報を、目の見えない人や見えにくい人に音声で伝えるための二次元コードだと説明されています。1つのコードに、約800文字の文章を記録できます。</p>
+  <ul>
+    <li><strong>使われている例:</strong>全国では、年金の「ねんきん定期便」や公共料金の請求書など。兵庫県では、人権の広報誌や県議会の広報にも付けています。</li>
+    <li><strong>場所の目印:</strong>コードの横に、半円形の「切り欠き」を入れて、手で触れて位置がわかるようにしています。</li>
+  </ul>
+
+  <h2 class="band" id="kinds">2つの種類と読み方</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">種類</th><th scope="col">読むもの</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Uni-Voice</th><td>スマホのアプリ「Uni-Voice Blind」(無料)</td></tr>
+        <tr><th scope="row">SPコード</th><td>専用の「視覚障害者用活字文書読上げ装置」</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>兵庫県の案内では、SPコードの読み上げ装置を買うときは、市町村の日常生活用具給付等事業による助成があると書かれています。助成の条件や金額は、住んでいる市町村の窓口で確かめてください。</p>
+
+  <h2 class="band" id="app">Uni-Voice Blindで読む</h2>
+  <p>兵庫県の案内では、アプリでスキャンの画面を開き、音声のガイドに従って、切り欠きを手がかりにコードを画面に収めると、シャッターの音と振動のあとに、音声が自動で流れると説明されています。</p>
+  <p>App Storeの説明では、次の機能が挙げられています。</p>
+  <ul>
+    <li>読み取った文章を画面に出し、合成音声で読み上げる。</li>
+    <li>VoiceOver(iPhoneの画面読み上げ)で操作できる。</li>
+    <li>読み取った内容を保存して、あとから一覧で呼び出せる。</li>
+    <li>日本語のほか、多言語の翻訳で内容を得られる(ストアの対応言語は日本語・ベトナム語・英語)。</li>
+    <li>現在地のまわりの洪水・土砂災害などの危険を音声で知らせる、ハザードマップの機能。</li>
+  </ul>
+
+  <h2 class="band" id="more">ほかの「聴く読書」の支え</h2>
+  <p>目の見えない人や見えにくい人が本を聴くしくみは、<a href="/audiobook-barrier-free/">サピエ図書館の記事</a>にまとめています。スマホで本や記事を読み上げる方法は、<a href="/smartphone-read-aloud/">スマホで本や記事を読み上げて耳で聴く方法</a>を見てください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>アプリが動くiOSのバージョン(App Storeの表示は iOS 16.0以降、説明文は iOS 12以降と食い違っています)。</li>
+    <li>Android版の有無。</li>
+    <li>ねんきん定期便のどこにコードがあるか(日本年金機構の案内は確かめていません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://web.pref.hyogo.lg.jp/kf10/universal/univoice.html" target="_blank" rel="noopener nofollow">兵庫県:「音声コード」の活用について(2026-03-10更新)</a></li>
+    <li><a href="https://apps.apple.com/jp/app/uni-voice-blind/id1070819206" target="_blank" rel="noopener nofollow">App Store:Uni-Voice Blind</a></li>
+  </ul>
+</Base>

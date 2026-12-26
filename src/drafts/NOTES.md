@@ -396,3 +396,10 @@
 - 公開2本: nhk-gogaku(radiru-kikinogashi からリンク)、wired-neck-speaker-headset(neck-speaker-meeting と neck-speaker-guide からリンク)。12/26の公開は2本。
 - 新しい下書き5本(点検文書8章): neck-speaker-switch(任天堂の豪州・米国・台湾のサポート。日本語の項目名は未確認)、neck-speaker-one-side(マイクロソフト日本語。Mac・スマホは未確認のため入れていない)、tv-kaisetsu-housou(総務省の指針と実績、シャープの説明書。広告なし)、gemini-notebook-audio(NotebookLM は2026/7に Gemini Notebook に改名。Google 日本語ヘルプ)、flier-audio(flier 公式。音声がどのプランかは未確認)。
 - 8章で使わなかった案: Read & Listen(日本の作品が対象か確認できず)、Siri で Audible(日本のヘルプが開けない)、iPhone の拡大鏡の読み上げ(予告だけ)、Meta Quest(英語のみで機種の記載なし。次回以降)、Windows 11とMacにつなぐ(pc-no-sound・pairing と重なる)。
+
+## 12/26 2回目(19:17)
+- 点検文書は前回から変更なし(rev 28)。記事案の文書に12/26の3回分(14案)が増えていた。
+- 公開2本: neck-speaker-codec(le-audio の前に公開。neck-speaker-guide・neck-speaker-latency からリンク)、apple-podcasts-listen(nhk-gogaku からリンク)。12/26の公開は4本。
+- 新しい下書き5本(記事案 12/26): onsei-code(兵庫県・App Store。広告なし)、neck-speaker-volume(AOSP・ソニー・シャープ。開発者向けオプションの出し方は書かない)、neck-speaker-battery-check(ソニー・シャープの説明書・Apple。記事案の「AN-SS3も声で残量を知らせる」は説明書で確かめられず削除)、audible-clip(Audible カナダ版ヘルプ。日本語のメニュー名は未確認)、bluetooth-range(サンワサプライ・NTT東日本・ソニー)。
+- 記事案の「NotebookLM の音声解説」は 12/26 1回目の gemini-notebook-audio と同じなので新しく作らない。「Bluetooth のコーデック」は今回公開した neck-speaker-codec と重なるので見送り。
+- 記事案の残り(次回): 日常生活用具の給付、Audible のダウンロード削除、車で Audible(audiobook-car と重なるか確認)、Spotify のポッドキャスト、Echo で Audible(alexa-kindle-read-aloud と重なるか確認)、Bluetooth 5.x、プロファイル。

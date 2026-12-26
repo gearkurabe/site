@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー テレビ", "ネックスピーカー テレビ"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ネックスピーカーの音量が小さい・スマホと合わないとき|Androidの「絶対音量」とは" description="ネックスピーカーの音量がスマホと合わないときに確かめることと、Android 6.0以降の「絶対音量」のしくみを、Androidの公式資料とソニー・シャープの説明書でまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="音量が小さい・合わないとき" lead="スマホと本体の、どちらの音量が効いているかを確かめます。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Android 6.0以降は、Bluetoothの音量をスマホ側でまとめて決める「絶対音量」が最初から有効です。音が小さいときは、スマホの音量と本体の音量の両方を確かめます。</p>
+
+  <h2 class="band" id="abs">「絶対音量」とは</h2>
+  <p>Androidの公式資料「Bluetooth サービス」では、Android 6.0以降は、音を送る側(スマホ)で絶対音量が設定され、音量を正確に操作できると説明されています。絶対音量は、最初から有効です。</p>
+  <p>無効にする場所は、「設定」→「システム」→「開発者向けオプション」→「絶対音量を無効にする」と案内されています。開発者向けオプションは、ふだんは表示されていない設定です。出し方は機種ごとに違い、無効にしたときの注意も公式資料に書かれていないため、この記事では手順を書きません。</p>
+
+  <h2 class="band" id="sync">スマホと本体の音量の関係</h2>
+  <ul>
+    <li><strong>ソニー SRS-NB10:</strong>ヘルプガイドでは、機種によっては、つないで音楽を再生すると、スマホの音量がネックスピーカーの音量と同期することがあると書かれています。</li>
+    <li><strong>シャープ AN-SS3:</strong>取扱説明書では、スマホの音量ボタンと本体の「+、−」ボタンのどちらでも音量を変えられ、音源を切り換えたときは、その機器の音量になると書かれています。</li>
+  </ul>
+
+  <h2 class="band" id="check">音が小さいときに確かめること</h2>
+  <ol>
+    <li>スマホのメディアの音量(音楽や動画の音量)を上げます。</li>
+    <li>本体の音量ボタンでも上げます。AN-SS3は、ボタンを間隔をあけて押します(続けて速く押すか長押しすると、音量は変わりません)。</li>
+    <li>2台つないでいるときは、いま音を出している機器の音量を確かめます。</li>
+  </ol>
+  <p>音量の上げすぎは耳に負担がかかります。目安は<a href="/ear-volume/">イヤホンの音量の目安</a>を見てください。テレビの音が遅れるときは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>、2台つなぐ方法は<a href="/neck-speaker-multipoint/">マルチポイント</a>の記事にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>開発者向けオプションを出す手順(機種ごとに違うため書いていません)。</li>
+    <li>絶対音量を無効にしたときに起きる変化と注意点(公式資料に説明がありません)。</li>
+    <li>スマホのメーカーで、メニューの名前が違うか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://source.android.com/docs/core/connect/bluetooth/services?hl=ja" target="_blank" rel="noopener nofollow">Android オープンソース プロジェクト:Bluetooth サービス</a></li>
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(PDF)</a></li>
+    <li><a href="https://jp.sharp/support/soundpartner/doc/anss3_mn.pdf?productId=AN-SS3" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 取扱説明書(PDF)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

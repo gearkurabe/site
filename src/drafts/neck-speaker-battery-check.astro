@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー テレビ", "ネックスピーカー テレビ"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ネックスピーカーの電池残量の確かめ方|音声ガイダンス・ランプ・スマホの画面" description="ネックスピーカーの電池残量は、本体の音声ガイダンス、ランプの色、スマホの画面で確かめられます。ソニー SRS-NB10 とシャープ AN-SS3 の説明書、Appleの案内で整理します。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="電池残量の確かめ方" lead="使う前に、あとどれくらい持つかを確かめます。" />
+
+  <p class="meta">更新日 2026-12-26 / 約3分で読めます</p>
+  <p class="note">この記事の要点:SRS-NB10は、電源が入っているときに電源ボタンを押すと「バッテリー 約80%」のように5段階で声で知らせます。AN-SS3は、電源ボタンを押すとランプが3回点滅し、色で残量を知らせます。</p>
+
+  <h2 class="band" id="voice">本体の声で聞く(SRS-NB10)</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">残量</th><th scope="col">音声ガイダンス</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">81〜100%</th><td>バッテリー 約100%</td></tr>
+        <tr><th scope="row">61〜80%</th><td>バッテリー 約80%</td></tr>
+        <tr><th scope="row">41〜60%</th><td>バッテリー 約60%</td></tr>
+        <tr><th scope="row">21〜40%</th><td>バッテリー 約40%</td></tr>
+        <tr><th scope="row">1〜20%</th><td>バッテリー 約20%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>残りが少なくなると「バッテリーが少なくなりました 充電してください」と流れ、ランプ(オレンジ)がゆっくり点滅します。残りがなくなると通知音が鳴り、電源が自動で切れます。</p>
+
+  <h2 class="band" id="lamp">ランプの色で見る(AN-SS3)</h2>
+  <p>AN-SS3は、電源を入れたときや、電源が入っているときに電源ボタンを押すと、ランプが3回点滅して残量を知らせます。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">ランプの色</th><th scope="col">残量の目安</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">青</th><td>約70%以上</td></tr>
+        <tr><th scope="row">紫</th><td>約70%〜20%</td></tr>
+        <tr><th scope="row">赤</th><td>約20%以下</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>音声案内は、「クリアボイス」ボタンと再生/ポーズのボタンを同時に約5秒長押しすると、オフにできます(オンに戻すときも同じ操作)。</p>
+
+  <h2 class="band" id="phone">スマホの画面で見る</h2>
+  <ul>
+    <li><strong>SRS-NB10 と Android(8.1以降):</strong>HFP(通話用の接続方式)でつないでいる間、Bluetoothの設定の接続済みの機器の欄に残量が出ます。</li>
+    <li><strong>SRS-NB10 と iPhone(iOS 10.0以降):</strong>HFPでつないでいる間、ウィジェットの画面に残量が出ます。</li>
+    <li>音楽用のA2DPだけでつないでいるときは、残量は出ません。表示は、実際の残量と違うことがある目安です。</li>
+  </ul>
+  <p>Appleの「iPhoneのバッテリー残量を表示する」では、ホーム画面に「バッテリー」ウィジェットを足すと、つないでいるアクセサリの残量も見られると案内されています。</p>
+
+  <h2 class="band" id="more">充電と電池の扱い</h2>
+  <p>充電しながら使えるかは<a href="/neck-speaker-charging/">ネックスピーカーは充電しながら使える?</a>、電池が弱ったときは<a href="/neck-speaker-repair/">修理と電池交換</a>、電池の安全な扱いは<a href="/earphone-battery-safety/">イヤホンの電池の安全</a>を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>AN-SS3がスマホの画面に残量を出すか(説明書に書かれていません)。</li>
+    <li>AN-SS3が残量を声で知らせるか(説明書で確かめられたのはランプだけです)。</li>
+    <li>パナソニック・JVCなど、ほかのメーカーの残量の知らせ方。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-26)</h2>
+  <ul class="sources">
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(PDF)</a></li>
+    <li><a href="https://jp.sharp/support/soundpartner/doc/anss3_mn.pdf?productId=AN-SS3" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 取扱説明書(PDF)</a></li>
+    <li><a href="https://support.apple.com/ja-jp/guide/iphone/iph4747a74a9/ios" target="_blank" rel="noopener nofollow">Apple:iPhoneのバッテリー残量を表示する</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
