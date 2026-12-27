@@ -920,5 +920,19 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/audiobook-daisy/",
+  "title": "デイジー(DAISY)図書とは",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-battery-check/",
+  "title": "ネックスピーカーの電池残量の確かめ方",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
  }
 ]

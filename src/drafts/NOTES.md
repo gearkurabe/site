@@ -419,3 +419,10 @@
 - 見送り: Read & Listen(12/26にも見送り。ヘルプは英語で、日本で使えるかが書かれていない。記事の主旨にあたるため書けない)。
 - 下書きの見直し: audiobook-daisy を横浜市立図書館のページ(2024-10-24更新)で確かめ直し、内容は一致。公開できる。nichijo-seikatsu-yougu は onsei-code が公開されたので、audiobook-daisy と同時か後に公開できる。
 - 下書きが2本だけなのは、記事案が3案で、そのうち1案が日本での可否を確かめられないため。ほかの新しいネタは、公式で確かめられ、これまでの下書き(60本以上)と重ならないものが見つからなかった。
+
+## 12/27 2回目(19:17)
+- 点検文書は変更なし。記事案の文書に「12/27 2回目」(5案)と「3回目」(3案)が増えていた。
+- 公開2本: audiobook-daisy(audiobook-barrier-free からリンク。広告なし)、neck-speaker-battery-check(neck-speaker-guide・neck-speaker-charging からリンク)。次は neck-speaker-auto-off(battery-check にリンク)と nichijo-seikatsu-yougu(daisy・onsei-code にリンク)を公開できる。
+- 新しい下書き4本(記事案): voicy(App Store・Voicy のプレスリリース)、amazon-music-audible(AV Watch の報道2本。英国ヘルプの「選び直せる日」は日本の案内でないので書かない)、neck-speaker-clear-voice(パナソニック・シャープの公式、きこエールと木聲は既存の下書きの出典。neck-speaker-hearing-aid の下書きにリンク → 同時か後に公開)、neck-speaker-skin(シャープ・パナソニックの説明書。安全の記事なので広告なし)。
+- 見直し: 下書き podcast-spotify-youtube-music に Amazon Music の節を追加(記事案「Amazon Music でポッドキャスト」を統合。BCN+R・AV Watch。米国ヘルプの再生速度は日本で確かめられないので書かない)。タイトルに Amazon Music を足した(下書きなので比較対象なし)。
+- 見送り: Audible のキッズプロフィール(日本で使えるか確かめられない。記事案にも「確かめられない場合は公開しない」とある)、Kindle の VoiceView(米国のヘルプだけで、日本の端末で使えるかが主旨にあたるため)、JVC SP-A7WT(機種ページはチャット側の担当。今の販売状況も不明)。
