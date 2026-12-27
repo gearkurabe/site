@@ -411,3 +411,11 @@
 - 新しい下書き4本: podcast-spotify-youtube-music(記事案の Spotify と YouTube Music の2案を1本に)、neck-speaker-share-two(記事案の iPhone「オーディオを共有」と Windows「Shared audio」の2案を1本に。記事案の「他社製は使えないと考えられる(推測)」は書かない)、bluetooth-profile(記事案のプロファイルと Bluetooth 5.x を1本に。5.x の Core 6.0 の機能などは薄いので入れない)、nichijo-seikatsu-yougu(江戸川区・兵庫県。広告なし)。
 - 下書きどうしのリンク: bluetooth-profile → bluetooth-range、nichijo-seikatsu-yougu → onsei-code・audiobook-daisy。リンク先を先か同時に公開する。
 - 見送り: Echo で Audible(2018年の報道だけで、公式ヘルプを開けない)、Audible のダウンロード削除(米国版ヘルプの本文が読めない)。下書きが4本なのは、残りの記事案を2本ずつ1本にまとめたため(重なる薄いページを避けた)。
+
+## 12/27 1回目(13:17)
+- 点検文書は変更なし(rev 28)。記事案の文書に「12/27 1回目」(3案)が増えていた。
+- 公開2本: auracast(le-audio・neck-speaker-guide からリンク)、onsei-code(audiobook-barrier-free からリンク。広告なし)。
+- 新しい下書き2本(記事案): audible-gift(Audible.co.jp の利用条件)、neck-speaker-auto-off(ソニー・シャープの説明書、パナソニックのよくある質問。neck-speaker-battery-check の下書きにリンク → 同時か後に公開)。
+- 見送り: Read & Listen(12/26にも見送り。ヘルプは英語で、日本で使えるかが書かれていない。記事の主旨にあたるため書けない)。
+- 下書きの見直し: audiobook-daisy を横浜市立図書館のページ(2024-10-24更新)で確かめ直し、内容は一致。公開できる。nichijo-seikatsu-yougu は onsei-code が公開されたので、audiobook-daisy と同時か後に公開できる。
+- 下書きが2本だけなのは、記事案が3案で、そのうち1案が日本での可否を確かめられないため。ほかの新しいネタは、公式で確かめられ、これまでの下書き(60本以上)と重ならないものが見つからなかった。

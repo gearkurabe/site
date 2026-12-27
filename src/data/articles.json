@@ -906,5 +906,19 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/auracast/",
+  "title": "Auracastとは",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/onsei-code/",
+  "title": "印刷物の「音声コード」とは",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]
