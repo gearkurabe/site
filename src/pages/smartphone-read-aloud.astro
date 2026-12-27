@@ -5,7 +5,7 @@ import Hero from '../components/Hero.astro';
 <Base title="スマホで本や記事を読み上げて耳で聴く方法|iPhoneの「画面の読み上げ」とAndroidの「選択して読み上げ」" description="オーディオブックになっていない本や記事も、スマホの読み上げ機能で音声で聴けます。iPhoneの「画面の読み上げ」、Androidの「選択して読み上げ」、Google Play ブックスの「読み上げ」を、AppleとGoogleの公式ヘルプに沿ってまとめます。">
   <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="スマホの読み上げ機能で耳で聴く" lead="iPhoneとAndroidの読み上げ機能を、公式ヘルプに沿って整理します。" />
 
-  <p class="meta">更新日 2026-12-22 / 約3分で読めます</p>
+  <p class="meta">更新日 2026-12-27 / 約3分で読めます</p>
   <p class="note">この記事の要点:設定 →「アクセシビリティ」→「リーダーと読み上げ」で「画面の読み上げ」をオンにし、画面の上から2本指で下にスワイプすると、表示中の文章を読み上げます。速さは読み上げ中に出るコントロールで変えられます。Androidでは、設定 →「ユーザー補助」→「選択して読み上げ」のショートカットをオンにし、2本指で上にスワイプして使います。</p>
 
   <h2 class="band" id="on">iPhone:「画面の読み上げ」をオンにする</h2>
@@ -45,6 +45,17 @@ import Hero from '../components/Hero.astro';
     <li>より自然な音声での読み上げは、インターネットにつながっているときだけ使えます。</li>
   </ul>
 
+  <h2 class="band" id="reading-mode">Android:「読み上げモード」アプリ</h2>
+  <p>Googleの「読み上げモード」のアプリを入れると、Webやアプリの長い記事を読みやすく表示し、声で読み上げてもらえます。Androidのユーザー補助機能ヘルプ「読み上げモードを使用する」では、次のように案内されています。</p>
+  <ul>
+    <li>Android 9 以降のスマートフォンで使えます(今はスマートフォンだけ)。</li>
+    <li>Google Play ストアで「読み上げモード」を探して入れ、アプリの案内に沿って、ユーザー補助の設定で「読み上げモード」と「読み上げモードのショートカット」をオンにします。</li>
+    <li>読みたい画面で、フローティングボタンをタップして開きます。音量ボタンの長押しなど、別のショートカットも設定できます。</li>
+    <li>再生ボタンで読み上げが始まります。速さと声は、画面左下の設定アイコンの「音声」で変えられます。</li>
+    <li>PDF、メール、チャットのメッセージ、SNSのフィードには対応していません。</li>
+  </ul>
+  <p>ヘルプには対応する言語の一覧がなく、日本語の文章を読み上げられるかは確認できていません。</p>
+
   <h2 class="band" id="diff">オーディオブックとの違い</h2>
   <p>スマホの読み上げ機能は、合成音声が画面の文字を読みます。オーディオブックは、ナレーターなどが朗読した音声です。朗読で聴きたい人は、<a href="/audible-plan/">Audibleのプランの違い</a>や<a href="/audiobook-jp-plan/">audiobook.jpの2プラン</a>、無料で借りる方法は<a href="/audiobook-library/">図書館でオーディオブックを借りるには</a>を見てください。定額制ではなく1冊ずつ買うなら<a href="/google-play-audiobook/">Google Play ブックスでオーディオブックを聴く方法</a>もあります。耳をふさがずに聴くコツは<a href="/nagara-listening/">ながら聴きの記事</a>にまとめています。目が見えにくいなど、活字の本を読むのが難しい人は、無料で使える<a href="/audiobook-barrier-free/">サピエ図書館と国立国会図書館の音声の本</a>もあります。</p>
 
@@ -67,5 +78,6 @@ import Hero from '../components/Hero.astro';
     <li><a href="https://support.apple.com/ja-jp/guide/iphone/speak-selection-speak-screen-typing-feedback-iph96b214f0/ios" target="_blank" rel="noopener nofollow">Apple:iPhoneユーザガイド「iPhoneで画面、選択したテキスト、入力したテキストを読み上げる」</a></li>
     <li><a href="https://support.google.com/accessibility/android/answer/7349565?hl=ja" target="_blank" rel="noopener nofollow">Google:「選択して読み上げ」を使用する</a></li>
     <li><a href="https://support.google.com/googleplay/answer/11938821?hl=ja&amp;co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener nofollow">Google:Google Play ブックスで書籍の読み上げを聴く</a></li>
+    <li><a href="https://support.google.com/accessibility/android/answer/13026948?hl=ja" target="_blank" rel="noopener nofollow">Android ユーザー補助機能ヘルプ:読み上げモードを使用する</a>(確認日 2026-12-27)</li>
   </ul>
 </Base>

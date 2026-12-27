@@ -426,3 +426,10 @@
 - 新しい下書き4本(記事案): voicy(App Store・Voicy のプレスリリース)、amazon-music-audible(AV Watch の報道2本。英国ヘルプの「選び直せる日」は日本の案内でないので書かない)、neck-speaker-clear-voice(パナソニック・シャープの公式、きこエールと木聲は既存の下書きの出典。neck-speaker-hearing-aid の下書きにリンク → 同時か後に公開)、neck-speaker-skin(シャープ・パナソニックの説明書。安全の記事なので広告なし)。
 - 見直し: 下書き podcast-spotify-youtube-music に Amazon Music の節を追加(記事案「Amazon Music でポッドキャスト」を統合。BCN+R・AV Watch。米国ヘルプの再生速度は日本で確かめられないので書かない)。タイトルに Amazon Music を足した(下書きなので比較対象なし)。
 - 見送り: Audible のキッズプロフィール(日本で使えるか確かめられない。記事案にも「確かめられない場合は公開しない」とある)、Kindle の VoiceView(米国のヘルプだけで、日本の端末で使えるかが主旨にあたるため)、JVC SP-A7WT(機種ページはチャット側の担当。今の販売状況も不明)。
+
+## 12/27 3回目(23:17)
+- 点検文書は変更なし。記事案の文書に「12/27 4回目」(4案)が増えていた。
+- 公開2本: neck-speaker-auto-off(neck-speaker-guide・neck-speaker-battery-check からリンク)、nichijo-seikatsu-yougu(onsei-code からリンク。広告なし)。12/27の公開は6本で上限。
+- 見直し: smartphone-read-aloud に「Android:読み上げモードアプリ」の節を追加(記事案「Android のリーディングモード」を新しいページにせず統合。日本語のヘルプはあるが、日本語の文章を読めるかは未確認と書いた)。
+- 新しい下書き2本(記事案): audiobook-comprehension(SAGE Open 2016・Frontiers 2013 の要旨。audible-clip の下書きにリンク)、neck-speaker-temperature(ソニー・シャープの説明書。neck-speaker-care の下書きにリンク)。リンク先の下書きを先か同時に公開する。
+- 見送り: ネックスピーカーの音漏れ(公開中の neck-speaker-vs-open-ear に「周りの人にも聞こえる」と同じ内容がある)。
