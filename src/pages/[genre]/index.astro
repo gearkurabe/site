@@ -134,7 +134,7 @@ const pickerItems = ordered.map((p) => ({
     {finder.map((f) => (
       <section class="finder-box" aria-labelledby={`f-${f.href.replace(/\W/g, '')}`}>
         <h3 id={`f-${f.href.replace(/\W/g, '')}`}>{f.title}<span class="finder-use">{f.use}</span></h3>
-        <p class="meta">{f.lead}</p>
+        <p class="lead-text">{f.lead}</p>
         {f.rows.map((r) => (
           <div class="finder-row">
             <p class="finder-band">{r.label}</p>
@@ -169,7 +169,7 @@ const pickerItems = ordered.map((p) => ({
       </li>
     ))}
   </ul>
-  <p class="meta">使うには、自分で音楽ファイル(MP3など)を本体に入れる必要があります。Spotifyなどの配信サービスの曲は、入れられません。パソコンから入れる具体的な手順は、製品ごとに販売ページや説明書でご確認ください。それ以外のモデルの「なし」は、公式の仕様に記載がないものです。</p>
+  <p>使うには、自分で音楽ファイル(MP3など)を本体に入れる必要があります。Spotifyなどの配信サービスの曲は、入れられません。パソコンから入れる具体的な手順は、製品ごとに販売ページや説明書でご確認ください。それ以外のモデルの「なし」は、公式の仕様に記載がないものです。</p>
 
   <h2 class="band" id="about">{g.name}とは?</h2>
   <p>耳の穴をふさがずに、骨を伝わる振動で音を聞くイヤホンです。周囲の音も聞こえやすいので、通勤や運動、在宅ワークなどの「ながら聴き」に向いています。</p>
@@ -181,7 +181,7 @@ const pickerItems = ordered.map((p) => ({
   {tiers.map((t) => t.items.length > 0 && (
     <section aria-labelledby={`tier-${t.key}`}>
       <h3 class="tier-title" id={`tier-${t.key}`}>{t.name}({t.range})</h3>
-      <p class="meta">{t.blurb}</p>
+      <p class="lead-text">{t.blurb}</p>
       <ol class="cards">
         {t.items.map(({ p, n }) => <ProductCard p={p} n={n} specs={g.specs} genre={genre} />)}
       </ol>
@@ -208,12 +208,12 @@ const pickerItems = ordered.map((p) => ({
   .finder-use { font-size: 0.78rem; font-weight: 700; color: var(--accent-text); background: var(--tint); border-radius: 999px; padding: 1px 10px; }
   .finder-box > .meta { margin: 0 0 8px; }
   .finder-row { display: grid; grid-template-columns: 11em 1fr; gap: 4px 12px; padding: 8px 0; border-top: 1px solid var(--line); }
-  .finder-band { margin: 0; font-weight: 800; font-size: 0.92rem; }
+  .finder-band { margin: 0; font-weight: 800; font-size: 1rem; }
   .finder-items { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-  .finder-items li { border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; background: var(--bg); line-height: 1.5; font-size: 0.92rem; }
+  .finder-items li { border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; background: var(--bg); line-height: 1.5; font-size: 1rem; }
   .finder-items a { font-weight: 700; }
   .finder-tag { margin-left: 8px; font-size: 0.82rem; color: var(--muted); }
-  .finder-more { margin: 6px 0 0; font-size: 0.9rem; text-align: right; }
+  .finder-more { margin: 6px 0 0; font-size: 1rem; text-align: right; }
   @media (max-width: 640px) {
     .finder-row { grid-template-columns: 1fr; }
     .finder-items li { width: 100%; box-sizing: border-box; display: flex; justify-content: space-between; gap: 8px; }

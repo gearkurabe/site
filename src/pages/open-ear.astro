@@ -97,7 +97,7 @@ const pickerItems = ordered.map((p) => ({
   {tiers.map((t) => t.items.length > 0 && (
     <section aria-labelledby={`tier-${t.key}`}>
       <h3 class="tier-title" id={`tier-${t.key}`}>{t.name}({t.range})</h3>
-      <p class="meta">{t.blurb}</p>
+      <p class="lead-text">{t.blurb}</p>
       <ol class="cards">
         {t.items.map(({ p, n }) => <ProductCard p={p} n={n} specs={specs} genre={null} />)}
       </ol>
