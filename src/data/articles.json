@@ -962,5 +962,19 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/audible-clip/",
+  "title": "Audibleのクリップとメモの使い方",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-comprehension/",
+  "title": "聴いても読んでも理解は同じ?",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

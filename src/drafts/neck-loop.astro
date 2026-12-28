@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base noFooterBanner title="ネックループとネックスピーカーの違い|補聴器のTコイルで聴く首かけの受信機" description="ネックループは、補聴器や人工内耳のTコイルに音を届ける首かけの受信機で、スピーカーから音を出すネックスピーカーとは仕組みが違います。フォナックの取扱説明書と、江戸川区・大田区の案内からまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックループとは" lead="名前は似ていても、音の届け方が違います。" />
+
+  <p class="meta">更新日 2026-12-28 / 約3分で読めます</p>
+  <p class="note">この記事の要点:ネックスピーカーは、首にかけた本体のスピーカーから音を出します。ネックループは、首にかけた輪から磁気で音を送り、補聴器や人工内耳の中のTコイル(テレコイル)で受け取ります。使うには、Tコイルのある補聴器か人工内耳が必要です。</p>
+
+  <h2 class="band" id="diff">仕組みの違い</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col"></th><th scope="col">ネックスピーカー</th><th scope="col">ネックループ</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">音の出かた</th><td>首もとのスピーカーから音を出す</td><td>輪から磁気で送り、補聴器や人工内耳のTコイルで受け取る</td></tr>
+        <tr><th scope="row">使う人</th><td>だれでも</td><td>Tコイルのある補聴器・人工内耳を使う人(ヘッドホンをつなげる機種もある)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="roger">ネックループの例(フォナック Roger NeckLoop)</h2>
+  <p>フォナックの Roger NeckLoop(ロジャー ネックループ)の取扱説明書は、話し手のロジャー送信機の音声を受け取り、補聴器や人工内耳のTコイルに届ける受信機と説明しています。</p>
+  <ul>
+    <li>使うときは、補聴器をTコイルに対応したプログラムに切り替えます。</li>
+    <li>市販の3.5mmのヘッドホンをつなげば、補聴器を使わない人も聴けます(ヘッドホンをつないでいる間は、ネックループは使えません)。</li>
+    <li>充電は約1時間で80%、約3時間で100%。満充電で約10時間使えます。</li>
+    <li>電池は自分で交換できません。交換は有償で、販売店に相談します。</li>
+    <li>36か月未満の乳幼児には使いません。ペースメーカーなどの医療機器を使っている人は、医師や医療機器のメーカーの指示に従います。</li>
+  </ul>
+
+  <h2 class="band" id="loop">会場に置く「ヒアリングループ」</h2>
+  <p>首にかけるものとは別に、床などにワイヤーを回して、マイクの音を磁気で届ける「ヒアリングループ」があります。</p>
+  <ul>
+    <li>江戸川区は、Tコイル付きの補聴器や人工内耳を使う人は、スイッチを「T」に切り替えて使うよう案内しています。区は機器を無料で貸し出しています(期間は1週間以内。運搬費や電池は利用者の負担)。</li>
+    <li>大田区は、補聴器などを使っていない人は付属のイヤホンを使うこと、聞こえ方には個人差があることを案内しています。区役所や区民ホールなど、設置・貸出をしている施設も載せています。</li>
+  </ul>
+
+  <h2 class="band" id="check">補聴器を使っている人は</h2>
+  <p>自分の補聴器にTコイルがあるかは、補聴器の販売店や取扱説明書で確かめます。テレビの音をネックスピーカーで聴く方法は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>にあります。聞こえに不安があるときは、耳鼻咽喉科で相談してください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Roger以外の、テレビやスマホにつなぐ市販のネックループの、国内メーカーの公式の仕様。</li>
+    <li>Tコイルのある補聴器の割合。</li>
+    <li>聞こえがよくなるかどうか(この記事では扱いません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-28)</h2>
+  <ul class="sources">
+    <li><a href="https://www.phonak.com/content/dam/phonak/ja/documents/user-guides/UserGuide_JA__Roger_NeckLoop_v01.pdf.coredownload.pdf" target="_blank" rel="noopener nofollow">フォナック:Roger NeckLoop 取扱説明書(PDF)</a></li>
+    <li><a href="https://www.city.edogawa.tokyo.jp/e041/kenko/fukushikaigo/shogaisha/service/seikatsu/sonota/hiaringu.html" target="_blank" rel="noopener nofollow">江戸川区:ヒアリングループの貸出し</a></li>
+    <li><a href="https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/mizikana_kaishoho/motto/hearing-loop.html" target="_blank" rel="noopener nofollow">大田区:ヒアリングループ</a></li>
+  </ul>
+</Base>

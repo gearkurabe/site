@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー テレビ", "ネックスピーカー テレビ"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ネックスピーカーのソフトウェアを更新する|ソニー SRS-NS7 の自動と手動の手順" description="ソニーのネックバンドスピーカー SRS-NS7 は、スマホのアプリで本体のソフトウェアを更新できます。自動で更新する設定と手動の手順、アプリの名前が変わった点を、ソニーのヘルプガイドとサポートページからまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ソフトウェアを最新にする" lead="SRS-NS7 は、スマホのアプリから更新します。" />
+
+  <p class="meta">更新日 2026-12-28 / 約3分で読めます</p>
+  <p class="note">この記事の要点:ソニーは、SRS-NS7 のソフトウェアを最新にして使うことをすすめています。アプリの「ソフトウェアの自動ダウンロード」がオン(買ったときの設定)なら、ダウンロードと本体への転送は自動で始まります。</p>
+
+  <h2 class="band" id="why">更新するとどうなるか</h2>
+  <p>SRS-NS7 のヘルプガイドは、アプリで最新のソフトウェアを入れると、新しい機能が使えたり、一部の問題が解決したりすることがあると説明しています。最新のソフトウェアや更新のしかたの詳しいことは、ソニーのサポートページのお知らせで確かめるよう案内しています。</p>
+
+  <h2 class="band" id="app">アプリの名前</h2>
+  <p>ヘルプガイドには「Sony | Headphones Connect」と書かれています。ソニーの特設ページでは、今のアプリは「Sony | Sound Connect(旧Headphones Connect)」と表記されていて、SRS-NS7 のサポートページのダウンロード欄にも Sound Connect が載っています。名前は変わっていますが、同じアプリです。</p>
+
+  <h2 class="band" id="auto">自動で更新する</h2>
+  <p>アプリの「ソフトウェアの自動ダウンロード」がオンなら、ダウンロードと転送が自動で始まります。買ったときはオンになっています。</p>
+
+  <h2 class="band" id="manual">手動で更新する</h2>
+<ol>
+    <li>更新用のソフトウェアを、サーバーからスマホにダウンロードします。</li>
+    <li>スマホから本体に転送します。</li>
+    <li>画面の指示に従って更新します。</li>
+  </ol>
+  <p>充電のしかたは<a href="/neck-speaker-charging/">ネックスピーカーは充電しながら使える?</a>、テレビにつなぐときは<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>最新のソフトウェアのバージョンと、更新の内容。</li>
+    <li>更新に必要な電池の残量と、更新中にしてはいけないこと(ヘルプガイドに書かれていません)。</li>
+    <li>シャープ・パナソニックなど、ほかのメーカーのネックスピーカーに更新の仕組みがあるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-28)</h2>
+  <ul class="sources">
+    <li><a href="https://helpguide.sony.net/speaker/srs-ns7/v1/ja/contents/TP1000429534.html" target="_blank" rel="noopener nofollow">ソニー:SRS-NS7 ヘルプガイド「ソフトウェアアップデートについて」</a></li>
+    <li><a href="https://www.sony.jp/headphone/special/soundconnect/" target="_blank" rel="noopener nofollow">ソニー:Sony | Sound Connect(旧Headphones Connect)</a></li>
+    <li><a href="https://support.sony.jp/electronics/support/speakers-wireless-speakers/srs-ns7" target="_blank" rel="noopener nofollow">ソニー:SRS-NS7 サポートページ</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
