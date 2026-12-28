@@ -444,3 +444,8 @@
 ## 12/28 外部リンクの別タブ点検(本人の指摘、コーディネーター経由)
 - ビルド結果の全ページを調べ、別タブにならない外部リンクは2ページ17件(what-is-bone-conduction の出典3件、/bone-conduction/compare/ の出典14件=[genre]/compare/index.astro)。両方を直した。下書きに漏れはなし。
 - 再発防止: src/middleware.js の externalBlank() が、ビルド時に全ページの外部リンク(gearkurabe.com 以外の http(s)://・//)に target="_blank" と rel="noopener" を付ける。書き忘れても別タブになる。
+
+## 12/28 広告の表示の文字の大きさ(コーディネーター依頼、ブックライブの提携条件)
+- 広告の表示(PRの札、「このページには広告(アフィリエイトリンク)が含まれます」、ボタン・表の近くの「広告(アフィリエイトリンク)です」、Audible・Amazonの参加者表記、フッターの広告の説明)に専用クラス ad-label を付け、Base.astro で font-size:1rem(本文と同じ)にした。PRの札(.ad-pr)も1rem。
+- 下書きと gen.py、middleware の自動の表示にも ad-label を付けた。新しい記事の広告の表示にも必ず class="ad-label" を付ける。
+- 確認: ad-label-size.cjs で広告の表示の小さい文字は0件(残りは出典の題名の「PR TIMES」など広告でない行)。スマホ幅375pxで横にはみ出しなし。

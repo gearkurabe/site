@@ -42,7 +42,7 @@ const cell = (x, s) => {
   <Hero slot="hero" compact eyebrow={p.maker} title={p.name} lead={p.tagline} />
 
   <p class="meta"><a href={`/${genre}/`}>{g.headline}</a> &gt; {p.name}</p>
-  <p class="note">{link && link.ad && 'このページには広告(アフィリエイトリンク)が含まれます。'}スペックは、メーカー公式または販売元の情報で確認できた値です。「こんな人に」と気をつけたい点は、運営者の見立てを含みます。実際に使った感想ではありません。</p>
+  <p class="note ad-label">{link && link.ad && 'このページには広告(アフィリエイトリンク)が含まれます。'}スペックは、メーカー公式または販売元の情報で確認できた値です。「こんな人に」と気をつけたい点は、運営者の見立てを含みます。実際に使った感想ではありません。</p>
 
   <nav class="toc" aria-label="目次">
     <p class="toc-title">目次</p>

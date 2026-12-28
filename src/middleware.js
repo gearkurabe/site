@@ -6,7 +6,7 @@ import list from './data/articles.json';
 
 const targets = new Set(list.map((a) => a.path));
 const AD_LINK = /(valuecommerce\.com|a8\.net|moshimo\.com|al\.dmm\.com|linksynergy\.com|rentracks\.jp)/;
-const NOTICE = '<p class="meta">このページには広告(アフィリエイトリンク)が含まれます。</p>';
+const NOTICE = '<p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。</p>';
 
 function addAdNotice(html) {
   const start = html.search(/<main\b[^>]*>/i);

@@ -34,7 +34,7 @@ const others = data.products.filter((x) => x.id !== p.id).sort((a, b) => a.listP
   <Hero slot="hero" compact eyebrow={p.maker} title={p.name} lead={p.tagline} />
 
   <p class="meta"><a href="/open-ear/">オープンイヤーイヤホンおすすめ{data.products.length}選</a> &gt; {p.name}</p>
-  <p class="note">{link && link.ad && 'このページには広告(アフィリエイトリンク)が含まれます。'}スペックは、メーカー公式の情報で確認できた値です。「こんな人に」と気をつけたい点は、公開情報をもとにした運営者の整理で、実際に使った感想ではありません。</p>
+  <p class="note ad-label">{link && link.ad && 'このページには広告(アフィリエイトリンク)が含まれます。'}スペックは、メーカー公式の情報で確認できた値です。「こんな人に」と気をつけたい点は、公開情報をもとにした運営者の整理で、実際に使った感想ではありません。</p>
 
   <nav class="toc" aria-label="目次">
     <p class="toc-title">目次</p>

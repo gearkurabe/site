@@ -121,6 +121,8 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .lead { color: var(--muted); margin: 0 0 24px; }
       .note { background: var(--tint); border-radius: 8px; padding: 12px 16px; font-size: 0.9rem; margin: 0 0 28px; }
       .meta { color: var(--muted); font-size: 0.88rem; }
+      /* 広告の表示は本文と同じ大きさ以上にする(ASPの条件) */
+      .ad-label, .note.ad-label, .meta.ad-label, .site-footer .ad-label { font-size: 1rem; }
       .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 150px; min-height: 48px; background: var(--btn-bg); color: var(--btn-fg); padding: 10px 26px; border-radius: 12px; text-decoration: none; font-size: 0.97rem; font-weight: 800; letter-spacing: 0.02em; border: 2px solid var(--btn-bg); box-shadow: 0 2px 6px rgba(138, 90, 0, 0.18); transition: background .15s, box-shadow .15s; }
       .btn::after { content: "›"; font-size: 1.25em; line-height: 1; }
       .btn:hover { background: var(--btn-hover); border-color: var(--btn-hover); color: #111111; box-shadow: 0 3px 10px rgba(138, 90, 0, 0.28); }
@@ -354,16 +356,16 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     </header>
     <slot name="hero" />
     <main>
-      {article && article.products.length > 0 && <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。</p>}
+      {article && article.products.length > 0 && <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。</p>}
       <slot />
       {article && <ArticleExtras article={article} />}
       {!noFooterBanner && <AudibleBanner />}
     </main>
     <footer class="site-footer">
       <div class="wrap">
-        <p>当サイトはアフィリエイト広告を利用しています。商品リンクから購入されると、運営者に報酬が入ることがあります。</p>
-        <p>{DISCLOSURE}</p>
-        <p>Amazonのアソシエイトとして、ギアクラブは適格販売により収入を得ています。</p>
+        <p class="ad-label">当サイトはアフィリエイト広告を利用しています。商品リンクから購入されると、運営者に報酬が入ることがあります。</p>
+        <p class="ad-label">{DISCLOSURE}</p>
+        <p class="ad-label">Amazonのアソシエイトとして、ギアクラブは適格販売により収入を得ています。</p>
         <p class="links"><a href="/bone-conduction/">骨伝導イヤホンの一覧</a><a href="/open-ear/">オープンイヤーイヤホンの一覧</a></p>
         <p class="links"><a href="/guide/">記事一覧</a><a href="/faq/">よくある質問</a><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a></p>
       </div>
