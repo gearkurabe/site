@@ -948,5 +948,19 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/bluetooth-range/",
+  "title": "Bluetoothの「通信距離 約10m」とは",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/bluetooth-profile/",
+  "title": "Bluetoothの「プロファイル」とは",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
  }
 ]

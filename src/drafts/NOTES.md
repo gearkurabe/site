@@ -433,3 +433,10 @@
 - 見直し: smartphone-read-aloud に「Android:読み上げモードアプリ」の節を追加(記事案「Android のリーディングモード」を新しいページにせず統合。日本語のヘルプはあるが、日本語の文章を読めるかは未確認と書いた)。
 - 新しい下書き2本(記事案): audiobook-comprehension(SAGE Open 2016・Frontiers 2013 の要旨。audible-clip の下書きにリンク)、neck-speaker-temperature(ソニー・シャープの説明書。neck-speaker-care の下書きにリンク)。リンク先の下書きを先か同時に公開する。
 - 見送り: ネックスピーカーの音漏れ(公開中の neck-speaker-vs-open-ear に「周りの人にも聞こえる」と同じ内容がある)。
+
+## 12/28 1回目(13:17)
+- 点検文書は変更なし(rev 28)。記事案に「12/28 1回目」(4案)が増えていた。
+- 公開2本: bluetooth-range・bluetooth-profile(同時公開。neck-speaker-guide・neck-speaker-codec・neck-speaker-noise からリンク)。
+- 新しい下書き2本(記事案): audible-language-learning(英語と他言語の2案を1本に統合。Audibleの各ページとケンブリッジのCEFRページを開いて確認。独12冊すべて対象、中6冊中5冊、仏14冊中9冊)、neck-speaker-yupack(日本郵便のページとPDF。保存コピーのため本文に注記)。
+- 見送り: PSEマークの案。記事の主旨「ネックスピーカー本体がPSEの対象か」が経済産業省の資料で確かめられない(案にも推測の一文があった)。
+- 下書きが2本なのは、新しい記事案が4案で、うち2案を統合、1案を見送ったため。
