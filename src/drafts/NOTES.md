@@ -440,3 +440,7 @@
 - 新しい下書き2本(記事案): audible-language-learning(英語と他言語の2案を1本に統合。Audibleの各ページとケンブリッジのCEFRページを開いて確認。独12冊すべて対象、中6冊中5冊、仏14冊中9冊)、neck-speaker-yupack(日本郵便のページとPDF。保存コピーのため本文に注記)。
 - 見送り: PSEマークの案。記事の主旨「ネックスピーカー本体がPSEの対象か」が経済産業省の資料で確かめられない(案にも推測の一文があった)。
 - 下書きが2本なのは、新しい記事案が4案で、うち2案を統合、1案を見送ったため。
+
+## 12/28 外部リンクの別タブ点検(本人の指摘、コーディネーター経由)
+- ビルド結果の全ページを調べ、別タブにならない外部リンクは2ページ17件(what-is-bone-conduction の出典3件、/bone-conduction/compare/ の出典14件=[genre]/compare/index.astro)。両方を直した。下書きに漏れはなし。
+- 再発防止: src/middleware.js の externalBlank() が、ビルド時に全ページの外部リンク(gearkurabe.com 以外の http(s)://・//)に target="_blank" と rel="noopener" を付ける。書き忘れても別タブになる。

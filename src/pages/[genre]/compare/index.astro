@@ -76,7 +76,7 @@ const specCell = (p, s) => {
   </div>
   <ul class="sources">
     {g.products.filter((p) => p.specSource).map((p) => (
-      <li>{p.name}のスペック出典:<a href={p.specSource.url} rel="noopener nofollow">{p.specSource.label}</a>(確認日 {p.specSource.checkedAt})</li>
+      <li>{p.name}のスペック出典:<a href={p.specSource.url} target="_blank" rel="noopener nofollow">{p.specSource.label}</a>(確認日 {p.specSource.checkedAt})</li>
     ))}
   </ul>
 </Base>
