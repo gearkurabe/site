@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー 通話", "ネックスピーカー 通話"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ネックスピーカーで電話に出る・切る|iPhoneの通話の出し先と、ソニー・シャープのボタン操作" description="ネックスピーカーで電話に出る、切る、断る、マイクを切る操作を、ソニー SRS-NB10 とシャープ AN-SX8 の説明書で確かめました。iPhoneで、通話の音をいつもBluetooth機器から出す設定と、自動で電話に出る設定もまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーで電話をする" lead="通話は、スマホとHFPでつながっているときに使えます。" />
+
+  <p class="meta">更新日 2026-12-28 / 約3分で読めます</p>
+  <p class="note">この記事の要点:SRS-NB10 は再生/通話ボタン、AN-SX8 は再生/ポーズボタンを押すと、電話に出たり切ったりできます。iPhoneは「通話オーディオルーティング」で、通話の音を出す先を決めておけます。</p>
+
+  <h2 class="band" id="hfp">通話にはHFPでのつながりが必要</h2>
+  <p>ソニーは、ネックスピーカーから着信音や発信音が聞こえないときは、HFPかHSP(どちらも通話用の仕組み)でつながっていない可能性があるとして、スマホの接続の状態を確かめるよう案内しています。両方に対応しているときはHFPを使うよう書いています。仕組みは<a href="/bluetooth-profile/">Bluetoothの「プロファイル」とは</a>にあります。</p>
+
+  <h2 class="band" id="sony">ソニー SRS-NB10 の操作</h2>
+  <ul>
+    <li><strong>電話に出る・切る:</strong>再生/通話ボタンを押します。着信のときは、再生中の音楽が止まり、本体から着信音が鳴ります。</li>
+    <li><strong>スマホでかけた電話の音を本体に移す:</strong>再生/通話ボタンを約2秒押し続けます。</li>
+    <li><strong>マイクを切る:</strong>通話中にマイクミュートボタンを押すと、マイクがオフになり音声で知らせます。オフの間は7秒ごとに通知音が鳴ります。もう一度押すとオンに戻ります。</li>
+    <li>このボタンは本体のマイクだけを切ります。スマホやパソコンのアプリのマイクの設定とは連動しません。</li>
+    <li>通話の音量は、音楽の音量とは別に設定されます。</li>
+    <li>携帯電話は本体から50cm以上離すと、雑音が入りにくくなります。</li>
+  </ul>
+
+  <h2 class="band" id="sharp">シャープ AN-SX8 の操作</h2>
+  <ul>
+    <li><strong>電話に出る・切る:</strong>再生/ポーズボタンを押します。</li>
+    <li><strong>着信を断る:</strong>再生/ポーズボタンを約2秒長押しします。</li>
+    <li><strong>通話をスマホに移す:</strong>3D/モード切換ボタンと+ボタンを同時に約2秒長押しします。もう一度同じ操作をすると本体に戻ります。</li>
+    <li><strong>マイクを切る:</strong>マイクミュートボタンを押します。</li>
+    <li>テレビ用の送信機の入力が「USB」のときは、一部の通話の操作ができません(どの操作かは説明書に書かれていません)。</li>
+  </ul>
+
+  <h2 class="band" id="iphone">iPhone:通話の音を出す先を決めておく</h2>
+  <p>AppleのiPhoneユーザガイドでは、次の設定が案内されています。</p>
+<ol>
+    <li>「設定」→「アクセシビリティ」→「タッチ」→「通話オーディオルーティング」を開きます。</li>
+    <li>通話の音を出す先(Bluetoothヘッドセットなど)を選びます。</li>
+  </ol>
+  <p>同じ「タッチ」の画面の「自動で電話に出る」をオンにすると、決めた秒数のあとに自動で電話に出ます。家事などで手がふさがっているときに使えます。</p>
+
+  <h2 class="band" id="more">あわせて読む</h2>
+  <p>会議で使うときのミュートは<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>、つなぎ直し方は<a href="/neck-speaker-pairing/">ネックスピーカーのペアリング</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>SRS-NB10 で着信を断る操作(ヘルプガイドに見つかりませんでした)。</li>
+    <li>AN-SX8 で通話の音量を変える操作(説明書に書かれていません)。</li>
+    <li>パナソニックなど、ほかのメーカーの操作。</li>
+    <li>Appleのページは保存された写しで読みました。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-28)</h2>
+  <ul class="sources">
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(PDF)</a></li>
+    <li><a href="https://jp.sharp/support/soundpartner/doc/ansx8_mn.pdf?productId=AN-SX8" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 取扱説明書(PDF)</a></li>
+    <li><a href="https://support.apple.com/ja-jp/guide/iphone/iph29145acf1/ios" target="_blank" rel="noopener nofollow">Apple:iPhoneの通話オーディオルーティングと自動で電話に出る</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

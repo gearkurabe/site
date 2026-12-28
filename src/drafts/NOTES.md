@@ -449,3 +449,11 @@
 - 広告の表示(PRの札、「このページには広告(アフィリエイトリンク)が含まれます」、ボタン・表の近くの「広告(アフィリエイトリンク)です」、Audible・Amazonの参加者表記、フッターの広告の説明)に専用クラス ad-label を付け、Base.astro で font-size:1rem(本文と同じ)にした。PRの札(.ad-pr)も1rem。
 - 下書きと gen.py、middleware の自動の表示にも ad-label を付けた。新しい記事の広告の表示にも必ず class="ad-label" を付ける。
 - 確認: ad-label-size.cjs で広告の表示の小さい文字は0件(残りは出典の題名の「PR TIMES」など広告でない行)。スマホ幅375pxで横にはみ出しなし。
+
+## 12/28 3回目(23:17)
+- 点検文書が rev 32 に更新(15章 新しい記事案 ギアクラブ20本、点検の指摘4件)。記事案の文書に「12/28 4回目」(4案)。
+- 点検の指摘を直した: nhk-gogaku の audiobook.jp の節は、特設ページの商品が2020・2021年度版だけで古いため削除(19:17の回で足したもの)。「NHKラジオ第2」は公式どうしで表記が分かれるため波の名前を外し、未確認に理由を書いた。neck-speaker-codec に AN-SS3(SBC・AAC・LC3、Bluetooth 5.3。取扱説明書26ページ)を追加し、未確認の行を削除。an-ss3 のページは元から正しかった。
+- 公開2本: neck-speaker-care・neck-speaker-temperature(neck-speaker-guide・neck-speaker-charging・care からリンク)。12/28の公開は6本で上限。
+- 新しい下書き4本: neck-speaker-phone(記事案「電話に出る」+15章#1 通話オーディオルーティング)、tokutei-rokuonbutsu(15章#11。広告なし)、windows-spatial-sound(15章#8)、youtube-background-listen(15章#17)。
+- 記事案のflierは下書き flier-audio と重なる(公式で料金と7日間無料の条件が同じことを確認)。Audible オーディオファーストは報道だけで公式未確認、iPhone のモノラルは日本語のメニュー表記が未確認で、どちらも次回以降。
+- 15章の残り(#2〜7、#9〜10、#12〜16、#18〜20)は次の回から使う。#16(著作権法37条)は roudoku-copyright と重なるか確かめてから。
