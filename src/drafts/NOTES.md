@@ -467,3 +467,10 @@
 - 読ませる文字を本文と同じ大きさに: 一覧のカードの説明(t.blurb・f.lead → .lead-text)、アイコンカードの説明と「対処」、場面カードの説明、ピックアップの一言、聴く読書の案内バナー、運営者の体験の囲み(5ページ)、関連記事への誘導(CrossLink)、記事内の機種の「スペックと特徴を見る」、棒グラフの機種名と値、スペックの札、方式の図の段、機種の絞り込み。
 - 読む人が損をする条件を注意書きから本文へ: 機内でのスマホの扱い(airplane-earphone)、MP3を自分で入れる必要(骨伝導の一覧)、LDACはiOSで使えない(compare-aeroclip・compare-aerofit)、事業者は産業廃棄物(earphone-battery-safety)。
 - そのまま: 広告の表示(提携条件で1rem)、ボタン・レンタルの案内・ヘッダー(共通部品)、札やバッジ。
+
+## 12/29 1回目(13:17)
+- 点検文書は rev 32 のまま。記事案に「12/29 1回目」(5案)。
+- 公開2本: audible-language-learning(audible-plan・nhk-gogaku からリンク)、neck-speaker-yupack(neck-speaker-guide・neck-speaker-charging からリンク)。
+- 見直し4ページ(点検文書15章の案を既存ページに統合): google-play-audiobook にファミリー ライブラリ(#13。未確認の行を解消)、audiobook-barrier-free に国会図書館の全文テキストデータ(#15)、ear-volume に iPhone の「ヘッドフォンの安全性」(#5)、apple-podcasts-listen にサブスクリプション(#20)。
+- 新しい下書き4本: neck-speaker-voice-assistant(記事案)、neck-speaker-an-sc1(記事案)、am-radio-kyushi(15章#18、広告なし)、google-nest-listen(15章#2+#19)。voice-assistant は an-sc1・neck-speaker-phone の下書きにリンク → 3本は同時か順に公開。
+- 見送り: 記事案の Audible 3本(端末から削除、リスト、ライブラリに作品がない)。日本版ヘルプの本文を読めず、海外版だけでは日本のメニュー名を確かめられない(これまでと同じ判断)。
