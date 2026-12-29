@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="Chromebookで文章を読み上げる|「選択して読み上げ」の使い方" description="Chromebookには、選んだ文章を声で読み上げる「選択して読み上げ」があります。オンにする手順、3つの使い方、止め方、読んでいる単語のハイライトを、Chromebookのヘルプからまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="Chromebookで読み上げ" lead="選んだ文章を、その場で声で読み上げます。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Chromebookの「選択して読み上げ」は、「設定」→「ユーザー補助」でオンにします。「検索」キーを押しながら文章をなぞるか、文章を選んで「検索」キー+Sで読み上げます。</p>
+
+  <h2 class="band" id="on">オンにする</h2>
+<ol>
+    <li>右下の時刻を選びます(Alt+Shift+Sキーでも開けます)。</li>
+    <li>「設定」→「ユーザー補助」を選びます。</li>
+    <li>「テキスト読み上げ」の「選択して読み上げ」をオンにします。</li>
+  </ol>
+
+  <h2 class="band" id="use">読み上げる3つの方法</h2>
+  <ul>
+    <li>「検索」キーを押したまま、読みたい部分をポインタでなぞります。</li>
+    <li>読みたい文章を選んでから、「検索」キー+Sを押します。</li>
+    <li>右下の時刻の近くに出る「選択して読み上げ」を選び、読みたい部分をなぞります。</li>
+    <li>タッチスクリーンでは、文の行をタップするか、指でなぞります。</li>
+  </ul>
+    <p>止めるときは、「Ctrl」キーか「検索」キーを押すか、「停止」を選びます。ナビゲーション コントロールで、一時停止や再生、速さの調整、行の飛ばしができます。</p>
+
+  <h2 class="band" id="hl">読んでいる所を目で追う</h2>
+  <p>設定には「話されている単語を強調表示する」「次の色で単語をハイライト表示」「背景コンテンツに影をつける」があります。耳と目の両方で追うと、長い文章も追いやすくなります。</p>
+
+  <h2 class="band" id="more">あわせて読む</h2>
+  <p>スマホで読み上げる方法は<a href="/smartphone-read-aloud/">スマホで本や記事を読み上げる</a>、ブラウザの読み上げは<a href="/browser-read-aloud-smartphone/">スマホのブラウザで記事を読み上げる</a>にまとめています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>声の種類や言語の変え方(別のヘルプページにあり、この記事では読んでいません)。</li>
+    <li>速さを変える設定の項目名(ヘルプに項目名の記載がありません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://support.google.com/chromebook/answer/9032490?hl=ja" target="_blank" rel="noopener nofollow">Chromebook ヘルプ:テキストの読み上げを聞く</a></li>
+  </ul>
+</Base>

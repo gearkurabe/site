@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="朗読CDをパソコンに取り込んでスマホで聴く|Windowsのメディア プレーヤーとMacのミュージック" description="図書館や書店の朗読CDは、パソコンに取り込めばスマホでも聴けます。Windowsの「メディア プレーヤー」とMacの「ミュージック」での取り込み方、形式の選び方、雑音が入るときの対処を、MicrosoftとAppleのサポートページからまとめます。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="朗読CDを取り込んで聴く" lead="取り込んだ音声は、自分で聴くためだけに使います。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Windowsは「メディア プレーヤー」、Macは「ミュージック」アプリで朗読CDを取り込めます。Windowsでは形式をWMA・WAV・MP3から選べ、Macは最初の設定ではAACで読み込みます。取り込んだ音声は、自分で聴く範囲で使います。</p>
+
+  <h2 class="band" id="win">Windows の「メディア プレーヤー」</h2>
+<ol>
+    <li>メディア プレーヤーを開きます。</li>
+    <li>朗読CDをパソコンのドライブに入れます。</li>
+    <li>取り込みのボタン(Microsoftのページの表記は「RIP CD」)を選びます。いらない曲は、横のチェックを外します。</li>
+  </ol>
+    <ul>
+    <li>取り込んだ音声は、WMA・WAV・MP3のどれかで保存されます。形式と音質は「リップ設定」の「フォーマット」「音質」で変えられます。変えた設定は、これから取り込む曲だけに効きます。</li>
+    <li>保存先は、最初は「ミュージック」フォルダーです。「リップ設定」のオプションで変えられます。</li>
+    <li>曲名などを自動で取るには、インターネットにつながっている必要があります。</li>
+  </ul>
+
+  <h2 class="band" id="mac">Mac の「ミュージック」</h2>
+<ol>
+    <li>朗読CDをドライブに入れます。全部の曲を読み込むなら「はい」、一部なら「いいえ」を選び、読み込まない曲のチェックを外します。</li>
+    <li>右上の「読み込み」を押し、読み込み設定を選んで「OK」を押します。</li>
+    <li>終わったら、右上の取り出しボタンでCDを出します。</li>
+  </ol>
+    <ul>
+    <li>読み込みの形式は、最初の設定ではAACです。</li>
+    <li>「環境設定」→「一般」の「CDがセットされたとき」で、「CDを読み込んで取り出す」などを選べます。何枚もある朗読CDを続けて読み込むときに便利です。</li>
+    <li>雑音が入るときは、「環境設定」→「ファイル」→「読み込み設定」の「オーディオCDの読み込み時にエラー訂正を使用」をオンにして読み込み直します。</li>
+    <li>10分以上かかるときは、CDの汚れや傷が考えられます。柔らかい布で拭いてからやり直します。</li>
+    <li>インターネットにつながっていないと、曲名は「トラック01」のように表示されます。</li>
+  </ul>
+
+  <h2 class="band" id="law">取り込んだ音声の使い方</h2>
+  <p>文化庁の著作権テキストでは、家庭内など限られた範囲で、仕事以外の目的で、使う本人が複製する場合は、私的使用のための複製として認められています。人に渡したり、インターネットに載せたりすると、この例外に当たりません。くわしくは<a href="/roudoku-copyright/">朗読と著作権</a>にまとめています。</p>
+
+  <h2 class="band" id="more">あわせて読む</h2>
+  <p>CDやmp3プレーヤーで聴く方法の全体は<a href="/audiobook-mp3-cd/">オーディオブックをパソコン・ウォークマン・CDで聴ける?</a>、配信で聴く方法は<a href="/audible-plan/">Audibleの料金とプラン</a>にあります。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Windows 11 の新しい「メディア プレーヤー」と以前の Windows Media Player で、ボタンの名前が同じか(Microsoftのページは保存された写しで読みました)。</li>
+    <li>いまのmacOSで、メニューの名前が「環境設定」か「設定」か(Appleのページは macOS Monterey 12 の版です)。</li>
+    <li>取り込んだ音声をiPhoneへ入れる手順の日本語の項目名。</li>
+    <li>図書館で借りたCDを取り込むときの、図書館ごとの決まり。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://support.microsoft.com/ja-jp/help/15062/windows-burn-rip-cds" target="_blank" rel="noopener nofollow">Microsoft サポート:CD の書き込みと取り込み</a></li>
+    <li><a href="https://support.apple.com/ja-jp/guide/music/mus2935/1.2/mac/12.0" target="_blank" rel="noopener nofollow">Apple:ミュージックユーザガイド CDから曲を読み込む</a></li>
+    <li><a href="https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/94387501_01.pdf" target="_blank" rel="noopener nofollow">文化庁:著作権テキスト(PDF、私的使用 p.65)</a></li>
+  </ul>
+</Base>

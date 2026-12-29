@@ -474,3 +474,12 @@
 - 見直し4ページ(点検文書15章の案を既存ページに統合): google-play-audiobook にファミリー ライブラリ(#13。未確認の行を解消)、audiobook-barrier-free に国会図書館の全文テキストデータ(#15)、ear-volume に iPhone の「ヘッドフォンの安全性」(#5)、apple-podcasts-listen にサブスクリプション(#20)。
 - 新しい下書き4本: neck-speaker-voice-assistant(記事案)、neck-speaker-an-sc1(記事案)、am-radio-kyushi(15章#18、広告なし)、google-nest-listen(15章#2+#19)。voice-assistant は an-sc1・neck-speaker-phone の下書きにリンク → 3本は同時か順に公開。
 - 見送り: 記事案の Audible 3本(端末から削除、リスト、ライブラリに作品がない)。日本版ヘルプの本文を読めず、海外版だけでは日本のメニュー名を確かめられない(これまでと同じ判断)。
+
+## 12/30 振り替え(12/29 19:17・23:17 の回が止まったため、12/30 朝に1回分)
+- 点検文書は rev 32 のまま。記事案に「12/29 2回目」「3回目」(10案)。
+- 公開2本: librivox(既存の下書きを作品数と入手方法で更新。audible-language-learning・audiobook-mp3-cd からリンク)、neck-speaker-volume(既存の下書きにパソコン・テレビ・iPhone の確認を追記。neck-speaker-guide・pc-no-sound・ear-volume・battery-check からリンク)。
+- 見直し: neck-speaker-battery-check に音声ガイダンスの一覧と AN-SX8 の案内の切り方(記事案「音声ガイダンス」は薄いので節として統合)。
+- 新しい下書き4本: neck-speaker-tv-bluetooth(記事案 BRAVIA+AQUOS・ビエラを統合)、neck-speaker-sound-mode(記事案)、roudoku-cd-import(記事案 Windows+Mac を統合。iPhone へ入れる案は英語版しか読めず、項目名を確かめられないため未確認に)、chromebook-read-aloud(15章#12)。
+- 記事案の iPhone のブック・LibriVox・音が小さい は、既存の下書き iphone-books-audiobook・librivox・neck-speaker-volume と重なる → 既存に統合。
+- 記事案の iPhone の項目名は「大きな音を抑える」とあったが、日本語版では本体スピーカーの設定。ヘッドホンは「大きな音量を低減」(ear-volume で確認済み)で書いた。
+- 15章#7 バックグラウンドサウンドは Apple の日本語ページが検索で見つからず保留。

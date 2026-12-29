@@ -1004,5 +1004,19 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/librivox/",
+  "title": "LibriVoxで英語の本を無料で聴く",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-volume/",
+  "title": "ネックスピーカーの音量が小さい・合わないとき",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
  }
 ]
