@@ -14,7 +14,7 @@ const items = ids.map(byId).filter(Boolean).map((p) => ({
 ---
 {items.length > 0 && (
   <aside class="ib" aria-label="広告">
-    <p class="meta">広告(アフィリエイトリンク)です。価格と在庫は、販売ページで確認してください。</p>
+    <p class="meta ad-label">広告(アフィリエイトリンク)です。価格と在庫は、販売ページで確認してください。</p>
     <ul class="ib-items">
       {items.map(({ p, yahoo, amz, rak }) => (
         <li>

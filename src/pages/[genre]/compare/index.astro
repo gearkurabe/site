@@ -44,7 +44,7 @@ const specCell = (p, s) => {
     <a href={`/${genre}/compare/`} aria-current="page">比較表</a>
   </nav>
   <p class="note">スペックは、メーカー公式または販売元の情報で確認できた値だけを掲載しています。確認できていない項目は「確認中」と表示します。「◎」は、掲載している商品の中でいちばん良い値です。価格は参考価格で、変動します。並び順は、メーカーの定価や発売時の価格が安い順です。「内蔵メモリ」の「なし」は、公式の仕様に記載がないものです。</p>
-  <p class="meta">「買う」の列は広告(アフィリエイトリンク)です。価格と在庫は、販売ページで確認してください。</p>
+  <p class="meta ad-label">「買う」の列は広告(アフィリエイトリンク)です。価格と在庫は、販売ページで確認してください。</p>
   <div class="table-wrap">
     <table>
       <thead>
@@ -76,7 +76,7 @@ const specCell = (p, s) => {
   </div>
   <ul class="sources">
     {g.products.filter((p) => p.specSource).map((p) => (
-      <li>{p.name}のスペック出典:<a href={p.specSource.url} rel="noopener nofollow">{p.specSource.label}</a>(確認日 {p.specSource.checkedAt})</li>
+      <li>{p.name}のスペック出典:<a href={p.specSource.url} target="_blank" rel="noopener nofollow">{p.specSource.label}</a>(確認日 {p.specSource.checkedAt})</li>
     ))}
   </ul>
 </Base>

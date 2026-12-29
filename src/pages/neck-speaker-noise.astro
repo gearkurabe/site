@@ -52,13 +52,15 @@ const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-N
   <p>テレビにつなぐ方法や送信機の有無は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、イヤホンのつながらないトラブルは<a href="/connection-trouble/">骨伝導イヤホンがつながらないとき</a>も参考になります。ネックスピーカーの登録をやり直すときは<a href="/neck-speaker-pairing/">ネックスピーカーのペアリングと初期化の方法</a>を見てください。</p>
 
   <h2 class="band" id="shop">機種を探す</h2>
-  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
   <ul class="shop-list">
     {shops.map(({ n, l }) => (
       <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
     ))}
   </ul>
   <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <p>音が途切れるときに関係する通信距離の考え方は、<a href="/bluetooth-range/">Bluetoothの「通信距離 約10m」とは</a>にまとめています。</p>
 
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>

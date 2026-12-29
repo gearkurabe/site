@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="聴いても読んでも理解は同じ?|オーディオブックと文字で読むことを比べた2つの研究" description="オーディオブックで聴くのと、文字で読むのとで、内容の理解は変わるのか。海外の2つの研究でわかっていることを、条件とあわせて紹介します。">
+  <Hero slot="hero" compact eyebrow="AUDIOBOOK" title="聴くのと読むのとで、理解は変わる?" lead="研究の条件をそろえて見ると、答えは一つではありません。" />
+
+  <p class="meta">更新日 2026-12-28 / 約3分で読めます</p>
+  <p class="note">この記事の要点:2016年の研究(91人)では、オーディオブック・電子書籍・両方の同時の3つで、理解のテストに統計的な差はありませんでした。2013年の研究では、人の朗読を聴くときに、内容から気がそれることがいちばん多く、記憶のテストの成績もいちばん低い結果でした。</p>
+
+  <h2 class="band" id="2016">理解のテストで差がなかった研究(2016年)</h2>
+  <p>学術誌 SAGE Open に載ったRogowskyらの研究「Does Modality Matter?」の要旨によると、91人を3つのグループに分け、同じノンフィクションの本の序文と1章を、次のどれかで受けました。</p>
+  <ul>
+    <li>オーディオブックで聴く</li>
+    <li>電子書籍で読む</li>
+    <li>聴きながら読む(両方を同時に)</li>
+  </ul>
+  <p>直後と2週間後に同じ筆記の理解テストをしたところ、どちらの時点でも、3つのグループの間に統計的に意味のある差は見られませんでした。</p>
+
+  <h2 class="band" id="2013">聴くときは気がそれやすかった研究(2013年)</h2>
+  <p>Frontiers in Psychology に載ったVarao Sousaらの研究の要旨によると、同じ人が、文章を「声に出して読む」「人の朗読を聴く」「黙って読む」の3通りで受け、途中で、内容から気がそれていたかをたずねられました。</p>
+  <ul>
+    <li>気がそれた回数は、聴くときがいちばん多く、声に出して読むときがいちばん少ない結果でした。</li>
+    <li>聴くときは、内容を思い出すテストの成績と、内容への興味も、いちばん低くなりました。</li>
+    <li>黙って読むときと聴くときは、気がそれるほど、記憶と興味が下がる関係が見られました。</li>
+  </ul>
+  <p>参加者の人数と、使った文章は、要旨には書かれていません。</p>
+
+  <h2 class="band" id="sum">2つの研究から言えること</h2>
+  <p>2つの研究は、使った文章も、確かめた内容も違います。どちらか一つだけで、「聴くほうが劣る」とも「同じ」とも言い切れません。聴くときに気がそれやすいなら、少し戻して聴き直したり、気になった場面に印を付けたりすると、聴き逃しを補えます。Audibleの<a href="/audible-clip/">クリップとメモ</a>や、<a href="/nagara-listening/">ながら聴きのコツ</a>も参考にしてください。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>2013年の研究の参加者の人数と、使った文章(要旨に書かれていません)。</li>
+    <li>日本語の研究や、日本の公的機関の資料。</li>
+    <li>論文の本文の細かい条件(この記事は要旨をもとにしています)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-27)</h2>
+  <ul class="sources">
+    <li><a href="https://journals.sagepub.com/doi/abs/10.1177/2158244016669550" target="_blank" rel="noopener nofollow">Rogowsky, Calhoun, Tallal「Does Modality Matter?」SAGE Open(2016)要旨</a></li>
+    <li><a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00892/text" target="_blank" rel="noopener nofollow">Varao Sousa, Carriere, Smilek「The way we encounter reading material influences how frequently we mind wander」Frontiers in Psychology(2013)</a></li>
+  </ul>
+</Base>

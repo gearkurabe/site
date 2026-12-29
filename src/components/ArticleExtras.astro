@@ -18,7 +18,7 @@ const related = [...others.filter((a) => a.theme === article.theme), ...others.f
 {items.length > 0 && (
   <section class="ax" aria-labelledby="ax-buy">
     <h2 class="band" id="ax-buy">{article.mentioned ? 'この記事の機種を見る' : '機種の例'}</h2>
-    <p class="meta">広告(アフィリエイトリンク)です。ボタンを押すと、各ショップのページに移ります。順番は優劣ではありません。価格と在庫は、販売ページで確認してください。</p>
+    <p class="meta ad-label">広告(アフィリエイトリンク)です。ボタンを押すと、各ショップのページに移ります。順番は優劣ではありません。価格と在庫は、販売ページで確認してください。</p>
     <ul class="ax-items">
       {items.map(({ p, yahoo, amz, rak }) => (
         <li>
@@ -50,7 +50,7 @@ const related = [...others.filter((a) => a.theme === article.theme), ...others.f
   .ax-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
   .ax-items li { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 14px; }
   .ax-name { margin: 0; font-weight: 800; }
-  .ax-spec { margin: 2px 0 10px; font-size: 0.88rem; }
+  .ax-spec { margin: 2px 0 10px; font-size: 1rem; }
   .ax-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .ax-btns .btn { text-align: center; padding: 11px 4px; min-width: 0; gap: 4px; }
   .ax-both { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 28px 0 0; }

@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー テレビ", "ネックスピーカー テレビ"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Google Nestの音をネックスピーカーで聴く|「デフォルトのスピーカー」とオーディオブックの話しかけ方" description="台所のGoogle Nestで流す音楽やラジオを、Bluetoothのネックスピーカーやヘッドホンで聴けます。Google Homeアプリの「デフォルトのスピーカー」の設定と、声でオーディオブックを聴く方法を、Googleのヘルプからまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="Google Nestの音を首もとで" lead="音楽などはBluetooth機器から、アラームやアシスタントの返事は本体から鳴ります。" />
+
+  <p class="meta">更新日 2026-12-29 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Google Homeアプリで、Nestの「デフォルトのスピーカー」にBluetooth機器を選ぶと、音楽などのメディアはその機器から鳴ります。同時に鳴らせるBluetooth機器は1台です。アラーム、タイマー、アシスタントの返事は、Nest本体から鳴ります。</p>
+
+  <h2 class="band" id="steps">デフォルトのスピーカーにする手順</h2>
+<ol>
+    <li>ネックスピーカーの電源を入れ、ペアリングの状態にします。</li>
+    <li>Google Homeアプリで、正しい家が選ばれているか確かめます。</li>
+    <li>家のアイコン→「すべてのデバイス」で、Nestのタイルを長押しします。</li>
+    <li>設定(歯車)→「音声」→「デフォルトのスピーカー」→「Bluetoothスピーカーをペア設定」を選びます。</li>
+    <li>表示された機器を選び、「完了」を押します。</li>
+  </ol>
+
+  <h2 class="band" id="note">知っておくこと</h2>
+  <ul>
+    <li>音楽を鳴らせるのは、つないだBluetooth機器のうち一度に1台です。自動でつなぎ直すのは、最後につないだ1台です。</li>
+    <li>アラーム、タイマー、アシスタントの返事は、Nest本体から鳴ります。</li>
+    <li>Bluetooth機器では、再生が遅れることがあります。</li>
+  </ul>
+
+  <h2 class="band" id="book">声でオーディオブックを聴く</h2>
+  <p>Googleのヘルプによると、Google Playブックスで買ったオーディオブックは、Voice Matchを設定すると声で聴けます。ファミリーライブラリで共有された本も、Voice Matchを設定したメンバーなら聴けます。</p>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">したいこと</th><th scope="col">話しかけ方(「OK Google」のあと)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">前回の続きから</th><td>「本を読んで」</td></tr>
+        <tr><th scope="row">本を選ぶ</th><td>「(タイトル)を読んで」</td></tr>
+        <tr><th scope="row">前後に移動</th><td>「(時間)スキップ」「(時間)戻って」</td></tr>
+        <tr><th scope="row">章を移動</th><td>「次の章」「前の章」</td></tr>
+        <tr><th scope="row">速さを変える</th><td>「2倍速で再生」など</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Google Playブックスでの聴き方は<a href="/google-play-audiobook/">Google Playブックスでオーディオブックを聴く</a>にあります。</p>
+
+  <h2 class="band" id="more">あわせて読む</h2>
+  <p>ネックスピーカーのつなぎ方は<a href="/neck-speaker-pairing/">ネックスピーカーのペアリング</a>、音の遅れは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ネックスピーカーの機種ごとに、Nestとつながるか(この記事では試していません)。</li>
+    <li>Googleのヘルプは保存された写しで読みました。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-29)</h2>
+  <ul class="sources">
+    <li><a href="https://support.google.com/googlehome/answer/7672356?hl=ja" target="_blank" rel="noopener nofollow">Google Nest ヘルプ:Bluetoothスピーカーで音楽を再生する</a></li>
+    <li><a href="https://support.google.com/chromecast/answer/7573974?hl=ja" target="_blank" rel="noopener nofollow">Google ヘルプ:Googleアシスタントでオーディオブックを聴く</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

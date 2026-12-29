@@ -5,7 +5,7 @@ import Hero from '../components/Hero.astro';
 <Base title="AlexaでKindle本を読み上げてもらうには?話しかける言葉と、読み上げできない本" description="Amazon EchoなどのAlexa対応スピーカーは、Kindle本を機械の音声で読み上げられます。2018年の提供開始時の報道をもとに、話しかける言葉、操作、対象外の本、オーディオブックとの違いをまとめます。">
   <Hero slot="hero" compact eyebrow="LISTEN" title="AlexaでKindle本を聴く" lead="スマートスピーカーに、持っているKindle本を読み上げてもらう方法です。" />
 
-  <p class="meta">更新日 2026-12-23 / 約3分で読めます</p>
+  <p class="meta">更新日 2026-12-24 / 約3分で読めます</p>
   <p class="note">この記事の要点:「アレクサ、本を読んで」と話しかけると、Kindleのライブラリにある本を、機械の音声で読み上げます。マンガや絵本、写真集などは対象外です。手順は2018年2月の提供開始時の報道によるもので、今も同じかは確認できていません。</p>
 
   <h2 class="band" id="how">話しかける言葉</h2>
@@ -23,10 +23,16 @@ import Hero from '../components/Hero.astro';
 
   <h2 class="band" id="target">読み上げできる本、できない本</h2>
   <ul>
-    <li>対象は、文字が中心で、読み上げに対応したKindle本です。</li>
-    <li>絵本、写真集、マンガ、グラフィックノベル、アダルト商品は対象外です。</li>
+    <li>対象は、文字が中心で、読み上げに対応したKindle本です。2018年の報道では、Kindleストアで買った本に加え、Kindle Unlimited・Prime Reading・Kindleオーナー ライブラリーで読んでいる本も対象とされています。</li>
+    <li>絵本、写真集、マンガ、グラフィックノベル、アダルト商品は対象外です。パーソナルドキュメントとサンプルも読み上げられないと報じられています。</li>
     <li>対応する機器は Amazon Echo シリーズと、Alexaに対応したほかの会社のスマートスピーカーと報じられています。</li>
   </ul>
+
+  <h2 class="band" id="sync">Kindleアプリとの続きの同期</h2>
+  <p>PC Watchの2018年のコラムによると、Echoで止めた位置は保存され、Kindleの端末やアプリで開くと、その近くのページが表示されます。逆に、Kindleで読みかけの本をEchoで再生すると、その位置から読み上げが始まります。同じコラムでは、ルビが読まれずに漢字を読み違えることがある点も挙げられています。</p>
+
+  <h2 class="band" id="uk">海外の公式ヘルプでの扱い</h2>
+  <p>Amazon英国のヘルプでは、この機能は「Kindle Assistive Reader」という名前で、障害のある人がKindleの本を読むための機能とされています。読む速さを変えられること、Alexa+ では使えないことも書かれています。日本で同じ扱いかは確認できていません。</p>
 
   <h2 class="band" id="diff">オーディオブックとの違い</h2>
   <p>Alexaの読み上げは、機械の音声が文字を読むものです。オーディオブックは、ナレーターや声優が朗読した音声です。人の声で聴きたい本は、<a href="/audible/">Audible</a>や<a href="/audiobook-jp-plan/">audiobook.jp</a>で探せます。違いは<a href="/audible-vs-audiobook-jp/">Audibleとaudiobook.jpの違い</a>にまとめました。スマホだけで読み上げる方法は<a href="/smartphone-read-aloud/">スマホの読み上げ機能で耳で聴く</a>を見てください。</p>
@@ -35,12 +41,14 @@ import Hero from '../components/Hero.astro';
   <ul>
     <li>Amazonの日本語の公式ヘルプ(今回は見つけていません)。手順は2018年2月の報道のもので、いまのAlexaで同じかは確かめていません。公開前に確認します。</li>
     <li>Echo Show など画面付きの機器での表示。</li>
-    <li>Kindle Unlimited の本も読み上げられるか。</li>
+    <li>日本で、読む速さを変えられるか、Alexa+ での扱いが英国と同じか。</li>
   </ul>
 
   <h2 class="band" id="sources">出典(確認日 2026-12-23)</h2>
   <ul class="sources">
     <li><a href="https://av.watch.impress.co.jp/docs/news/1107733.html" target="_blank" rel="noopener nofollow">AV Watch:Amazon Echoで、Kindle本の読み上げ(2018-02-22)</a></li>
     <li><a href="https://www.phileweb.com/news/d-av/201802/22/43361.html" target="_blank" rel="noopener nofollow">PHILE WEB(2018-02-22)</a></li>
+    <li><a href="https://pc.watch.impress.co.jp/docs/column/ebook/1114219.html" target="_blank" rel="noopener nofollow">PC Watch:山口真弘の電子書籍タッチアンドトライ(2018-03-30)</a></li>
+    <li><a href="https://digprjsurvey.amazon.co.uk/csad/help/node/GFLNSCCV7ELR9SF5" target="_blank" rel="noopener nofollow">Amazon(英国):Use Alexa to Read Your Kindle Books(英語)</a></li>
   </ul>
 </Base>

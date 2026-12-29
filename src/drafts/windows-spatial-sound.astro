@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー ゲーム", "ネックスピーカー ゲーム"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Windows 11 の「空間サウンド」とは|Windows Sonic for Headphones のオンにしかた" description="Windows 11 には、ヘッドホンやイヤホンの音を立体的に聴く「空間サウンド」の設定があります。Windows Sonic for Headphones をオンにする手順と、Dolby Access・DTS Sound Unbound について、マイクロソフトのサポートページからまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="Windows 11 の空間サウンド" lead="パソコンの設定だけで、音を立体的に聴く方法です。" />
+
+  <p class="meta">更新日 2026-12-28 / 約3分で読めます</p>
+  <p class="note">この記事の要点:「設定」→「システム」→「サウンド」で使う機器を選び、プロパティの「空間サウンド」で「Windows Sonic for Headphones」を選びます。映画やゲーム向けのほかの方式は、Microsoft Store の Dolby Access や DTS Sound Unbound から入れられます。</p>
+
+  <h2 class="band" id="steps">オンにする手順</h2>
+<ol>
+    <li>「スタート」→「設定」→「システム」→「サウンド」を開きます。</li>
+    <li>出力の機器の一覧から、使いたい機器を選びます。</li>
+    <li>機器のプロパティの「空間サウンド」で「Windows Sonic for Headphones」を選びます。</li>
+    <li>「適用」のボタンが出ていれば押します。</li>
+  </ol>
+
+  <h2 class="band" id="other">ほかの方式</h2>
+  <p>マイクロソフトは、映画やゲーム向けのほかの空間サウンドが必要なときは、Microsoft Store で「Dolby Access」や「DTS Sound Unbound」を入手できると案内しています。</p>
+
+  <h2 class="band" id="neck">ネックスピーカーやイヤホンで</h2>
+  <p>パソコンでネックスピーカーを使うときのつなぎ方は<a href="/neck-speaker-pc-no-sound/">パソコンで音が出ないとき</a>、ゲームで使うときは<a href="/neck-speaker-game/">ゲーム用ネックスピーカーの選び方</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ネックスピーカーで Windows Sonic for Headphones を使ったときの聞こえ方(この記事では試していません)。</li>
+    <li>Dolby Access・DTS Sound Unbound の料金。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-28)</h2>
+  <ul class="sources">
+    <li><a href="https://support.microsoft.com/ja-jp/windows/how-to-turn-on-spatial-sound-in-windows-ca2700a0-6519-448d-5434-56f499d59c96" target="_blank" rel="noopener nofollow">マイクロソフト:Windows で空間サウンドをオンにする方法</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

@@ -348,3 +348,129 @@
 - 新しい下書き5本: neck-speaker-an-ss3(公式の仕様表+2023年カタログ)、neck-speaker-an-sx8(同。重さ260g/92gの食い違いを明記)、neck-speaker-srs-nb10(2021年カタログ。マルチポイントは multipoint 記事のソニー案内)、alexa-kindle-read-aloud(2018年の報道が出典。公開前にAmazon公式で今の手順を確認)、library-taimen-roudoku(港区の都立中央図書館の案内・神戸市。広告なし)。
 - 調べたが使わなかったもの: Audibleのギフト(ヘルプが米国向けの内容で、日本の手順を確かめられない)。
 - 記事案の新しい案はなし(12/23 4回目の案は夜の追加作業で処理済み)。タイトル変更なし。
+
+## 12/24 1回目(13:17)
+- 点検文書(Duet)のギアクラブの分はまだ未記入。
+- /audible-plan/ の「最初の3か月99円」の節(12/23で終了)を、目次・出典とともに削除。更新日とsitemapを12-24に。
+- 公開2本: neck-speaker-an-ss3(テレビ用の選び方から「軽さ」でリンク)、library-taimen-roudoku(広告なし。audiobook-barrier-free からリンク)。
+- 新しい下書き2本(記事案 12/24 1回目): iphone-books-audiobook(Appleの英語版ガイド。公開前に日本語版でボタン名を直す)、neck-speaker-sanwa-3models(サンワダイレクトの比較表)。
+- 下書きの見直し: alexa-kindle-read-aloud に記事案の内容(対象の本、同期、ルビ、英国ヘルプの Kindle Assistive Reader・Alexa+ では不可)を PC Watch と英国ヘルプで確かめて追加。
+- 記事案の 400-BTSH017BK は、出典が2020年の報道だけで販売中か確かめられないため使わない。
+
+## 12/24 2回目(19:17)
+- 公開2本: neck-speaker-sc-gnw30(パナソニック仕様ページとAV Watchで確認。記事案の「Bluetoothは遅れが出るとパナソニックの発表」は発表文を開けず削除。neck-speaker-game からリンク)、chrome-reading-mode(Google の日本語ヘルプで確認。smartphone-read-aloud からリンク)。
+- 新しい下書き7本(記事案 12/24 2回目・3回目): word-read-aloud(英語ヘルプ。公開前に日本語のボタン名を確認)、mac-speak-selection(英語ガイド。同)、neck-speaker-kikoe-zqs30(プレスリリース・報道。販売中か未確認)、neck-speaker-vs-temoto(記事案の「選ぶときの目安」は推測なので、確かめる点の一覧に置き換え)、neck-speaker-recall(消費者庁・NITE。広告なし)、radiko-timefree(報道のみ。公開前にradiko公式で条件を確認)、ai-audiobook(Google Play ヘルプ・TechCrunch)。
+- 下書きの出典は記事案の確認に頼っている分がある。公開前に出典を開き直す。
+
+## 12/24 3回目(23:17)
+- 点検文書(Duet)のギアクラブの指摘を公式で確認して修正: HT-AN7はマルチポイント対応(ソニー特長ページ)→ neck-speaker-multipoint の表に追加。SUUNTO SONIC(コーデックSBC、5分で約3時間、通常価格22,880円)、WING 2(デュアルデバイス接続あり)、AQUA Light(5分で3時間)を details.json で修正。AeroClip 2(ケース込み52.7g、ケースは防水でない、保証18か月+6か月)を compare-aeroclip と open-ear.json で修正。
+- 点検の残り(未確認): Nothing Ear (open)・RB-C10・LinkBuds Clip・EarFun Clip 2 の価格、OpenDots ONE のコーデックと防水、Anker 各機種の保証とワイヤレス充電、Shokz 2機種の保証、AVIOT WB-P1 の価格。次回以降に公式で確認。
+- 公開2本: neck-speaker-recall(NITEの件数を資料どおり558件・バッテリー113件2位に直して公開。広告なし。repair からリンク)、ai-audiobook(Google Play ヘルプで確認。google-play-audiobook からリンク)。12/24の公開は6本で上限。
+- 新しい下書き3本(記事案 12/24 4回目): windows-narrator(マイクロソフト公式。付録Bは英語版で確認)、acrobat-read-aloud(アドビ英語ページ。日本語のメニュー名は公開前に確認)、neck-speaker-fire-tv-google-tv(Fire TV と Google TV は1本にまとめた。Amazon純正機器の日本語メニューは未確認)。
+- 記事案「ネックスピーカーの捨て方」は earphone-battery-safety の「捨てるときの注意」と重なるため使わない。
+- 下書きのテストビルドは src/pages/zt-*.astro に写して行う(__t_ は Astro が無視するのでビルドされない)。
+
+## 12/25 1回目(13:17)
+- 点検文書(Duet)を確認。新しく「5. ギアクラブの素材」(17機種・記事案10本)があった。OpenSwim と OpenSwim Pro は swim-earphone の下書き、骨伝導+空気伝導の型と OpenComm 2 UC は bone-conduction-headset の下書きと重なるので、新しくは作らない(下書きを公開するときに Duet の値で見直す)。
+- 公開2本: windows-narrator(smartphone-read-aloud からリンク)、neck-speaker-fire-tv-google-tv(neck-speaker-tv からリンク)。
+- 新しい下書き5本: radiru-kikinogashi(記事案。App Store の NHK の説明。アプリ名は今「NHK ONE らじるらじる」)、apple-watch-audiobook(記事案。Apple 英語ガイド、日本の App Store の Audible は Apple Watch 対応・watchOS 26.0 以降)、neck-speaker-pc-no-sound(記事案。マイクロソフトの日本語ページと Apple の英語ガイド。記事案の「会議アプリの設定」は推測のため削除)、wired-neck-speaker-headset(Duet。SC-GN01 と HS-BC05CBK、公式仕様)、sony-float-run(Duet。ソニー公式。IPX4は製品ページ、急速充電とマルチポイントは記載なし)。
+- 見直し: le-audio の下書きに「Windows 11 のパソコンで使うとき」の節を追加(記事案「会議で音が悪くなる」をこちらに統合。マイクロソフト公式2ページ)。下書き全部の eyebrow を英語の表記(AUDIOBOOK・NECK SPEAKER・OPEN-EAR)にそろえた。
+- 点検の残り: Nothing Ear (open)・EarFun Clip 2 の価格は公式の販売ページが見つからず、今の注記(報道と販売店)のまま。Anker 各機種の保証、Shokz 2機種の保証、AVIOT WB-P1 は次回。
+
+## 12/25 2回目(19:17)
+- 公開2本: radiru-kikinogashi(nagara-listening からリンク)、neck-speaker-pc-no-sound(neck-speaker-meeting からリンク)。12/25の公開は4本。
+- 新しい下書き6本(記事案 12/25 2回目・3回目): nhk-gogaku(App Store の NHK の説明。週刊アスキー2020の機能紹介は古いので使わない)、apple-podcasts-listen(Apple 日本語サポートと iOS 26 英語ガイド)、neck-speaker-ipad(Apple 英語ガイド)、neck-speaker-chromebook(Google 英語ヘルプ。記事案の「音の機器は選んでつなぐ前提(推測)」は削除)、neck-speaker-android(Android 英語ヘルプ。出力の切り替えは、ヘルプの説明が Wi-Fi のキャスト機器向けだったため本文に入れず未確認に)、auracast(Bluetooth SIG FAQ と Google ブログ)。
+- 使わなかった記事案: 読書バリアフリー法(下書き reading-barrier-free-law と重なる)、KinoDen(公開中の audiobook-library が岐阜県図書館の案内で KinoDen を説明済み)。
+- 下書きの公開順の案: auracast は le-audio と同時か後(le-audio → broadcast の順と合わせる)。
+
+## 12/25 3回目(23:17)
+- 公開2本: neck-speaker-guide(ネックスピーカーの記事まとめ。点検文書3章「ネックスピーカーの入り口ページがない」から。公開中の20本を4つに分けて並べた。neck-speaker-tv・neck-speaker-vs-open-ear からリンク。**ネックスピーカーの記事を公開したら、このページの一覧にも足す**)、apple-watch-audiobook(audible-plan からリンク)。12/25の公開は6本で上限。
+- 見直し: neck-speaker-fire-tv-google-tv に Fire TV の AV同期の調整(Amazon 英語ヘルプ)を追記し、記事案「Fire TV の音ズレ」をここに統合。genres.json の SUUNTO SONIC の参考価格を公式の通常価格22,880円に直した(12/24に details.json だけ直していた)。
+- 新しい下書き3本: browser-read-aloud-smartphone(記事案の Android Chrome と iPhone Safari の2本を1本に。Google・Apple の日本語ヘルプ)、neck-speaker-apple-tv(記事案。Apple 日本語ガイドと英語サポート)、compare-nwm(Duet 5章。nwm 公式3ページ。価格はセール価格の表示のみ)。
+- 点検文書3章のうち使わなかったもの: メガネとの併用(how-to-choose・open-ear-shapes に記述があり、公式の情報は Shokz の英語ブログ1本だけで薄い)、音漏れの専用ページ(公式の数値がなく demerits と重なる)、聴く読書の全サービス比較(各社の料金を公式で確かめ直す必要があり、次回以降)。
+- 下書きは12/28夜の回までの公開に足りる(残り50本以上)。
+
+## 12/26 1回目(13:17)
+- 点検文書10章・13章の直す所を公式で確かめて修正: OpenRun Air 2・OpenSwim Pro・OpenComm 2 UC・SUUNTO 4機種の保証(details.json)、OpenComm 2 UC の在庫表示(USB-Cは売り切れ)、RB-C10 の防滴IPX4相当とコーデックSBC/AAC、OpenFit Pro の24ヶ月保証、Nothing Ear (open) の価格を19,800円(報道。公式の価格ページは見つからず)、open-ear の表の見出し「定価」→「価格の目安」、compare-aeroclip(10分で3時間はAeroClip 2だけ。保証18ヶ月+6ヶ月を両方に)、radiru-kikinogashi(MYらじるの変更は6.1.0、2024/01/09)、neck-speaker-400-sp096(サンワダイレクトで「廃止完売」)、airplane-earphone(ANAも1/1から100Wh。国交省の案内)。
+- 点検の残り: AVIOT WB-P1 は listPrice に公式15,950円が入っていて、一覧の表示は販売店の参考価格(表示の部品を変える必要があるので保留)。EarFun Clip 2 は listPrice 9,990円と referencePrice 10,990円(販売店)で、表示は販売店の値。earphone-battery-safety には Wh の記載がなく直す所なし。Audible の4か月99円(1/4まで)は未反映。
+- 公開2本: nhk-gogaku(radiru-kikinogashi からリンク)、wired-neck-speaker-headset(neck-speaker-meeting と neck-speaker-guide からリンク)。12/26の公開は2本。
+- 新しい下書き5本(点検文書8章): neck-speaker-switch(任天堂の豪州・米国・台湾のサポート。日本語の項目名は未確認)、neck-speaker-one-side(マイクロソフト日本語。Mac・スマホは未確認のため入れていない)、tv-kaisetsu-housou(総務省の指針と実績、シャープの説明書。広告なし)、gemini-notebook-audio(NotebookLM は2026/7に Gemini Notebook に改名。Google 日本語ヘルプ)、flier-audio(flier 公式。音声がどのプランかは未確認)。
+- 8章で使わなかった案: Read & Listen(日本の作品が対象か確認できず)、Siri で Audible(日本のヘルプが開けない)、iPhone の拡大鏡の読み上げ(予告だけ)、Meta Quest(英語のみで機種の記載なし。次回以降)、Windows 11とMacにつなぐ(pc-no-sound・pairing と重なる)。
+
+## 12/26 2回目(19:17)
+- 点検文書は前回から変更なし(rev 28)。記事案の文書に12/26の3回分(14案)が増えていた。
+- 公開2本: neck-speaker-codec(le-audio の前に公開。neck-speaker-guide・neck-speaker-latency からリンク)、apple-podcasts-listen(nhk-gogaku からリンク)。12/26の公開は4本。
+- 新しい下書き5本(記事案 12/26): onsei-code(兵庫県・App Store。広告なし)、neck-speaker-volume(AOSP・ソニー・シャープ。開発者向けオプションの出し方は書かない)、neck-speaker-battery-check(ソニー・シャープの説明書・Apple。記事案の「AN-SS3も声で残量を知らせる」は説明書で確かめられず削除)、audible-clip(Audible カナダ版ヘルプ。日本語のメニュー名は未確認)、bluetooth-range(サンワサプライ・NTT東日本・ソニー)。
+- 記事案の「NotebookLM の音声解説」は 12/26 1回目の gemini-notebook-audio と同じなので新しく作らない。「Bluetooth のコーデック」は今回公開した neck-speaker-codec と重なるので見送り。
+- 記事案の残り(次回): 日常生活用具の給付、Audible のダウンロード削除、車で Audible(audiobook-car と重なるか確認)、Spotify のポッドキャスト、Echo で Audible(alexa-kindle-read-aloud と重なるか確認)、Bluetooth 5.x、プロファイル。
+
+## 12/26 3回目(23:17)
+- 点検文書は変更なし(rev 28)。記事案の文書に「12/26 4回目」(3案)が増えていた。
+- 公開2本: le-audio(neck-speaker-guide・neck-speaker-codec からリンク)、browser-read-aloud-smartphone(smartphone-read-aloud からリンク)。12/26の公開は6本で上限。次は auracast(le-audio の後)を公開できる。
+- 見直し: audiobook-car に「Audibleを車で聴くつなぎ方とカーモード」を追記(記事案「車で Audible」を、新しいページにせずここへ統合。Audible カナダ版ヘルプ)。
+- 新しい下書き4本: podcast-spotify-youtube-music(記事案の Spotify と YouTube Music の2案を1本に)、neck-speaker-share-two(記事案の iPhone「オーディオを共有」と Windows「Shared audio」の2案を1本に。記事案の「他社製は使えないと考えられる(推測)」は書かない)、bluetooth-profile(記事案のプロファイルと Bluetooth 5.x を1本に。5.x の Core 6.0 の機能などは薄いので入れない)、nichijo-seikatsu-yougu(江戸川区・兵庫県。広告なし)。
+- 下書きどうしのリンク: bluetooth-profile → bluetooth-range、nichijo-seikatsu-yougu → onsei-code・audiobook-daisy。リンク先を先か同時に公開する。
+- 見送り: Echo で Audible(2018年の報道だけで、公式ヘルプを開けない)、Audible のダウンロード削除(米国版ヘルプの本文が読めない)。下書きが4本なのは、残りの記事案を2本ずつ1本にまとめたため(重なる薄いページを避けた)。
+
+## 12/27 1回目(13:17)
+- 点検文書は変更なし(rev 28)。記事案の文書に「12/27 1回目」(3案)が増えていた。
+- 公開2本: auracast(le-audio・neck-speaker-guide からリンク)、onsei-code(audiobook-barrier-free からリンク。広告なし)。
+- 新しい下書き2本(記事案): audible-gift(Audible.co.jp の利用条件)、neck-speaker-auto-off(ソニー・シャープの説明書、パナソニックのよくある質問。neck-speaker-battery-check の下書きにリンク → 同時か後に公開)。
+- 見送り: Read & Listen(12/26にも見送り。ヘルプは英語で、日本で使えるかが書かれていない。記事の主旨にあたるため書けない)。
+- 下書きの見直し: audiobook-daisy を横浜市立図書館のページ(2024-10-24更新)で確かめ直し、内容は一致。公開できる。nichijo-seikatsu-yougu は onsei-code が公開されたので、audiobook-daisy と同時か後に公開できる。
+- 下書きが2本だけなのは、記事案が3案で、そのうち1案が日本での可否を確かめられないため。ほかの新しいネタは、公式で確かめられ、これまでの下書き(60本以上)と重ならないものが見つからなかった。
+
+## 12/27 2回目(19:17)
+- 点検文書は変更なし。記事案の文書に「12/27 2回目」(5案)と「3回目」(3案)が増えていた。
+- 公開2本: audiobook-daisy(audiobook-barrier-free からリンク。広告なし)、neck-speaker-battery-check(neck-speaker-guide・neck-speaker-charging からリンク)。次は neck-speaker-auto-off(battery-check にリンク)と nichijo-seikatsu-yougu(daisy・onsei-code にリンク)を公開できる。
+- 新しい下書き4本(記事案): voicy(App Store・Voicy のプレスリリース)、amazon-music-audible(AV Watch の報道2本。英国ヘルプの「選び直せる日」は日本の案内でないので書かない)、neck-speaker-clear-voice(パナソニック・シャープの公式、きこエールと木聲は既存の下書きの出典。neck-speaker-hearing-aid の下書きにリンク → 同時か後に公開)、neck-speaker-skin(シャープ・パナソニックの説明書。安全の記事なので広告なし)。
+- 見直し: 下書き podcast-spotify-youtube-music に Amazon Music の節を追加(記事案「Amazon Music でポッドキャスト」を統合。BCN+R・AV Watch。米国ヘルプの再生速度は日本で確かめられないので書かない)。タイトルに Amazon Music を足した(下書きなので比較対象なし)。
+- 見送り: Audible のキッズプロフィール(日本で使えるか確かめられない。記事案にも「確かめられない場合は公開しない」とある)、Kindle の VoiceView(米国のヘルプだけで、日本の端末で使えるかが主旨にあたるため)、JVC SP-A7WT(機種ページはチャット側の担当。今の販売状況も不明)。
+
+## 12/27 3回目(23:17)
+- 点検文書は変更なし。記事案の文書に「12/27 4回目」(4案)が増えていた。
+- 公開2本: neck-speaker-auto-off(neck-speaker-guide・neck-speaker-battery-check からリンク)、nichijo-seikatsu-yougu(onsei-code からリンク。広告なし)。12/27の公開は6本で上限。
+- 見直し: smartphone-read-aloud に「Android:読み上げモードアプリ」の節を追加(記事案「Android のリーディングモード」を新しいページにせず統合。日本語のヘルプはあるが、日本語の文章を読めるかは未確認と書いた)。
+- 新しい下書き2本(記事案): audiobook-comprehension(SAGE Open 2016・Frontiers 2013 の要旨。audible-clip の下書きにリンク)、neck-speaker-temperature(ソニー・シャープの説明書。neck-speaker-care の下書きにリンク)。リンク先の下書きを先か同時に公開する。
+- 見送り: ネックスピーカーの音漏れ(公開中の neck-speaker-vs-open-ear に「周りの人にも聞こえる」と同じ内容がある)。
+
+## 12/28 1回目(13:17)
+- 点検文書は変更なし(rev 28)。記事案に「12/28 1回目」(4案)が増えていた。
+- 公開2本: bluetooth-range・bluetooth-profile(同時公開。neck-speaker-guide・neck-speaker-codec・neck-speaker-noise からリンク)。
+- 新しい下書き2本(記事案): audible-language-learning(英語と他言語の2案を1本に統合。Audibleの各ページとケンブリッジのCEFRページを開いて確認。独12冊すべて対象、中6冊中5冊、仏14冊中9冊)、neck-speaker-yupack(日本郵便のページとPDF。保存コピーのため本文に注記)。
+- 見送り: PSEマークの案。記事の主旨「ネックスピーカー本体がPSEの対象か」が経済産業省の資料で確かめられない(案にも推測の一文があった)。
+- 下書きが2本なのは、新しい記事案が4案で、うち2案を統合、1案を見送ったため。
+
+## 12/28 外部リンクの別タブ点検(本人の指摘、コーディネーター経由)
+- ビルド結果の全ページを調べ、別タブにならない外部リンクは2ページ17件(what-is-bone-conduction の出典3件、/bone-conduction/compare/ の出典14件=[genre]/compare/index.astro)。両方を直した。下書きに漏れはなし。
+- 再発防止: src/middleware.js の externalBlank() が、ビルド時に全ページの外部リンク(gearkurabe.com 以外の http(s)://・//)に target="_blank" と rel="noopener" を付ける。書き忘れても別タブになる。
+
+## 12/28 広告の表示の文字の大きさ(コーディネーター依頼、ブックライブの提携条件)
+- 広告の表示(PRの札、「このページには広告(アフィリエイトリンク)が含まれます」、ボタン・表の近くの「広告(アフィリエイトリンク)です」、Audible・Amazonの参加者表記、フッターの広告の説明)に専用クラス ad-label を付け、Base.astro で font-size:1rem(本文と同じ)にした。PRの札(.ad-pr)も1rem。
+- 下書きと gen.py、middleware の自動の表示にも ad-label を付けた。新しい記事の広告の表示にも必ず class="ad-label" を付ける。
+- 確認: ad-label-size.cjs で広告の表示の小さい文字は0件(残りは出典の題名の「PR TIMES」など広告でない行)。スマホ幅375pxで横にはみ出しなし。
+
+## 12/28 3回目(23:17)
+- 点検文書が rev 32 に更新(15章 新しい記事案 ギアクラブ20本、点検の指摘4件)。記事案の文書に「12/28 4回目」(4案)。
+- 点検の指摘を直した: nhk-gogaku の audiobook.jp の節は、特設ページの商品が2020・2021年度版だけで古いため削除(19:17の回で足したもの)。「NHKラジオ第2」は公式どうしで表記が分かれるため波の名前を外し、未確認に理由を書いた。neck-speaker-codec に AN-SS3(SBC・AAC・LC3、Bluetooth 5.3。取扱説明書26ページ)を追加し、未確認の行を削除。an-ss3 のページは元から正しかった。
+- 公開2本: neck-speaker-care・neck-speaker-temperature(neck-speaker-guide・neck-speaker-charging・care からリンク)。12/28の公開は6本で上限。
+- 新しい下書き4本: neck-speaker-phone(記事案「電話に出る」+15章#1 通話オーディオルーティング)、tokutei-rokuonbutsu(15章#11。広告なし)、windows-spatial-sound(15章#8)、youtube-background-listen(15章#17)。
+- 記事案のflierは下書き flier-audio と重なる(公式で料金と7日間無料の条件が同じことを確認)。Audible オーディオファーストは報道だけで公式未確認、iPhone のモノラルは日本語のメニュー表記が未確認で、どちらも次回以降。
+- 15章の残り(#2〜7、#9〜10、#12〜16、#18〜20)は次の回から使う。#16(著作権法37条)は roudoku-copyright と重なるか確かめてから。
+
+## 12/28 文字の大きさの見直し(本人がマンガドコロで出した指摘を、ギアクラブにも反映)
+- 読ませる文字は本文と同じ大きさ、免責は控えめ、の考え方。記事の要点などの囲み .note を 0.9rem → 1rem(本文と同じ)。レンタルの案内(.rental-note)は共通部品なので 0.9rem のまま。
+- 免責・補足(.meta の更新日、画像のクレジット、出典の一覧)は小さいまま。広告の表示(ad-label)は提携先の条件があるので 1rem のまま。
+
+## 12/29 文字サイズの共通ルールを既存ページに適用(本人、new-site-launch.md 333行)
+- 注意書き(出典・確認日・免責・計算の前提): .meta と .sources を 0.78rem のグレーに。
+- 読ませる文字を本文と同じ大きさに: 一覧のカードの説明(t.blurb・f.lead → .lead-text)、アイコンカードの説明と「対処」、場面カードの説明、ピックアップの一言、聴く読書の案内バナー、運営者の体験の囲み(5ページ)、関連記事への誘導(CrossLink)、記事内の機種の「スペックと特徴を見る」、棒グラフの機種名と値、スペックの札、方式の図の段、機種の絞り込み。
+- 読む人が損をする条件を注意書きから本文へ: 機内でのスマホの扱い(airplane-earphone)、MP3を自分で入れる必要(骨伝導の一覧)、LDACはiOSで使えない(compare-aeroclip・compare-aerofit)、事業者は産業廃棄物(earphone-battery-safety)。
+- そのまま: 広告の表示(提携条件で1rem)、ボタン・レンタルの案内・ヘッダー(共通部品)、札やバッジ。
+
+## 12/29 1回目(13:17)
+- 点検文書は rev 32 のまま。記事案に「12/29 1回目」(5案)。
+- 公開2本: audible-language-learning(audible-plan・nhk-gogaku からリンク)、neck-speaker-yupack(neck-speaker-guide・neck-speaker-charging からリンク)。
+- 見直し4ページ(点検文書15章の案を既存ページに統合): google-play-audiobook にファミリー ライブラリ(#13。未確認の行を解消)、audiobook-barrier-free に国会図書館の全文テキストデータ(#15)、ear-volume に iPhone の「ヘッドフォンの安全性」(#5)、apple-podcasts-listen にサブスクリプション(#20)。
+- 新しい下書き4本: neck-speaker-voice-assistant(記事案)、neck-speaker-an-sc1(記事案)、am-radio-kyushi(15章#18、広告なし)、google-nest-listen(15章#2+#19)。voice-assistant は an-sc1・neck-speaker-phone の下書きにリンク → 3本は同時か順に公開。
+- 見送り: 記事案の Audible 3本(端末から削除、リスト、ライブラリに作品がない)。日本版ヘルプの本文を読めず、海外版だけでは日本のメニュー名を確かめられない(これまでと同じ判断)。

@@ -63,6 +63,8 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       html { scroll-behavior: smooth; }
       @media (min-width: 641px) { html { font-size: 112.5%; } }
       @media (min-width: 641px) { .hero--photo.hero--compact .hero-text { max-width: 620px; } }
+      /* タブレット幅: 文字が写真の明るい所にかからないよう、文字幅を絞り、暗い帯を広げる */
+      @media (min-width: 641px) and (max-width: 1023px) { .hero--photo.hero--compact .hero-text { max-width: 54vw; } .hero--photo::before { background: linear-gradient(90deg, rgba(68,68,68,0.95) 0%, rgba(68,68,68,0.88) 52%, rgba(68,68,68,0) 80%); } }
       body {
         margin: 0; background: var(--bg); color: var(--text);
         font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
@@ -119,8 +121,14 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; font-weight: 800; }
       h2 { font-size: 1.15rem; margin: 28px 0 8px; }
       .lead { color: var(--muted); margin: 0 0 24px; }
-      .note { background: var(--tint); border-radius: 8px; padding: 12px 16px; font-size: 0.9rem; margin: 0 0 28px; }
-      .meta { color: var(--muted); font-size: 0.88rem; }
+      /* 記事の要点など読ませる囲みは本文と同じ大きさ。免責の小さな文字(.meta・画像のクレジット)は控えめのまま */
+      .note { background: var(--tint); border-radius: 8px; padding: 12px 16px; font-size: 1rem; margin: 0 0 28px; }
+      .note.rental-note { font-size: 0.9rem; margin-top: 16px; }
+      /* 注意書き(出典・確認日・免責・計算の前提)は控えめに。読ませる文字は本文と同じ大きさ(3サイト共通の決まり 2026-12-29) */
+      .meta { color: var(--muted); font-size: 0.78rem; }
+      .lead-text { font-size: 1rem; }
+      /* 広告の表示は本文と同じ大きさ以上にする(ASPの条件) */
+      .ad-label, .note.ad-label, .meta.ad-label, .site-footer .ad-label { font-size: 1rem; }
       .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 150px; min-height: 48px; background: var(--btn-bg); color: var(--btn-fg); padding: 10px 26px; border-radius: 12px; text-decoration: none; font-size: 0.97rem; font-weight: 800; letter-spacing: 0.02em; border: 2px solid var(--btn-bg); box-shadow: 0 2px 6px rgba(138, 90, 0, 0.18); transition: background .15s, box-shadow .15s; }
       .btn::after { content: "›"; font-size: 1.25em; line-height: 1; }
       .btn:hover { background: var(--btn-hover); border-color: var(--btn-hover); color: #111111; box-shadow: 0 3px 10px rgba(138, 90, 0, 0.28); }
@@ -159,7 +167,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .card-name a { color: var(--text); }
       .card-tagline { margin: 0; color: var(--muted); }
       .chips { list-style: none; padding: 0; margin: 4px 0; display: flex; flex-wrap: wrap; gap: 8px; }
-      .chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 14px; font-size: 0.88rem; }
+      .chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 14px; font-size: 1rem; }
       .chip svg { color: var(--accent-text); }
       .chip-label { color: var(--muted); }
       .card-for { margin: 0; font-size: 0.95rem; }
@@ -176,7 +184,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .flows { border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 18px 20px; display: grid; gap: 14px; }
       .flow-label { margin: 0 0 6px; font-weight: 800; }
       .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
-      .step { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; font-size: 0.92rem; }
+      .step { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; font-size: 1rem; }
       .step.hl { background: var(--badge-bg); border-color: transparent; color: var(--badge-ink); font-weight: 700; }
       .arrow { color: var(--muted); }
 
@@ -184,7 +192,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .bars-title { margin: 0 0 4px; font-size: 1.05rem; }
       .bars-list { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 10px; }
       .bar-row { display: grid; grid-template-columns: 10em 1fr 6.5em; align-items: center; gap: 12px; }
-      .bar-name { font-weight: 700; font-size: 0.92rem; }
+      .bar-name { font-weight: 700; font-size: 1rem; }
       .bar-track { background: var(--line); border-radius: 999px; height: 12px; overflow: hidden; }
       .bar-fill { display: block; height: 100%; border-radius: 999px; background: var(--text); opacity: 0.8; }
       .bar-fill.is-best { background: var(--accent); opacity: 1; }
@@ -219,14 +227,14 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       }
       .pending { color: var(--muted); }
       .best { color: var(--accent-text); font-weight: 800; }
-      .sources { font-size: 0.85rem; color: var(--muted); margin: 16px 0 0; padding-left: 1.2rem; }
+      .sources { font-size: 0.78rem; color: var(--muted); margin: 16px 0 0; padding-left: 1.2rem; }
       .tabs { display: flex; gap: 8px; margin: 0 0 20px; }
       .tabs a { padding: 6px 16px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--text); background: var(--surface); }
       .tabs a[aria-current="page"] { background: var(--btn-bg); border-color: var(--btn-bg); color: var(--btn-fg); font-weight: 700; }
 
       .site-footer { background: #444444; color: #bdbdbd; font-size: 0.85rem; }
       .site-footer a { color: #f2f2f0; }
-      .site-footer .wrap { padding-top: 22px; padding-bottom: 36px; }
+      .site-footer .wrap { padding-top: 22px; padding-bottom: 88px; }
       .site-footer .links a { margin-right: 16px; }
 
       @media (max-width: 640px) {
@@ -282,8 +290,8 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       .icon-card h3 a { color: var(--text); text-decoration: none; }
       .icon-card h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
       .icon-card h3, .icon-card p, .icon-card .fix { grid-column: 2; }
-      .icon-card p { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.65; }
-      .icon-card .fix { display: block; margin-top: 6px; color: var(--text); font-size: 0.85rem; }
+      .icon-card p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.65; }
+      .icon-card .fix { display: block; margin-top: 6px; color: var(--text); font-size: 1rem; }
       .icon-card .fix::before { content: "対処"; display: inline-block; margin-right: 6px; padding: 0 8px; border-radius: 6px; background: var(--ok-bg); color: var(--ok); font-size: 0.74rem; font-weight: 800; }
 
       .proscons { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); margin: 18px 0; }
@@ -301,22 +309,22 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
 
       .bars { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px 12px; margin: 16px 0; }
       .bars-title { margin: 0 0 10px; font-weight: 800; font-size: 0.95rem; }
-      .bar-row { display: grid; grid-template-columns: 8.5em 1fr; gap: 10px; align-items: center; margin: 8px 0; font-size: 0.9rem; }
+      .bar-row { display: grid; grid-template-columns: 8.5em 1fr; gap: 10px; align-items: center; margin: 8px 0; font-size: 1rem; }
       .bar-track { background: #efefeb; border-radius: 999px; height: 22px; position: relative; overflow: hidden; }
       .bar-fill { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #f5b942, #f0a21a); }
-      .bar-track .bar-val { position: absolute; right: 10px; top: 0; line-height: 22px; font-weight: 800; font-size: 0.82rem; color: #3a2800; }
+      .bar-track .bar-val { position: absolute; right: 10px; top: 0; line-height: 22px; font-weight: 800; font-size: 1rem; color: #3a2800; }
       .bars-note { margin: 8px 0 0; color: var(--muted); font-size: 0.8rem; line-height: 1.6; }
 
       .scenes { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); margin: 18px 0; padding: 0; list-style: none; }
       .scene { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 14px 12px; text-align: center; }
       .scene .ic { width: 46px; height: 46px; margin: 0 auto 6px; border-radius: 50%; background: var(--badge-bg); color: var(--accent-text); display: grid; place-items: center; }
       .scene .ic svg { width: 26px; height: 26px; }
-      .scene h3 { margin: 0 0 4px; font-size: 0.98rem; }
+      .scene h3 { margin: 0 0 4px; font-size: 1.05rem; }
       .scene .mark { display: inline-block; min-width: 3.4em; padding: 1px 10px; border-radius: 999px; font-weight: 800; font-size: 0.82rem; }
       .scene .mark--ok { background: var(--ok-bg); color: var(--ok); }
       .scene .mark--mid { background: var(--badge-bg); color: var(--badge-ink); }
       .scene .mark--ng { background: var(--ng-bg); color: var(--ng); }
-      .scene p { margin: 6px 0 0; color: var(--muted); font-size: 0.84rem; line-height: 1.6; text-align: left; }
+      .scene p { margin: 6px 0 0; color: var(--muted); font-size: 1rem; line-height: 1.6; text-align: left; }
 
       .illust { display: block; width: 100%; height: auto; border-radius: 16px; margin: 22px 0; }
     
@@ -333,7 +341,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
   .pick-body { padding: 16px 18px 18px; display: grid; gap: 8px; align-content: start; }
   .pick-name { margin: 0; font-size: 1.15rem; line-height: 1.4; font-weight: 800; }
   .pick-name a { color: var(--text); }
-  .pick-tagline { margin: 0; color: var(--muted); font-size: 0.92rem; }
+  .pick-tagline { margin: 0; color: var(--muted); font-size: 1rem; }
   .pick-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 4px; }
   .more { margin: 14px 0 0; text-align: right; }
   @media (max-width: 600px) { .pick-cards { grid-template-columns: 1fr; gap: 16px; } }
@@ -354,16 +362,16 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     </header>
     <slot name="hero" />
     <main>
-      {article && article.products.length > 0 && <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。</p>}
+      {article && article.products.length > 0 && <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。</p>}
       <slot />
       {article && <ArticleExtras article={article} />}
       {!noFooterBanner && <AudibleBanner />}
     </main>
     <footer class="site-footer">
       <div class="wrap">
-        <p>当サイトはアフィリエイト広告を利用しています。商品リンクから購入されると、運営者に報酬が入ることがあります。</p>
-        <p>{DISCLOSURE}</p>
-        <p>Amazonのアソシエイトとして、ギアクラブは適格販売により収入を得ています。</p>
+        <p class="ad-label">当サイトはアフィリエイト広告を利用しています。商品リンクから購入されると、運営者に報酬が入ることがあります。</p>
+        <p class="ad-label">{DISCLOSURE}</p>
+        <p class="ad-label">Amazonのアソシエイトとして、ギアクラブは適格販売により収入を得ています。</p>
         <p class="links"><a href="/bone-conduction/">骨伝導イヤホンの一覧</a><a href="/open-ear/">オープンイヤーイヤホンの一覧</a></p>
         <p class="links"><a href="/guide/">記事一覧</a><a href="/faq/">よくある質問</a><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a></p>
       </div>

@@ -8,7 +8,7 @@ const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-N
 <Base noFooterBanner title="ネックスピーカーは充電しながら使える?|充電の条件と電池の寿命・交換・捨て方をメーカーの説明書で確認" description="シャープ AN-SS3・AN-SX8 とソニー SRS-NB10 は、充電中は使えません。充電できる温度や充電器の条件、電池が持たなくなったときの相談先と捨て方を、シャープ・ソニー・パナソニックの取扱説明書とヘルプから整理します。">
   <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの充電と電池" lead="充電しながら使えるか、充電の条件、電池の寿命と捨て方を、メーカーの説明書で確かめます。" />
 
-  <p class="meta">更新日 2026-12-22 / 約4分で読めます</p>
+  <p class="meta">更新日 2026-12-28 / 約4分で読めます</p>
   <p class="note">この記事の要点:シャープ AN-SS3・AN-SX8 は「充電中は本体を使用できません」、ソニー SRS-NB10 は「充電中は電源が入らず、Bluetoothも使えない」と案内しています。長い映画や会議の前に、先に充電しておくのが確実です。電池は消耗品で、交換は各社の相談窓口に問い合わせます。自分で分解して交換しないよう案内されています。</p>
 
   <nav class="toc" aria-label="目次">
@@ -33,6 +33,7 @@ const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-N
         <tr><th scope="row">シャープ AN-SS3</th><td>充電中は本体を使用できない</td></tr>
         <tr><th scope="row">シャープ AN-SX8</th><td>充電中は本体を使用できない</td></tr>
         <tr><th scope="row">ソニー SRS-NB10</th><td>充電中は電源が入らず、Bluetoothも使えない</td></tr>
+        <tr><th scope="row">ソニー SRS-NS7</th><td>約4時間(出力1.5AのUSB ACアダプターのとき)</td><td>5〜35℃</td><td>出力1.5AのUSB ACアダプターをすすめる。0.5A以上1.5A未満は時間がとても長くなることがあり、0.5A未満は保証しない</td></tr>
         <tr><th scope="row">パナソニック SC-GNW10</th><td>充電しながら使えるかの記載は見つからず。USBケーブルでつないだ状態で使うと音量が小さくなるため、ケーブルを外して使うよう案内</td></tr>
       </tbody>
     </table>
@@ -57,6 +58,7 @@ const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-N
     <li><strong>高温の場所に置かない。</strong>直射日光の当たる所や、夏の車内などを避けるよう、各社が書いています。</li>
     <li><strong>長く使わないときも充電する。</strong>シャープは6か月に1度以上、ソニーとパナソニックは半年に1度ほどの充電をすすめています。</li>
     <li><strong>充電中に布や布団をかぶせない</strong>(シャープ AN-SX8)。</li>
+    <li><strong>パソコンで充電するときは、スリープに気をつける。</strong>ソニーは SRS-NS7 について、パソコンがスリープや休止の状態になると充電が止まること、電源につないでいないノートパソコンにつなぐとパソコンの電池が減ることを書いています。すべてのパソコンでの動作は保証していません。</li>
   </ul>
 
   <h2 class="band" id="life">電池が持たなくなったら</h2>
@@ -72,13 +74,19 @@ const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-N
   <p>シャープは、電池を使い切ってから捨てること、可燃ゴミとして捨てないこと(火災の原因になる)を案内しています。捨て方は住んでいる自治体の決まりに従います。リチウムイオン電池の捨て方と発火の注意は、<a href="/earphone-battery-safety/">ワイヤレスイヤホンの発火を防ぐ使い方と捨て方</a>にまとめています。</p>
 
   <h2 class="band" id="shop">機種を探す</h2>
-  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
   <ul class="shop-list">
     {shops.map(({ n, l }) => (
       <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
     ))}
   </ul>
   <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <p>電池の残りの確かめ方は、<a href="/neck-speaker-battery-check/">ネックスピーカーの電池残量の確かめ方</a>にまとめています。</p>
+
+  <p>冬に充電が進まないときは、<a href="/neck-speaker-temperature/">ネックスピーカーは寒い部屋で使える?</a>を見てください。</p>
+
+  <p>郵便で送るときの電池の条件は、<a href="/neck-speaker-yupack/">ネックスピーカーをゆうパックで送るには</a>にまとめています。</p>
 
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>
@@ -94,6 +102,7 @@ const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["ソニー SRS-N
     <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/contents/TP1000429372.html" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド「充電に関するご注意」</a>、<a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ヘルプガイド(PDF)</a></li>
     <li><a href="https://av.jpn.support.panasonic.com/support/audio/faq/sc_gnw10/index.html" target="_blank" rel="noopener nofollow">パナソニック:SC-GNW10 よくあるご質問</a></li>
     <li><a href="https://panasonic.jp/pim-assets/support/manual/000000003473289/sc_gnw10s.pdf" target="_blank" rel="noopener nofollow">パナソニック:SC-GNW10S 取扱説明書(PDF)</a></li>
+    <li><a href="https://helpguide.sony.net/speaker/srs-ns7/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NS7 ヘルプガイド(PDF)</a>(確認日 2026-12-28)</li>
   </ul>
 </Base>
 <style>

@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"], ["ネックスピーカー テレビ", "ネックスピーカー テレビ"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ネックスピーカーが勝手に電源が切れるのはなぜ?|ソニー・シャープ・パナソニックの自動オフの条件" description="音が止まったあとしばらくすると、ネックスピーカーの電源が切れることがあります。ソニー SRS-NB10、シャープ AN-SS3、パナソニック SC-GNW10の、自動で電源が切れる条件を、説明書とよくある質問でまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="勝手に電源が切れるとき" lead="多くは故障ではなく、電池を守るための機能です。" />
+
+  <p class="meta">更新日 2026-12-27 / 約3分で読めます</p>
+  <p class="note">この記事の要点:音が出ない状態が続くと、自動で電源が切れる機種があります。SRS-NB10は接続が切れてから約15分、AN-SS3は送信機とつながって約1時間音が出ないとき、SC-GNW10は無線でつながって無音が5分以上続いたときです。</p>
+
+  <h2 class="band" id="table">機種ごとの条件</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">自動で切れる条件</th><th scope="col">この機能を止められるか</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">ソニー SRS-NB10</th><td>Bluetoothの接続を切ってから、操作しない状態が約15分続いたとき</td><td>止められる(下の手順)</td></tr>
+        <tr><th scope="row">シャープ AN-SS3</th><td>送信機とつながっていて、約1時間音が出ていないとき</td><td>説明書に書かれていない</td></tr>
+        <tr><th scope="row">パナソニック SC-GNW10</th><td>無線でつながっていて、無音の状態が5分以上続いたとき(オートオフ機能)</td><td>よくある質問に書かれていない</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="sony">SRS-NB10の自動電源オフを切り替える</h2>
+  <ol>
+    <li>電源を入れます。</li>
+    <li>電源/BLUETOOTHボタンと、音量の−ボタンを、同時に約5秒押し続けます。</li>
+    <li>オレンジのランプが3回点滅したらオフ、2回点滅したらオンです。</li>
+  </ol>
+  <p>ソニーのヘルプガイドでは、Windowsのパソコンとつなぐときに、ドライバーの準備に時間がかかると、自動電源オフで電源が切れることがあると書かれています。そのときは、電源を入れ直して続けます。</p>
+
+  <h2 class="band" id="other">音が出ていても切れるとき</h2>
+  <p>シャープとパナソニックは、次のときも自動で電源が切れると案内しています。</p>
+  <ul>
+    <li>電池がなくなったとき(両社)。</li>
+    <li>電池が少ない状態で、大きな音で再生しているとき(シャープ)。</li>
+    <li>使っている場所の温度が高いとき。安全のため(両社)。</li>
+    <li>大きすぎる入力の信号があったとき。安全のため(パナソニック)。</li>
+  </ul>
+  <p>電池が原因のときは充電します(<a href="/neck-speaker-charging/">ネックスピーカーは充電しながら使える?</a>)。残りの確かめ方は<a href="/neck-speaker-battery-check/">電池残量の確かめ方</a>にまとめています。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>AN-SS3とSC-GNW10で、自動で切れる機能を止める設定があるか。</li>
+    <li>SRS-NB10で、Bluetoothにつながったまま音が止まっている場合に切れるか(説明書は「接続を切断してから」とだけ書いています)。</li>
+    <li>後継の機種で条件が同じか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-27)</h2>
+  <ul class="sources">
+    <li><a href="https://helpguide.sony.net/speaker/srs-nb10/v1/ja/print.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 ヘルプガイド(PDF)</a></li>
+    <li><a href="https://jp.sharp/support/soundpartner/doc/anss3_mn.pdf?productId=AN-SS3" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 取扱説明書(PDF)25ページ</a></li>
+    <li><a href="https://av.jpn.support.panasonic.com/support/audio/faq/sc_gnw10/index.html" target="_blank" rel="noopener nofollow">パナソニック:SC-GNW10 よくある質問 Q11</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

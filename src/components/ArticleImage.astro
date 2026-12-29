@@ -14,5 +14,5 @@ const { src, small = '', alt = '', credit = 'イメージ画像(AI生成)', pos 
     decoding="async"
     style={pos ? `object-position:${pos}` : undefined}
   />
-  {credit && <figcaption class="article-image-credit">{credit}</figcaption>}
+  {credit && <figcaption class="article-image-credit" data-overlap-ok>{credit}</figcaption>}
 </figure>

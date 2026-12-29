@@ -39,13 +39,15 @@ const shops = [["シャープ AN-SS3", "シャープ AN-SS3"], ["パナソニッ
   <p>シャープとパナソニックは、修理に必要な部品(補修用性能部品)の保有期間を過ぎると、修理できないことがあると案内しています。シャープは、引き取り修理で修理できない場合も見積診断料がかかるとしています。生産を終えた機種かどうかは<a href="/neck-speaker-discontinued/">ネックスピーカーの生産完了品と現行機種の見分け方</a>で確かめられます。</p>
 
   <h2 class="band" id="shop">買い替えを考えるときは</h2>
-  <p class="meta">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
   <ul class="shop-list">
     {shops.map(({ n, l }) => (
       <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
     ))}
   </ul>
   <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <p>持っている機種がリコールの対象かどうかは、<a href="/neck-speaker-recall/">ネックスピーカーがリコールの対象か調べる方法</a>で確かめられます。</p>
 
   <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
   <ul>
