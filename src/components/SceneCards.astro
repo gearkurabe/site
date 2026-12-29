@@ -12,7 +12,7 @@ const scenes = [
     <li class="pick-card">
       <a class="pick-photo" href={s.href} tabindex="-1" aria-hidden="true">
         <img src={s.img} alt={s.alt} width="800" height="451" loading="lazy" decoding="async" style={`object-position:${s.pos}`} />
-        <span class="pick-credit">イメージ画像(AI生成)</span>
+        <span class="pick-credit" data-overlap-ok>イメージ画像(AI生成)</span>
       </a>
       <div class="pick-body">
         <h3 class="pick-name"><a href={s.href}>{s.name}</a></h3>

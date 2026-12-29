@@ -22,11 +22,11 @@ const credit = isDefault ? site.heroImageCredit : imageCredit;
         fetchpriority="high"
         decoding="async"
       />
-      <span class="hero-credit">{credit}</span>
+      <span class="hero-credit" data-overlap-ok>{credit}</span>
     </div>
   )}
   <div class="hero-inner">
-    <div class="hero-text">
+    <div class="hero-text" data-overlap-ok>
       {eyebrow && <p class="eyebrow">{eyebrow}</p>}
       <h1 set:html={String(title).split('|').join('<br>')}></h1>
       {lead && <p class="hero-lead">{lead}</p>}

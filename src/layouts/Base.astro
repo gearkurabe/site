@@ -63,6 +63,8 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
       html { scroll-behavior: smooth; }
       @media (min-width: 641px) { html { font-size: 112.5%; } }
       @media (min-width: 641px) { .hero--photo.hero--compact .hero-text { max-width: 620px; } }
+      /* タブレット幅: 文字が写真の明るい所にかからないよう、文字幅を絞り、暗い帯を広げる */
+      @media (min-width: 641px) and (max-width: 1023px) { .hero--photo.hero--compact .hero-text { max-width: 54vw; } .hero--photo::before { background: linear-gradient(90deg, rgba(68,68,68,0.95) 0%, rgba(68,68,68,0.88) 52%, rgba(68,68,68,0) 80%); } }
       body {
         margin: 0; background: var(--bg); color: var(--text);
         font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
@@ -232,7 +234,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
 
       .site-footer { background: #444444; color: #bdbdbd; font-size: 0.85rem; }
       .site-footer a { color: #f2f2f0; }
-      .site-footer .wrap { padding-top: 22px; padding-bottom: 36px; }
+      .site-footer .wrap { padding-top: 22px; padding-bottom: 88px; }
       .site-footer .links a { margin-right: 16px; }
 
       @media (max-width: 640px) {
