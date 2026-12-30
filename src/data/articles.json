@@ -1032,5 +1032,92 @@
   "theme": "場面別",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/compare-suunto/",
+  "title": "SUUNTOの骨伝導4機種の違い",
+  "theme": "製品の比較",
+  "products": [
+   "suunto-sonic",
+   "suunto-wing-2",
+   "suunto-aqua",
+   "suunto-aqua-light"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-hacray/",
+  "title": "HACRAY OrcaとSeaHorse 2の違い",
+  "theme": "製品の比較",
+  "products": [
+   "hacray-orca",
+   "hacray-seahorse-2"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-shokz-air/",
+  "title": "OpenRun Air 2とOpenFit Air 2の違い",
+  "theme": "製品の比較",
+  "products": [
+   "shokz-openrun-air-2",
+   "shokz-openfit-air-2"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-nb10-ss3/",
+  "title": "SRS-NB10とAN-SS3の違い",
+  "theme": "製品の比較",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-tanpin/",
+  "title": "オーディオブックを1冊ずつ買うなら",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/compare-openrun-pro2-wing2/",
+  "title": "OpenRun Pro 2とSUUNTO WING 2の違い",
+  "theme": "製品の比較",
+  "products": [
+   "shokz-openrun-pro-2",
+   "suunto-wing-2"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/audible-no-membership/",
+  "title": "Audibleは会員にならなくても使える?",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/compare-ht-an7-nb10/",
+  "title": "HT-AN7とSRS-NB10の違い",
+  "theme": "製品の比較",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/compare-freeclip2-freearc/",
+  "title": "FreeClip 2とFreeArcの違い",
+  "theme": "製品の比較",
+  "products": [
+   "huawei-freeclip-2",
+   "huawei-freearc"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/neck-speaker-audiobook/",
+  "title": "家事をしながら聴く読書にネックスピーカー",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

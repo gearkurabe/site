@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["Shokz OpenRun Pro 2", "Shokz OpenRun Pro 2"], ["SUUNTO WING 2", "SUUNTO WING 2"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="OpenRun Pro 2とSUUNTO WING 2の違い|27,880円の骨伝導2機種を比べる" description="ShokzのOpenRun Pro 2とスントのSUUNTO WING 2は、どちらも27,880円の骨伝導イヤホンです。音の方式、防水、重さ、連続再生、急速充電、Bluetoothの違いを、両社の公式の情報からまとめます。">
+  <Hero slot="hero" compact eyebrow="BONE CONDUCTION" title="OpenRun Pro 2とSUUNTO WING 2の違い" lead="同じ値段で、音のつくりと防水の強さが違います。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:OpenRun Pro 2は、骨伝導に空気伝導のスピーカーを組み合わせた方式で、5分の充電で最大2.5時間使えます。SUUNTO WING 2は骨伝導で、防水はIP66とOpenRun Pro 2(IP55)より強く、モバイルバッテリーで24時間分を足せます。</p>
+
+  <h2 class="band" id="diff">2機種の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">OpenRun Pro 2</th><th scope="col">SUUNTO WING 2</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">価格(公式の通常価格)</th><td>27,880円</td><td>27,880円</td></tr>
+        <tr><th scope="row">音の方式</th><td>骨伝導+空気伝導(DualPitch)</td><td>骨伝導</td></tr>
+        <tr><th scope="row">重さ</th><td>30.3g</td><td>35g</td></tr>
+        <tr><th scope="row">防水・防じん</th><td>IP55</td><td>IP66(スントの日本語ブログはIP67と記載)</td></tr>
+        <tr><th scope="row">連続再生</th><td>最大12時間</td><td>12時間(モバイルバッテリーで24時間分を追加できる)</td></tr>
+        <tr><th scope="row">急速充電</th><td>5分で最大2.5時間</td><td>5分で約1.5時間(報道)</td></tr>
+        <tr><th scope="row">Bluetoothとコーデック</th><td>5.3</td><td>5.3(報道)・SBC</td></tr>
+        <tr><th scope="row">2台への接続</th><td>対応</td><td>対応(デュアルデバイス接続)</td></tr>
+        <tr><th scope="row">サイズ</th><td>スタンダード・ミニ</td><td>記載を確認できていない</td></tr>
+        <tr><th scope="row">保証</th><td>24か月</td><td>2年</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="pro2">OpenRun Pro 2が合う人</h2>
+  <ul>
+    <li>骨伝導の低音の弱さが気になる人。空気伝導のスピーカーを足した方式です。</li>
+    <li>充電を忘れがちな人(5分の充電で最大2.5時間)。</li>
+    <li>頭の小さい人(ミニのサイズがあります)。</li>
+  </ul>
+
+  <h2 class="band" id="wing2">SUUNTO WING 2が合う人</h2>
+  <ul>
+    <li>雨や汗の多い運動で使う人(IP66)。ただし水泳には向きません。</li>
+    <li>長いレースやトレイルで使う人(モバイルバッテリーで24時間分を足せると公式が案内しています)。</li>
+    <li>スントの腕時計を使っている人は、同じブランドでそろえられます。</li>
+  </ul>
+    <p>ほかのスントの機種は<a href="/compare-suunto/">SUUNTOの骨伝導4機種の違い</a>、各機種の仕様は<a href="/bone-conduction/shokz-openrun-pro-2/">OpenRun Pro 2</a>と<a href="/bone-conduction/suunto-wing-2/">SUUNTO WING 2</a>のページにあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>WING 2の防水の等級(公式の商品ページはIP66、スントの日本語ブログはIP67)。</li>
+    <li>WING 2のサイズの展開。</li>
+    <li>音の聞こえ方や音漏れの違い(このサイトでは試していません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/products/openrun-pro2" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun Pro 2</a></li>
+    <li><a href="https://jp.shokz.com/blogs/guides/shokz-openrun-series-comparison" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRunシリーズの比較</a></li>
+    <li><a href="https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/" target="_blank" rel="noopener nofollow">スント公式:SUUNTO WING 2</a></li>
+    <li><a href="https://apac.suunto.com/ja-jp/blogs/blog/sports-headphones-guide" target="_blank" rel="noopener nofollow">スント公式ブログ:スポーツヘッドホンの選び方</a></li>
+    <li><a href="https://www.watch.impress.co.jp/docs/news/2043098.html" target="_blank" rel="noopener nofollow">Impress Watch:SUUNTO WING 2 の発表</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

@@ -509,3 +509,8 @@
 | /types/(8.3位) | 骨伝導イヤホンの形の違い\|… | 骨伝導イヤホンの種類と形の違い\|… | なし |
 | /compare-aeroclip/(8.3位。「aeroclip vs aeroclip 2」9位) | AeroClipとAeroClip 2の違い\|… | Anker AeroClipとAeroClip 2の違い\|… | なし |
 - /care/(7.4位)は検索語がCSVに出ておらず、12/16にタイトルを変えたばかりなので変えず。demerits(30.7位)も今回は変えず。
+
+## 12/30 19:17の回
+- 公開: compare-suunto・compare-hacray(どちらも12/30に公式で確認。この日の公開は6本で上限)。waterproof・exercise からリンク。
+- 下書き(依頼5の記事案): compare-openrun-pro2-wing2(#16。compare-suunto にリンク)、audible-no-membership(#23。audiobook-tanpin にリンク → 同時か後に公開)、compare-ht-an7-nb10(#9。ソニー比較表)、compare-freeclip2-freearc(#8。価格は公式に記載なしで載せず)、neck-speaker-audiobook(#27)。
+- 見送り: #14(下書き bone-conduction-headset と同じ)、#12(メガネ・ミニサイズ。FAQの記載が少なく薄い)、#30(出典が10月の保存コピーのみ)。

@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ソニー HT-AN7", "ソニー HT-AN7"], ["ソニー SRS-NB10", "ソニー SRS-NB10"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ソニー HT-AN7(BRAVIA Theatre U)とSRS-NB10の違い|テレビ用と在宅ワーク用" description="ソニーのネックスピーカー、HT-AN7(BRAVIA Theatre U)とSRS-NB10の違いを、ソニー公式の比較表から整理します。重さ、連続使用時間、コーデック、テレビでの立体音響の条件と、どちらが合うかをまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="HT-AN7とSRS-NB10の違い" lead="映画やテレビならHT-AN7、会議や長時間ならSRS-NB10です。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:HT-AN7は約268gで、LDACに対応し、ブラビアと別売の送信機WLA-NS7をつなぐとテレビの立体音響を聴けます。SRS-NB10は約113gと軽く、連続使用は約20時間、マイク2つでWeb会議向けです。</p>
+
+  <h2 class="band" id="diff">2機種の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">HT-AN7</th><th scope="col">SRS-NB10</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">重さ</th><td>約268g</td><td>約113g</td></tr>
+        <tr><th scope="row">連続使用</th><td>約12時間(音量Vol.20)</td><td>約20時間(音量Vol.22)</td></tr>
+        <tr><th scope="row">コーデック</th><td>SBC・AAC・LDAC</td><td>SBC・AAC</td></tr>
+        <tr><th scope="row">マイク</th><td>全指向性(ミュートボタンあり)</td><td>2つ</td></tr>
+        <tr><th scope="row">充電</th><td>USB Type-C</td><td>USB Type-C</td></tr>
+        <tr><th scope="row">アプリ</th><td>Sony | Sound Connect、360 Spatial Sound Personalizer</td><td>比較表で確認できていない</td></tr>
+        <tr><th scope="row">付属品</th><td>USB Type-Cケーブル、専用オーディオアダプター、専用オーディオケーブル</td><td>USB Type-Cケーブル</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>値はソニー公式の「ネックスピーカーかんたん機能比較表」の記載です。</p>
+
+  <h2 class="band" id="tv">テレビで使うときの違い</h2>
+  <ul>
+    <li>HT-AN7でテレビの立体音響を聴けるのは、XRプロセッサー搭載のブラビアと、別売のワイヤレストランスミッターWLA-NS7をつないだときだけです。</li>
+    <li>SRS-NB10は、Bluetoothに対応したテレビにつなげます。テレビがA2DPというBluetoothの決まりに対応している必要があり、音は少し遅れるとソニーは案内しています。</li>
+  </ul>
+    <p>テレビとBluetoothでつなぐ方法は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、音の遅れは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>にあります。</p>
+
+  <h2 class="band" id="choose">どちらが合うか</h2>
+  <ul>
+    <li><strong>HT-AN7:</strong>ブラビアで映画やスポーツを迫力のある音で聴きたい人。</li>
+    <li><strong>SRS-NB10:</strong>Web会議で長い時間使う人、軽さを重視する人。</li>
+  </ul>
+    <p>SRS-NB10は、一部の製品で無償交換の案内があります(<a href="/neck-speaker-srs-nb10-exchange/">SRS-NB10の無償交換</a>)。ほかのメーカーの機種は<a href="/neck-speaker-guide/">ネックスピーカーの記事一覧</a>から探せます。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>2機種の防滴の等級(比較表の記号が読み取れませんでした)。</li>
+    <li>SRS-NB10の今の販売状況と価格。</li>
+    <li>HT-AN7の今の価格。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/active-speaker/special/compare/neck-speaker/" target="_blank" rel="noopener nofollow">ソニー:ネックスピーカーかんたん機能比較表</a></li>
+    <li><a href="https://www.sony.jp/active-speaker/products/SRS-NB10/" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 製品ページ</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

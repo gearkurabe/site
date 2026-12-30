@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="家事をしながら聴く読書に、ネックスピーカーという選択肢|電池・重さ・防滴の見方" description="料理や洗濯をしながらオーディオブックを聴くとき、耳に何も入れないネックスピーカーという方法があります。長い本を聴くための電池の持ち、重さ、キッチンでの防滴の見方を、ソニーとシャープの公式の仕様からまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーで聴く読書" lead="耳をふさがず、肩にのせて本を聴けます。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:ネックスピーカーは首にかけるスピーカーで、耳に何も入れずに聴けます。オーディオブックは1冊で何時間にもなるので、連続使用の時間を見ると選びやすくなります。ソニーのSRS-NB10は約20時間、シャープのAN-SS3は約16時間です。</p>
+
+  <h2 class="band" id="models">聴く読書で見たい3つの数字</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">機種</th><th scope="col">重さ</th><th scope="col">連続使用</th><th scope="col">防滴</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">ソニー SRS-NB10</th><td>約113g</td><td>約20時間</td><td>IPX4</td></tr>
+        <tr><th scope="row">シャープ AN-SS3</th><td>本体約88g</td><td>約16時間</td><td>IPX4相当</td></tr>
+        <tr><th scope="row">ソニー HT-AN7</th><td>約268g</td><td>約12時間</td><td>IPX4(特長ページ)</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>値はメーカー公式の仕様です。連続使用は、音量などの条件で変わります。</p>
+
+  <h2 class="band" id="battery">長い本と電池</h2>
+  <ul>
+    <li>オーディオブックは、1冊が10時間をこえることも珍しくありません。数日に分けて聴くなら、連続使用の長い機種のほうが充電の回数が少なくてすみます。</li>
+    <li>SRS-NB10は、10分の充電で約60分使えると案内されています。</li>
+  </ul>
+    <p>残りの電池の確かめ方は<a href="/neck-speaker-battery-check/">ネックスピーカーの電池残量の確かめ方</a>にあります。</p>
+
+  <h2 class="band" id="kitchen">キッチンで使うとき</h2>
+  <ul>
+    <li>IPX4は、水しぶきに耐える等級です。水に沈めたり、お風呂で使ったりする等級ではありません。</li>
+    <li>火のそばや、湯気が直接あたる場所は避けてください。</li>
+  </ul>
+    <p>くわしくは<a href="/neck-speaker-ipx4/">ネックスピーカーの防水「IPX4」とは</a>を見てください。</p>
+
+  <h2 class="band" id="family">家族がいるとき</h2>
+  <ul>
+    <li>ネックスピーカーは耳の近くのスピーカーから音を出すので、まわりの人にも音が聞こえることがあります。</li>
+    <li>音量を下げる、家族が寝ている時間は耳をふさがないイヤホンにする、などの使い分けもできます。</li>
+  </ul>
+    <p>耳をふさがないイヤホンとの違いは<a href="/neck-speaker-vs-open-ear/">ネックスピーカーとオープンイヤーの違い</a>、聴く読書のサービスは<a href="/audible/">Audibleとは</a>や<a href="/audible-vs-audiobook-jp/">Audibleとaudiobook.jpの違い</a>にまとめています。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>音漏れの大きさ(このサイトでは計測していません)。</li>
+    <li>各機種の今の価格と販売状況。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/active-speaker/special/compare/neck-speaker/" target="_blank" rel="noopener nofollow">ソニー:ネックスピーカーかんたん機能比較表</a></li>
+    <li><a href="https://www.sony.jp/products/catalog/SRS-NB10.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 カタログ(PDF、2021年6月)</a></li>
+    <li><a href="https://jp.sharp/soundpartner/products/anss3/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 仕様</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
