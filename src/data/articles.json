@@ -279,7 +279,15 @@
    "shokz-openfit-air-2",
    "shokz-opendots-2"
   ],
-  "mentioned": true
+  "mentioned": true,
+  "alsoFor": [
+   "shokz-opendots-air",
+   "shokz-openfit-air-2",
+   "shokz-openfit-2-plus",
+   "shokz-opendots-one",
+   "shokz-opendots-2",
+   "shokz-openfit-pro"
+  ]
  },
  {
   "path": "/compare-aeroclip/",
@@ -1116,6 +1124,49 @@
  {
   "path": "/neck-speaker-audiobook/",
   "title": "家事をしながら聴く読書にネックスピーカー",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/openswim-pro-music/",
+  "title": "OpenSwim Proに曲を入れる方法",
+  "theme": "使い方・困ったとき",
+  "products": [
+   "shokz-openswim-pro"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/compare-earcuff-3/",
+  "title": "3万円前後のイヤーカフ型3機種",
+  "theme": "製品の比較",
+  "products": [
+   "sony-linkbuds-clip",
+   "shokz-opendots-one",
+   "huawei-freeclip-2"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/openrun-charging/",
+  "title": "OpenRunが充電できないとき",
+  "theme": "使い方・困ったとき",
+  "products": [
+   "shokz-openrun"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/audiobook-jp-business/",
+  "title": "audiobook.jp 法人版とは",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/google-play-audiobook-trouble/",
+  "title": "Play ブックスのオーディオブックが再生できないとき",
   "theme": "聴く読書",
   "products": [],
   "mentioned": false

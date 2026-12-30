@@ -8,6 +8,7 @@ import CrossLink from '../../components/CrossLink.astro';
 import RentalNote from '../../components/RentalNote.astro';
 import { rentalIds } from '../../lib/rental.js';
 import { rakutenLink } from '../../lib/rakuten.js';
+import { published } from '../../lib/articles.js';
 
 export function getStaticPaths() {
   const paths = [];
@@ -37,6 +38,7 @@ const cell = (x, s) => {
   const v = x.specs && x.specs[s.key];
   return v && v.verified === true ? `${v.value}${s.unit}` : '確認中';
 };
+const compares = published.filter((a) => a.theme === '製品の比較' && ((a.products || []).includes(p.id) || (a.alsoFor || []).includes(p.id)));
 ---
 <Base title={d.seoTitle || `${p.name}のスペックと特徴`} description={d.seoDescription || `${p.name}の確認済みスペック、特徴、気をつけたい点をまとめます。${p.tagline}`}>
   <Hero slot="hero" compact eyebrow={p.maker} title={p.name} lead={p.tagline} />
@@ -108,6 +110,7 @@ const cell = (x, s) => {
   ))}
 
   <h2 class="band" id="vs">他の製品と比べる</h2>
+  {compares.length > 0 && <p>この機種の比較記事:{compares.map((a, i) => <Fragment>{i > 0 && '、'}<a href={a.path}>{a.title}</a></Fragment>)}</p>}
   <div class="table-wrap">
     <table class="diff">
       <thead>

@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["Shokz OpenRun", "Shokz OpenRun"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Shokz OpenRunが充電できないとき|公式FAQで確かめる4つのこと" description="Shokz OpenRunが充電できない、ランプがつかないときに確かめることを、Shokz日本公式のFAQからまとめます。ケーブル、充電器、端子のぬれ、充電後にランプが消えないときの対処と、保証の申し込みの目安を説明します。">
+  <Hero slot="hero" compact eyebrow="BONE CONDUCTION" title="OpenRunが充電できないとき" lead="ケーブル、充電器、端子のぬれの順に確かめます。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:OpenRunのFAQでは、まず別のマグネット充電ケーブルで試し、それでも充電できなければ保証を申し込むよう案内されています。端子がぬれていると、振動で知らせて充電しないことがあります。高速充電器(急速充電器)は勧められていません。</p>
+
+  <h2 class="band" id="check">確かめる4つのこと</h2>
+<ol>
+    <li><strong>ケーブル:</strong>OpenRunはマグネット式の充電ケーブルを使います。別のマグネット充電ケーブルで試します。</li>
+    <li><strong>充電器:</strong>公式FAQは、高速充電器(急速充電器)を勧めていません。</li>
+    <li><strong>端子のぬれ:</strong>充電の端子がぬれていると、振動して知らせます。やわらかいティッシュで拭き、十分に乾かしてから充電します。</li>
+    <li><strong>ランプ:</strong>充電が終わったあともランプがつき続けるときは、乾いた場所に数日置きます。</li>
+  </ol>
+    <p>それでも充電できない、ランプが消えないときは、保証の申し込みが案内されています。OpenRunの保証は購入日から24か月です。</p>
+
+  <h2 class="band" id="time">充電の時間</h2>
+  <ul>
+    <li>0%から100%までの充電は、約1.5時間です。</li>
+    <li>10分の充電で、最大1.5時間使えます。</li>
+  </ul>
+    <p>OpenRunには、マグネット式の版とUSB-Cの版があります。手元の機種の端子を確かめてください(<a href="/bone-conduction/shokz-openrun/">OpenRunのページ</a>)。</p>
+
+  <h2 class="band" id="off">勝手に電源が切れるとき</h2>
+  <p>公式FAQでは、まず一時的な問題かを様子見し、何度も起きるときは2年の保証期間内に保証を申し込むよう案内されています。</p>
+    <p>つながらないときの手順は<a href="/connection-trouble/">骨伝導イヤホンがペアリングできない・つながらないとき</a>、手入れと充電の注意は<a href="/care/">骨伝導イヤホンの手入れ方法</a>、電池の扱いは<a href="/earphone-battery-safety/">イヤホンのバッテリーの安全</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ほかのShokzの機種で、同じ手順が当てはまるか(この記事はOpenRunのFAQにもとづきます)。</li>
+    <li>充電器の出力の具体的な上限(FAQの表記が分かりにくいため、数字は載せていません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/pages/openrun-faq" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun FAQ</a></li>
+    <li><a href="https://jp.shokz.com/products/openrun" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

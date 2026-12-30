@@ -13,7 +13,15 @@ const items = article.products.map(byId).filter(Boolean).map((p) => ({
   rak: rakutenLink(p.id),
 }));
 const others = published.filter((a) => a.path !== article.path);
-const related = [...others.filter((a) => a.theme === article.theme), ...others.filter((a) => a.theme !== article.theme)].slice(0, 4);
+// ネックスピーカーの記事は、ほかのネックスピーカーの記事を、一覧の並びで自分の次から4本出す(12/30 点検の依頼2)
+const isNeck = (a) => /^\/(neck-speaker|wired-neck|le-audio|auracast|bluetooth-)/.test(a.path);
+const neck = isNeck(article);
+const neckList = published.filter(isNeck);
+const at = neckList.findIndex((a) => a.path === article.path);
+const neckNext = [...neckList.slice(at + 1), ...neckList.slice(0, Math.max(at, 0))].filter((a) => a.path !== article.path && a.path !== '/neck-speaker-guide/');
+const related = neck
+  ? neckNext.slice(0, 4)
+  : [...others.filter((a) => a.theme === article.theme), ...others.filter((a) => a.theme !== article.theme)].slice(0, 4);
 ---
 {items.length > 0 && (
   <section class="ax" aria-labelledby="ax-buy">
@@ -44,6 +52,7 @@ const related = [...others.filter((a) => a.theme === article.theme), ...others.f
   <ul class="ax-links">
     {related.map((a) => <li><a href={a.path}>{a.title}</a></li>)}
   </ul>
+  {neck && <p class="more"><a href="/neck-speaker-guide/">ネックスピーカーの記事まとめ →</a></p>}
   <p class="more"><a href="/guide/">記事一覧を見る →</a></p>
 </nav>
 <style is:global>

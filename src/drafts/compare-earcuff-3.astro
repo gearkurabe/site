@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ソニー LinkBuds Clip", "ソニー LinkBuds Clip"], ["Shokz OpenDots ONE", "Shokz OpenDots ONE"], ["HUAWEI FreeClip 2", "HUAWEI FreeClip 2"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="3万円前後のイヤーカフ型を比べる|LinkBuds Clip・OpenDots ONE・FreeClip 2" description="人気のイヤーカフ型イヤホン、ソニー LinkBuds Clip、Shokz OpenDots ONE、HUAWEI FreeClip 2を、重さ、連続再生、防水、急速充電、2台接続、ワイヤレス充電で比べます。各社の公式の仕様からまとめます。">
+  <Hero slot="hero" compact eyebrow="EARPHONE" title="イヤーカフ型3機種の比較" lead="軽さ、電池、ワイヤレス充電で選び分けます。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:いちばん軽いのはFreeClip 2(片耳約5.1g)で、防水もIP57と3機種で最も強い等級です。OpenDots ONEは単体の連続再生が最大10時間と長く、ケースがワイヤレス充電に対応します。LinkBuds Clipは3分の充電で約1時間使え、ソニーストアで買うと保証が3年です。</p>
+
+  <h2 class="band" id="diff">3機種の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">LinkBuds Clip</th><th scope="col">OpenDots ONE</th><th scope="col">FreeClip 2</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">価格(税込)</th><td>27,500円(ソニーストア)</td><td>27,880円(Shokz日本公式)</td><td>公式の仕様ページに記載なし</td></tr>
+        <tr><th scope="row">片耳の重さ</th><td>約6.4g</td><td>6.5g±0.2g</td><td>約5.1g</td></tr>
+        <tr><th scope="row">連続再生(単体/ケース込み)</th><td>約9時間/最大約37時間</td><td>最大10時間/最大40時間</td><td>約9時間/約38時間</td></tr>
+        <tr><th scope="row">急速充電</th><td>3分で約1時間</td><td>10分で2時間</td><td>10分で約3時間</td></tr>
+        <tr><th scope="row">防水</th><td>IPX4</td><td>イヤホンIP54(ケースはなし)</td><td>イヤホンIP57、ケースIP54</td></tr>
+        <tr><th scope="row">Bluetoothとコーデック</th><td>5.3・SBC/AAC</td><td>5.4・SBC/AAC</td><td>6.0・SBC/AAC/L2HC</td></tr>
+        <tr><th scope="row">2台同時接続</th><td>仕様ページに記載なし</td><td>できる</td><td>できる</td></tr>
+        <tr><th scope="row">ワイヤレス充電</th><td>仕様ページに記載なし</td><td>ケースが対応(Qi)</td><td>対応</td></tr>
+        <tr><th scope="row">保証</th><td>ソニーストアで3年</td><td>24か月</td><td>確認できていない</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>連続再生は、各社の測定条件での値です。</p>
+
+  <h2 class="band" id="sony">LinkBuds Clipが合う人</h2>
+  <ul>
+    <li>充電を忘れがちな人(3分で約1時間)。</li>
+    <li>Sony | Sound Connectアプリの10バンドのイコライザーで音を調整したい人。</li>
+  </ul>
+
+  <h2 class="band" id="shokz">OpenDots ONEが合う人</h2>
+  <ul>
+    <li>1日中つけっぱなしにしたい人(単体で最大10時間)。</li>
+    <li>Qiのワイヤレス充電器を持っている人。</li>
+    <li>スマホとパソコンの2台で使う人。</li>
+  </ul>
+
+  <h2 class="band" id="huawei">FreeClip 2が合う人</h2>
+  <ul>
+    <li>とにかく軽いものがいい人。</li>
+    <li>雨や汗にぬれる場面で使う人(IP57)。</li>
+  </ul>
+    <p>イヤーカフ型と耳かけ型の違いは<a href="/open-ear-shapes/">オープンイヤーイヤホンの形の違い</a>、Ankerのイヤーカフ型は<a href="/compare-aeroclip/">AeroClipとAeroClip 2の違い</a>、オープンイヤーの一覧は<a href="/open-ear/">オープンイヤーイヤホン</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>LinkBuds Clipの2台同時接続とワイヤレス充電(日本の仕様ページに記載がありません)。</li>
+    <li>FreeClip 2の今の価格と保証期間。</li>
+    <li>音の聞こえ方や音漏れの違い(このサイトでは試していません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/headphone/products/LinkBuds_Clip/spec.html" target="_blank" rel="noopener nofollow">ソニー:LinkBuds Clip 仕様</a></li>
+    <li><a href="https://www.sony.jp/headphone/products/LinkBuds_Clip/" target="_blank" rel="noopener nofollow">ソニー:LinkBuds Clip</a></li>
+    <li><a href="https://jp.shokz.com/products/opendots-one" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenDots ONE</a></li>
+    <li><a href="https://consumer.huawei.com/jp/audio/freeclip2/specs/" target="_blank" rel="noopener nofollow">ファーウェイ:FreeClip 2 仕様</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

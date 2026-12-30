@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["Shokz OpenSwim Pro", "Shokz OpenSwim Pro"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="OpenSwim Proに曲を入れる方法|パソコンにつないでドラッグする手順と対応形式" description="水泳用の骨伝導イヤホンShokz OpenSwim Proに、音楽やオーディオブックのファイルを入れる方法を、Shokz日本公式の案内からまとめます。パソコンでの手順、対応するファイル形式、入る曲数、水中でのMP3モードの注意を説明します。">
+  <Hero slot="hero" compact eyebrow="BONE CONDUCTION" title="OpenSwim Proに曲を入れる" lead="付属のケーブルでパソコンにつなぎ、ファイルをドラッグします。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:OpenSwim Proは、付属の充電ケーブルでパソコンにつなぐと「SWIM PRO」というドライブとして表示されます。そこへ音声ファイルをドラッグ&ドロップし、終わったら安全に取り外します。水中ではBluetoothが届かないので、入れた曲をMP3モードで聴きます。</p>
+
+  <h2 class="band" id="steps">曲を入れる手順</h2>
+<ol>
+    <li>付属の充電ケーブルで、OpenSwim Proとパソコンをつなぎます。</li>
+    <li>パソコンに表示される「SWIM PRO」のドライブを開きます。</li>
+    <li>入れたい音声ファイルを、ドライブにドラッグ&ドロップします。</li>
+    <li>転送が終わったら、パソコンから安全に取り外します(Windowsの「ハードウェアの安全な取り外し」、Macの「取り出し」)。</li>
+  </ol>
+    <p>Shokzの公式ページには、MacとWindowsで分けた手順の記載はありません。曲は、ShokzアプリやBluetoothから直接ダウンロードすることはできません。</p>
+
+  <h2 class="band" id="format">対応するファイルと入る曲数</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">対応形式</th><td>MP3、FLAC、WAV、AAC、M4A、APE、WMA</td></tr>
+        <tr><th scope="row">容量</th><td>32GB</td></tr>
+        <tr><th scope="row">入る曲数の目安</th><td>通常音質(1曲約4MB)で約8,000曲、高音質(約8MB)で約4,000曲</td></tr>
+        <tr><th scope="row">転送の速さの目安</th><td>約15MB/sで、1分で最大225曲(公式の実験値)</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>対応していない形式のファイルは、入れる前に変換が必要です。使える容量は、システムのファイルなどで少し減ります。</p>
+
+  <h2 class="band" id="mode">MP3モードとBluetoothモード</h2>
+  <ul>
+    <li>モードは、イヤホンのボタンかShokzアプリで切り替えます。</li>
+    <li>水中ではBluetoothの電波が遮られるため、MP3モードだけが使えます。公式のFAQでも、泳ぐときはMP3モードが勧められています。</li>
+    <li>連続再生は、Bluetoothモードで約9時間、MP3モードで約6時間です。</li>
+    <li>防水はIP68で、水深2mで最大2時間とされています。防水の性能は永久的なものではありません。</li>
+  </ul>
+
+  <h2 class="band" id="book">オーディオブックを入れる</h2>
+  <ul>
+    <li>audiobook.jpは、パソコンでダウンロードした音声ファイルを、mp3対応の機器に移して聴けると案内しています(<a href="/audiobook-mp3-cd/">オーディオブックをmp3やCDで聴く</a>)。</li>
+    <li>聴き放題の作品をパソコンでダウンロードできるかは、確認できていません。</li>
+    <li>Spotifyなど、配信サービスの曲は入れられません。</li>
+  </ul>
+    <p>OpenSwim Proの仕様は<a href="/bone-conduction/shokz-openswim-pro/">OpenSwim Proのページ</a>、ほかの水泳向けの機種は<a href="/compare-suunto/">SUUNTOの骨伝導4機種の違い</a>や<a href="/compare-hacray/">HACRAY OrcaとSeaHorse 2の違い</a>で比べています。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>MacとWindowsで手順に違いがあるか。</li>
+    <li>フォルダごとに曲を送れるか(公式の記載がありません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/products/openswim-pro-marathon" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenSwim Pro</a></li>
+    <li><a href="https://audiobook.jp/beginner_guide" target="_blank" rel="noopener nofollow">audiobook.jp:初心者ガイド</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

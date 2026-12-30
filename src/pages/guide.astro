@@ -9,7 +9,7 @@ const groups = themes.map((t, i) => ({ t, id: `g${i + 1}`, items: published.filt
   <nav class="guide-jump" aria-label="テーマ">
     {groups.map((g) => <a href={`#${g.id}`}>{g.t}</a>)}
   </nav>
-  <p class="guide-products">機種から探す: <a href="/bone-conduction/">骨伝導の一覧</a> / <a href="/open-ear/">オープンイヤーの一覧</a></p>
+  <p class="guide-products">機種から探す: <a href="/bone-conduction/">骨伝導の一覧</a> / <a href="/open-ear/">オープンイヤーの一覧</a> / <a href="/products/">方式から製品を選ぶ(骨伝導・オープンイヤー・ネックスピーカー)</a></p>
   {groups.map((g) => (
     <section>
       <h2 class="band" id={g.id}>{g.t}</h2>

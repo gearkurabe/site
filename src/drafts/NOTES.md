@@ -514,3 +514,8 @@
 - 公開: compare-suunto・compare-hacray(どちらも12/30に公式で確認。この日の公開は6本で上限)。waterproof・exercise からリンク。
 - 下書き(依頼5の記事案): compare-openrun-pro2-wing2(#16。compare-suunto にリンク)、audible-no-membership(#23。audiobook-tanpin にリンク → 同時か後に公開)、compare-ht-an7-nb10(#9。ソニー比較表)、compare-freeclip2-freearc(#8。価格は公式に記載なしで載せず)、neck-speaker-audiobook(#27)。
 - 見送り: #14(下書き bone-conduction-headset と同じ)、#12(メガネ・ミニサイズ。FAQの記載が少なく薄い)、#30(出典が10月の保存コピーのみ)。
+
+## 12/30 23:17の回(公開なし。12/30は6本で上限)
+- 下書き(依頼5の記事案): openswim-pro-music(#10+#26)、compare-earcuff-3(#11)、openrun-charging(#13。充電器の出力の数字はFAQの表記が不自然なので載せず)、audiobook-jp-business(#22)、google-play-audiobook-trouble(#24。audiobook-tanpin にリンク → 同時か後に公開)。
+- 点検の依頼2(リンク不足): 33ページに「あわせて読みたい」を追加(孤立に近いページ・逆向きのリンクがない組)。/guide/ に /products/ へのリンク。機種ページ([id].astro 2つ)に「この機種の比較記事」(articles.json の製品の比較で products か alsoFor に機種が入っているもの。compare-shokz-hook-clip に alsoFor 6機種)。ネックスピーカーの記事の関連記事を、ほかのネックスピーカーの記事4本と「記事まとめ」へのリンクに(ArticleExtras.astro)。
+- 依頼2の残り: ヘッダー・フッターに /neck-speaker-guide/ と /audible/ を足す案(共通部品なので変えず)、/guide/ の見出しにネックスピーカーを分ける案、earfun-clip-2 の /open-exercise/ は実在のリンクを確認していない。
