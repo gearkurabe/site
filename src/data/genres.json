@@ -47,9 +47,9 @@
           "source": "eイヤホン Yahoo!ショッピング店"
         },
         "specSource": {
-          "label": "販売店の商品ページ(楽天市場)",
-          "url": "https://item.rakuten.co.jp/abbinewyork/hr62019/",
-          "checkedAt": "2026-11-25"
+          "label": "HACRAY公式(Orca)",
+          "url": "https://hacray.com/hr62019/",
+          "checkedAt": "2026-12-30"
         },
         "specs": {
           "battery": {
@@ -77,8 +77,8 @@
           "credit": "eイヤホン Yahoo!ショッピング店(Yahoo!ショッピング)の商品ページより"
         },
         "listPrice": {
-          "amount": 11480,
-          "note": "参考価格(eイヤホン Yahoo!ショッピング店)"
+          "amount": 13500,
+          "note": "HACRAY公式ページの価格(税込)"
         }
       },
       {
@@ -260,12 +260,12 @@
         },
         "listPrice": {
           "amount": 13980,
-          "note": "一般販売価格(2024年11月の発表時)"
+          "note": "HACRAY公式ページの価格(税込)"
         },
         "specSource": {
-          "label": "PHILE WEB(製品発表の記事)",
-          "url": "https://www.phileweb.com/sp/news/d-av/202409/18/61129.html",
-          "checkedAt": "2026-12-06"
+          "label": "HACRAY公式(SeaHorse 2)",
+          "url": "https://hacray.com/p30/",
+          "checkedAt": "2026-12-30"
         },
         "specs": {
           "battery": {

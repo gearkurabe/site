@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["Shokz OpenRun Air 2", "Shokz OpenRun Air 2"], ["Shokz OpenFit Air 2", "Shokz OpenFit Air 2"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Shokz OpenRun Air 2とOpenFit Air 2の違い|同じ19,880円の骨伝導と耳かけ型" description="ShokzのOpenRun Air 2(骨伝導)とOpenFit Air 2(空気伝導の耳かけ型)は、どちらも19,880円です。音の届け方、防水、重さ、連続再生、コーデックの違いと、どちらが合うかを、Shokz公式と報道からまとめます。">
+  <Hero slot="hero" compact eyebrow="EARPHONE" title="OpenRun Air 2とOpenFit Air 2の違い" lead="同じ値段でも、音の届け方と形がまったく違います。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:OpenRun Air 2は骨を振動させる骨伝導のネックバンド型で、防水はIP67、走るときに向きます。OpenFit Air 2は耳の穴の近くから空気で音を届ける左右独立の耳かけ型で、コーデックはSBCとAAC、ケース併用で最大36時間使えます。</p>
+
+  <h2 class="band" id="diff">2機種の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">OpenRun Air 2</th><th scope="col">OpenFit Air 2</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">価格(Shokz日本公式の通常価格)</th><td>19,880円</td><td>19,880円</td></tr>
+        <tr><th scope="row">音の届け方・形</th><td>骨伝導・ネックバンド型</td><td>空気伝導・左右独立の耳かけ型</td></tr>
+        <tr><th scope="row">重さ</th><td>26.4g(ミニは25.9g)</td><td>片耳約7.2g</td></tr>
+        <tr><th scope="row">防水</th><td>IP67(水泳には使えない)</td><td>イヤホンIP55、充電ケースIP54</td></tr>
+        <tr><th scope="row">連続再生</th><td>最大10時間</td><td>イヤホン単体で最大8時間、ケース併用で最大36時間</td></tr>
+        <tr><th scope="row">急速充電</th><td>5分で約2時間</td><td>10分で最大3時間</td></tr>
+        <tr><th scope="row">Bluetoothとコーデック</th><td>6.0・SBC</td><td>6.1・SBC/AAC</td></tr>
+        <tr><th scope="row">2台同時接続</th><td>できる</td><td>できる</td></tr>
+        <tr><th scope="row">保証</th><td>24か月</td><td>24か月</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="run">OpenRun Air 2が合う人</h2>
+  <ul>
+    <li>ランニングなど汗や雨にぬれる運動で使う人。</li>
+    <li>左右がつながっていて、落としにくい形がいい人。</li>
+    <li>サイズは標準とミニの2つです。</li>
+  </ul>
+
+  <h2 class="band" id="fit">OpenFit Air 2が合う人</h2>
+  <ul>
+    <li>通勤や家での「ながら聴き」が中心の人。</li>
+    <li>iPhoneでAACを使いたい人。</li>
+    <li>充電ケースで長く使いたい人。</li>
+  </ul>
+    <p>骨伝導と空気伝導の違いは<a href="/open-ear-vs-bone-conduction/">3方式の違い</a>、Shokzの耳かけ型とイヤーカフ型の選び方は<a href="/compare-shokz-hook-clip/">Shokzの耳かけ型とイヤーカフ型の選び分け</a>にあります。各機種の仕様は<a href="/bone-conduction/shokz-openrun-air-2/">OpenRun Air 2</a>と<a href="/open-ear/shokz-openfit-air-2/">OpenFit Air 2</a>のページを見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>OpenFit Air 2の日本でのワイヤレス充電への対応(米国の公式ページには記載があります)。</li>
+    <li>音の聞こえ方や音漏れの違い(このサイトでは試していません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/products/openrun-air-2" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenRun Air 2</a></li>
+    <li><a href="https://jp.shokz.com/products/openfit-air-2" target="_blank" rel="noopener nofollow">Shokz日本公式:OpenFit Air 2</a></li>
+    <li><a href="https://www.e-earphone.jp/collections/2/products/776106" target="_blank" rel="noopener nofollow">e☆イヤホン:OpenRun Air 2(メーカー仕様の転載)</a></li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202609/16/65966.html" target="_blank" rel="noopener nofollow">PHILE WEB:OpenFit Air 2 の発表</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

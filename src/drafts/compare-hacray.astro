@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["HACRAY Orca", "HACRAY Orca"], ["HACRAY SeaHorse 2", "HACRAY SeaHorse 2"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="HACRAY OrcaとSeaHorse 2の違い|1万円台前半の骨伝導2機種" description="HACRAY(ハクライ)の骨伝導イヤホン、OrcaとSeaHorse 2の違いを比べます。防水、内蔵メモリ、連続再生、コーデック、価格の違いと、どちらが合うかを、HACRAY公式の仕様からまとめます。">
+  <Hero slot="hero" compact eyebrow="BONE CONDUCTION" title="HACRAY OrcaとSeaHorse 2の違い" lead="水泳に使うかどうかで選びます。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:SeaHorse 2はIP68の防水と32GBの内蔵メモリがあり、水泳でも使えると案内されています。Orcaは内蔵メモリがなく防水はIPX5ですが、振動部の位置を3か所で変えられ、価格は480円安い13,500円です。</p>
+
+  <h2 class="band" id="diff">2機種の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">Orca</th><th scope="col">SeaHorse 2</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">防水</th><td>IPX5</td><td>IP68</td></tr>
+        <tr><th scope="row">内蔵メモリ</th><td>なし</td><td>32GB(約8,000曲)</td></tr>
+        <tr><th scope="row">連続再生</th><td>最大約12時間(音量50%)</td><td>Bluetoothで最大約13時間、内蔵メモリで約9時間</td></tr>
+        <tr><th scope="row">重さ</th><td>約30g</td><td>約31g</td></tr>
+        <tr><th scope="row">Bluetoothとコーデック</th><td>5.3・SBC</td><td>5.4・SBC/AAC</td></tr>
+        <tr><th scope="row">2台同時接続</th><td>できる</td><td>できる</td></tr>
+        <tr><th scope="row">充電</th><td>マグネット式、約2時間</td><td>マグネット式、約2時間</td></tr>
+        <tr><th scope="row">価格(HACRAY公式、税込)</th><td>13,500円</td><td>13,980円</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="orca">Orcaが合う人</h2>
+  <ul>
+    <li>水泳には使わず、通勤や在宅で使う人。</li>
+    <li>付け心地や音を調整したい人。振動部を頬骨・耳珠付近・耳の上の3か所で付けられ、耳の上では骨伝導に加えて空気の振動でも音を伝えると案内されています。</li>
+    <li>公式ページでは保証書付きとされていますが、保証期間は書かれていません(販売店の商品ページでは購入日から1年)。</li>
+  </ul>
+
+  <h2 class="band" id="sea">SeaHorse 2が合う人</h2>
+  <ul>
+    <li>プールで泳ぎながら聴きたい人。水の中ではBluetoothが届かないため、内蔵メモリの曲を聴きます。</li>
+    <li>スマホを持たずに走りたい人。</li>
+    <li>曲はパソコンなどから自分で入れます。配信サービスの曲は入れられません。</li>
+  </ul>
+    <p>水泳向けの機種の比べ方は<a href="/compare-suunto/">SUUNTOの骨伝導4機種の違い</a>や<a href="/waterproof/">防水等級の見方</a>も参考になります。各機種の詳しい仕様は<a href="/bone-conduction/hacray-orca/">HACRAY Orca</a>と<a href="/bone-conduction/hacray-seahorse-2/">HACRAY SeaHorse 2</a>のページにあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>2機種の保証期間(公式ページに記載がありません)。</li>
+    <li>販売店での実際の価格(公式の価格と違うことがあります)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://hacray.com/hr62019/" target="_blank" rel="noopener nofollow">HACRAY公式:Orca</a></li>
+    <li><a href="https://hacray.com/p30/" target="_blank" rel="noopener nofollow">HACRAY公式:SeaHorse 2</a></li>
+    <li><a href="https://item.rakuten.co.jp/abbinewyork/hr62019/" target="_blank" rel="noopener nofollow">販売店(楽天市場):HACRAY Orca の商品ページ</a></li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202409/18/61129.html" target="_blank" rel="noopener nofollow">PHILE WEB:SeaHorse 2 の発表</a></li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202411/27/61611.html" target="_blank" rel="noopener nofollow">PHILE WEB:SeaHorse 2 の一般販売</a></li>
+    <li><a href="https://www.makuake.com/project/seahorse-002/" target="_blank" rel="noopener nofollow">Makuake:SeaHorse 2 の販売ページ</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

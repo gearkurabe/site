@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["SUUNTO 骨伝導", "SUUNTO 骨伝導"], ["SUUNTO AQUA", "SUUNTO AQUA"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="SUUNTOの骨伝導4機種の違い|SONIC・WING 2・AQUA・AQUA Lightを運動の種類で選ぶ" description="スントの骨伝導イヤホン、SONIC・WING 2・AQUA・AQUA Lightの違いを、価格、防水、内蔵メモリ、重さ、連続再生で比べます。ランニング向けと水泳向けの分かれ目と、選び方をまとめます。">
+  <Hero slot="hero" compact eyebrow="BONE CONDUCTION" title="SUUNTOの骨伝導4機種の違い" lead="陸で使うか、水の中でも使うかで分かれます。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:スントの骨伝導は、陸の運動向けのSONIC・WING 2と、水泳向けで32GBの内蔵メモリがあるAQUA・AQUA Lightに分かれます。価格はSONICがいちばん手ごろで、WING 2は連続再生12時間、AQUA Lightは水泳向けで軽めのモデルです。</p>
+
+  <h2 class="band" id="diff">4機種の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">SONIC</th><th scope="col">WING 2</th><th scope="col">AQUA</th><th scope="col">AQUA Light</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">価格(税込)</th><td>22,880円(スント公式の通常価格)</td><td>27,880円</td><td>32,880円</td><td>22,800円</td></tr>
+        <tr><th scope="row">防水</th><td>IP55</td><td>IP66(スントの日本語ブログはIP67と記載)</td><td>IP68</td><td>IP68</td></tr>
+        <tr><th scope="row">内蔵メモリ</th><td>なし</td><td>記載を確認できていない</td><td>32GB</td><td>32GB</td></tr>
+        <tr><th scope="row">重さ</th><td>約31g</td><td>35g</td><td>35g</td><td>32g(公式の仕様表)</td></tr>
+        <tr><th scope="row">連続再生</th><td>10時間</td><td>12時間</td><td>10時間</td><td>10時間</td></tr>
+        <tr><th scope="row">Bluetoothとコーデック</th><td>5.2・SBC</td><td>5.3(報道)・SBC</td><td>5.3・SBC</td><td>5.4・SBC</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>価格はスント公式オンラインストアなどで確かめた値です(SONICは2026年12月23日にセール価格16,980円でした)。保証は4機種とも2年です。</p>
+
+  <h2 class="band" id="land">陸の運動ならSONICかWING 2</h2>
+  <ul>
+    <li><strong>SONIC:</strong>いちばん手ごろです。5分の急速充電で約3時間再生できます。防水はIP55で、水泳には向きません。</li>
+    <li><strong>WING 2:</strong>連続再生は12時間で4機種で最長です。防水はIP66ですが、水に沈めて使う等級ではありません。2台の機器に同時につなげます。</li>
+  </ul>
+
+  <h2 class="band" id="water">水泳ならAQUAかAQUA Light</h2>
+  <ul>
+    <li>どちらもIP68で、32GBの内蔵メモリに曲を入れて、スマホなしで聴けます。水の中ではBluetoothの電波が届きにくいので、内蔵メモリの曲を使う前提で考えます。</li>
+    <li><strong>AQUA:</strong>頭の動きで操作するヘッドジェスチャーに対応します。専用のモバイルバッテリーで20時間分を足せます。</li>
+    <li><strong>AQUA Light:</strong>AQUAより約1万円安く、少し軽いモデルです。防水の深さの表示は公式ページの中で分かれている(2mで2時間/5mで2時間)ので、購入前に確かめてください。</li>
+  </ul>
+    <p>ほかのメーカーの水泳向けは<a href="/bone-conduction/shokz-openswim-pro/">Shokz OpenSwim Pro</a>や<a href="/bone-conduction/hacray-seahorse-2/">HACRAY SeaHorse 2</a>もあります。</p>
+
+  <h2 class="band" id="more">それぞれの詳しい仕様</h2>
+  <p><a href="/bone-conduction/suunto-sonic/">SUUNTO SONIC</a>、<a href="/bone-conduction/suunto-wing-2/">SUUNTO WING 2</a>、<a href="/bone-conduction/suunto-aqua/">SUUNTO AQUA</a>、<a href="/bone-conduction/suunto-aqua-light/">SUUNTO AQUA Light</a>の各ページと、<a href="/bone-conduction/compare/">骨伝導イヤホンの比較表</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>WING 2の内蔵メモリの有無。</li>
+    <li>AQUAの形(価格.comの仕様欄は「ネックバンド型」。メーカーの明記は確認できていません)。</li>
+    <li>AQUA Lightの通話マイク。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://apac.suunto.com/ja-jp/products/suunto-sonic-black" target="_blank" rel="noopener nofollow">スント公式ストア:SUUNTO SONIC</a></li>
+    <li><a href="https://www.suunto.com/ja-jp/Products/headphones/suunto-wing-2/" target="_blank" rel="noopener nofollow">スント公式:SUUNTO WING 2</a></li>
+    <li><a href="https://kakaku.com/item/K0001682152/spec/" target="_blank" rel="noopener nofollow">価格.com:SUUNTO AQUA スペック</a></li>
+    <li><a href="https://apac.suunto.com/ja-jp/products/suunto-aqua-light-tidal-black" target="_blank" rel="noopener nofollow">スント公式ストア:SUUNTO AQUA Light</a></li>
+    <li><a href="https://www.suunto.com/ja-jp/Support/Warranty-information/Sports-Watches-Dive-Computers-and-Precision-instruments/" target="_blank" rel="noopener nofollow">スント:保証の情報</a></li>
+    <li><a href="https://www.phileweb.com/sp/news/d-av/202404/01/60102.html" target="_blank" rel="noopener nofollow">PHILE WEB:SUUNTO SONIC の発表</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

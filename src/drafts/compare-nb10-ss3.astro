@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ソニー SRS-NB10", "ソニー SRS-NB10"], ["シャープ AN-SS3", "シャープ AN-SS3"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ソニー SRS-NB10とシャープ AN-SS3の違い|軽いネックスピーカー2機種" description="在宅ワークやテレビで使う軽いネックスピーカー、ソニーのSRS-NB10とシャープのAN-SS3を、重さ、連続再生、充電時間、Bluetooth、付属品で比べます。両社の公式の仕様からまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="SRS-NB10とAN-SS3の違い" lead="AN-SS3はより軽く送信機つき、SRS-NB10は電池が長持ちです。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:AN-SS3は本体約88gで、テレビにつなぐ送信機が付きます。SRS-NB10は約113gですが、連続再生は約20時間と長めで、10分の充電で約60分使えます。テレビで使うならAN-SS3、パソコンの会議で長く使うならSRS-NB10が候補です。</p>
+
+  <h2 class="band" id="diff">2機種の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">ソニー SRS-NB10</th><th scope="col">シャープ AN-SS3</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">本体の重さ</th><td>約113g</td><td>約88g(送信機は約12g)</td></tr>
+        <tr><th scope="row">連続再生</th><td>約20時間</td><td>約16時間</td></tr>
+        <tr><th scope="row">充電時間</th><td>約4時間(10分で約60分使える)</td><td>約2時間30分</td></tr>
+        <tr><th scope="row">防滴</th><td>IPX4</td><td>IPX4相当</td></tr>
+        <tr><th scope="row">マイク</th><td>MEMSマイク2つ</td><td>内蔵2基(ミュートボタン付き)</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>5.1、SBC・AAC</td><td>5.3、SBC・AAC・LC3</td></tr>
+        <tr><th scope="row">送信機</th><td>なし</td><td>付属(USB Type-Aと3.5mmの音声入力)</td></tr>
+        <tr><th scope="row">色</th><td>ホワイト、チャコールグレー</td><td>ホワイト・ブラックなど(色ごとの販売状況はシャープの製品ページで確かめてください)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="ss3">AN-SS3が合う人</h2>
+  <ul>
+    <li>テレビの音を手元で聴きたい人(付属の送信機をテレビにつなぎます)。</li>
+    <li>できるだけ軽いものがいい人。</li>
+    <li>送信機のブロードキャストモードでは、LC3で複数の対応機器に音を送れます。</li>
+  </ul>
+
+  <h2 class="band" id="nb10">SRS-NB10が合う人</h2>
+  <ul>
+    <li>パソコンやスマホの会議で、1日長く使う人。</li>
+    <li>充電を忘れがちな人(10分の充電で約60分使えます)。</li>
+    <li>ソニーは一部の製造番号の製品で無償交換を案内しています。くわしくは<a href="/neck-speaker-srs-nb10-exchange/">SRS-NB10の無償交換</a>を見てください。</li>
+  </ul>
+    <p>シャープ AN-SS3のくわしい仕様は<a href="/neck-speaker-an-ss3/">シャープ AN-SS3の仕様</a>、会議での使い方は<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>、テレビでの使い方は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>どちらも、いまの販売価格(オープン価格)。SRS-NB10のカタログは2021年6月のものです。</li>
+    <li>音の聞こえ方の違い(このサイトでは試していません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://www.sony.jp/products/catalog/SRS-NB10.pdf" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 カタログ(PDF、2021年6月)</a></li>
+    <li><a href="https://www.sony.jp/active-speaker/products/SRS-NB10/" target="_blank" rel="noopener nofollow">ソニー:SRS-NB10 製品ページ</a></li>
+    <li><a href="https://jp.sharp/soundpartner/products/anss3/spec/" target="_blank" rel="noopener nofollow">シャープ:AN-SS3 仕様</a></li>
+    <li><a href="https://jp.sharp/catalog/pdf/av/SHARP-soundpartner-AN-SX8_AN-SS3.pdf" target="_blank" rel="noopener nofollow">シャープ:AQUOS サウンドパートナー カタログ(PDF、2023年)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

@@ -493,3 +493,8 @@
 - 新しい下書き2本: neck-speaker-ps5(記事案。neck-speaker-tv-bluetooth の下書きにリンク → 同時か後に公開)、compare-aviot(依頼5の記事案#5)。
 - 見送り: 記事案の Mac(日本語版の Apple・ソニーのページが見つからず項目名を確かめられない)、Audible のダウンロード設定(カナダ版の英語ヘルプしかない。これまでと同じ判断)。
 - 依頼5の記事案30本(機種の比較・聴く読書の料金など)は次の回から使う。
+
+## 12/30 追加の回(Pro。本人の依頼でこの1回だけ)
+- 機種データ: Anker 4機種の保証(18か月+会員で6か月)、C50i・AeroClipはワイヤレス充電非対応、AeroClipの充電時間(公式)と非公式の「10分で3時間」を削除、OpenDots Air・OpenFit Air 2の保証24か月、OpenDots 2のマイク構成。HACRAY の公式ページ(hacray.com/hr62019/、/p30/)が見つかったので、Orca 13,500円・SeaHorse 2 13,980円(税込)と出典を公式に。保証期間は公式に記載なし。
+- 下書き(点検文書の依頼5の記事案から): compare-suunto(#2。WINGは掲載なしで外した)、compare-hacray(#4。compare-suunto にリンク → 同時か後に公開)、compare-shokz-air(#17)、compare-nb10-ss3(#15。srs-nb10 の下書きとは別。NB10の無償交換ページにリンク)、audiobook-tanpin(#20+#29)。
+- #1(OpenRun 3機種)は既存の下書き compare-openrun と同じなので作らず。#3(水泳の比較)は下書き swim-earphone と重なる。#18 チケットプランは月額が公式で読めず保留。#19 支払い方法は公式どうしで食い違い(デビット)、保留。
