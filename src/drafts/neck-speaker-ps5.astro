@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー ゲーム", "ネックスピーカー ゲーム"], ["ネックスピーカー 送信機", "ネックスピーカー 送信機"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="PS5でネックスピーカーは使える?|Bluetoothで直接つなげないときの3つの方法" description="PS5は、Bluetoothのヘッドホンやネックスピーカーを本体の設定から直接つなげない、と報道されています。送信機つきのネックスピーカー、USBのBluetooth送信機、テレビのBluetoothを使う方法と、それぞれの注意を、PlayStation公式の案内と報道からまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="PS5とネックスピーカー" lead="Bluetoothで直接はつなげないため、ほかの方法を使います。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:海外の報道(Engadget)によると、PS5はBluetoothのオーディオ機器に本体だけでは対応していません。使うなら、送信機が付いたネックスピーカー、USBのBluetooth送信機、テレビのBluetoothのどれかです。音の出力先は、PS5の「設定」→「サウンド」→「音声出力」で選びます。</p>
+
+  <h2 class="band" id="why">Bluetoothで直接つなげない</h2>
+  <p>Engadget(2026年8月11日)は、PS5はBluetoothのコントローラーなどは使えるものの、Bluetoothのオーディオ機器には本体だけでは対応していない、と書いています。PlayStationの日本語のサポートページにも、Bluetoothのヘッドホンをつなぐ手順は見当たりませんでした。</p>
+
+  <h2 class="band" id="way1">方法1:送信機つきのネックスピーカー</h2>
+  <p>USBの送信機を本体に挿して音を送るネックスピーカーがあります。ゲーム向けの機種は<a href="/neck-speaker-game/">ゲーム用ネックスピーカーの選び方</a>にまとめています。対応するゲーム機は、機種ごとにメーカーの案内で確かめてください。</p>
+
+  <h2 class="band" id="way2">方法2:USBのBluetooth送信機</h2>
+  <p>Engadgetは、PS5のUSB-C端子にBluetoothの送信機を挿し、送信機とヘッドホンをペアリングする方法を紹介しています。音が出ないときは、PS5の「設定」→「サウンド」→「音声出力」で、出力機器に送信機を選びます。</p>
+    <p>PlayStation公式によると、出力機器は「設定」→「サウンド」→「音声出力」の「出力機器」か、コントロールセンターの「サウンド」で変えられます。「自動で出力機器を切り替え」をオンにすると、つないだ機器から音が出ます。公式は、すべての機器の動作を保証するものではない、としています。</p>
+
+  <h2 class="band" id="way3">方法3:テレビのBluetoothを使う</h2>
+  <p>テレビがBluetoothでの音声出力に対応していれば、ネックスピーカーをテレビにつないで、PS5の音を聴けます。Engadgetは、この方法は音の遅れが大きく、速いテンポのゲームには向かないと書いています。テレビへのつなぎ方は<a href="/neck-speaker-tv-bluetooth/">テレビにBluetoothで直接つなぐ</a>にあります。</p>
+
+  <h2 class="band" id="delay">音の遅れに注意</h2>
+  <p>Bluetoothは、音が映像より遅れて届くことがあります。くわしくは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>を見てください。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ソニーが日本語で「Bluetoothオーディオに対応していない」と書いたページ(見つかりませんでした)。</li>
+    <li>USBのBluetooth送信機のうち、PS5で動く具体的な製品(この記事では製品名を挙げません)。</li>
+    <li>テレビを通したときの遅れの大きさ。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://www.engadget.com/2230993/how-to-connect-bluetooth-headphones-to-ps5/" target="_blank" rel="noopener nofollow">Engadget:How to connect Bluetooth headphones to your PS5(2026年8月11日、英語)</a></li>
+    <li><a href="https://www.playstation.com/ja-jp/support/hardware/ps5-change-audio-output/" target="_blank" rel="noopener nofollow">PlayStation:PS5でオーディオ設定を変更する方法</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

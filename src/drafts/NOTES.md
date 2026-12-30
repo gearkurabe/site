@@ -483,3 +483,13 @@
 - 記事案の iPhone のブック・LibriVox・音が小さい は、既存の下書き iphone-books-audiobook・librivox・neck-speaker-volume と重なる → 既存に統合。
 - 記事案の iPhone の項目名は「大きな音を抑える」とあったが、日本語版では本体スピーカーの設定。ヘッドホンは「大きな音量を低減」(ear-volume で確認済み)で書いた。
 - 15章#7 バックグラウンドサウンドは Apple の日本語ページが検索で見つからず保留。
+
+## 12/30 1回目(13:17)
+- 点検文書は rev 34(17・18章を追加。ギアクラブの分は別の文書「3サイト 改善案・点検・新しいデータ(12/29調査)」https://claude.ai/artifact/4SKvCxSJRtGRqEqZdpM59R の依頼1・2・5・11)。
+- 依頼11(機種ページの照合)のうち急ぎ度「高」「中」を公式で確かめて直した: OpenComm2 UC(USB-A・USB-Cとも売り切れ表示なし、「日本の公式ページは確認できていません」を削除、仕様の出典を日本公式に)、AVIOT WB-P1(価格を公式15,950円に)、EarFun Clip 2(価格を公式9,990円にそろえ、ケースは防水でない・保証18+6か月)、Nothing Ear (open)(ケースもIP54、10分で10時間、公式価格)、OpenDots ONE(SBC・AAC、Bluetooth 5.4、ケースは防水なし、保証24か月)、RB-C10(オープン価格と書き添え)。WB-E1M の重さを公式の約35.5g(ブームマイク同梱)に直し、commute・exercise の表も修正。
+- 依頼11の残り(急ぎ度「低」: Anker 4機種の保証、OpenDots Air・OpenFit Air 2 の保証、OpenDots 2 のマイク数、AN-SS3 の色ごとの販売状況、SC-GNW10/10S の型番、Bose の価格)は次の回以降。
+- 公開2本: tokutei-rokuonbutsu(audiobook-barrier-free・audiobook-daisy からリンク)、neck-speaker-switch(記事案「Switch 2」は既存の下書きと重なるので統合。neck-speaker-guide・neck-speaker-game からリンク)。
+- 見直し: audiobook-jp-plan に App Store のアプリ内課金の表示(記事案「Webとアプリで値段が違う?」は薄いので節として統合)。
+- 新しい下書き2本: neck-speaker-ps5(記事案。neck-speaker-tv-bluetooth の下書きにリンク → 同時か後に公開)、compare-aviot(依頼5の記事案#5)。
+- 見送り: 記事案の Mac(日本語版の Apple・ソニーのページが見つからず項目名を確かめられない)、Audible のダウンロード設定(カナダ版の英語ヘルプしかない。これまでと同じ判断)。
+- 依頼5の記事案30本(機種の比較・聴く読書の料金など)は次の回から使う。

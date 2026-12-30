@@ -315,9 +315,9 @@
           "pixel": "https://ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3790391&pid=892767323"
         },
         "referencePrice": {
-          "amount": 14300,
-          "checkedAt": "2026-12-06",
-          "source": "Joshin web(Yahoo!ショッピング)"
+          "amount": 15950,
+          "checkedAt": "2026-12-30",
+          "source": "AVIOT公式ページ(税込)"
         },
         "listPrice": {
           "amount": 15950,
@@ -377,12 +377,12 @@
         },
         "listPrice": {
           "amount": 23870,
-          "note": "販売店の価格(ブームマイク同梱モデル)"
+          "note": "AVIOT公式の価格(税込、指向性ECMブームマイク同梱モデル)"
         },
         "specSource": {
-          "label": "AVIOT公式ショップ(WB-E1の商品ページ。仕様表にWB-E1Mを併記)",
-          "url": "https://shop.aviot.jp/products/wb-e1",
-          "checkedAt": "2026-12-06"
+          "label": "AVIOT公式ページ(WB-E1M)",
+          "url": "https://aviot.jp/product/wb-e1m/",
+          "checkedAt": "2026-12-30"
         },
         "specs": {
           "battery": {
@@ -390,7 +390,7 @@
             "verified": true
           },
           "weight": {
-            "value": "約29.5",
+            "value": "約35.5",
             "verified": true
           },
           "waterproof": {
@@ -600,9 +600,9 @@
           "note": "2025年3月の発売時の価格(AV Watch・GetNavi・ツクモ。Amazonの公式ストア販売ページも同額)"
         },
         "specSource": {
-          "label": "AppBank・PHILE WEB(報道)と、Shokz公式(海外版)",
-          "url": "https://www.appbank.net/?p=2761851",
-          "checkedAt": "2026-12-06"
+          "label": "Shokz日本公式(OpenComm 2 UC 2025 Upgrade)",
+          "url": "https://jp.shokz.com/products/opencomm2uc-2025upgrade",
+          "checkedAt": "2026-12-30"
         },
         "specs": {
           "battery": {

@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["AVIOT WB-P1", "AVIOT WB-P1"], ["AVIOT WB-E1M", "AVIOT WB-E1M"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="AVIOT WB-P1とWB-E1Mの違い|ブームマイクと防水で選ぶ骨伝導2機種" description="AVIOTの骨伝導イヤホン、Openpiece Playful(WB-P1)とOpenpiece Elite(WB-E1M)の違いを、AVIOT公式の仕様で比べます。値段、防水、重さ、ドライバー、マイクの違いと、どちらが合うかをまとめます。">
+  <Hero slot="hero" compact eyebrow="EARPHONE" title="AVIOT WB-P1とWB-E1Mの違い" lead="防水を取るか、ブームマイクと音を取るか。" />
+
+  <p class="meta">更新日 2026-12-30 / 約3分で読めます</p>
+  <p class="note">この記事の要点:WB-P1は15,950円で、防水はIP67相当。WB-E1Mは23,870円で、着脱できるブームマイクが付き、骨伝導とバランスドアーマチュアを組み合わせたドライバーです。運動や雨の日に使うならWB-P1、会議の通話を重視するならWB-E1Mが候補です。</p>
+
+  <h2 class="band" id="diff">違いの一覧</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">WB-P1(Openpiece Playful)</th><th scope="col">WB-E1M(Openpiece Elite)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">価格(税込)</th><td>15,950円</td><td>23,870円(ブームマイク同梱)</td></tr>
+        <tr><th scope="row">防水</th><td>IP67相当</td><td>IPX5相当(ブームマイクは防水ではない)</td></tr>
+        <tr><th scope="row">重さ</th><td>公式に数値の記載なし(AVIOT公式ストアのAmazonの仕様欄で約29g)</td><td>約35.5g(ブームマイク同梱モデル)</td></tr>
+        <tr><th scope="row">ドライバー</th><td>ダイナミック型骨伝導</td><td>ダイナミック型骨伝導+バランスドアーマチュア型</td></tr>
+        <tr><th scope="row">マイク</th><td>MEMSマイク2基</td><td>本体にMEMSマイク1基+着脱できる単一指向性のブームマイク</td></tr>
+        <tr><th scope="row">連続再生</th><td>最大12時間</td><td>最大12時間(通話は最大6時間)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="same">同じ点</h2>
+  <ul>
+    <li>Bluetooth 5.2、コーデックはAACとSBCです。</li>
+    <li>2台の機器に同時につなげます。</li>
+    <li>10分の充電で最大60分再生できます。</li>
+    <li>音漏れを抑えるモードをボタンで切り替えられます。</li>
+    <li>充電はUSB Type-Cです。</li>
+  </ul>
+
+  <h2 class="band" id="which">どちらを選ぶ?</h2>
+  <ul>
+    <li><strong>WB-P1が合う人:</strong>運動や雨の日にも使いたい人、価格を抑えたい人。</li>
+    <li><strong>WB-E1Mが合う人:</strong>在宅勤務の会議で、相手に声をはっきり届けたい人。ブームマイクは防水ではないので、運動のときは外して使います。</li>
+  </ul>
+    <p>それぞれの詳しい仕様は<a href="/bone-conduction/aviot-wb-p1/">AVIOT WB-P1</a>と<a href="/bone-conduction/aviot-wb-e1m/">AVIOT WB-E1M</a>のページ、ほかの骨伝導との比較は<a href="/bone-conduction/compare/">骨伝導イヤホンの比較表</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>WB-P1の重さの公式の値(AVIOT公式ページに記載がありません)。</li>
+    <li>ブームマイクのない WB-E1 との仕様の違い(公式の仕様表では確かめていません)。</li>
+    <li>保証の期間(公式ページに記載がありません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-30)</h2>
+  <ul class="sources">
+    <li><a href="https://aviot.jp/product/wb-p1/" target="_blank" rel="noopener nofollow">AVIOT公式:WB-P1</a></li>
+    <li><a href="https://aviot.jp/product/wb-e1m/" target="_blank" rel="noopener nofollow">AVIOT公式:WB-E1M</a></li>
+    <li><a href="https://www.amazon.co.jp/dp/B0BKGJZGPT" target="_blank" rel="noopener nofollow">Amazon:AVIOT公式ストア販売のWB-P1(製品仕様欄、重さ)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
