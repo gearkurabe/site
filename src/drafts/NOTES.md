@@ -498,3 +498,14 @@
 - 機種データ: Anker 4機種の保証(18か月+会員で6か月)、C50i・AeroClipはワイヤレス充電非対応、AeroClipの充電時間(公式)と非公式の「10分で3時間」を削除、OpenDots Air・OpenFit Air 2の保証24か月、OpenDots 2のマイク構成。HACRAY の公式ページ(hacray.com/hr62019/、/p30/)が見つかったので、Orca 13,500円・SeaHorse 2 13,980円(税込)と出典を公式に。保証期間は公式に記載なし。
 - 下書き(点検文書の依頼5の記事案から): compare-suunto(#2。WINGは掲載なしで外した)、compare-hacray(#4。compare-suunto にリンク → 同時か後に公開)、compare-shokz-air(#17)、compare-nb10-ss3(#15。srs-nb10 の下書きとは別。NB10の無償交換ページにリンク)、audiobook-tanpin(#20+#29)。
 - #1(OpenRun 3機種)は既存の下書き compare-openrun と同じなので作らず。#3(水泳の比較)は下書き swim-earphone と重なる。#18 チケットプランは月額が公式で読めず保留。#19 支払い方法は公式どうしで食い違い(デビット)、保留。
+
+### 検索の見直し(12/30。Search Console 12/1〜12/28のCSVを受けて。1〜2週間は同じページのタイトルを変え直さない)
+| ページ | 変更前 | 変更後 | 中身の変更 |
+|---|---|---|---|
+| /bone-conduction/shokz-openmove/(100回・11.4位。「shokz openmove」66回・11.0位・クリック0) | Shokz OpenMoveのスペック\|価格・重さ29g・防水IP55・再生6時間 | Shokz OpenMoveの価格とスペック\|OpenRunとの違いと向く人 | 「OpenRunとの違い」の表、色ごとの販売状況(12/30公式)、待機10日・充電時間の表示の食い違い、つながらないとき・手入れへのリンク。commute・exercise・online-meeting・types・demerits・connection-trouble からリンク。[id].astro に details の sections(任意の節)を追加 |
+| /connection-trouble/(138回・8.9位) | (タイトルは変えず) | 説明文・見出しの導入を変更 | 症状ごとの対処の表(切れる・片耳・音が出ない・2台目・アプリ)、マルチポイントの手順(OpenRun/Pro FAQ)、ネックスピーカーのペアリングへのリンク。更新日12/30 |
+| /airplane-earphone/(6.2位。「骨伝導イヤホン 飛行機」7回) | 飛行機の中で骨伝導・オープンイヤーのイヤホンは使える?\|国交省・JALの案内とモバイルバッテリーの新ルール | 骨伝導イヤホンは飛行機で使える?機内の決まりとモバイルバッテリーの新ルール\|国交省・JALの案内 | なし |
+| /neck-speaker-pairing/(9.0位。「srs nb10 ペアリング」「an-ss3 ペアリング」) | ネックスピーカーのペアリングと初期化の方法\|SRS-NB10・AN-SS3の手順を説明書で確かめる | SRS-NB10・AN-SS3のペアリングと初期化\|ネックスピーカーがつながらないときの手順 | なし |
+| /types/(8.3位) | 骨伝導イヤホンの形の違い\|… | 骨伝導イヤホンの種類と形の違い\|… | なし |
+| /compare-aeroclip/(8.3位。「aeroclip vs aeroclip 2」9位) | AeroClipとAeroClip 2の違い\|… | Anker AeroClipとAeroClip 2の違い\|… | なし |
+- /care/(7.4位)は検索語がCSVに出ておらず、12/16にタイトルを変えたばかりなので変えず。demerits(30.7位)も今回は変えず。

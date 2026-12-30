@@ -1,9 +1,9 @@
 {
   "shokz-openmove": {
     "order": 1,
-    "seoTitle": "Shokz OpenMoveのスペック|価格・重さ29g・防水IP55・再生6時間",
-    "seoDescription": "骨伝導イヤホンShokz OpenMoveの価格(通常11,880円)、重さ29g、防水IP55、連続再生6時間、マイク、保証を、公式の情報をもとにまとめます。気をつけたい点と、ほかの機種との比較もあります。",
-    "summary": "Shokz OpenMoveは、Shokzの骨伝導イヤホンのエントリーモデルとして案内されています。まず骨伝導を試したい人が、手に取りやすい位置づけのモデルです。",
+    "seoTitle": "Shokz OpenMoveの価格とスペック|OpenRunとの違いと向く人",
+    "seoDescription": "Shokz OpenMoveは11,880円(税込)の骨伝導イヤホンです。重さ29g、防水IP55、連続再生6時間などのスペックと、6,000円高いOpenRunとの違い(防水・電池・急速充電・充電端子)、色ごとの販売状況を、Shokz日本公式でまとめます。",
+    "summary": "Shokz OpenMoveは、Shokz日本公式で11,880円(税込)の骨伝導イヤホンです。Shokzの骨伝導のなかでは手に取りやすい価格で、まず骨伝導を試したい人向けの位置づけです。同じShokzのOpenRun(17,880円)と比べると、防水と電池の持ちは控えめですが、充電は一般的なUSB-Cでできます。",
     "extraSpecs": [
       {
         "label": "形",
@@ -26,8 +26,12 @@
         "value": "SBC"
       },
       {
+        "label": "待機時間",
+        "value": "最大10日"
+      },
+      {
         "label": "マルチペアリング",
-        "value": "対応"
+        "value": "対応(仕様表の記載。2台に同時につながるかは、OpenMoveのFAQで案内あり)"
       },
       {
         "label": "マイク",
@@ -35,7 +39,7 @@
       },
       {
         "label": "充電",
-        "value": "USB-C。充電時間は約2時間"
+        "value": "USB-C。充電時間は仕様表で2時間(公式FAQでは100%まで約1.5時間とあり、ページ内で表示が分かれています)"
       },
       {
         "label": "付属品",
@@ -60,7 +64,31 @@
       {
         "label": "Shokz公式ページ(OpenMove)",
         "url": "https://jp.shokz.com/products/bone-conduction-headphone-openmove",
-        "note": "スペック、マイク、保証、付属品の記載。形は商品写真で確認"
+        "note": "価格(税込)、色ごとの販売状況、スペック、マイク、保証、付属品、充電の注意",
+        "checkedAt": "2026-12-30"
+      },
+      {
+        "label": "Shokz日本公式:OpenRun",
+        "url": "https://jp.shokz.com/products/openrun",
+        "note": "OpenRunとの比較に使った価格とスペック",
+        "checkedAt": "2026-12-30"
+      }
+    ],
+    "sections": [
+      {
+        "id": "openrun",
+        "heading": "OpenRunとの違い",
+        "html": "<p>Shokzの骨伝導でよく比べられるのが、1つ上のOpenRunです。どちらもShokz日本公式の値です(2026年12月30日に確認)。</p><div class=\"table-wrap\"><table class=\"diff\"><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">OpenMove</th><th scope=\"col\"><a href=\"/bone-conduction/shokz-openrun/\">OpenRun</a></th></tr></thead><tbody><tr><th scope=\"row\">価格(税込)</th><td>11,880円</td><td>17,880円</td></tr><tr><th scope=\"row\">重さ</th><td>29g</td><td>26g</td></tr><tr><th scope=\"row\">連続再生</th><td>最大6時間</td><td>最大8時間</td></tr><tr><th scope=\"row\">防塵・防水</th><td>IP55(小雨に耐える水準)</td><td>IP67(水泳は非推奨)</td></tr><tr><th scope=\"row\">急速充電</th><td>急速充電器は非推奨</td><td>10分の充電で最大1.5時間</td></tr><tr><th scope=\"row\">充電端子</th><td>USB-C</td><td>マグネット式(USB-C版もある)</td></tr><tr><th scope=\"row\">Bluetooth</th><td>5.1</td><td>5.1</td></tr><tr><th scope=\"row\">保証</th><td>24か月</td><td>24か月</td></tr></tbody></table></div><ul><li><strong>OpenMoveが合う人:</strong>値段をおさえたい人。スマホと同じUSB-Cのケーブルで充電したい人。1日の使用が6時間以内の人。</li><li><strong>OpenRunが合う人:</strong>汗をかく運動や雨の日に使う人。充電を忘れがちで、短い時間で充電したい人。</li></ul><p>ほかの機種もまとめて比べるときは、<a href=\"/bone-conduction/compare/\">骨伝導イヤホンの比較表</a>を見てください。</p>"
+      },
+      {
+        "id": "color",
+        "heading": "色と販売状況",
+        "html": "<p>Shokz日本公式の商品ページでは、2026年12月30日の時点で、スレートグレーとエレベーションブルーが購入でき、アルパインホワイトとヒマラヤンピンクは売り切れと表示されていました。販売店によって在庫は違います。</p><p>購入から24か月の製品保証と、購入後30日以内の返品・返金はShokz日本公式の案内です。販売店で買うときの条件は、それぞれの販売ページで確かめてください。</p>"
+      },
+      {
+        "id": "trouble",
+        "heading": "つながらないとき・手入れ",
+        "html": "<p>ペアリングやリセットの手順は<a href=\"/connection-trouble/\">骨伝導イヤホンがペアリングできない・つながらないとき</a>、汗の拭き方や充電の注意は<a href=\"/care/\">骨伝導イヤホンの手入れ方法</a>にまとめています。</p>"
       }
     ]
   },
@@ -186,7 +214,8 @@
       {
         "label": "HACRAY公式:Orca",
         "url": "https://hacray.com/hr62019/",
-        "note": "2026-12-30に確認"
+        "note": "仕様と価格(税込)の記載",
+        "checkedAt": "2026-12-30"
       },
       {
         "label": "販売店の商品ページ(楽天市場)",
@@ -312,32 +341,38 @@
       {
         "label": "HACRAY公式:SeaHorse 2",
         "url": "https://hacray.com/p30/",
-        "note": "2026-12-30に確認"
+        "note": "仕様と価格(税込)の記載",
+        "checkedAt": "2026-12-30"
       },
       {
         "label": "PHILE WEB:SeaHorse 2の発表",
         "url": "https://www.phileweb.com/sp/news/d-av/202409/18/61129.html",
-        "note": "2026-12-30に確認"
+        "note": "仕様と価格(税込)の記載",
+        "checkedAt": "2026-12-30"
       },
       {
         "label": "PHILE WEB:SeaHorse 2 一般販売",
         "url": "https://www.phileweb.com/sp/news/d-av/202411/27/61611.html",
-        "note": "2026-12-30に確認"
+        "note": "仕様と価格(税込)の記載",
+        "checkedAt": "2026-12-30"
       },
       {
         "label": "Makuake:SeaHorse 2",
         "url": "https://www.makuake.com/project/seahorse-002/",
-        "note": "2026-12-30に確認"
+        "note": "仕様と価格(税込)の記載",
+        "checkedAt": "2026-12-30"
       },
       {
         "label": "販売店ページ(Yahoo!ショッピング)",
         "url": "https://store.shopping.yahoo.co.jp/webby/4582741611685.html",
-        "note": "2026-12-30に確認"
+        "note": "仕様と価格(税込)の記載",
+        "checkedAt": "2026-12-30"
       },
       {
         "label": "販売店ページ(eイヤホン。メーカー仕様の転載)",
         "url": "https://www.e-earphone.jp/products/519213",
-        "note": "2026-12-30に確認"
+        "note": "仕様と価格(税込)の記載",
+        "checkedAt": "2026-12-30"
       }
     ]
   },
