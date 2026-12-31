@@ -526,3 +526,9 @@
 - 下書き(依頼5): compare-bose-open(#7)、listen-subscription-price(#25。audiobook-tanpin にリンク)、audiobook-jp-speedlearning(#28。767円と年割833円の関係は未確認と明記)、audiobook-earphone(#21。compare-earcuff-3 にリンク → 同時か後)、sleep-earphone-audiobook(#30。compare-earcuff-3 にリンク)。
 - 依頼5の30本は、#6(compare-openfit と重なる)・#12(薄い)・#14(bone-conduction-headset と重なる)・#18・#19(公式が不明・食い違い)以外は下書き化か公開済み。
 - radiko-timefree の下書きの料金は報道が出典。公式(radiko.jp/premium):エリアフリー385円・タイムフリー30 480円・ダブル865円(税込)。公開前に公式へ差し替え。
+
+## 12/31 19:17の回
+- 公開: compare-earcuff-3・compare-nb10-ss3(12/30に公式で確認)。neck-speaker-guide・neck-speaker-an-ss3・neck-speaker-meeting・open-ear-shapes・compare-aeroclip からリンク。12/31の公開は4本。
+- 下書き(記事案 rev 79〜84 の12/30〜12/31の案): neck-speaker-warranty(AN-SX8の説明書だけで確認。neck-speaker-disposal にリンク)、neck-speaker-disposal(シャープ説明書・ソニー・政府広報)、neck-speaker-apple-watch(Apple Watch ユーザガイド)、koe-no-kouhou(名古屋市・広島市。広告なし)。
+- 見直し: 下書き radiko-timefree の料金を公式(radiko.jp/premium)に差し替え。
+- 記事案の見送り: Safari「ページを聞く」(日本語の項目名を確かめられない)、子ども・家族(audiobook.jpの規約とAudibleの日本のヘルプを開けない)、付属品の買い方(メーカーの部品ページを開けない)、明日への声(vol.112の中身が読めず薄い)。Wear OS・百人一首・支払い方法・かけ方・AT-NSP700TV・Meta Quest・Steam Deck・Xbox・ギフトコードは未着手(次の回)。

@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["シャープ AN-SX8", "シャープ AN-SX8"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="ネックスピーカーの保証期間は何年?シャープ AN-SX8の説明書で見る保証書と有料になる場合" description="ネックスピーカーの保証期間と、保証期間中でも有料修理になる場合を、シャープ AQUOSサウンドパートナー AN-SX8 の取扱説明書から整理します。保証書の確かめ方、電池の消耗の扱い、修理の相談先をまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="ネックスピーカーの保証期間" lead="AN-SX8は、本体が買った日から1年です(付属品は除く)。" />
+
+  <p class="meta">更新日 2026-12-31 / 約3分で読めます</p>
+  <p class="note">この記事の要点:シャープのAN-SX8の取扱説明書では、保証期間は本体がお買いあげの日から1年で、付属品は対象外です。リチウムイオン電池の自然な消耗や劣化、落としたあとの故障などは、保証期間中でも有料になります。</p>
+
+  <h2 class="band" id="period">保証期間と保証書</h2>
+  <ul>
+    <li>保証期間は、本体がお買いあげの日から1年です。付属品は除かれます(説明書31ページ)。</li>
+    <li>保証書は説明書の裏表紙にあります。受け取るときに、お買いあげ日と販売店名が書かれているか確かめます。書かれていなければ、販売店に記入してもらいます。</li>
+    <li>保証書は再発行されないので、なくさないようにします。</li>
+  </ul>
+
+  <h2 class="band" id="paid">保証期間中でも有料になる場合(説明書34ページ)</h2>
+  <ul>
+    <li>消耗品であるリチウムイオン電池の、自然な消耗や劣化。</li>
+    <li>電池の液もれ。</li>
+    <li>保証書がない、またはお買いあげ日・お客様名・販売店名が書かれていない、書きかえられている。</li>
+    <li>使い方の誤り、不当な修理や改造、落としたあとの故障や損傷。</li>
+    <li>送って修理する場合の送料や、出張の料金は、保証期間中でもかかります(31ページ)。</li>
+  </ul>
+    <p>製造を終えたあと、修理に使う部品の保有期間が過ぎて部品を手配できないときは、修理できないことがあります。保有期間の年数は、説明書のこのページには書かれていません。</p>
+
+  <h2 class="band" id="ask">修理の相談先</h2>
+  <ul>
+    <li>製品と保証書を持って、買った店に相談します(31ページ)。</li>
+    <li>シャープの相談窓口(説明書32〜33ページ)や、Webの修理の申し込みも案内されています。</li>
+  </ul>
+    <p>メーカーごとの修理の頼み方と送料は<a href="/neck-speaker-repair/">ネックスピーカーの修理と電池交換</a>、電池の減り方の確かめ方は<a href="/neck-speaker-battery-check/">ネックスピーカーの電池残量の確かめ方</a>にあります。</p>
+
+  <h2 class="band" id="battery">電池は自分で外さない</h2>
+  <p>説明書は、本体を分解したり、電池を自分で交換したりしないよう書いています(4ページ)。捨てるときのことは<a href="/neck-speaker-disposal/">ネックスピーカーを捨てるとき</a>にまとめています。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ソニーやパナソニックなど、ほかのメーカーの保証期間(機種ごとの保証書で確かめてください)。</li>
+    <li>シャープの補修用性能部品の保有年数。</li>
+    <li>販売店の延長保証の内容(店ごとに違います)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-31)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.sharp/support/soundpartner/doc/ansx8_mn.pdf?productId=AN-SX8" target="_blank" rel="noopener nofollow">シャープ:AN-SX8 取扱説明書(PDF)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

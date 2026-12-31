@@ -1213,5 +1213,33 @@
    "shokz-opendots-one"
   ],
   "mentioned": true
+ },
+ {
+  "path": "/neck-speaker-warranty/",
+  "title": "ネックスピーカーの保証期間",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-disposal/",
+  "title": "ネックスピーカーを捨てるとき",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-apple-watch/",
+  "title": "Apple Watchにネックスピーカーをつなぐ",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/koe-no-kouhou/",
+  "title": "自治体の「声の広報」",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]
