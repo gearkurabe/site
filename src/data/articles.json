@@ -1170,5 +1170,48 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/compare-bose-open/",
+  "title": "Bose Ultra Open 2とSport Open Earbudsの違い",
+  "theme": "製品の比較",
+  "products": [
+   "bose-ultra-open-earbuds-2",
+   "bose-sport-open-earbuds"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/listen-subscription-price/",
+  "title": "耳で聴くサブスクの月額と無料期間",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-jp-speedlearning/",
+  "title": "audiobook.jpでスピードラーニング英語",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-earphone/",
+  "title": "聴く読書のイヤホン選び",
+  "theme": "聴く読書",
+  "products": [
+   "shokz-openrun-pro-2",
+   "shokz-opendots-one"
+  ],
+  "mentioned": true
+ },
+ {
+  "path": "/sleep-earphone-audiobook/",
+  "title": "寝る前のオーディオブックとイヤホン",
+  "theme": "聴く読書",
+  "products": [
+   "shokz-opendots-one"
+  ],
+  "mentioned": true
  }
 ]

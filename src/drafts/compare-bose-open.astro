@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["Bose Ultra Open Earbuds", "Bose Ultra Open Earbuds"], ["Bose Sport Open Earbuds", "Bose Sport Open Earbuds"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Bose Ultra Open Earbuds(第2世代)とSport Open Earbudsの違い|9,900円の差で変わること" description="Boseの耳をふさがないイヤホン、Ultra Open Earbuds(第2世代)とSport Open Earbudsの違いを、Bose公式の発表と製品ページから比べます。価格、形、連続再生、防水、イマーシブオーディオ、aptX Adaptiveの違いをまとめます。">
+  <Hero slot="hero" compact eyebrow="EARPHONE" title="Ultra Open Earbuds 2とSport Open Earbudsの違い" lead="音の機能を取るか、運動向けの形と防水を取るかです。" />
+
+  <p class="meta">更新日 2026-12-31 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Ultra Open Earbuds(第2世代)は39,600円で、立体的に聞こえるイマーシブオーディオと、対応するAndroidでのaptX Adaptiveに対応します。Sport Open Earbudsは29,700円で、ランニング向けのCアーム型、防水はIP54です。どちらも2026年10月1日発売で、2台に同時につなげます。</p>
+
+  <h2 class="band" id="diff">2機種の比較</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">Ultra Open Earbuds(第2世代)</th><th scope="col">Sport Open Earbuds</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">価格(Bose公式)</th><td>39,600円</td><td>29,700円</td></tr>
+        <tr><th scope="row">形</th><td>カフ型(初代の形を受け継ぐ)</td><td>ランニング向けのCアーム型カフ</td></tr>
+        <tr><th scope="row">連続再生(本体)</th><td>最大9時間</td><td>最大7時間</td></tr>
+        <tr><th scope="row">ケースでの追加</th><td>最大19.5時間分</td><td>最大22時間分</td></tr>
+        <tr><th scope="row">防水</th><td>IPX4(製品ページ)</td><td>IP54</td></tr>
+        <tr><th scope="row">ケースのワイヤレス充電</th><td>対応</td><td>対応</td></tr>
+        <tr><th scope="row">イマーシブオーディオ</th><td>対応(シネマモードも)</td><td>発表に記載なし</td></tr>
+        <tr><th scope="row">aptX Adaptive</th><td>対応するAndroidで使える</td><td>発表に記載なし</td></tr>
+        <tr><th scope="row">2台同時接続</th><td>できる</td><td>できる</td></tr>
+        <tr><th scope="row">Bluetoothとコーデック</th><td>5.4・SBC/AAC</td><td>5.4・SBC/AAC</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>発表は2026年9月18日、発売は10月1日です。価格に税込かどうかの記載はありません。</p>
+
+  <h2 class="band" id="ultra">Ultra Open Earbuds(第2世代)が合う人</h2>
+  <ul>
+    <li>映画や音楽を、立体的な音で楽しみたい人。</li>
+    <li>aptX Adaptiveに対応したAndroidのスマホを使っている人。</li>
+    <li>本体だけで長く使いたい人(最大9時間)。</li>
+  </ul>
+
+  <h2 class="band" id="sport">Sport Open Earbudsが合う人</h2>
+  <ul>
+    <li>ランニングなど汗をかく運動で使う人(IP54)。</li>
+    <li>価格をおさえたい人(9,900円安い)。</li>
+    <li>ケースを使って長く使いたい人(ケースで最大22時間分)。</li>
+  </ul>
+    <p>各機種の仕様は<a href="/open-ear/bose-ultra-open-earbuds-2/">Ultra Open Earbuds(第2世代)</a>と<a href="/open-ear/bose-sport-open-earbuds/">Sport Open Earbuds</a>のページ、運動向けの選び方は<a href="/open-ear-exercise/">運動で使うオープンイヤーイヤホン</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>2機種の重さ(公式の表記が0.01kgの丸めのため)。</li>
+    <li>音の聞こえ方や音漏れの違い(このサイトでは試していません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-31)</h2>
+  <ul class="sources">
+    <li><a href="https://www.bose.co.jp/pressroom/bose-sport-open-earbuds-and-bose-ultra-open-earbuds-2nd-gen" target="_blank" rel="noopener nofollow">Bose:Sport Open EarbudsとUltra Open Earbuds(第2世代)の発表</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

@@ -519,3 +519,10 @@
 - 下書き(依頼5の記事案): openswim-pro-music(#10+#26)、compare-earcuff-3(#11)、openrun-charging(#13。充電器の出力の数字はFAQの表記が不自然なので載せず)、audiobook-jp-business(#22)、google-play-audiobook-trouble(#24。audiobook-tanpin にリンク → 同時か後に公開)。
 - 点検の依頼2(リンク不足): 33ページに「あわせて読みたい」を追加(孤立に近いページ・逆向きのリンクがない組)。/guide/ に /products/ へのリンク。機種ページ([id].astro 2つ)に「この機種の比較記事」(articles.json の製品の比較で products か alsoFor に機種が入っているもの。compare-shokz-hook-clip に alsoFor 6機種)。ネックスピーカーの記事の関連記事を、ほかのネックスピーカーの記事4本と「記事まとめ」へのリンクに(ArticleExtras.astro)。
 - 依頼2の残り: ヘッダー・フッターに /neck-speaker-guide/ と /audible/ を足す案(共通部品なので変えず)、/guide/ の見出しにネックスピーカーを分ける案、earfun-clip-2 の /open-exercise/ は実在のリンクを確認していない。
+
+## 12/31 13:17の回
+- フッターに「ネックスピーカーの記事まとめ」(/neck-speaker-guide/)と「聴く読書(Audible)」(/audible/)を追加(点検の依頼2、コーディネーター経由で本人の包括の指示)。ヘッダーはスマホで窮屈になるため変えず。
+- 公開: audiobook-tanpin・audible-no-membership(12/30に公式で確認)。audible・audible-plan・google-play-audiobook・audiobook-jp-plan からリンク。
+- 下書き(依頼5): compare-bose-open(#7)、listen-subscription-price(#25。audiobook-tanpin にリンク)、audiobook-jp-speedlearning(#28。767円と年割833円の関係は未確認と明記)、audiobook-earphone(#21。compare-earcuff-3 にリンク → 同時か後)、sleep-earphone-audiobook(#30。compare-earcuff-3 にリンク)。
+- 依頼5の30本は、#6(compare-openfit と重なる)・#12(薄い)・#14(bone-conduction-headset と重なる)・#18・#19(公式が不明・食い違い)以外は下書き化か公開済み。
+- radiko-timefree の下書きの料金は報道が出典。公式(radiko.jp/premium):エリアフリー385円・タイムフリー30 480円・ダブル865円(税込)。公開前に公式へ差し替え。

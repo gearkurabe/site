@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["Shokz OpenDots ONE", "Shokz OpenDots ONE"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="寝る前のオーディオブックとイヤホン|Shokzが勧める使い方と注意" description="寝る前にオーディオブックを聴くとき、耳をふさがないイヤホンをどう使うかを、Shokz日本公式のガイドからまとめます。一晩中つけない、音量を控える、横向きの圧迫など、注意点と選び方を説明します。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="寝る前のオーディオブックとイヤホン" lead="一晩中ではなく、寝落ちまでの短い時間に使う前提です。" />
+
+  <p class="meta">更新日 2026-12-31 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Shokz日本公式のガイドは、耳をふさがないイヤホンを一晩中つけ続けることは前提にせず、寝落ちの前やうたた寝の短い時間を想定しています。音量は控えめにし、違和感があれば外すよう案内しています。</p>
+
+  <h2 class="band" id="caution">気をつけること(Shokzのガイド)</h2>
+  <ul>
+    <li>一晩中つけ続けることを前提にしない。</li>
+    <li>音量は控えめにする。違和感があれば外す。</li>
+    <li>横向きに寝ると、イヤホンが耳と枕の間にはさまれて、圧迫や痛みが出ることがあります。寝返りで出っ張りが引っかかることもあります。</li>
+    <li>片耳だけ使うと、違和感が少ない場合があるとしています。</li>
+  </ul>
+
+  <h2 class="band" id="choose">選ぶときに見るところ</h2>
+  <ul>
+    <li>出っ張りが少ない。</li>
+    <li>耳の穴をふさがない。</li>
+    <li>軽い。</li>
+    <li>つけていて気になりにくい。</li>
+  </ul>
+    <p>ガイドでは、イヤーカフ型のOpenDots ONE(片耳6.5g)を例に挙げています(<a href="/open-ear/shokz-opendots-one/">OpenDots ONEのページ</a>)。軽いイヤーカフ型の比べ方は<a href="/compare-earcuff-3/">イヤーカフ型3機種の比較</a>にあります。</p>
+
+  <h2 class="band" id="book">寝る前に聴く本</h2>
+  <ul>
+    <li>ガイドは、ゆっくりした音楽や、話のテンポが落ち着いた音声を勧めています。</li>
+    <li>寝てしまったあとも再生が続くと、電池が減り、話の続きがわからなくなります。アプリのスリープタイマーを使うと止められます(タイマーはShokzのガイドではふれていません)。</li>
+  </ul>
+    <p>音量の目安は<a href="/ear-volume/">イヤホンの音量の目安</a>、聴く読書のサービスは<a href="/audible/">Audibleとは</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ネックスピーカーをつけたまま寝てよいか(各社の説明書に記載が見つかっていません)。</li>
+    <li>各アプリのスリープタイマーの細かい設定。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-31)</h2>
+  <ul class="sources">
+    <li><a href="https://jp.shokz.com/blogs/guides/earbuds-for-sleeping" target="_blank" rel="noopener nofollow">Shokz日本公式:寝ながらイヤホンはアリ?(2026年2月3日)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

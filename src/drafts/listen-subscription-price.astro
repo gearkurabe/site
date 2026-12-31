@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="耳で聴くサブスクの月額と無料期間の一覧|Audible・audiobook.jp・radikoプレミアム" description="オーディオブックやラジオを聴くサブスクの月額と無料期間を、Audible、audiobook.jp、radikoプレミアムの公式ページから一覧にします。年割の有無、無料期間の条件、自動更新の注意をまとめます。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="耳で聴くサブスクの料金一覧" lead="月額と、無料で試せる期間の条件をまとめて比べます。" />
+
+  <p class="meta">更新日 2026-12-31 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Audibleはスタンダード880円・プレミアム1,500円で、無料体験は30日です。audiobook.jpの聴き放題は月1,330円(年割は月833円相当)で、無料体験は14日です。radikoプレミアムは月385〜865円で、初めての人は登録した月の末日まで無料です。</p>
+
+  <h2 class="band" id="list">月額と無料期間</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">サービス</th><th scope="col">プラン</th><th scope="col">月額</th><th scope="col">無料期間</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Audible</th><td>スタンダード</td><td>880円</td><td>30日(新規の対象となる人)</td></tr>
+        <tr><th scope="row">Audible</th><td>プレミアム</td><td>1,500円(税込)</td><td>30日(新規の対象となる人)</td></tr>
+        <tr><th scope="row">audiobook.jp</th><td>聴き放題(月額)</td><td>1,330円</td><td>14日(初めて聴き放題に登録する人)</td></tr>
+        <tr><th scope="row">audiobook.jp</th><td>聴き放題(年割)</td><td>9,990円の一括(月833円相当)</td><td>14日(同上)</td></tr>
+        <tr><th scope="row">radikoプレミアム</th><td>エリアフリー</td><td>385円(税込)</td><td>登録した月の末日まで(初めての人)</td></tr>
+        <tr><th scope="row">radikoプレミアム</th><td>タイムフリー30</td><td>480円(税込)</td><td>同上</td></tr>
+        <tr><th scope="row">radikoプレミアム</th><td>ダブル(両方)</td><td>865円(税込)</td><td>同上</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>値は各社の公式ページの記載です(2026年12月31日に確認。radikoは12月30日の保存コピー)。税込の記載がないものは、そのまま載せています。</p>
+
+  <h2 class="band" id="note">無料期間で気をつけること</h2>
+  <ul>
+    <li>3つとも、無料期間が終わると自動で有料に切り替わります。続けないときは、期間中に解約します。</li>
+    <li>radikoプレミアムは、無料期間が「登録した月の末日まで」です。月の終わりに登録すると、無料の日数が短くなります。</li>
+    <li>radikoプレミアムをスマホのアプリ内課金で申し込むと、無料期間や料金がWebからの登録と違うと案内されています。</li>
+  </ul>
+
+  <h2 class="band" id="choose">どれを選ぶか</h2>
+  <ul>
+    <li>本をたくさん聴きたい人は、聴き放題のあるAudibleのプレミアムかaudiobook.jpの聴き放題。</li>
+    <li>ほしい本が月に1冊ほどの人は、Audibleのスタンダード。会員にならずに1冊ずつ買う方法もあります(<a href="/audiobook-tanpin/">オーディオブックを1冊ずつ買うなら</a>)。</li>
+    <li>ラジオ番組を聴き逃したくない人は、radikoプレミアムのタイムフリー30。</li>
+  </ul>
+    <p>くわしい比較は<a href="/audible-vs-audiobook-jp/">Audibleとaudiobook.jpの違い</a>、<a href="/audible-plan/">Audibleのプランの違い</a>、<a href="/audiobook-jp-plan/">audiobook.jpのプラン</a>にあります。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Audibleのスタンダードとaudiobook.jpの料金が税込か(料金欄に記載がありません)。</li>
+    <li>radikoのアプリ内課金での料金と無料期間。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-31)</h2>
+  <ul class="sources">
+    <li><a href="https://www.audible.co.jp/ep/audible" target="_blank" rel="noopener nofollow">Audible:よくある質問・プラン</a></li>
+    <li><a href="https://audiobook.jp/user/membership/options/unlimited" target="_blank" rel="noopener nofollow">audiobook.jp:聴き放題プラン</a></li>
+    <li><a href="https://radiko.jp/premium" target="_blank" rel="noopener nofollow">radiko:radikoプレミアム</a></li>
+  </ul>
+</Base>
