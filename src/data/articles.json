@@ -1241,5 +1241,40 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-at-nsp700tv/",
+  "title": "オーディオテクニカ AT-NSP700TVの仕様",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-wear/",
+  "title": "ネックスピーカーのかけ方",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-quest/",
+  "title": "Meta Questにネックスピーカーをつなぐ",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/hyakunin-isshu-yomiage/",
+  "title": "百人一首の読み上げを音声で聴く",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-jp-giftcode/",
+  "title": "audiobook.jpのギフトコード",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

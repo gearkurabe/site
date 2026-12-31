@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["オーディオテクニカ AT-NSP700TV", "オーディオテクニカ AT-NSP700TV"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="オーディオテクニカ AT-NSP700TVの仕様|送信機でテレビにつなぐネックスピーカー、重さ・再生時間・防滴" description="オーディオテクニカ AT-NSP700TVは、付属の送信機をテレビにつないで使うネックスピーカーです。つなげる端子、連続使用時間、重さ、防滴、「はっきり音」を、取扱説明書と発売時の報道からまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="オーディオテクニカ AT-NSP700TV" lead="送信機をテレビの光デジタルかヘッドホン端子につなぎます。" />
+
+  <p class="meta">更新日 2026-12-31 / 約3分で読めます</p>
+  <p class="note">この記事の要点:AT-NSP700TVは、送信機 AT-N700TX をテレビにつなぎ、2.4GHz帯の電波で首にかけたスピーカーに音を送ります。取扱説明書では、スピーカーは約103g、連続使用は約13時間、防滴はIPX2相当です。Bluetoothのペアリングの記載は説明書にありません。</p>
+
+  <h2 class="band" id="connect">テレビへのつなぎ方</h2>
+  <ul>
+    <li>送信機の角形の光デジタル端子:サンプリング周波数48kHzのPCMだけに対応します。テレビの音声出力の設定をPCMにします。</li>
+    <li>3.5mmのステレオミニ端子:テレビのヘッドホン(イヤホン)端子に、付属のオーディオケーブルでつなぎます。</li>
+    <li>付属品は、ACアダプター、オーディオケーブル(1.5m)、角形光デジタルケーブル(1.5m)など。送信機は充電スタンドを兼ねています。</li>
+  </ul>
+    <p>テレビ側の端子の見分け方と、ほかの機種との比べ方は<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>にあります。</p>
+
+  <h2 class="band" id="spec">主な仕様(取扱説明書)</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">AT-NSP700TV</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">連続使用時間</th><td>約13時間(使用条件で変わる)</td></tr>
+        <tr><th scope="row">充電時間</th><td>約4時間(空から満充電まで)</td></tr>
+        <tr><th scope="row">充電するときの温度</th><td>10〜35℃。直射日光を避けた風通しのよい場所</td></tr>
+        <tr><th scope="row">質量</th><td>スピーカー(AT-NSP700R)約103g、送信機(AT-N700TX)約185g</td></tr>
+        <tr><th scope="row">通信</th><td>2.4GHz帯(FH-SS変調)。見通しのよい状態で10m以内</td></tr>
+        <tr><th scope="row">防滴</th><td>スピーカーはIPX2相当。送信機・ACアダプター・ケーブルは防滴ではない</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>説明書は「完全防水ではありません」と書き、お風呂など高温多湿の場所では使えないとしています。キッチンなどで水がかかる場面を想定した防滴です。防水の等級の読み方は<a href="/neck-speaker-ipx4/">防水「IPX4」とは</a>にあります。</p>
+
+  <h2 class="band" id="feature">「はっきり音」と使い勝手</h2>
+  <ul>
+    <li>送信機の「はっきり音」スイッチを入れると、声やせりふが聞き取りやすくなります。説明書は、効果には個人差があり、音量によっては音がひずむことがあると書いています。</li>
+    <li>PHILE WEB(2020年11月5日)によると、送信機のノブで左右の音量のバランスを変えられ、電源や電池残量、電波の状態を日本語の音声で知らせます。</li>
+    <li>かけるときは、音の出る部分を上にして首にかけます。ネックバンドを無理に曲げたり広げたりしないよう、説明書は注意しています(<a href="/neck-speaker-wear/">ネックスピーカーのかけ方</a>)。</li>
+  </ul>
+
+  <h2 class="band" id="price">発売と価格</h2>
+  <p>PHILE WEBの記事では、2020年11月13日発売、オープン価格で、予想実売は税抜17,000円前後でした。今の値段と販売状況は確かめられていません。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+<p>ソニーのSRS-NB10との違いは<a href="/compare-nb10-ss3/">SRS-NB10とAN-SS3の違い</a>で比べています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>今も販売されているか、今の価格。</li>
+    <li>メーカー公式の製品ページ(取扱説明書のPDFだけを確認しました)。</li>
+    <li>音の遅れ(説明書に記載がありません。遅れの考え方は<a href="/neck-speaker-latency/">音の遅れ</a>)。</li>
+    <li>送信機1台に2台のスピーカーをつなげるか(説明書に記載がありません)。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2026-12-31)</h2>
+  <ul class="sources">
+    <li><a href="https://www.audio-technica.co.jp/pdf/support/AT-NSP700TV_UM.pdf" target="_blank" rel="noopener nofollow">オーディオテクニカ:AT-NSP700TV 取扱説明書(PDF)</a></li>
+    <li><a href="https://www.phileweb.com/news/d-av/202011/05/51463.html" target="_blank" rel="noopener nofollow">PHILE WEB:オーディオテクニカ、テレビ向けネックスピーカー「AT-NSP700TV」(2020年11月5日)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

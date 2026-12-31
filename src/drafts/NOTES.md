@@ -532,3 +532,9 @@
 - 下書き(記事案 rev 79〜84 の12/30〜12/31の案): neck-speaker-warranty(AN-SX8の説明書だけで確認。neck-speaker-disposal にリンク)、neck-speaker-disposal(シャープ説明書・ソニー・政府広報)、neck-speaker-apple-watch(Apple Watch ユーザガイド)、koe-no-kouhou(名古屋市・広島市。広告なし)。
 - 見直し: 下書き radiko-timefree の料金を公式(radiko.jp/premium)に差し替え。
 - 記事案の見送り: Safari「ページを聞く」(日本語の項目名を確かめられない)、子ども・家族(audiobook.jpの規約とAudibleの日本のヘルプを開けない)、付属品の買い方(メーカーの部品ページを開けない)、明日への声(vol.112の中身が読めず薄い)。Wear OS・百人一首・支払い方法・かけ方・AT-NSP700TV・Meta Quest・Steam Deck・Xbox・ギフトコードは未着手(次の回)。
+
+## 12/31 23:17の回
+- 公開: neck-speaker-warranty・neck-speaker-disposal(12/31は6本で上限)。neck-speaker-guide(#safe)・neck-speaker-repair・earphone-battery-safety・neck-speaker-battery-check・neck-speaker-charging からリンク。
+- 見直し: disposal に パナソニック SC-GNW10S の説明書を追加。パナソニックは「捨てるときは電池を取り出す(詳細編で方法を確認)」「捨てる前・譲る前に工場出荷設定に戻す」で、シャープ・ソニー(電池は外さない)と違う。タイトルを「内蔵電池の扱いはメーカーで違う」に直した(公開前なので変更前後の比較は不要)。
+- 下書き(記事案の残り): neck-speaker-at-nsp700tv(説明書+PHILE WEB。neck-speaker-wear にリンク → 同時か後に公開)、neck-speaker-wear(AT-NSP300BT・700TV・SC-GNW30 の説明書)、neck-speaker-quest(Meta 英語ヘルプ。有線端子は本文を読めず未確認)、hyakunin-isshu-yomiage(App Store 3アプリ)、audiobook-jp-giftcode(ペイメントナビ 2025-11-06。公式の入れ方・有効期限は未確認)。
+- 記事案の見送り: Wear OS(日本で使えるか確かめられない。日本のニュースルームは転送で読めない)、Xbox(マイクロソフト公式の明記がなく、出典が2020年の報道だけ)、支払い方法(日本の Audible ヘルプと audiobook.jp の支払いのヘルプを開けない。audiobook-jp-plan に一部あり)、Steam Deck(Valve 公式を読めない)。
