@@ -550,3 +550,8 @@
 - 見直し: neck-speaker-discontinued にエレコム SP-TVWN01(公式で「販売終了」)を追加。記事案の SP-TVWN01 は販売終了のため単独のページにせずここへ。
 - 下書き(Duet 1/1 2回目・3回目の案): audible-kdrama(公募ガイド・アニメ!アニメ!・ASCII)、mimi-no-toshokan(PR TIMES 5/15・リセマム 12/22。広告なし)。
 - 見送り: Bose SoundWear Companion(2018年の報道だけで、Bose公式のページと今の販売状況を確かめられない)。
+
+## 1/1 23:17の回
+- 公開: audiobook-jp-diners(19:17の回に公式で確認済み)、audible-year-story(Duet 1/1 4回目の案。ケータイ Watch・Android Authority で確認して、年始の話題なので下書きを経ずに公開)。audible-plan・audiobook-jp-plan・audiobook-jp-cancel からリンク。1/1は6本で上限。
+- 記事案の 400-SP096 は公開済みの neck-speaker-400-sp096 と同じ(数字も一致)ので使わない。
+- 1/4 9:00〜1/6 8:00 は新しい下書きを作らず、公開待ちの下書きからの公開と点検だけ(コーディネーター経由のProの節約)。
