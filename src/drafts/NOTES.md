@@ -538,3 +538,9 @@
 - 見直し: disposal に パナソニック SC-GNW10S の説明書を追加。パナソニックは「捨てるときは電池を取り出す(詳細編で方法を確認)」「捨てる前・譲る前に工場出荷設定に戻す」で、シャープ・ソニー(電池は外さない)と違う。タイトルを「内蔵電池の扱いはメーカーで違う」に直した(公開前なので変更前後の比較は不要)。
 - 下書き(記事案の残り): neck-speaker-at-nsp700tv(説明書+PHILE WEB。neck-speaker-wear にリンク → 同時か後に公開)、neck-speaker-wear(AT-NSP300BT・700TV・SC-GNW30 の説明書)、neck-speaker-quest(Meta 英語ヘルプ。有線端子は本文を読めず未確認)、hyakunin-isshu-yomiage(App Store 3アプリ)、audiobook-jp-giftcode(ペイメントナビ 2025-11-06。公式の入れ方・有効期限は未確認)。
 - 記事案の見送り: Wear OS(日本で使えるか確かめられない。日本のニュースルームは転送で読めない)、Xbox(マイクロソフト公式の明記がなく、出典が2020年の報道だけ)、支払い方法(日本の Audible ヘルプと audiobook.jp の支払いのヘルプを開けない。audiobook-jp-plan に一部あり)、Steam Deck(Valve 公式を読めない)。
+
+## 1/1 13:17の回
+- 公開: google-play-audiobook-trouble・neck-speaker-apple-watch(更新日 2027-01-01)。google-play-audiobook・apple-watch-audiobook・neck-speaker-pairing・neck-speaker-guide(#connect)からリンク。1/1は2本。
+- 見直し: wired-neck-speaker-headset に SC-GN01 の発売日(2021-10-22)・サウンドモード・USB3.x・再生デバイス名・有機ELモデル非対応・USB給電を追加(パナソニックの発表と特長ページ)。記事案 SC-GN01 は既存ページと重なるため、新しいページにせずここに統合。audiobook-jp-plan にダイナースクラブの60日無料を1行追加。
+- 下書き: audiobook-jp-diners(ダイナースクラブ公式・PR TIMES)。
+- 新しい記事案は Duet の 1/1 1回目の2本だけ(ギアクラブの記事案40本は点検文書にまだ入っていない)。SRS-NS7 は生産完了で見送り。
