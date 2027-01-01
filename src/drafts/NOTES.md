@@ -544,3 +544,9 @@
 - 見直し: wired-neck-speaker-headset に SC-GN01 の発売日(2021-10-22)・サウンドモード・USB3.x・再生デバイス名・有機ELモデル非対応・USB給電を追加(パナソニックの発表と特長ページ)。記事案 SC-GN01 は既存ページと重なるため、新しいページにせずここに統合。audiobook-jp-plan にダイナースクラブの60日無料を1行追加。
 - 下書き: audiobook-jp-diners(ダイナースクラブ公式・PR TIMES)。
 - 新しい記事案は Duet の 1/1 1回目の2本だけ(ギアクラブの記事案40本は点検文書にまだ入っていない)。SRS-NS7 は生産完了で見送り。
+
+## 1/1 19:17の回
+- 公開: neck-speaker-at-nsp700tv・neck-speaker-wear(更新日 2027-01-01)。neck-speaker-guide(#models・#safe)・neck-speaker-tv(選び方の箇条)・neck-speaker-care からリンク。1/1は4本。
+- 見直し: neck-speaker-discontinued にエレコム SP-TVWN01(公式で「販売終了」)を追加。記事案の SP-TVWN01 は販売終了のため単独のページにせずここへ。
+- 下書き(Duet 1/1 2回目・3回目の案): audible-kdrama(公募ガイド・アニメ!アニメ!・ASCII)、mimi-no-toshokan(PR TIMES 5/15・リセマム 12/22。広告なし)。
+- 見送り: Bose SoundWear Companion(2018年の報道だけで、Bose公式のページと今の販売状況を確かめられない)。

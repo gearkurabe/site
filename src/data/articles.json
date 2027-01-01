@@ -1283,5 +1283,19 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/audible-kdrama/",
+  "title": "Audibleの名作韓ドラシリーズ",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/mimi-no-toshokan/",
+  "title": "オトバンクの「耳の図書館プロジェクト」",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]
