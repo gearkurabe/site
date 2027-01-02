@@ -561,3 +561,9 @@
 - 公開: audible-kdrama・neck-speaker-quest(更新日 2027-01-02)。audible-plan・neck-speaker-game・neck-speaker-latency・neck-speaker-guide からリンク。
 - 下書き(Duet 記事案40本から): neck-speaker-projector(N2、エプソン説明書。外への出力の仕様は未確認点に)、neck-speaker-usb-bluetooth(N9、エレコム)、audee-end(A1)、audiobook-jp-pc(A2)、dokusho-kansoubun-audiobook(A9、広告なし)。
 - 記事案40本の表は点検文書のタブ「1/1 追加調査(3〜6)」(node 9b0e8a84-1d76、行 .23499〜.44576)。既存の下書きと重なるもの: A3(acrobat-read-aloud)、A4(word-read-aloud)、A13(mac-speak-selection)、N3(neck-speaker-vs-temoto)、N6(neck-speaker-tv-bluetooth)、N12(neck-speaker-ps5)。1/4 9:00〜1/6 8:00 は下書きを作らない。
+
+## 1/2 19:17の回
+- 点検の直す所(Duet 1/2 タブ「追加調査(次の5件)」の3章): Bose 2機種の参考価格を公式の「特別価格」(24,970円・33,600円、通常価格の表示なし)に、本文を「発売時の価格+今の特別価格」に。listPrice(発売時の価格)は価格帯の分け方に使うので変えず、注記だけ。HACRAY Orca 13,500円・SeaHorse 2 13,980円・OpenSwim Pro 32,880円を公式の値に、SUUNTO SONIC は通常22,880円(この日はセール16,980円)に。400-SP096(直販は廃止完売)を neck-speaker-tv・neck-speaker-guide・neck-speaker-discontinued に反映。AN-SS3 に色ごとの販売状況(ブルー生産完了・ピンク在庫僅少)。
+- 見送り: C50i の出典をAnker公式に替える件(公式の比較表はC50iのコーデックが「-」で、公式の記載を確認できず)。HUAWEI FreeArc・FreeClip 2 の表とカードの値の違いは、表=発売時の価格、カード=販売店の値の設計どおりで、公式の価格は読めず変更なし。RB-C10 の「予定」の書き方は公式の今の表示を読めず保留。
+- 公開: neck-speaker-broadcast・neck-speaker-share-two(互いにリンク、neck-speaker-tv・guide から)。
+- 下書き(記事案40本から): golf-earphone-rule(E4)、aftershokz-shokz(E5)、neck-speaker-av-amp(N8、neck-speaker-projector にリンク → 同時か後に公開)、gogaku-app-booco-abceed(A7+A10)、outlook-read-aloud(A5)。E6(Shokz の修理・電池)は warranty-fake に節を足す形が良い(未着手)。

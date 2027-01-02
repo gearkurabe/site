@@ -1339,5 +1339,47 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-share-two/",
+  "title": "1台の音を2台のネックスピーカーで聴ける?",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/golf-earphone-rule/",
+  "title": "ゴルフのラウンド中にイヤホンで音楽を聴いてよい?",
+  "theme": "使い方",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/aftershokz-shokz/",
+  "title": "AfterShokzとShokzは同じ会社",
+  "theme": "使い方",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-av-amp/",
+  "title": "AVアンプの音をネックスピーカーで聴く",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/gogaku-app-booco-abceed/",
+  "title": "語学書の付属音声をスマホで聴く",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/outlook-read-aloud/",
+  "title": "仕事のメールを耳で聴く(Outlookの読み上げ)",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

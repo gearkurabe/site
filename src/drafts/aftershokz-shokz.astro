@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["Shokz 骨伝導イヤホン", "Shokz 骨伝導イヤホン"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="AfterShokzとShokzは同じ会社|名前が変わった時期と、旧モデル(Aeropex・Xtrainerz)のいま" description="古い記事や中古品で見かける「AfterShokz(アフターショックス)」は、今の「Shokz(ショックス)」と同じブランドです。名前が変わった時期と理由、Aeropex・Xtrainerz の扱いを、Shokz公式のお知らせからまとめます。">
+  <Hero slot="hero" compact eyebrow="BONE CONDUCTION" title="AfterShokzとShokz" lead="2021年12月29日から、名前がShokzに変わりました。" />
+
+  <p class="meta">更新日 2027-01-02 / 約3分で読めます</p>
+  <p class="note">この記事の要点:Shokz公式のお知らせによると、AfterShokz は2021年12月29日から、世界の全部のブランド名とロゴを Shokz に切り替えました。理由は、短く覚えやすく、人に伝えやすい名前にするためと説明されています。お店の表示の切り替えは3か月以内に終えるとしていました。</p>
+
+  <h2 class="band" id="models">旧モデルのいま</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">旧モデル</th><th scope="col">お知らせの内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Aeropex</th><td>ストアでの販売を終了。後継として、急速充電の機能がある OpenRun を出す</td></tr>
+        <tr><th scope="row">Xtrainerz(水泳用のMP3プレーヤー)</th><td>OpenSwim に名前を変える</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>今の OpenRun の仕様は<a href="/bone-conduction/shokz-openrun/">Shokz OpenRun</a>、水泳用の上位機種は<a href="/bone-conduction/shokz-openswim-pro/">Shokz OpenSwim Pro</a>にあります。</p>
+
+  <h2 class="band" id="used">中古や古い箱で「AfterShokz」を見たら</h2>
+  <ul>
+    <li>名前が古いだけで、同じブランドの製品です。</li>
+    <li>2021年より前に作られた製品の可能性があります。電池は使うほど弱るので、中古品は電池の持ちを確かめてください(運営者の考えです)。</li>
+    <li>保証は買った日と買った店によって扱いが変わります。偽物の見分け方と保証は<a href="/warranty-fake/">保証と偽物の注意</a>にあります。</li>
+  </ul>
+
+  <h2 class="band" id="now">今の機種から選ぶなら</h2>
+  <p>今のShokzの機種と、ほかのメーカーの骨伝導イヤホンは<a href="/bone-conduction/">骨伝導イヤホンの一覧</a>で比べられます。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+<p>ソニーのSRS-NB10との違いは<a href="/compare-nb10-ss3/">SRS-NB10とAN-SS3の違い</a>で比べています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本の代理店やお店の表示がいつ切り替わったか。</li>
+    <li>Aeropex の日本での販売がいつ終わったか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2027-01-02)</h2>
+  <ul class="sources">
+    <li><a href="https://asia.shokz.com/blogs/news/aftershokz-is-now-shokz" target="_blank" rel="noopener nofollow">Shokz公式ブログ(アジア):AfterShokz is now Shokz(英語)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

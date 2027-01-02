@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["骨伝導イヤホン", "骨伝導イヤホン"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="語学書の付属音声をスマホで聴く|アルクの「booco」とabceedの無料でできること" description="CDの代わりに、語学書の付属音声をスマホのアプリで聴く方法を、アルクの「booco」と「abceed」のApp Storeの説明からまとめます。無料でできること、有料プランの値段、倍速や区間リピートを比べます。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="語学書の音声をアプリで" lead="どちらも無料で、教材の音声を聴けます。" />
+
+  <p class="meta">更新日 2027-01-02 / 約3分で読めます</p>
+  <p class="note">この記事の要点:アルクのアプリ「booco」は、アルクの英語教材の音声を基本無料でダウンロードでき、速さの調整や区間リピートができます。abceed は無料プランで320タイトル以上の教材の音声を聴け、倍速・シャッフル・区間リピートが使えます(App Storeの説明による)。</p>
+
+  <h2 class="band" id="compare">2つのアプリの比べ方</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col"></th><th scope="col">booco</th><th scope="col">abceed</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">提供元</th><td>アルク(ALC PRESS)</td><td>Globee</td></tr>
+        <tr><th scope="row">無料でできること</th><td>アルクの教材の音声を基本無料でダウンロード・再生。速さの調整、指定フレーズの再生、区間リピート</td><td>320タイトル以上の教材と映画の音声。倍速、シャッフル、区間リピート</td></tr>
+        <tr><th scope="row">教材の例</th><td>キクタン、ユメタン、究極の英語リスニングなど(アルク発行)</td><td>TOEIC公式問題集、金のフレーズなど</td></tr>
+        <tr><th scope="row">有料プラン</th><td>booco Plus:1か月3,200円、3か月6,200円、1年19,000円。対応書籍の電子版とクイズが使い放題</td><td>Proプラン:1か月3,300円、3か月8,000円、1年23,800円。教材500冊以上が使い放題など</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>値段はApp Storeのアプリ内課金の表示です。booco Plus は、買ったあとのキャンセルと返金はできないと書かれています。abceed の有料プランは自動で更新され、アプリを消しただけでは解約されません。</p>
+
+  <h2 class="band" id="choose">選び方</h2>
+  <ul>
+    <li>アルクの本(キクタンなど)を持っているなら booco。</li>
+    <li>TOEIC公式問題集など、ほかの出版社の本なら abceed で対応しているか確かめます。</li>
+    <li>NHKの語学講座を聴くなら<a href="/nhk-gogaku/">NHK語学講座の聴き方</a>もあります。</li>
+  </ul>
+
+  <h2 class="band" id="ear">聴きながら書くなら</h2>
+  <p>音声を聴きながら書き取るときは、耳をふさがないイヤホンやネックスピーカーだと、周りの音も聞こえます。違いは<a href="/open-ear-vs-bone-conduction/">オープンイヤーと骨伝導の違い</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+<p>ソニーのSRS-NB10との違いは<a href="/compare-nb10-ss3/">SRS-NB10とAN-SS3の違い</a>で比べています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>Android版の内容が同じか(この記事はiPhoneのApp Storeの説明で確かめています)。</li>
+    <li>それぞれの本が、どちらのアプリに対応しているか(本ごとに確かめる必要があります)。</li>
+    <li>App Storeの説明は2026年11〜12月の保存コピーで、今の値段と同じか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2027-01-02)</h2>
+  <ul class="sources">
+    <li><a href="https://apps.apple.com/JP/app/id1507203854" target="_blank" rel="noopener nofollow">App Store:booco(ALC PRESS)</a></li>
+    <li><a href="https://apps.apple.com/JP/app/id1060016132" target="_blank" rel="noopener nofollow">App Store:abceed(Globee)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

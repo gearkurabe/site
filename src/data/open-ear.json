@@ -1005,13 +1005,13 @@
       },
       "batteryNote": "ケースで追加22時間分",
       "referencePrice": {
-        "amount": 29700,
-        "checkedAt": "2026-12-09",
-        "source": "Bose公式の通常価格"
+        "amount": 24970,
+        "checkedAt": "2027-01-02",
+        "source": "Bose公式の「特別価格」。通常価格の表示はなし"
       },
       "listPrice": {
         "amount": 29700,
-        "note": "Bose公式の通常価格"
+        "note": "Bose公式の発売時の価格(2027年1月2日の公式の表示は特別価格24,970円)"
       },
       "specSource": {
         "label": "Bose公式ページ",
@@ -1046,7 +1046,7 @@
         "forWhom": [
           "運動や外出で、安定した装着感を重視する人。スポーツ向けと案内されています。",
           "メガネや帽子と一緒に使いたい人。Bose公式のFAQで、干渉しにくい位置に着けると案内されています。",
-          "同じBoseの上位機種(Ultra Open Earbuds 第2世代)より、価格を抑えたい人。公式価格は29,700円です。"
+          "同じBoseの上位機種(Ultra Open Earbuds 第2世代)より、価格を抑えたい人。発売時の公式価格は29,700円で、2027年1月2日の時点では、Bose公式は「特別価格」の24,970円で売っています。"
         ],
         "cautions": [
           "ノイズキャンセリングは、ありません。耳をふさがないため、周囲の音も聞こえます。",
@@ -1070,6 +1070,11 @@
             "label": "Boseサポート(旧Sport Open Earbudsの装着方法)",
             "url": "https://support.bose.com/s/article/sportopn-headphoneopn-wearing-and-adjusting-your-earbuds---ka08c000001brkkaai",
             "note": "2021〜2023年販売の旧モデルが、耳に掛けるearhook型であること"
+          },
+          {
+            "label": "Bose日本公式(オープンイヤーの製品一覧)",
+            "url": "https://www.bose.co.jp/c/earbuds/open",
+            "note": "「特別価格」の表示と金額(2027年1月2日確認)"
           }
         ]
       }
@@ -1213,13 +1218,13 @@
       },
       "batteryNote": "ケースで追加19.5時間分",
       "referencePrice": {
-        "amount": 39600,
-        "checkedAt": "2026-12-09",
-        "source": "Bose公式の通常価格"
+        "amount": 33600,
+        "checkedAt": "2027-01-02",
+        "source": "Bose公式の「特別価格」。通常価格の表示はなし"
       },
       "listPrice": {
         "amount": 39600,
-        "note": "Bose公式の通常価格"
+        "note": "Bose公式の発売時の価格(2027年1月2日の公式の表示は特別価格33,600円)"
       },
       "specSource": {
         "label": "Bose公式ページ",
@@ -1260,7 +1265,7 @@
         ],
         "cautions": [
           "片耳の重さは、日本の公式ページの表記が「0.01kg」(小数点以下の丸め)で、他機種と比べられる精度ではありません。",
-          "価格は、公式で39,600円(税込)です。このサイトの22機種では、3万円以上の「ハイ」の価格帯に入ります。",
+          "発売時の公式価格は39,600円(税込)です。2027年1月2日の時点では、Bose公式は「特別価格」の33,600円で売っていて、Boseは限定価格をさらに続けたり値下げしたりする場合があると案内しています。このサイトの22機種では、発売時の価格で3万円以上の「ハイ」の価格帯に入れています。",
           "防水等級はIPX4で、汗や水の飛まつを想定した等級です。強い雨や水洗いを想定した等級ではありません。",
           "Snapdragon SoundとaptX Adaptiveは、対応するAndroid機器で使う場合の機能です。対応機器以外では、SBC・AACでの接続になります。",
           "Google Find HubやSpotify Tapなどは、発売後のアップデート予定として案内されています。購入時点で使えるかは、公式の案内を確認してください。"
@@ -1280,6 +1285,11 @@
             "label": "ヨドバシ.com(Bose Open Earbuds特集)",
             "url": "https://www.yodobashi.com/store/220163/",
             "note": "Boseが2つのOpen Ear(Ultra Open Earbuds 第2世代、Sport Open Earbuds)を展開していること"
+          },
+          {
+            "label": "Bose日本公式(オープンイヤーの製品一覧)",
+            "url": "https://www.bose.co.jp/c/earbuds/open",
+            "note": "「特別価格」の表示と金額(2027年1月2日確認)"
           }
         ]
       }

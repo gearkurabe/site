@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー", "ネックスピーカー"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="AVアンプの音をネックスピーカーで聴く|デノン AVR-X3900H の「Bluetooth送信」の設定と制限" description="ホームシアターのAVアンプから、夜だけネックスピーカーに音を送る方法を、デノン AVR-X3900H の取扱説明書でまとめます。出力モード、音量の変え方、サウンドモードが効かないこと、送れない音声を整理します。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="AVアンプからネックスピーカーへ" lead="夜は「Bluetoothのみ」にすると、スピーカーから音が出ません。" />
+
+  <p class="meta">更新日 2027-01-02 / 約3分で読めます</p>
+  <p class="note">この記事の要点:デノン AVR-X3900H の取扱説明書では、メニューの「一般」→「Bluetooth送信」で送信を「オン」にすると、Bluetoothのヘッドホンに音を送れます。出力モードは「Bluetooth + スピーカー」(初期設定)と「Bluetoothのみ」から選べます。</p>
+
+  <h2 class="band" id="how">設定の手順</h2>
+<ol>
+    <li>ネックスピーカーをペアリングできる状態にします(<a href="/neck-speaker-pairing/">ペアリングと初期化</a>)。</li>
+    <li>AVアンプのメニューで「一般」→「Bluetooth送信」を開き、送信を「オン」にします。</li>
+    <li>「デバイスリスト」から、ネックスピーカーの名前を選びます。</li>
+    <li>出力モードを選びます。夜にスピーカーを鳴らしたくないときは「Bluetoothのみ」にします。</li>
+  </ol>
+
+  <h2 class="band" id="limits">使うときの制限</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">取扱説明書の内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">音量</th><td>ネックスピーカー側で変える。AVアンプの音量つまみやリモコンでは変わらない。足りないときは「Bluetooth送信」の「レベル」で調節</td></tr>
+        <tr><th scope="row">サウンドモード</th><td>ヘッドホンへの音はステレオに固定され、AVアンプのサウンドモードやオーディオ設定は反映されない</td></tr>
+        <tr><th scope="row">音の遅れ</th><td>ヘッドホンへの音は遅れることがある</td></tr>
+        <tr><th scope="row">送れない音声</th><td>AirPlay と Roon Ready の音声</td></tr>
+        <tr><th scope="row">つながらないとき</th><td>どこかのゾーンでBluetoothの入力を選んでいる、またはHEOSアプリでグループにしている</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>音の遅れのしくみは<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>にあります。</p>
+
+  <h2 class="band" id="other">ほかのAVアンプ</h2>
+  <p>この記事はデノン AVR-X3900H の説明書だけを確かめています。ほかの機種やメーカーは、説明書の「Bluetooth送信」「ヘッドホン」の項目で確かめてください。AVアンプがない家でテレビの音を聴くなら<a href="/neck-speaker-tv/">テレビ用ネックスピーカーの選び方</a>、プロジェクターなら<a href="/neck-speaker-projector/">プロジェクターの音を聴く</a>があります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+<p>ソニーのSRS-NB10との違いは<a href="/compare-nb10-ss3/">SRS-NB10とAN-SS3の違い</a>で比べています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>デノンのほかの機種、マランツ・ヤマハなど他社のAVアンプの対応。</li>
+    <li>ネックスピーカーの機種ごとの相性。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2027-01-02)</h2>
+  <ul class="sources">
+    <li><a href="https://manuals.denon.com/AVRX3900H/JP/JA/DRDZSYyhpiwfqz.php" target="_blank" rel="noopener nofollow">デノン:AVR-X3900H 取扱説明書(Bluetooth送信)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

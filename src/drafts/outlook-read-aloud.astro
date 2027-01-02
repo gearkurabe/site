@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+---
+<Base title="仕事のメールを耳で聴く|Outlookの「音声読み上げ」の使い方と、スマホ版「Play My Emails」の終了" description="Outlook(Windowsの従来版)で受信メールを読み上げる方法を、マイクロソフトのサポートページからまとめます。ボタンの場所、速さと声の変え方、キーボードの操作、スマホ版の Play My Emails が2024年6月に終わったことを書きます。">
+  <Hero slot="hero" compact eyebrow="LISTEN" title="Outlookでメールを聴く" lead="「ホーム」タブの「音声読み上げ」から始めます。" />
+
+  <p class="meta">更新日 2027-01-02 / 約3分で読めます</p>
+  <p class="note">この記事の要点:マイクロソフトのサポートページによると、従来版のOutlook(Windows)では「ホーム」タブの読み上げ(英語版の名前は Read Aloud)でメールを読み上げられます。スマホ版Outlookの「Play My Emails」は2024年6月に終わっています。</p>
+
+  <h2 class="band" id="how">使い方(従来版のOutlook、Windows)</h2>
+<ol>
+    <li>「ホーム」タブで読み上げのボタンを選びます。右上に操作の部品が出て、読み上げが始まります。</li>
+    <li>開いているメールからは、「メッセージ」タブの「イマーシブ」のグループにある読み上げを選びます。</li>
+    <li>ボタンが見当たらないときは、「ファイル」→「オプション」→「アクセシビリティ」で、読み上げを表示する設定をオンにします。</li>
+  </ol>
+    <p>一時停止、前後の段落への移動、停止(×)ができます。速さと声は、操作の部品の歯車のアイコンから変えます。</p>
+
+  <h2 class="band" id="keys">キーボードの操作(Windows)</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">キー</th><th scope="col">動き</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Ctrl + Alt + Space</th><td>読み上げを始める</td></tr>
+        <tr><th scope="row">Ctrl + Space</th><td>再生・一時停止</td></tr>
+        <tr><th scope="row">Ctrl + ←</th><td>前の段落の先頭へ</td></tr>
+        <tr><th scope="row">Ctrl + →</th><td>次の段落の先頭へ</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="band" id="notes">知っておきたいこと</h2>
+  <ul>
+    <li>読む言語は、文書の校正の言語に従います。</li>
+    <li>読み上げは、内容や音声のデータを保存しないと書かれています。</li>
+    <li>ボタンが出ないときは、Microsoft 365 にサインインし、Outlookを開き直します。</li>
+    <li>スマホ版Outlookの「Play My Emails」は2024年6月に提供が終わりました。</li>
+  </ul>
+    <p>スマホの画面を読み上げる機能は<a href="/smartphone-read-aloud/">スマホの読み上げ機能</a>、ブラウザで読むページを聴くなら<a href="/browser-read-aloud-smartphone/">ブラウザの読み上げ</a>にあります。長い時間聴くなら、耳をふさがないイヤホンもあります(<a href="/what-is-bone-conduction/">骨伝導イヤホンとは</a>)。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>日本語版の画面でのボタンの名前(この記事は英語版のサポートページで確かめています)。</li>
+    <li>新しいOutlookと、ブラウザ版Outlookでの手順。</li>
+    <li>Mac版のOutlookでの手順。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2027-01-02)</h2>
+  <ul class="sources">
+    <li><a href="https://support.microsoft.com/en-us/office/listen-to-your-outlook-email-messages-64e393a4-1229-45c0-acdb-dc93330ebdb3" target="_blank" rel="noopener nofollow">Microsoft サポート:Listen to your Outlook email messages with Read Aloud(英語)</a></li>
+  </ul>
+</Base>
