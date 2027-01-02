@@ -1304,5 +1304,40 @@
   "theme": "聴く読書",
   "products": [],
   "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-projector/",
+  "title": "プロジェクターの音をネックスピーカーで聴く",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/neck-speaker-usb-bluetooth/",
+  "title": "Bluetoothのないパソコンでネックスピーカーを使う",
+  "theme": "場面別",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audee-end/",
+  "title": "AuDeeのポッドキャスト終了",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/audiobook-jp-pc/",
+  "title": "audiobook.jpをパソコンで聴く",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
+ },
+ {
+  "path": "/dokusho-kansoubun-audiobook/",
+  "title": "読書感想文はオーディオブックで書いてもいい?",
+  "theme": "聴く読書",
+  "products": [],
+  "mentioned": false
  }
 ]

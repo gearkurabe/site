@@ -555,3 +555,9 @@
 - 公開: audiobook-jp-diners(19:17の回に公式で確認済み)、audible-year-story(Duet 1/1 4回目の案。ケータイ Watch・Android Authority で確認して、年始の話題なので下書きを経ずに公開)。audible-plan・audiobook-jp-plan・audiobook-jp-cancel からリンク。1/1は6本で上限。
 - 記事案の 400-SP096 は公開済みの neck-speaker-400-sp096 と同じ(数字も一致)ので使わない。
 - 1/4 9:00〜1/6 8:00 は新しい下書きを作らず、公開待ちの下書きからの公開と点検だけ(コーディネーター経由のProの節約)。
+
+## 1/2 13:17の回
+- 点検の直す所(Duet 1/1 タブ「追加調査(3〜6)」): neck-speaker-yupack(旧様式のリチウム電池マークの期限切れ → 新様式の記入事項に書き換え、日本郵便PDFで確認)、google-play-audiobook-trouble(3〜5台は「書籍」の目安で出版社で違う、と直す)、audiobook-jp-plan(ダイナースの開始日の出典をオトバンクの発表に、PR TIMESを出典に追加)。
+- 公開: audible-kdrama・neck-speaker-quest(更新日 2027-01-02)。audible-plan・neck-speaker-game・neck-speaker-latency・neck-speaker-guide からリンク。
+- 下書き(Duet 記事案40本から): neck-speaker-projector(N2、エプソン説明書。外への出力の仕様は未確認点に)、neck-speaker-usb-bluetooth(N9、エレコム)、audee-end(A1)、audiobook-jp-pc(A2)、dokusho-kansoubun-audiobook(A9、広告なし)。
+- 記事案40本の表は点検文書のタブ「1/1 追加調査(3〜6)」(node 9b0e8a84-1d76、行 .23499〜.44576)。既存の下書きと重なるもの: A3(acrobat-read-aloud)、A4(word-read-aloud)、A13(mac-speak-selection)、N3(neck-speaker-vs-temoto)、N6(neck-speaker-tv-bluetooth)、N12(neck-speaker-ps5)。1/4 9:00〜1/6 8:00 は下書きを作らない。

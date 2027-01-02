@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["USB Bluetooth アダプター", "USB Bluetooth アダプター"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="Bluetoothのないパソコンでネックスピーカーを使う|USBのBluetoothアダプターの選び方と注意" description="会社や自作のデスクトップパソコンには、Bluetoothがないことがあります。USBに挿すBluetoothアダプターで、ネックスピーカーの音楽(A2DP)と通話(HFP)を使うときの条件と、内蔵のBluetoothがあるときの注意を、エレコムの製品ページからまとめます。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="USBのBluetoothアダプター" lead="BluetoothのないパソコンでもUSBに挿せばつなげます。" />
+
+  <p class="meta">更新日 2027-01-02 / 約3分で読めます</p>
+  <p class="note">この記事の要点:エレコムのUSBアダプター LBT-UAN06C2(Bluetooth 5.3、税込2,376円)は、Windows 11/10/8.1に対応し、ヘッドホンやヘッドセットで音楽と通話の両方に使えると製品ページに書かれています。内蔵のBluetoothがあるパソコンでは、そのままだと動かないことがあります。</p>
+
+  <h2 class="band" id="check">まず確かめること</h2>
+  <ul>
+    <li>Windowsの「設定」に「Bluetoothとデバイス」があり、Bluetoothのオン・オフが出るなら、パソコンにBluetoothがあります。</li>
+    <li>出ないときや、デバイスマネージャーにBluetoothがないときは、USBのアダプターを足します。</li>
+  </ul>
+    <p>Bluetoothはあるのに音が出ないときは<a href="/neck-speaker-pc-no-sound/">パソコンでネックスピーカーから音が出ないとき</a>を見てください。</p>
+
+  <h2 class="band" id="example">アダプターの例(エレコム LBT-UAN06C2)</h2>
+  <div class="table-wrap">
+    <table class="diff">
+      <thead><tr><th scope="col">項目</th><th scope="col">製品ページの記載</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">価格</th><td>税込2,376円(税抜2,160円)</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>Ver.5.3(Ver.1.2〜5.2の機器ともつながる)</td></tr>
+        <tr><th scope="row">対応OS</th><td>Windows 11/10/8.1(Macの記載なし)</td></tr>
+        <tr><th scope="row">プロファイル</th><td>Windows標準のプロファイル(A2DP・AVRCP・HFPなど)</td></tr>
+        <tr><th scope="row">ヘッドホン・ヘッドセット</th><td>音楽の再生と通話の両方に使える</td></tr>
+        <tr><th scope="row">通信距離</th><td>見通しで約10m(Class2)</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <p>A2DPは音楽、HFPは通話のためのしくみです(<a href="/bluetooth-profile/">Bluetoothの「プロファイル」とは</a>)。機器のプロファイルにOSが対応しているかは、先に確かめるよう案内されています。</p>
+
+  <h2 class="band" id="builtin">内蔵のBluetoothがあるとき</h2>
+  <p>製品ページは、内蔵のBluetoothや前からのBluetoothのドライバーがあるパソコンでは動かないことがあるとして、デバイスマネージャーで内蔵のBluetoothを無効にし、関係するソフトや不要なドライバーを外してから使うよう案内しています。会社のパソコンでは、設定を変えてよいかを管理している人に確かめてください(運営者の考えです)。</p>
+
+  <h2 class="band" id="meeting">会議で使うなら</h2>
+  <p>通話(HFP)に切り替わると、音楽のとき(A2DP)より音質が下がることがあります。会議向けの機種の選び方は<a href="/neck-speaker-meeting/">在宅会議用ネックスピーカーの選び方</a>、2台につなぐときは<a href="/neck-speaker-multipoint/">マルチポイント</a>にあります。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+<p>ソニーのSRS-NB10との違いは<a href="/compare-nb10-ss3/">SRS-NB10とAN-SS3の違い</a>で比べています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ドライバーを自分で入れる必要があるか(製品ページに書かれていません)。</li>
+    <li>Macで使えるか(対応OSにMacがありません)。</li>
+    <li>ほかのメーカーのアダプターの条件。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2027-01-02)</h2>
+  <ul class="sources">
+    <li><a href="https://www.elecom.co.jp/products/LBT-UAN06C2.html" target="_blank" rel="noopener nofollow">エレコム:LBT-UAN06C2 製品ページ</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>

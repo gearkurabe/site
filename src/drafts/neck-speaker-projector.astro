@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import { amazonLink } from '../lib/amazon.js';
+import RentalNote from '../components/RentalNote.astro';
+const shops = [["ネックスピーカー テレビ用", "ネックスピーカー テレビ用"]].map(([n, q]) => ({ n, l: amazonLink(null, q) }));
+---
+<Base title="プロジェクターの音をネックスピーカーで聴く|エプソン EF-21のBluetooth出力と、音の遅れ・1台だけの条件" description="ホームプロジェクターの音を、首にかけるネックスピーカーで聴く方法をまとめます。エプソン EF-21/EF-22の取扱説明書を例に、Bluetoothで音を送る設定、同時に1台だけの条件、音の遅れ、有線のヘッドホン端子を整理します。">
+  <Hero slot="hero" compact eyebrow="NECK SPEAKER" title="プロジェクターの音をネックスピーカーで" lead="Bluetoothで送るか、ヘッドホン端子から有線で出します。" />
+
+  <p class="meta">更新日 2027-01-02 / 約3分で読めます</p>
+  <p class="note">この記事の要点:エプソン EF-21/EF-22の取扱説明書では、本体の音をBluetoothのオーディオ機器に出せます。登録は「リモコンとアクセサリ」→「アクセサリのペア設定」からで、つなげるのは同時に1台だけです。Bluetooth接続中の音には遅れが出ると書かれています。</p>
+
+  <h2 class="band" id="bt">Bluetoothで送る(EF-21/EF-22の例)</h2>
+<ol>
+    <li>ネックスピーカーをペアリングできる状態にします(入り方は<a href="/neck-speaker-pairing/">ペアリングと初期化</a>)。</li>
+    <li>プロジェクターのメニューで「リモコンとアクセサリ」→「アクセサリのペア設定」を開き、ネックスピーカーを登録します(説明書55ページ)。</li>
+  </ol>
+    <ul>
+    <li>Bluetoothのオーディオ機器は、同時に複数つなげません。家族2人で別々のネックスピーカーを使うことはできません。</li>
+    <li>Bluetooth接続中の音には遅れが出る、と説明書は書いています。</li>
+    <li>説明書に載っているBluetoothの仕様は、Ver.5.1、A2DP・AVRCP、コーデックはSBC、通信距離は約10mです。</li>
+    <li>無線LANや電子レンジと同じ2.4GHz帯を使うため、一緒に使うと音が途切れることがあります(56ページ)。</li>
+    <li>医療機器や自動ドア、火災報知機などの近くでは使わないよう書かれています。</li>
+  </ul>
+
+  <h2 class="band" id="wired">有線で出す</h2>
+  <p>EF-21/EF-22には、3極プラグのヘッドホン用のAudio Out端子もあります(説明書12・25ページ)。有線の入力があるネックスピーカーや送信機をつなげば、Bluetoothの遅れを避けられます。有線でつなぐ機種は<a href="/wired-neck-speaker-headset/">有線ネックスピーカー</a>にあります。</p>
+
+  <h2 class="band" id="delay">音の遅れが気になるとき</h2>
+  <p>映画のせりふと口の動きがずれるときは、有線でつなぐ方法を試します。遅れのしくみと、送信機つきの機種の考え方は<a href="/neck-speaker-latency/">ネックスピーカーの音の遅れ</a>にあります。</p>
+
+  <h2 class="band" id="other">ほかのプロジェクター</h2>
+  <p>ほかのメーカーのプロジェクターは、Bluetoothで音を外に出せるか、ヘッドホン端子があるかが機種ごとに違います。説明書の「Bluetooth」「音声出力」の項目で確かめてください。この記事はエプソン EF-21/EF-22の説明書だけを確かめています。</p>
+
+  <h2 class="band" id="shop">機種を探す</h2>
+  <p class="meta ad-label">このページには広告(アフィリエイトリンク)が含まれます。リンク先はAmazonの検索結果です。価格・在庫・販売元は、リンク先で確かめてください。</p>
+  <ul class="shop-list">
+    {shops.map(({ n, l }) => (
+      <li><span class="shop-name">{n}</span> <span class="btns"><a class="btn btn-amz" href={l.url} target="_blank" rel="sponsored nofollow noopener">{l.label}</a></span><img src={l.pixel} width="1" height="1" alt="" style="border:0;width:1px;height:1px" /></li>
+    ))}
+  </ul>
+  <RentalNote confirmed={false} text="買うか迷うときは、家電レンタルサービスで先に試す方法もあります" />
+
+<p>ソニーのSRS-NB10との違いは<a href="/compare-nb10-ss3/">SRS-NB10とAN-SS3の違い</a>で比べています。</p>
+
+  <h2 class="band" id="unconfirmed">この記事で確認できていないこと</h2>
+  <ul>
+    <li>ほかのメーカー(popIn Aladdinなど)の条件。</li>
+    <li>Bluetoothで送るときに、どのくらい遅れるか(説明書に数字はありません)。</li>
+    <li>説明書のBluetoothの仕様(SBCなど)が、外の機器へ音を送るときにもそのまま当てはまるか。</li>
+  </ul>
+
+  <h2 class="band" id="sources">出典(確認日 2027-01-02)</h2>
+  <ul class="sources">
+    <li><a href="https://www2.epson.jp/support/manual/USERSGUIDE_EF21_JA_REV02.PDF" target="_blank" rel="noopener nofollow">エプソン:EF-21/EF-22 取扱説明書(PDF)</a></li>
+  </ul>
+</Base>
+
+<style>
+  .shop-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .shop-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid var(--line, #dddddd); border-radius: 10px; }
+  .shop-name { font-weight: 700; }
+  .shop-list .btns .btn { flex: 0 0 auto; }
+</style>
